@@ -13,32 +13,32 @@ export interface SyncSource {
 }
 
 export const SYNC_STATUS = {
-  "updatedAt": "2026-11-28T01:59:36.401Z",
+  "updatedAt": "2026-11-29T00:37:59.866Z",
   "sources": {
     "github": {
       "label": "GitHub",
-      "at": "2026-11-28T01:58:17.964Z",
+      "at": "2026-11-29T00:36:40.725Z",
       "count": 9,
       "status": "ok",
-      "lastAttempt": "2026-11-28T01:58:17.964Z",
+      "lastAttempt": "2026-11-29T00:36:40.725Z",
       "stale": false,
       "error": ""
     },
     "modrinth": {
       "label": "Modrinth",
-      "at": "2026-11-28T01:58:00.661Z",
+      "at": "2026-11-29T00:36:24.332Z",
       "count": 6,
       "status": "ok",
-      "lastAttempt": "2026-11-28T01:58:00.661Z",
+      "lastAttempt": "2026-11-29T00:36:24.332Z",
       "stale": false,
       "error": ""
     },
     "mcmod": {
       "label": "MC百科",
-      "at": "2026-11-28T01:58:14.604Z",
+      "at": "2026-11-29T00:36:37.662Z",
       "count": 3,
       "status": "ok",
-      "lastAttempt": "2026-11-28T01:58:14.604Z",
+      "lastAttempt": "2026-11-29T00:36:37.662Z",
       "stale": false,
       "error": ""
     },
@@ -47,7 +47,7 @@ export const SYNC_STATUS = {
       "at": "2026-11-19T08:51:07.510Z",
       "count": 251,
       "status": "error",
-      "lastAttempt": "2026-11-28T01:59:36.401Z",
+      "lastAttempt": "2026-11-29T00:37:59.866Z",
       "stale": true,
       "error": "--fail"
     }

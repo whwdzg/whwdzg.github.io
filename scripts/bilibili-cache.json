@@ -1625,11 +1625,11 @@
     "pubdate": 1752570645,
     "duration": 37,
     "aid": 114856451644898,
-    "view": 2241,
+    "view": 2242,
     "danmaku": 2,
     "stat": {
       "aid": 114856451644898,
-      "view": 2241,
+      "view": 2242,
       "danmaku": 2,
       "reply": 3,
       "favorite": 19,
@@ -1644,11 +1644,7 @@
     },
     "owner": "沧海水鱼",
     "pic": "https://i0.hdslb.com/bfs/archive/a0550f9e717f46ebdedd46618d12aa1a1b905360.jpg@640w_360h.webp",
-    "local": "v74.webp",
-    "lastError": {
-      "code": -412,
-      "message": "request was banned"
-    }
+    "local": "v74.webp"
   },
   "BV1SJuJzCEj2": {
     "code": 0,
@@ -3096,7 +3092,11 @@
     },
     "owner": "沧海水鱼",
     "pic": "https://i0.hdslb.com/bfs/archive/432056b96d6927042c64f87cd98eb7259c146b60.jpg@640w_360h.webp",
-    "local": "v117.webp"
+    "local": "v117.webp",
+    "lastError": {
+      "code": -412,
+      "message": "request was banned"
+    }
   },
   "BV1v4RbYJEsG": {
     "code": 0,
@@ -3884,11 +3884,7 @@
     },
     "owner": "沧海水鱼",
     "pic": "https://i0.hdslb.com/bfs/archive/c45bc4ced119fdfb9fca7c7e512053edabe9a35f.jpg@640w_360h.webp",
-    "local": "v142.webp",
-    "lastError": {
-      "code": -412,
-      "message": "request was banned"
-    }
+    "local": "v142.webp"
   },
   "BV1m8wpeBEqT": {
     "code": 0,
@@ -5171,7 +5167,11 @@
     },
     "owner": "沧海水鱼",
     "pic": "https://i1.hdslb.com/bfs/archive/47ac08572561d4bc7b26627a71b6a7ad56f0153d.jpg@640w_360h.webp",
-    "local": "v181.webp"
+    "local": "v181.webp",
+    "lastError": {
+      "code": -412,
+      "message": "request was banned"
+    }
   },
   "BV1YSBiYfEvs": {
     "code": 0,
@@ -6963,11 +6963,11 @@
     "pubdate": 1722563892,
     "duration": 30,
     "aid": 112889927044590,
-    "view": 78809,
+    "view": 78810,
     "danmaku": 56,
     "stat": {
       "aid": 112889927044590,
-      "view": 78809,
+      "view": 78810,
       "danmaku": 56,
       "reply": 33,
       "favorite": 107,
@@ -6982,11 +6982,7 @@
     },
     "owner": "沧海水鱼",
     "pic": "https://i2.hdslb.com/bfs/archive/60051cedd5d9610c8801a3a0e463c7ce12139df0.jpg@640w_360h.webp",
-    "local": "v236.webp",
-    "lastError": {
-      "code": -412,
-      "message": "request was banned"
-    }
+    "local": "v236.webp"
   },
   "BV1CEvaeCESm": {
     "code": 0,
@@ -7478,6 +7474,24 @@
     "owner": "沧海水鱼",
     "pic": "https://i2.hdslb.com/bfs/archive/667b8e4ea89914cfe29348e7f319cc317c6f675e.jpg@640w_360h.webp",
     "local": "v251.webp",
+    "lastError": {
+      "code": -412,
+      "message": "request was banned"
+    }
+  },
+  "BV1LW13zxEWy": {
+    "lastError": {
+      "code": -412,
+      "message": "request was banned"
+    }
+  },
+  "BV1dW13zsETg": {
+    "lastError": {
+      "code": -412,
+      "message": "request was banned"
+    }
+  },
+  "BV1jW13zxENe": {
     "lastError": {
       "code": -412,
       "message": "request was banned"

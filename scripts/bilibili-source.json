@@ -3763,5 +3763,50 @@
     "href": "https://www.bilibili.com/video/BV1VhsL6eEBW",
     "linkText": "在哔哩哔哩观看",
     "disabled": false
+  },
+  {
+    "id": 252,
+    "title": "【直播回放】Hypixel 2026年11月29日20点场-1",
+    "img": "",
+    "alt": "【直播回放】Hypixel 2026年11月29日20点场-1",
+    "badge": "live",
+    "badgeText": "直播回放",
+    "desc": "-",
+    "date": "2026-11-29",
+    "range": "",
+    "count": "",
+    "href": "https://www.bilibili.com/video/BV1LW13zxEWy",
+    "linkText": "在哔哩哔哩观看",
+    "disabled": false
+  },
+  {
+    "id": 253,
+    "title": "【直播回放】Hypixel 2026年11月29日20点场-2",
+    "img": "",
+    "alt": "【直播回放】Hypixel 2026年11月29日20点场-2",
+    "badge": "live",
+    "badgeText": "直播回放",
+    "desc": "-",
+    "date": "2026-11-29",
+    "range": "",
+    "count": "",
+    "href": "https://www.bilibili.com/video/BV1dW13zsETg",
+    "linkText": "在哔哩哔哩观看",
+    "disabled": false
+  },
+  {
+    "id": 254,
+    "title": "【直播回放】Hypixel 2026年11月29日20点场-3",
+    "img": "",
+    "alt": "【直播回放】Hypixel 2026年11月29日20点场-3",
+    "badge": "live",
+    "badgeText": "直播回放",
+    "desc": "-",
+    "date": "2026-11-29",
+    "range": "",
+    "count": "",
+    "href": "https://www.bilibili.com/video/BV1jW13zxENe",
+    "linkText": "在哔哩哔哩观看",
+    "disabled": false
   }
 ]
