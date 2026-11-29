@@ -78,6 +78,15 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.28.2',
+    date: '2026-11-30',
+    items: [
+      'B 站视频 / 动态顶级评论改为最多加载并保存 500 条，界面先显示 100 条，继续按钮每次再显示 100 条。',
+      'B 站与 MC百科楼中楼改为每 10 条展开一次；已抓取但未显示的回复通过“再显示 10 条”继续展开。',
+      '抓取轮换规律保持不变：每天 15 个视频、15 条动态。',
+    ],
+  },
+  {
     version: '3.28.1',
     date: '2026-11-30',
     items: [
@@ -568,7 +577,7 @@ export default function AboutPage() {
   return (
     <div className="page page--about">
       <PageIntro
-        eyebrow="ABOUT · 3.28.1"
+        eyebrow="ABOUT · 3.28.2"
         title="关于本站"
         lead="一个个人向导览与存档站点，也是一次从零开始的前端练习。这里记录版本、提交、技术选择，以及为什么每一个视觉决定都要为性能让路。"
         meta={[
@@ -611,7 +620,7 @@ export default function AboutPage() {
             <div className="version-hero">
               <div>
                 <p className="version-hero__number">v{siteMeta.version}</p>
-                <p className="version-hero__label">3.28.1 · Fluent Sun Valley rebuild</p>
+                <p className="version-hero__label">3.28.2 · Fluent Sun Valley rebuild</p>
               </div>
               <div className="version-hero__actions">
                 <Button variant="secondary" icon={<CopyRegular aria-hidden />} onClick={copyVersion}>

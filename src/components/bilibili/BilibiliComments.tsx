@@ -1,4 +1,5 @@
 /** B 站评论快照 / Snapshot comments styled like the guestbook and MCMOD cards. */
+import { useEffect, useState } from 'react';
 import { CommentRegular, OpenRegular } from '@fluentui/react-icons';
 import { formatDate, formatViews } from '../../lib/format';
 import type { BilibiliCommentEmoji, BilibiliCommentImage, BilibiliCommentReply } from '../../data/bilibili-comments';
@@ -62,7 +63,33 @@ function ReplyItem({ reply }: { reply: BilibiliCommentReply }) {
   );
 }
 
+function ReplyList({ replies, totalReplies, sourceUrl }: { replies: BilibiliCommentReply[]; totalReplies: number; sourceUrl?: string }) {
+  const [visible, setVisible] = useState(10);
+  useEffect(() => setVisible(10), [replies]);
+  const shown = replies.slice(0, visible);
+  return (
+    <>
+      <div className="bili-reply-list">
+        {shown.map((reply) => <ReplyItem key={reply.id} reply={reply} />)}
+      </div>
+      {visible < replies.length && (
+        <button type="button" className="bili-comment-replies__more" onClick={() => setVisible((value) => value + 10)}>
+          再显示 {Math.min(10, replies.length - visible)} 条楼中楼
+        </button>
+      )}
+      {totalReplies > replies.length && sourceUrl && (
+        <a className="bili-comment-replies__more" href={sourceUrl} target="_blank" rel="noopener noreferrer">
+          还有 {totalReplies - replies.length} 条回复，去 B 站查看 <OpenRegular aria-hidden />
+        </a>
+      )}
+    </>
+  );
+}
+
 export function BilibiliComments({ comments, sourceUrl, count }: { comments: CommentLike[]; sourceUrl?: string; count?: number }) {
+  const [visibleCount, setVisibleCount] = useState(100);
+  useEffect(() => setVisibleCount(100), [comments]);
+  const visibleComments = comments.slice(0, visibleCount);
   return (
     <section className="bili-comments">
       <div className="bili-comments__head">
@@ -83,8 +110,9 @@ export function BilibiliComments({ comments, sourceUrl, count }: { comments: Com
       </div>
 
       {comments.length ? (
+        <>
         <div className="bili-comment-list">
-          {comments.map((comment) => {
+          {visibleComments.map((comment) => {
             const replies = comment.replies ?? [];
             const totalReplies = comment.replyCount ?? replies.length;
             return (
@@ -108,14 +136,7 @@ export function BilibiliComments({ comments, sourceUrl, count }: { comments: Com
                   {replies.length > 0 && (
                     <details className="bili-comment-replies">
                       <summary><CommentRegular aria-hidden /> 楼中楼 · 已载入 {replies.length}/{totalReplies}</summary>
-                      <div className="bili-reply-list">
-                        {replies.map((reply) => <ReplyItem key={reply.id} reply={reply} />)}
-                      </div>
-                      {totalReplies > replies.length && sourceUrl && (
-                        <a className="bili-comment-replies__more" href={sourceUrl} target="_blank" rel="noopener noreferrer">
-                          还有 {totalReplies - replies.length} 条回复，去 B 站查看 <OpenRegular aria-hidden />
-                        </a>
-                      )}
+                      <ReplyList replies={replies} totalReplies={totalReplies} sourceUrl={sourceUrl} />
                     </details>
                   )}
                   {!replies.length && totalReplies > 0 && sourceUrl && (
@@ -128,6 +149,12 @@ export function BilibiliComments({ comments, sourceUrl, count }: { comments: Com
             );
           })}
         </div>
+        {visibleCount < comments.length && (
+          <button type="button" className="bili-comments__more" onClick={() => setVisibleCount((value) => value + 100)}>
+            继续显示评论（剩余 {comments.length - visibleCount} 条）
+          </button>
+        )}
+        </>
       ) : (
         <p className="bili-comments__empty"><CommentRegular aria-hidden /> 该条目暂无本地评论快照，可以前往 B 站查看完整评论区。</p>
       )}

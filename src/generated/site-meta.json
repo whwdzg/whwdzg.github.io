@@ -1,16 +1,24 @@
 {
   "name": "whwdzg-site",
-  "version": "3.28.1",
-  "description": "沧海水鱼内容站点 3.28.1 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.28.2",
+  "description": "沧海水鱼内容站点 3.28.2 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "0dfec0163743094e4fbeef932f6ccb99da065dd7",
-  "commitShort": "0dfec01",
-  "commitTime": "2026-11-30T00:14:43+08:00",
-  "buildTime": "2026-11-29T16:29:58.774Z",
+  "commit": "e0fdf1ae013d67b8944d30bf6392b7ef9d919ea9",
+  "commitShort": "e0fdf1a",
+  "commitTime": "2026-11-30T00:31:15+08:00",
+  "buildTime": "2026-11-29T17:08:28.917Z",
   "versionSource": "package.json",
   "commits": [
+    {
+      "hash": "e0fdf1ae013d67b8944d30bf6392b7ef9d919ea9",
+      "short": "e0fdf1ae",
+      "time": "2026-11-30T00:31:15+08:00",
+      "author": "Alex Yang",
+      "subject": "style: use card layout for Bilibili comments",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/e0fdf1ae013d67b8944d30bf6392b7ef9d919ea9"
+    },
     {
       "hash": "0dfec0163743094e4fbeef932f6ccb99da065dd7",
       "short": "0dfec016",
@@ -242,14 +250,6 @@
       "author": "Alex Yang",
       "subject": "chore: reduce data sync frequency to daily",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/ec4dc94191e8a9abdca145f59302a4f0e21979f5"
-    },
-    {
-      "hash": "1cf89f6f68830638f283c7710141f7e899a099c2",
-      "short": "1cf89f6f",
-      "time": "2026-11-19T23:29:10+08:00",
-      "author": "Alex Yang",
-      "subject": "Merge branch 'main' of https://github.com/whwdzg/whwdzg.github.io",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/1cf89f6f68830638f283c7710141f7e899a099c2"
     }
   ]
 }

@@ -209,3 +209,7 @@
   .bili-comment-card__avatar { width: 32px; height: 32px; }
   .bili-comment-card__text p { font-size: 11.5px; }
 }
+
+.bili-comments__more { display: inline-flex; align-items: center; justify-content: center; margin-top: 8px; padding: 5px 10px; border: 1px solid var(--stroke); border-radius: var(--r-pill); background: var(--surface-2); color: var(--accent); font-family: var(--font-mono); font-size: 8px; }
+.bili-comments__more:hover { border-color: var(--accent); background: var(--accent-softer); }
+button.bili-comment-replies__more { border: 0; background: transparent; padding: 0; cursor: pointer; }

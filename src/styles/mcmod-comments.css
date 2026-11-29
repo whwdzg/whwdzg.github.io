@@ -29,3 +29,6 @@
 .mcmod-reply__meta span:first-of-type { color: var(--accent); }
 .mcmod-reply p { margin: 2px 0 0; color: var(--text-2); font-size: 10px; line-height: 1.65; }
 .mcmod-reply small { color: var(--text-3); font-size: 7px; }
+
+.mcmod-replies__more { display: inline-flex; align-items: center; margin-top: 6px; padding: 3px 8px; border: 1px solid var(--stroke); border-radius: var(--r-pill); background: var(--surface-solid); color: var(--accent); font-family: var(--font-mono); font-size: 8px; cursor: pointer; }
+.mcmod-replies__more:hover { border-color: var(--accent); background: var(--accent-softer); }

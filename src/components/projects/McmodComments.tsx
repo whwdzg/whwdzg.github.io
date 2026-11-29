@@ -1,6 +1,7 @@
 /** MC百科短评 / MCMOD comments snapshot. */
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { CommentRegular, OpenRegular } from '@fluentui/react-icons';
+import type { McmodReply } from '../../data/projects/mcmod-comments';
 import { MCMOD_COMMENTS_SYNCED_AT, mcmodComments } from '../../data/projects/mcmod-comments';
 import { mcmodProject } from '../../data/projects/mcmod';
 import { formatDateTime, relativeTime } from '../../lib/format';
@@ -16,6 +17,37 @@ const CHANNELS: Record<number, string> = {
   1: '喷泉广场',
   2: '冒险者公会',
 };
+
+function McmodReplyList({ replies }: { replies: McmodReply[] }) {
+  const [visible, setVisible] = useState(10);
+  useEffect(() => setVisible(10), [replies]);
+  const shown = replies.slice(0, visible);
+  return (
+    <>
+      <div className="mcmod-reply-list">
+        {shown.map((reply) => (
+          <div className="mcmod-reply" key={reply.id}>
+            <img src={reply.avatar} alt="" width={26} height={26} loading="lazy" decoding="async" referrerPolicy="no-referrer" />
+            <div>
+              <div className="mcmod-reply__meta">
+                <strong>{reply.author}</strong>
+                {reply.replyTo && <span>回复 @{reply.replyTo}</span>}
+                <span>{reply.relative || reply.date}</span>
+              </div>
+              <p>{reply.text}</p>
+              {reply.likes > 0 && <small>{reply.likes} 人觉得有用</small>}
+            </div>
+          </div>
+        ))}
+      </div>
+      {visible < replies.length && (
+        <button type="button" className="mcmod-replies__more" onClick={() => setVisible((value) => value + 10)}>
+          再显示 {Math.min(10, replies.length - visible)} 条楼中楼
+        </button>
+      )}
+    </>
+  );
+}
 
 export function McmodComments({ slug }: McmodCommentsProps) {
   const entry = mcmodProject(slug);
@@ -80,22 +112,7 @@ export function McmodComments({ slug }: McmodCommentsProps) {
                       {openReplies.has(comment.id) ? '收起楼中楼' : `查看 ${comment.replies.length} 条楼中楼`}
                     </button>
                     {openReplies.has(comment.id) && (
-                      <div className="mcmod-reply-list">
-                        {comment.replies.map((reply) => (
-                          <div className="mcmod-reply" key={reply.id}>
-                            <img src={reply.avatar} alt="" width={26} height={26} loading="lazy" decoding="async" referrerPolicy="no-referrer" />
-                            <div>
-                              <div className="mcmod-reply__meta">
-                                <strong>{reply.author}</strong>
-                                {reply.replyTo && <span>回复 @{reply.replyTo}</span>}
-                                <span>{reply.relative || reply.date}</span>
-                              </div>
-                              <p>{reply.text}</p>
-                              {reply.likes > 0 && <small>{reply.likes} 人觉得有用</small>}
-                            </div>
-                          </div>
-                        ))}
-                      </div>
+                      <McmodReplyList replies={comment.replies} />
                     )}
                   </div>
                 )}
