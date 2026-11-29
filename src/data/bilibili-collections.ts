@@ -45,7 +45,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
     "cover": "/media/bilibili/v01.webp",
     "coverAlt": "Minecraft 官方短视频",
     "count": 161,
-    "fetchedAt": "2026-11-29T15:55:00.775Z",
+    "fetchedAt": "2026-11-29T17:15:56.398Z",
     "sections": [
       {
         "title": "村民新闻联动",
@@ -1844,7 +1844,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
     "cover": "/media/bilibili/v05.webp",
     "coverAlt": "Hypixel 官方短视频",
     "count": 46,
-    "fetchedAt": "2026-11-29T15:55:00.927Z",
+    "fetchedAt": "2026-11-29T17:15:56.464Z",
     "sections": [
       {
         "title": "正片",
@@ -1966,7 +1966,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Hypixel官方短视频】密室杀手现已更新！堕入疯狂吧！⚔️",
             "date": "2024-10-09",
             "durationSeconds": 45,
-            "views": 1695,
+            "views": 1696,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV1QJ2AYSE6c/"
           },
@@ -2354,6 +2354,119 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "views": 1331,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV1xGNJeNE2a/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 255,
+    "seasonId": 9521756,
+    "videoBvid": "BV1mG4p62E17",
+    "title": "来福日常 - 全程录播",
+    "description": "来福日常直播的全程录播合集，包含 bingo、猎人游戏等直播场次。",
+    "cover": "/media/bilibili/v255.webp",
+    "coverAlt": "来福日常 - 全程录播",
+    "count": 4,
+    "fetchedAt": "2026-11-29T17:15:56.504Z",
+    "sections": [
+      {
+        "title": "正片",
+        "episodes": [
+          {
+            "bvid": "BV1mG4p62E17",
+            "title": "【直播回放】一起来玩bingo！ 2026年11月07日19点场",
+            "cover": "/media/bilibili/collections/9521756/BV1mG4p62E17.webp",
+            "coverAlt": "【直播回放】一起来玩bingo！ 2026年11月07日19点场",
+            "date": "2026-11-08",
+            "durationSeconds": 17007,
+            "views": 42,
+            "section": "正片",
+            "url": "https://www.bilibili.com/video/BV1mG4p62E17/"
+          },
+          {
+            "bvid": "BV1gYsR6iEGe",
+            "title": "【1v6猎人游戏全程（追杀视角）】水鱼拉完了！（？！区区？！）",
+            "cover": "/media/bilibili/collections/9521756/BV1gYsR6iEGe.webp",
+            "coverAlt": "【1v6猎人游戏全程（追杀视角）】水鱼拉完了！（？！区区？！）",
+            "date": "2026-10-29",
+            "durationSeconds": 17566,
+            "views": 259,
+            "section": "正片",
+            "url": "https://www.bilibili.com/video/BV1gYsR6iEGe/"
+          },
+          {
+            "bvid": "BV1VhsL6eEBW",
+            "title": "【直播回放】来福日常~~玩bingo 2026年11月14日19点场",
+            "cover": "/media/bilibili/collections/9521756/BV1VhsL6eEBW.webp",
+            "coverAlt": "【直播回放】来福日常~~玩bingo 2026年11月14日19点场",
+            "date": "2026-11-15",
+            "durationSeconds": 20398,
+            "views": 29,
+            "section": "正片",
+            "url": "https://www.bilibili.com/video/BV1VhsL6eEBW/"
+          },
+          {
+            "bvid": "BV1ZTyYzQEv7",
+            "title": "【直播回放】来福日常~~ 2026年11月21日20点场",
+            "cover": "/media/bilibili/collections/9521756/BV1ZTyYzQEv7.webp",
+            "coverAlt": "【直播回放】来福日常~~ 2026年11月21日20点场",
+            "date": "2026-11-22",
+            "durationSeconds": 10960,
+            "views": 23,
+            "section": "正片",
+            "url": "https://www.bilibili.com/video/BV1ZTyYzQEv7/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 256,
+    "seasonId": 9679773,
+    "videoBvid": "BV1LW13zxEWy",
+    "title": "Hypixel日常 - 全程录播",
+    "description": "Hypixel 日常直播的全程录播合集。",
+    "cover": "/media/bilibili/v256.webp",
+    "coverAlt": "Hypixel日常 - 全程录播",
+    "count": 3,
+    "fetchedAt": "2026-11-29T17:15:56.548Z",
+    "sections": [
+      {
+        "title": "正片",
+        "episodes": [
+          {
+            "bvid": "BV1LW13zxEWy",
+            "title": "【直播回放】Hypixel 2026年11月29日20点场-1",
+            "cover": "/media/bilibili/collections/9679773/BV1LW13zxEWy.webp",
+            "coverAlt": "【直播回放】Hypixel 2026年11月29日20点场-1",
+            "date": "2026-11-29",
+            "durationSeconds": 6878,
+            "views": 20,
+            "section": "正片",
+            "url": "https://www.bilibili.com/video/BV1LW13zxEWy/"
+          },
+          {
+            "bvid": "BV1dW13zsETg",
+            "title": "【直播回放】Hypixel 2026年11月29日20点场-2",
+            "cover": "/media/bilibili/collections/9679773/BV1dW13zsETg.webp",
+            "coverAlt": "【直播回放】Hypixel 2026年11月29日20点场-2",
+            "date": "2026-11-29",
+            "durationSeconds": 4779,
+            "views": 81,
+            "section": "正片",
+            "url": "https://www.bilibili.com/video/BV1dW13zsETg/"
+          },
+          {
+            "bvid": "BV1jW13zxENe",
+            "title": "【直播回放】Hypixel 2026年11月29日20点场-3",
+            "cover": "/media/bilibili/collections/9679773/BV1jW13zxENe.webp",
+            "coverAlt": "【直播回放】Hypixel 2026年11月29日20点场-3",
+            "date": "2026-11-29",
+            "durationSeconds": 2535,
+            "views": 108,
+            "section": "正片",
+            "url": "https://www.bilibili.com/video/BV1jW13zxENe/"
           }
         ]
       }

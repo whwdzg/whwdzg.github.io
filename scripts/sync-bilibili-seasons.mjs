@@ -101,12 +101,8 @@ async function main() {
       sections.push({ title: section.title || '合集', episodes });
     }
 
-    const cover =
-      entry.id === 1
-        ? '/media/bilibili/v01.webp'
-        : entry.id === 5
-          ? '/media/bilibili/v05.webp'
-          : null;
+    const localCollectionCover = '/media/bilibili/v' + String(entry.id).padStart(2, '0') + '.webp';
+    const cover = existsSync(path.join(ROOT, 'public', localCollectionCover.slice(1))) ? localCollectionCover : null;
     collections.push({
       id: entry.id,
       seasonId: season.id,

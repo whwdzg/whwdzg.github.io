@@ -3808,5 +3808,35 @@
     "href": "https://www.bilibili.com/video/BV1jW13zxENe",
     "linkText": "在哔哩哔哩观看",
     "disabled": false
+  },
+  {
+    "id": 255,
+    "title": "合集 | 来福日常 - 全程录播",
+    "img": "/media/bilibili/v250.webp",
+    "alt": "来福日常 - 全程录播",
+    "badge": "collection",
+    "badgeText": "合集",
+    "desc": "来福日常直播的全程录播合集，包含 bingo、猎人游戏等直播场次。",
+    "date": "2026-11-07",
+    "range": "2026-11-07 ~ 2026-11-21",
+    "count": "4",
+    "href": "https://www.bilibili.com/video/BV1mG4p62E17",
+    "linkText": "在哔哩哔哩观看",
+    "disabled": false
+  },
+  {
+    "id": 256,
+    "title": "合集 | Hypixel日常 - 全程录播",
+    "img": "/media/bilibili/v252.webp",
+    "alt": "Hypixel日常 - 全程录播",
+    "badge": "collection",
+    "badgeText": "合集",
+    "desc": "Hypixel 日常直播的全程录播合集。",
+    "date": "2026-11-29",
+    "range": "2026-11-29 ~ 2026-11-29",
+    "count": "3",
+    "href": "https://www.bilibili.com/video/BV1LW13zxEWy",
+    "linkText": "在哔哩哔哩观看",
+    "disabled": false
   }
 ]

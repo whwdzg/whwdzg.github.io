@@ -3,20 +3,22 @@ import { describe, expect, it } from 'vitest';
 import { BILIBILI_COLLECTIONS, collectionForBvid } from './bilibili-collections';
 
 describe('bilibili collection snapshot', () => {
-  it('contains both synced UGC seasons', () => {
-    expect(BILIBILI_COLLECTIONS).toHaveLength(2);
+  it('contains all synced UGC seasons', () => {
+    expect(BILIBILI_COLLECTIONS).toHaveLength(4);
     expect(BILIBILI_COLLECTIONS.map((collection) => collection.title)).toEqual([
       'Minecraft 官方短视频',
       'Hypixel 官方短视频',
+      '来福日常 - 全程录播',
+      'Hypixel日常 - 全程录播',
     ]);
-    expect(BILIBILI_COLLECTIONS.map((collection) => collection.count)).toEqual([161, 46]);
+    expect(BILIBILI_COLLECTIONS.map((collection) => collection.count)).toEqual([161, 46, 4, 3]);
   });
 
   it('has all episodes with covers, titles and dates', () => {
     const episodes = BILIBILI_COLLECTIONS.flatMap((collection) =>
       collection.sections.flatMap((section) => section.episodes),
     );
-    expect(episodes).toHaveLength(207);
+    expect(episodes).toHaveLength(BILIBILI_COLLECTIONS.reduce((sum, collection) => sum + collection.count, 0));
     for (const episode of episodes) {
       expect(episode.title.length).toBeGreaterThan(0);
       expect(episode.bvid).toMatch(/^BV[0-9A-Za-z]+$/);
@@ -30,6 +32,8 @@ describe('bilibili collection snapshot', () => {
   it('maps the archive collection card to its season', () => {
     expect(collectionForBvid('BV1tWvKe5E8p')?.seasonId).toBe(3513313);
     expect(collectionForBvid('BV1SD4ZeMEjM')?.seasonId).toBe(3832038);
+    expect(collectionForBvid('BV1mG4p62E17')?.seasonId).toBe(9521756);
+    expect(collectionForBvid('BV1LW13zxEWy')?.seasonId).toBe(9679773);
     expect(collectionForBvid('BV000')).toBeUndefined();
   });
 });

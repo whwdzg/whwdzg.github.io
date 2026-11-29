@@ -819,6 +819,15 @@
   background: #7a2d2d;
 }
 
+.video-badge--repost {
+  right: 7px;
+  left: auto;
+  border-color: rgba(255, 220, 170, 0.28);
+  background: rgba(85, 54, 18, 0.82);
+  color: #ffd9a3;
+  letter-spacing: 0.08em;
+}
+
 .video-card__duration {
   position: absolute;
   right: 7px;

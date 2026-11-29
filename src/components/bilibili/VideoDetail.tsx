@@ -16,6 +16,7 @@ import { copyText } from '../../lib/clipboard';
 import { formatDate, formatDuration, formatViews } from '../../lib/format';
 import type { Video } from '../../data/videos';
 import { STATUS_LABELS } from './VideoCard';
+import { isRepostVideo } from '../../lib/video';
 import { BilibiliStats } from './BilibiliStats';
 import { BilibiliComments } from './BilibiliComments';
 import { BILIBILI_VIDEO_COMMENTS } from '../../data/bilibili-comments';
@@ -59,6 +60,7 @@ export function VideoDetail({ video, onClose, onPrev, onNext, onOpenCollection, 
           <div className="video-detail__cover">
             <img src={video.cover} alt={video.coverAlt} width={1280} height={720} data-lightbox="on" />
             <span className={`video-badge video-badge--${video.status}`}>{STATUS_LABELS[video.status]}</span>
+            {isRepostVideo(video) && <span className="video-badge video-badge--repost">搬运</span>}
             {duration && <span className="video-detail__duration">{duration}</span>}
           </div>
 

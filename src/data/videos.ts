@@ -105,10 +105,10 @@ export const videos: Video[] = [
     "label": "在哔哩哔哩观看",
     "disabled": false,
     "durationSeconds": 2535,
-    "views": 102,
+    "views": 99,
     "aid": 117695106319200,
     "stats": {
-      "view": 102,
+      "view": 99,
       "danmaku": 0,
       "reply": 1,
       "favorite": 0,
@@ -116,6 +116,25 @@ export const videos: Video[] = [
       "share": 0,
       "like": 2
     }
+  },
+  {
+    "id": 256,
+    "title": "合集 | Hypixel日常 - 全程录播",
+    "description": "Hypixel 日常直播的全程录播合集。",
+    "cover": "/media/bilibili/v256.webp",
+    "coverAlt": "Hypixel日常 - 全程录播",
+    "date": "2026-11-29",
+    "endDate": "2026-11-29",
+    "count": 3,
+    "status": "collection",
+    "bvid": "BV1LW13zxEWy",
+    "url": "https://www.bilibili.com/video/BV1LW13zxEWy",
+    "label": "在哔哩哔哩观看",
+    "disabled": false,
+    "durationSeconds": null,
+    "views": null,
+    "aid": null,
+    "stats": null
   },
   {
     "id": 251,
@@ -170,6 +189,25 @@ export const videos: Video[] = [
       "share": 0,
       "like": 4
     }
+  },
+  {
+    "id": 255,
+    "title": "合集 | 来福日常 - 全程录播",
+    "description": "来福日常直播的全程录播合集，包含 bingo、猎人游戏等直播场次。",
+    "cover": "/media/bilibili/v255.webp",
+    "coverAlt": "来福日常 - 全程录播",
+    "date": "2026-11-07",
+    "endDate": "2026-11-21",
+    "count": 4,
+    "status": "collection",
+    "bvid": "BV1mG4p62E17",
+    "url": "https://www.bilibili.com/video/BV1mG4p62E17",
+    "label": "在哔哩哔哩观看",
+    "disabled": false,
+    "durationSeconds": null,
+    "views": null,
+    "aid": null,
+    "stats": null
   },
   {
     "id": 44,
@@ -6636,13 +6674,13 @@ export const videos: Video[] = [
 ];
 
 export const videoStats = {
-  "total": 254,
-  "collection": 2,
+  "total": 256,
+  "collection": 4,
   "live": 6,
   "private": 11,
   "offline": 20,
   "public": 215,
-  "playable": 234,
+  "playable": 236,
   "years": [
     "2026",
     "2025",
