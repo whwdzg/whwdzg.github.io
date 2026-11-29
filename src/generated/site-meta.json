@@ -1,16 +1,32 @@
 {
   "name": "whwdzg-site",
-  "version": "3.28.0",
-  "description": "沧海水鱼内容站点 3.28.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.28.1",
+  "description": "沧海水鱼内容站点 3.28.1 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "50162c6c5bf084fb9c055ac6628b0df7ab730722",
-  "commitShort": "50162c6",
-  "commitTime": "2026-11-24T23:50:35+08:00",
-  "buildTime": "2026-11-29T16:05:20.202Z",
+  "commit": "0dfec0163743094e4fbeef932f6ccb99da065dd7",
+  "commitShort": "0dfec01",
+  "commitTime": "2026-11-30T00:14:43+08:00",
+  "buildTime": "2026-11-29T16:29:58.774Z",
   "versionSource": "package.json",
   "commits": [
+    {
+      "hash": "0dfec0163743094e4fbeef932f6ccb99da065dd7",
+      "short": "0dfec016",
+      "time": "2026-11-30T00:14:43+08:00",
+      "author": "Alex Yang",
+      "subject": "test: assert Bilibili archive size dynamically",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/0dfec0163743094e4fbeef932f6ccb99da065dd7"
+    },
+    {
+      "hash": "6a93e0255f8b3cd4bab0e2b4a593970a816333d2",
+      "short": "6a93e025",
+      "time": "2026-11-30T00:07:23+08:00",
+      "author": "Alex Yang",
+      "subject": "fix: isolate PWA identities and restore Bilibili sync",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/6a93e0255f8b3cd4bab0e2b4a593970a816333d2"
+    },
     {
       "hash": "50162c6c5bf084fb9c055ac6628b0df7ab730722",
       "short": "50162c6c",
@@ -234,22 +250,6 @@
       "author": "Alex Yang",
       "subject": "Merge branch 'main' of https://github.com/whwdzg/whwdzg.github.io",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/1cf89f6f68830638f283c7710141f7e899a099c2"
-    },
-    {
-      "hash": "dd0ddc0c9ab2904486d49cca988bbdbd3cc19ec9",
-      "short": "dd0ddc0c",
-      "time": "2026-11-19T23:26:24+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: split Bilibili pages and add nested MCMOD replies",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/dd0ddc0c9ab2904486d49cca988bbdbd3cc19ec9"
-    },
-    {
-      "hash": "6d9f14badb7826d4dbbbbea1a3d2ba21e22e7ccf",
-      "short": "6d9f14ba",
-      "time": "2026-11-19T23:26:24+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: split Bilibili pages and add nested MCMOD replies",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/6d9f14badb7826d4dbbbbea1a3d2ba21e22e7ccf"
     }
   ]
 }
