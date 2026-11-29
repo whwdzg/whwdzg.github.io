@@ -13,6 +13,7 @@
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
+import { createBilibiliClient } from './lib/bilibili-request.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const SOURCE = path.join(ROOT, 'scripts/bilibili-source.json');
@@ -20,9 +21,7 @@ const CACHE = path.join(ROOT, 'scripts/bilibili-cache.json');
 const COVER_DIR = path.join(ROOT, 'public/media/bilibili');
 const BUILDER = path.join(ROOT, 'scripts/build-videos-data.mjs');
 
-const UA =
-  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
-const HEADERS = { 'User-Agent': UA, Referer: 'https://www.bilibili.com/', Accept: 'application/json' };
+const client = createBilibiliClient({ referer: 'https://www.bilibili.com/' });
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 // 合集使用人工挑选的合集封面；id 3 的旧链接与视频不符，保留本地封面。
@@ -40,54 +39,44 @@ function bvidOf(url = '') {
 async function fetchOne(video) {
   const bvid = bvidOf(video.href || '');
   if (!bvid) return { id: video.id, skipped: 'no-bvid' };
+  try {
+    const detail = await client.json(
+      'https://api.bilibili.com/x/web-interface/view?bvid=' + bvid,
+      { referer: video.href || 'https://www.bilibili.com/' },
+    );
+    const meta = {
+      code: 0,
+      bvid,
+      file: cache[bvid]?.file ?? bvid + '.webp',
+      title: detail.title,
+      pubdate: detail.pubdate,
+      duration: detail.duration,
+      aid: detail.aid,
+      view: detail.stat?.view,
+      danmaku: detail.stat?.danmaku,
+      stat: detail.stat ?? null,
+      owner: detail.owner?.name,
+      pic: String(detail.pic).replace(/^http:/, 'https:') + '@640w_360h.webp',
+    };
 
-  for (let attempt = 0; attempt < 3; attempt += 1) {
-    try {
-      const response = await fetch(`https://api.bilibili.com/x/web-interface/view?bvid=${bvid}`, {
-        headers: HEADERS,
-      });
-      const data = await response.json();
-      if (data.code !== 0) {
-        cache[bvid] = { ...(cache[bvid] ?? {}), lastError: { code: data.code, message: data.message } };
-        return { id: video.id, bvid, status: data.code, message: data.message };
-      }
-
-      const detail = data.data;
-      const meta = {
-        code: 0,
-        bvid,
-        file: cache[bvid]?.file ?? `${bvid}.webp`,
-        title: detail.title,
-        pubdate: detail.pubdate,
-        duration: detail.duration,
-        aid: detail.aid,
-        view: detail.stat?.view,
-        danmaku: detail.stat?.danmaku,
-        stat: detail.stat ?? null,
-        owner: detail.owner?.name,
-        pic: `${String(detail.pic).replace(/^http:/, 'https:')}@640w_360h.webp`,
-      };
-
-      const localFile = path.join(COVER_DIR, `v${String(video.id).padStart(2, '0')}.webp`);
-      const hasLocalCover = existsSync(localFile) && statSync(localFile).size > 0;
-      if (!KEEP_LOCAL_COVER.has(video.id) && !hasLocalCover) {
-        const image = await fetch(meta.pic, { headers: HEADERS });
-        if (!image.ok) throw new Error(`封面请求失败 HTTP ${image.status}`);
-        const buffer = Buffer.from(await image.arrayBuffer());
-        writeFileSync(localFile, buffer);
-        meta.local = `v${String(video.id).padStart(2, '0')}.webp`;
-      } else if (hasLocalCover) {
-        meta.local = cache[bvid]?.local ?? `v${String(video.id).padStart(2, '0')}.webp`;
-      }
-
-      cache[bvid] = meta;
-      return { id: video.id, bvid, title: detail.title, saved: meta.local ?? 'kept-local' };
-    } catch (error) {
-      if (attempt === 2) return { id: video.id, bvid, error: error.message };
-      await sleep(500 * (attempt + 1));
+    const localFile = path.join(COVER_DIR, 'v' + String(video.id).padStart(2, '0') + '.webp');
+    const hasLocalCover = existsSync(localFile) && statSync(localFile).size > 0;
+    if (!KEEP_LOCAL_COVER.has(video.id) && !hasLocalCover) {
+      const image = await client.fetchRaw(meta.pic, { referer: video.href || 'https://www.bilibili.com/' });
+      const buffer = Buffer.from(await image.arrayBuffer());
+      if (!buffer.length) throw new Error('empty cover');
+      writeFileSync(localFile, buffer);
+      meta.local = 'v' + String(video.id).padStart(2, '0') + '.webp';
+    } else if (hasLocalCover) {
+      meta.local = cache[bvid]?.local ?? 'v' + String(video.id).padStart(2, '0') + '.webp';
     }
+
+    cache[bvid] = meta;
+    return { id: video.id, bvid, title: detail.title, saved: meta.local ?? 'kept-local' };
+  } catch (error) {
+    cache[bvid] = { ...(cache[bvid] ?? {}), lastError: { message: error.message, at: new Date().toISOString() } };
+    return { id: video.id, bvid, error: error.message };
   }
-  return { id: video.id, bvid, error: 'unknown' };
 }
 
 const queue = [...source];
@@ -101,11 +90,11 @@ async function worker() {
     done += 1;
     results.push(result);
     console.log(`[${done}/${source.length}]`, JSON.stringify(result));
-    await sleep(120);
+    await sleep(420);
   }
 }
 
-await Promise.all([worker(), worker(), worker()]);
+await Promise.all([worker(), worker()]);
 writeFileSync(CACHE, `${JSON.stringify(cache, null, 2)}\n`, 'utf8');
 console.log('[covers] 写入 scripts/bilibili-cache.json');
 

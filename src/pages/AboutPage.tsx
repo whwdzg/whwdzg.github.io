@@ -78,6 +78,15 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.28.0',
+    date: '2026-11-29',
+    items: [
+      '主站与 Asteria Player、Paligraph Canvas、来福 Simulation Wiki 使用各自独立的 PWA id / scope / start_url；主站 Service Worker 不再接管三个子站路径。',
+      '子站 manifest 提交至各自仓库并补充 identity 校验；主站 manifest 补齐 related_applications。',
+      'B 站同步加入浏览器指纹 Cookie、412 自动刷新与限速重试；视频、合集与封面数据恢复。',
+    ],
+  },
+  {
     version: '3.27.0',
     date: '2026-11-24',
     items: [
@@ -552,7 +561,7 @@ export default function AboutPage() {
   return (
     <div className="page page--about">
       <PageIntro
-        eyebrow="ABOUT · 3.27.0"
+        eyebrow="ABOUT · 3.28.0"
         title="关于本站"
         lead="一个个人向导览与存档站点，也是一次从零开始的前端练习。这里记录版本、提交、技术选择，以及为什么每一个视觉决定都要为性能让路。"
         meta={[
@@ -595,7 +604,7 @@ export default function AboutPage() {
             <div className="version-hero">
               <div>
                 <p className="version-hero__number">v{siteMeta.version}</p>
-                <p className="version-hero__label">3.27.0 · Fluent Sun Valley rebuild</p>
+                <p className="version-hero__label">3.28.0 · Fluent Sun Valley rebuild</p>
               </div>
               <div className="version-hero__actions">
                 <Button variant="secondary" icon={<CopyRegular aria-hidden />} onClick={copyVersion}>

@@ -29,6 +29,7 @@ jobs:
       - name: Sync Modrinth / MC百科 / GitHub / Bilibili
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BILIBILI_COOKIE: ${{ secrets.BILIBILI_COOKIE }}
         run: node --dns-result-order=ipv4first scripts/sync-all.mjs
 
       - name: Commit updated snapshots

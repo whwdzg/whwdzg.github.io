@@ -9,15 +9,14 @@
  */
 import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
+import { createBilibiliClient } from './lib/bilibili-request.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const SOURCE = path.join(ROOT, 'scripts/bilibili-source.json');
 const COVER_ROOT = path.join(ROOT, 'public/media/bilibili/collections');
 const OUTPUT = path.join(ROOT, 'src/data/bilibili-collections.ts');
 
-const UA =
-  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
-const HEADERS = { 'User-Agent': UA, Referer: 'https://www.bilibili.com/', Accept: 'application/json' };
+const client = createBilibiliClient({ referer: 'https://www.bilibili.com/' });
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 const source = JSON.parse(readFileSync(SOURCE, 'utf8'));
@@ -38,18 +37,7 @@ function isoDate(timestamp) {
 }
 
 async function fetchJson(url) {
-  for (let attempt = 0; attempt < 4; attempt += 1) {
-    try {
-      const response = await fetch(url, { headers: HEADERS });
-      const json = await response.json();
-      if (json.code === 0) return json.data;
-      throw new Error(`${json.code}: ${json.message}`);
-    } catch (error) {
-      if (attempt === 3) throw error;
-      await sleep(900 * (attempt + 1));
-    }
-  }
-  throw new Error('无法读取 B 站接口');
+  return await client.json(url, { retries: 5 });
 }
 
 async function downloadCover(url, file) {
@@ -58,8 +46,7 @@ async function downloadCover(url, file) {
   mkdirSync(path.dirname(file), { recursive: true });
   for (let attempt = 0; attempt < 4; attempt += 1) {
     try {
-      const response = await fetch(url, { headers: HEADERS });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const response = await client.fetchRaw(url, { retries: 4 });
       const buffer = Buffer.from(await response.arrayBuffer());
       if (!buffer.length) throw new Error('空封面');
       writeFileSync(file, buffer);

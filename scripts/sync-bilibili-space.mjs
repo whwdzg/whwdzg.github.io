@@ -11,13 +11,12 @@
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
+import { createBilibiliClient } from './lib/bilibili-request.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const SOURCE = path.join(ROOT, 'scripts/bilibili-source.json');
 const MID = 588003657;
-const UA =
-  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
-const HEADERS = { 'User-Agent': UA, Referer: 'https://search.bilibili.com/', Accept: 'application/json' };
+const client = createBilibiliClient({ referer: 'https://search.bilibili.com/' });
 const MIXIN = [
   46, 47, 18, 2, 53, 8, 23, 32, 15, 50, 10, 31, 58, 3, 45, 35, 27, 43, 5, 49, 33, 9, 42, 19, 29, 28, 14, 39, 12, 38, 41, 13,
   37, 48, 7, 16, 24, 55, 40, 61, 26, 17, 0, 1, 60, 51, 30, 4, 22, 25, 54, 21, 56, 59, 6, 63, 57, 62, 11, 36, 20, 34, 44, 52,
@@ -36,10 +35,14 @@ function isoDate(timestamp) {
 
 let mixinKey = '';
 async function initWbi() {
-  const response = await fetch('https://api.bilibili.com/x/web-interface/nav', { headers: HEADERS });
-  const json = await response.json();
-  const img = String(json.data?.wbi_img?.img_url ?? '').split('/').pop()?.split('.')[0] ?? '';
-  const sub = String(json.data?.wbi_img?.sub_url ?? '').split('/').pop()?.split('.')[0] ?? '';
+  await client.refresh();
+  const navResponse = await fetch('https://api.bilibili.com/x/web-interface/nav', {
+    headers: client.headers({ Referer: 'https://www.bilibili.com/' }),
+  });
+  const navJson = await navResponse.json();
+  const data = navJson.data ?? {};
+  const img = String(data?.wbi_img?.img_url ?? '').split('/').pop()?.split('.')[0] ?? '';
+  const sub = String(data?.wbi_img?.sub_url ?? '').split('/').pop()?.split('.')[0] ?? '';
   mixinKey = MIXIN.map((index) => (img + sub)[index] ?? '').join('').slice(0, 32);
   if (!mixinKey) throw new Error('WBI key unavailable');
 }
@@ -55,12 +58,7 @@ function sign(params) {
 
 async function searchPage(page) {
   const query = sign({ search_type: 'video', keyword: '沧海水鱼', order: 'pubdate', page, page_size: 50 });
-  const response = await fetch(`https://api.bilibili.com/x/web-interface/wbi/search/type?${query}`, {
-    headers: HEADERS,
-  });
-  const json = await response.json();
-  if (json.code !== 0) throw new Error(`search API ${json.code}: ${json.message}`);
-  return json.data ?? {};
+  return await client.json(`https://api.bilibili.com/x/web-interface/wbi/search/type?${query}`, { referer: 'https://search.bilibili.com/' }) ?? {};
 }
 
 const source = JSON.parse(readFileSync(SOURCE, 'utf8'));
@@ -82,7 +80,7 @@ for (let page = 1; page <= 8; page += 1) {
   }
   console.log(`[bilibili] page ${page}: ${results.length} results, ${found.size} own`);
   if (results.length < 50) break;
-  await sleep(500);
+  await sleep(900);
 }
 
 const added = [];

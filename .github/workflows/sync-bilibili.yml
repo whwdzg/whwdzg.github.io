@@ -26,6 +26,8 @@ jobs:
           node-version: 22
 
       - name: Sync UGC season episodes
+        env:
+          BILIBILI_COOKIE: ${{ secrets.BILIBILI_COOKIE }}
         run: node --dns-result-order=ipv4first scripts/sync-bilibili-seasons.mjs
 
       - name: Commit changed snapshot

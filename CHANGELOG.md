@@ -1,5 +1,19 @@
 # 更新日志
 
+## 3.28.0 — 2026-11-29
+
+### PWA 身份隔离
+
+- 主站 `/`、Asteria `/Asteria-Player/`、Paligraph `/Paligraph-Canvas/`、Life Wiki `/Life-Simulation-Wiki/` 使用不同 `id` / `scope` / `start_url`。
+- 主站 Service Worker 跳过三个子站路径，避免导航回退覆盖子站。
+- 子站 manifest 与 Wiki identity 校验分别提交至对应仓库。
+
+### B 站同步
+
+- 使用 SPI 指纹 Cookie 与共享请求客户端。
+- 412 时刷新 Cookie 并退避重试；降低封面抓取并发与频率。
+- 修复 GitHub Actions 中视频 view / 合集接口全部 412 的问题。
+
 ## 3.27.0 — 2026-11-24
 
 ### PWABuilder manifest

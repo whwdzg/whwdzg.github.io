@@ -11,6 +11,11 @@
  */
 const VERSION = new URL(self.location.href).searchParams.get('v') || 'dev';
 const CACHE = `whwdzg-${VERSION}`;
+
+// These paths are independently deployed PWAs on the same origin. The main
+// service worker must not cache or navigate-fallback into them; their own
+// service workers (more specific scopes) handle them.
+const SIBLING_PWA_PREFIXES = ['/Asteria-Player/', '/Paligraph-Canvas/', '/Life-Simulation-Wiki/'];
 const CORE = [
   '/',
   '/bilibili/',
@@ -160,6 +165,7 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
+  if (SIBLING_PWA_PREFIXES.some((prefix) => url.pathname === prefix.slice(0, -1) || url.pathname.startsWith(prefix))) return;
 
   if (request.mode === 'navigate') {
     event.respondWith(networkFirst(request));

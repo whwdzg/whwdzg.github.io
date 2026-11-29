@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-11-29T00:37:59.831Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-11-29T16:04:08.663Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 135,
-  "total": 218,
-  "cycle": 2,
-  "updatedAt": "2026-11-29T00:37:59.830Z"
+  "covered": 221,
+  "total": 221,
+  "cycle": 1,
+  "updatedAt": "2026-11-29T16:04:08.662Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -3679,7 +3679,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "265771878816",
       "author": "Simple_hzA",
-      "avatar": "https://i0.hdslb.com/bfs/face/97271877ca175cf90c1192562b824da79172f690.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/dc66b16102a4cfa2825c918ccec59c5708996dc9.jpg",
       "text": "其实一开始都是直接做铁甲吧",
       "likes": 67,
       "replyCount": 5,
@@ -4319,7 +4319,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "261713545793",
       "author": "剑士沐星玄",
-      "avatar": "https://i0.hdslb.com/bfs/face/eff30693282097b64a7378385004cd9a75e283e8.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/61440400247cadbcc5b84ee082abd908a1a15cb9.jpg",
       "text": "我在现场。我是那条蓝色的美西螈",
       "likes": 13,
       "replyCount": 0,
@@ -5562,7 +5562,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "259020474977",
       "author": "本沃司Bird_yox",
-      "avatar": "https://i0.hdslb.com/bfs/face/045b0bbb530aaf489c070a4ced8b344f64fd7577.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/644e0527071e6c4d033a2e2701c0180488097f43.jpg",
       "text": "[吃瓜]",
       "likes": 1,
       "replyCount": 0,
@@ -6399,7 +6399,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "257070293297",
       "author": "我是芒果ovo",
-      "avatar": "https://i0.hdslb.com/bfs/face/19b7b0f199b9c727b021104b08e138808442a0d4.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/8913ba93e55c34c0b00fd4eb06cc431e474ce979.jpg",
       "text": "1树上有发光浆果\n2吃牛排不加饱食度\n3绿色青蛙 不同群系青蛙颜色不一样\n4女巫不打人\n5木船名字樱花船\n6白天睡觉\n7沼泽为什么有美西园？\n8猫皮肤错误\n9女巫掠夺者声音@\n10女巫小屋有楼梯[doge]",
       "likes": 8,
       "replyCount": 0,
@@ -6662,7 +6662,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "author": "某凡不烦owo",
       "avatar": "https://i0.hdslb.com/bfs/face/ccd0bf16463d45213ca25f87999772aa72101de4.jpg",
       "text": "小时候给村民村庄加过城墙[笑哭]",
-      "likes": 258,
+      "likes": 257,
       "replyCount": 16,
       "date": "2025-03-01T10:06:47.000Z",
       "emojis": [
@@ -6799,7 +6799,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "author": "呆过花果山的猴",
       "avatar": "https://i1.hdslb.com/bfs/face/cb1000ac739eaf686b494ba3b32e1f8c9b594eea.jpg",
       "text": "喝一瓶不祥药水，然后把他的表亲们揍一顿，系统机制会强行让他开心起来[doge]",
-      "likes": 202,
+      "likes": 201,
       "replyCount": 2,
       "date": "2025-03-01T07:35:02.000Z",
       "emojis": [
@@ -6816,7 +6816,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
           "author": "黑白不咕咕",
           "avatar": "https://i1.hdslb.com/bfs/face/dd8a438be4d226d43804b51dcdbce096e702cde6.jpg",
           "text": "你看村民高兴的都冒爱心了",
-          "likes": 28,
+          "likes": 27,
           "date": "2025-03-02T00:41:34.000Z",
           "emojis": [],
           "images": []
@@ -6826,7 +6826,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
           "author": "一块豆腐分两瓣",
           "avatar": "https://i2.hdslb.com/bfs/face/4afc2b5e11e7c8d7456eefab4a3b95761ea5bfdf.jpg",
           "text": "村民高兴是因为你帮他们打退了掠夺者，但是他们不知道不祥之兆也是你带来的[doge]",
-          "likes": 43,
+          "likes": 42,
           "date": "2025-03-14T23:45:54.000Z",
           "emojis": [
             {
@@ -7588,50 +7588,30 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       ]
     },
     {
-      "id": "256776228512",
-      "author": "抛尸与终局之人",
-      "avatar": "https://i1.hdslb.com/bfs/face/982ec59945fbb5dcef6e8a9d13a4a519bd61bc07.jpg",
-      "text": "猪灵真的勇，凋灵都敢打（然后被两喷秒了[蔚蓝档案表情包_做错了]）",
-      "likes": 38,
-      "replyCount": 3,
-      "date": "2025-03-02T09:41:59.000Z",
-      "emojis": [
-        {
-          "token": "[蔚蓝档案表情包_做错了]",
-          "url": "https://i0.hdslb.com/bfs/garb/4d54335de0ff297e6850742696c7d441183edaa0.png",
-          "animated": false
-        }
-      ],
+      "id": "257228101040",
+      "author": "Plant_Drink",
+      "avatar": "https://i2.hdslb.com/bfs/face/1dee8177f6e87db3586c4899d67ce8b3295f8f9e.jpg",
+      "text": "没有昼夜交替的一天该怎样定义呢🧐",
+      "likes": 30,
+      "replyCount": 1,
+      "date": "2025-03-08T01:45:48.000Z",
+      "emojis": [],
       "images": [],
       "replies": [
         {
-          "id": "256222600801",
-          "author": "牌苏打水牌",
-          "avatar": "https://i0.hdslb.com/bfs/face/6353cf2132dd615b19c8b21165f10e978d1abe03.jpg",
-          "text": "头像逆天",
-          "likes": 1,
-          "date": "2025-03-04T20:58:05.000Z",
-          "emojis": [],
-          "images": []
-        },
-        {
-          "id": "256222538817",
-          "author": "牌苏打水牌",
-          "avatar": "https://i0.hdslb.com/bfs/face/6353cf2132dd615b19c8b21165f10e978d1abe03.jpg",
-          "text": "啊呀，骇死我了",
-          "likes": 1,
-          "date": "2025-03-04T20:58:13.000Z",
-          "emojis": [],
-          "images": []
-        },
-        {
-          "id": "271526394817",
-          "author": "一个T2资源制造仪_",
-          "avatar": "https://i0.hdslb.com/bfs/face/39d80cda87d361227d0931a8b83c71e0287db590.jpg",
-          "text": "回复 @区火锅苏苏 :他头像不就是个小善魂吗？还是说他当时的头像跟现在的不一样",
-          "likes": 0,
-          "date": "2025-08-16T03:50:25.000Z",
-          "emojis": [],
+          "id": "256499733297",
+          "author": "VimeeTM",
+          "avatar": "https://i0.hdslb.com/bfs/face/member/noface.jpg",
+          "text": "注意到，当Minecraft刻为18000时，时间会跨过午夜来到第二天[doge]",
+          "likes": 19,
+          "date": "2025-03-08T10:20:09.000Z",
+          "emojis": [
+            {
+              "token": "[doge]",
+              "url": "https://i0.hdslb.com/bfs/emote/3087d273a78ccaff4bb1e9972e2ba2a7583c9f11.png",
+              "animated": false
+            }
+          ],
           "images": []
         }
       ]
@@ -7719,7 +7699,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         },
         {
           "id": "255503439360",
-          "author": "卢崩奶昔-TBC社",
+          "author": "卢崩乃音-TBC社",
           "avatar": "https://i0.hdslb.com/bfs/face/42981b5c54a97c1ebe07dd13ee5b34182bb67f4f.jpg",
           "text": "猫也会捕捉兔子",
           "likes": 0,
@@ -9764,7 +9744,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "253197323841",
           "author": "WWAAOwO",
-          "avatar": "https://i2.hdslb.com/bfs/face/3c625c84467ad57ebb5992a3bdfd485139fb2c31.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/7598016c0d806c83af6d0bca06d84b685f34f546.jpg",
           "text": "经典配色才做好",
           "likes": 10,
           "date": "2025-01-29T12:23:39.000Z",
@@ -11728,7 +11708,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     },
     {
       "id": "250458978401",
-      "author": "这个用户昵称没有",
+      "author": "该账号不再使用20",
       "avatar": "https://i1.hdslb.com/bfs/face/b5a14678ce7dead922fa757cecc9baf00c7ebb35.jpg",
       "text": "我的世界本来就是像素游戏，你把它怎么压缩都知道[doge]",
       "likes": 19,
@@ -12491,7 +12471,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "249932051872",
           "author": "_魔方少年_",
-          "avatar": "https://i0.hdslb.com/bfs/face/b53971c904a1dcf1b51a901c83d1d96b203846e4.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/f8bbb3dd2ff21bb8883b2ccfd74690e0a5952c2c.jpg",
           "text": "所以是如何生成两次[笑哭]我之前一直不知道",
           "likes": 0,
           "date": "2024-12-17T08:30:10.000Z",
@@ -12517,7 +12497,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "249958429248",
           "author": "_魔方少年_",
-          "avatar": "https://i0.hdslb.com/bfs/face/b53971c904a1dcf1b51a901c83d1d96b203846e4.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/f8bbb3dd2ff21bb8883b2ccfd74690e0a5952c2c.jpg",
           "text": "回复 @纸片Kinopico :OK感谢你，这就去试试",
           "likes": 0,
           "date": "2024-12-17T13:41:03.000Z",
@@ -13243,7 +13223,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "247813587984",
       "author": "多玩MC盒子复仇",
-      "avatar": "https://i1.hdslb.com/bfs/face/fa7430e3edb8728d8f9fda98f8ea4f743566d984.jpg",
+      "avatar": "https://i1.hdslb.com/bfs/face/6af02cef7a3f34f06b0b3c541cc9143055ed01ed.jpg",
       "text": "官方视频应该很少有第三方皮肤的玩家",
       "likes": 20,
       "replyCount": 2,
@@ -13270,7 +13250,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "248509419904",
           "author": "多玩MC盒子复仇",
-          "avatar": "https://i1.hdslb.com/bfs/face/fa7430e3edb8728d8f9fda98f8ea4f743566d984.jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/6af02cef7a3f34f06b0b3c541cc9143055ed01ed.jpg",
           "text": "回复 @直视雪暴 :但是自家皮肤看起来像是新手玩家[滑稽]",
           "likes": 2,
           "date": "2024-11-30T23:04:17.000Z",
@@ -21518,5 +21498,40 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       ]
     }
   ],
-  "251": []
+  "251": [],
+  "252": [
+    {
+      "id": "321634917537",
+      "author": "沧海水鱼",
+      "avatar": "/media/avatars/shuiyu.webp",
+      "text": "前面速搭比赛被阿b警告了不让播[笑哭]",
+      "likes": 0,
+      "replyCount": 0,
+      "date": "2026-11-29T02:40:21.000Z",
+      "emojis": [
+        {
+          "token": "[笑哭]",
+          "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+          "animated": false
+        }
+      ],
+      "images": [],
+      "replies": []
+    }
+  ],
+  "253": [],
+  "254": [
+    {
+      "id": "321704225073",
+      "author": "hxhej",
+      "avatar": "/media/avatars/hxhej.webp",
+      "text": "是人类啊",
+      "likes": 0,
+      "replyCount": 0,
+      "date": "2026-11-29T14:34:16.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    }
+  ]
 };
