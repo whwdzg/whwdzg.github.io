@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-11-29T16:13:11.317Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-11-30T01:24:35.943Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 15,
+  "covered": 30,
   "total": 221,
   "cycle": 2,
-  "updatedAt": "2026-11-29T16:13:11.317Z"
+  "updatedAt": "2026-11-30T01:24:35.943Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -1504,7 +1504,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "replies": [
         {
           "id": "315000149137",
-          "author": "52Hertz_的",
+          "author": "Th5dui2dll",
           "avatar": "https://i0.hdslb.com/bfs/face/44729fefd442f8c79b84527194d79f806429aabc.jpg",
           "text": "并非\n这是说如果有人摧毁他的沙子",
           "likes": 0,
@@ -1539,7 +1539,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "replies": [
         {
           "id": "314999998833",
-          "author": "52Hertz_的",
+          "author": "Th5dui2dll",
           "avatar": "https://i0.hdslb.com/bfs/face/44729fefd442f8c79b84527194d79f806429aabc.jpg",
           "text": "有字幕",
           "likes": 0,
@@ -2018,7 +2018,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "replies": [
         {
           "id": "284908931841",
-          "author": "往日先生",
+          "author": "往日sir",
           "avatar": "https://i0.hdslb.com/bfs/face/08b9470feca805cfc702e1549c3889f2ed7e8fe3.jpg",
           "text": "高强度冲浪_(:з」∠)_",
           "likes": 0,

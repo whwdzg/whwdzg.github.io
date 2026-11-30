@@ -64,7 +64,12 @@ export const MODRINTH_HISTORY: Record<string, ModrinthHistoryPoint[]> = {
     },
     {
       "date": "2026-11-29",
-      "downloads": 12717,
+      "downloads": 12700,
+      "followers": 5
+    },
+    {
+      "date": "2026-11-30",
+      "downloads": 12718,
       "followers": 5
     }
   ],
@@ -126,7 +131,12 @@ export const MODRINTH_HISTORY: Record<string, ModrinthHistoryPoint[]> = {
     },
     {
       "date": "2026-11-29",
-      "downloads": 2415,
+      "downloads": 2414,
+      "followers": 2
+    },
+    {
+      "date": "2026-11-30",
+      "downloads": 2416,
       "followers": 2
     }
   ],
@@ -188,7 +198,12 @@ export const MODRINTH_HISTORY: Record<string, ModrinthHistoryPoint[]> = {
     },
     {
       "date": "2026-11-29",
-      "downloads": 92724,
+      "downloads": 92597,
+      "followers": 32
+    },
+    {
+      "date": "2026-11-30",
+      "downloads": 92756,
       "followers": 32
     }
   ],
@@ -252,6 +267,11 @@ export const MODRINTH_HISTORY: Record<string, ModrinthHistoryPoint[]> = {
       "date": "2026-11-29",
       "downloads": 1448,
       "followers": 3
+    },
+    {
+      "date": "2026-11-30",
+      "downloads": 1449,
+      "followers": 3
     }
   ],
   "glowing-players": [
@@ -312,7 +332,12 @@ export const MODRINTH_HISTORY: Record<string, ModrinthHistoryPoint[]> = {
     },
     {
       "date": "2026-11-29",
-      "downloads": 73227,
+      "downloads": 73136,
+      "followers": 69
+    },
+    {
+      "date": "2026-11-30",
+      "downloads": 73262,
       "followers": 69
     }
   ],
@@ -374,6 +399,11 @@ export const MODRINTH_HISTORY: Record<string, ModrinthHistoryPoint[]> = {
     },
     {
       "date": "2026-11-29",
+      "downloads": 178,
+      "followers": 2
+    },
+    {
+      "date": "2026-11-30",
       "downloads": 178,
       "followers": 2
     }
