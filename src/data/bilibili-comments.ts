@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-11-30T01:24:35.943Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-01T09:02:35.619Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 30,
+  "covered": 45,
   "total": 221,
   "cycle": 2,
-  "updatedAt": "2026-11-30T01:24:35.943Z"
+  "updatedAt": "2026-12-01T09:02:35.618Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -1805,7 +1805,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "286959549296",
       "author": "天降好爽",
-      "avatar": "https://i1.hdslb.com/bfs/face/dd4a2dc22a2a6686b02aa09327cecc3c1fd7cd76.jpg",
+      "avatar": "https://i1.hdslb.com/bfs/face/0d181c992a7f0f2af06654400ec3fab03bac1507.jpg",
       "text": "@PeterXuWu @Ethan不吃E @Sam精神伙子 @earthmcplayer",
       "likes": 2,
       "replyCount": 2,
@@ -1826,7 +1826,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "287040030736",
           "author": "玻璃海苔敲埋脆",
-          "avatar": "https://i0.hdslb.com/bfs/face/05aec094ce282d22257fbb63d988de1f91ff0062.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/318a702e6cab38f9420c6c6910c60a11d047f2c3.jpg",
           "text": "huh",
           "likes": 0,
           "date": "2025-12-31T06:55:06.000Z",
