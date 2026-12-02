@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-01T09:02:35.619Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-02T15:48:11.470Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 45,
-  "total": 221,
+  "covered": 60,
+  "total": 270,
   "cycle": 2,
-  "updatedAt": "2026-12-01T09:02:35.618Z"
+  "updatedAt": "2026-12-02T15:48:11.469Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -3516,7 +3516,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "266311457104",
       "author": "H3XB_XwX",
-      "avatar": "https://i0.hdslb.com/bfs/face/88e8c7ce80a3216b32844a268e2b61610cae3e26.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/cb9cb46e619fbee472283ec301160866298129d4.jpg",
       "text": "底下空耳成芝士伪装了[笑哭]",
       "likes": 1,
       "replyCount": 0,
@@ -3566,7 +3566,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "266311319968",
       "author": "H3XB_XwX",
-      "avatar": "https://i0.hdslb.com/bfs/face/88e8c7ce80a3216b32844a268e2b61610cae3e26.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/cb9cb46e619fbee472283ec301160866298129d4.jpg",
       "text": "摄影师被射下去了没绷住[笑哭]",
       "likes": 7,
       "replyCount": 0,
@@ -3679,7 +3679,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "265771878816",
       "author": "Simple_hzA",
-      "avatar": "https://i0.hdslb.com/bfs/face/dc66b16102a4cfa2825c918ccec59c5708996dc9.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/97271877ca175cf90c1192562b824da79172f690.jpg",
       "text": "其实一开始都是直接做铁甲吧",
       "likes": 67,
       "replyCount": 5,
@@ -21533,5 +21533,9 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "images": [],
       "replies": []
     }
-  ]
+  ],
+  "260": [],
+  "261": [],
+  "262": [],
+  "263": []
 };
