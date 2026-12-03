@@ -45,7 +45,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
     "cover": "/media/bilibili/v01.webp",
     "coverAlt": "Minecraft 官方短视频",
     "count": 207,
-    "fetchedAt": "2026-12-02T15:48:00.762Z",
+    "fetchedAt": "2026-12-03T20:16:34.370Z",
     "sections": [
       {
         "title": "村民新闻联动",
@@ -79,7 +79,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft x 村民新闻】在你身边是不是也发生这些事？",
             "date": "2025-04-19",
             "durationSeconds": 52,
-            "views": 4792,
+            "views": 4793,
             "section": "村民新闻联动",
             "url": "https://www.bilibili.com/video/BV1hh5szuEgQ/"
           }
@@ -265,7 +265,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】是敌是友?",
             "date": "2024-07-29",
             "durationSeconds": 24,
-            "views": 229800,
+            "views": 229801,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1tWvKe5E8p/"
           },
@@ -540,7 +540,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】找出10个错误",
             "date": "2024-10-18",
             "durationSeconds": 16,
-            "views": 80743,
+            "views": 80745,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1DeC1YbEEw/"
           },
@@ -716,7 +716,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】别在Minecraft里这么做！",
             "date": "2024-12-15",
             "durationSeconds": 44,
-            "views": 39445,
+            "views": 39449,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1DPqdYMEut/"
           },
@@ -892,7 +892,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】这你还用问？",
             "date": "2025-02-04",
             "durationSeconds": 44,
-            "views": 39230,
+            "views": 39231,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1vqPfe4Ev6/"
           },
@@ -958,7 +958,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】猪灵的一天！",
             "date": "2025-03-01",
             "durationSeconds": 34,
-            "views": 22332,
+            "views": 22339,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1TpXSYdEzn/"
           },
@@ -969,7 +969,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】新版刷怪蛋现已来到Minecraft！",
             "date": "2025-03-01",
             "durationSeconds": 33,
-            "views": 16311,
+            "views": 16312,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1NxXSY9ESG/"
           },
@@ -980,7 +980,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】你是怎么度过夜晚的？",
             "date": "2025-03-01",
             "durationSeconds": 19,
-            "views": 70837,
+            "views": 70838,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1ZrXSYkEBE/"
           },
@@ -991,7 +991,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】你就没有对村民好一点过吗？",
             "date": "2025-03-01",
             "durationSeconds": 27,
-            "views": 17062,
+            "views": 17064,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1d2XSYuEbH/"
           },
@@ -1057,7 +1057,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】贪婪致穷",
             "date": "2025-03-15",
             "durationSeconds": 26,
-            "views": 372910,
+            "views": 372911,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1YZQ1YpEt8/"
           },
@@ -1167,7 +1167,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】I... AM STEVE!",
             "date": "2025-05-11",
             "durationSeconds": 30,
-            "views": 28995,
+            "views": 28996,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1JqEuz9EBi/"
           },
@@ -1288,7 +1288,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】找出10个错误！",
             "date": "2025-06-14",
             "durationSeconds": 19,
-            "views": 21563,
+            "views": 21564,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1GvM2zsExH/"
           },
@@ -1475,7 +1475,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】铜傀儡！",
             "date": "2025-07-15",
             "durationSeconds": 53,
-            "views": 5440,
+            "views": 5442,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1bJuJzCEZh/"
           },
@@ -1497,7 +1497,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】你能找出全部的错误吗？",
             "date": "2025-07-15",
             "durationSeconds": 22,
-            "views": 6700,
+            "views": 6701,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1SJuJzCEj2/"
           },
@@ -1574,7 +1574,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】就再一个！",
             "date": "2025-12-29",
             "durationSeconds": 16,
-            "views": 2861,
+            "views": 2862,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1CWvWBZEU1/"
           },
@@ -1607,7 +1607,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】MINECRAFT ELYTRA SONG",
             "date": "2026-09-06",
             "durationSeconds": 35,
-            "views": 568,
+            "views": 569,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1WubL6WEA8/"
           },
@@ -1629,7 +1629,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】PROBLEM SOLVED",
             "date": "2026-09-06",
             "durationSeconds": 14,
-            "views": 931,
+            "views": 932,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1CRb768EPj/"
           },
@@ -1640,7 +1640,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】IN YOUR REVENGE ERA?",
             "date": "2026-09-06",
             "durationSeconds": 20,
-            "views": 1151,
+            "views": 1156,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1ARb76hEbz/"
           },
@@ -1651,7 +1651,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】20 MILLION VILLAGER SONG",
             "date": "2026-09-06",
             "durationSeconds": 30,
-            "views": 580,
+            "views": 581,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1Tmb76KEwn/"
           },
@@ -1673,7 +1673,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】IS THIS YOU?",
             "date": "2026-09-06",
             "durationSeconds": 24,
-            "views": 473,
+            "views": 474,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1NDb76PEhF/"
           },
@@ -1684,7 +1684,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】SAVE YOUR FRIEND OR GET DIAMONDS?",
             "date": "2026-09-06",
             "durationSeconds": 13,
-            "views": 496,
+            "views": 497,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV11Ub76eE5z/"
           },
@@ -1695,7 +1695,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】I DON'T HOLD GRUDGES...",
             "date": "2026-09-06",
             "durationSeconds": 17,
-            "views": 448,
+            "views": 449,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV17NbE69EYE/"
           },
@@ -1706,7 +1706,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】MINECRAFT DIGGING SONG",
             "date": "2026-09-06",
             "durationSeconds": 29,
-            "views": 1483,
+            "views": 1484,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1BPbE6WEij/"
           },
@@ -1717,7 +1717,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】为我们的新更新命名！",
             "date": "2026-09-11",
             "durationSeconds": 21,
-            "views": 681,
+            "views": 683,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1umY26YEru/"
           },
@@ -1728,7 +1728,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】背包怎么又满了（哭",
             "date": "2026-09-11",
             "durationSeconds": 16,
-            "views": 1199,
+            "views": 1202,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1S2Y26AE2n/"
           },
@@ -1739,7 +1739,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】又做梦了，梦见经验自由了",
             "date": "2026-09-11",
             "durationSeconds": 18,
-            "views": 2086,
+            "views": 2088,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1S2Y26AESQ/"
           },
@@ -1750,7 +1750,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】奔赴荒野即将到来……",
             "date": "2026-09-11",
             "durationSeconds": 19,
-            "views": 2277,
+            "views": 2279,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1b2Y26PEZc/"
           },
@@ -1761,7 +1761,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】你那个“小贴士助手”朋友",
             "date": "2026-09-19",
             "durationSeconds": 24,
-            "views": 329,
+            "views": 330,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1sieh6UE7d/"
           },
@@ -1772,7 +1772,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】你能别在坐垫上转了吗",
             "date": "2026-09-19",
             "durationSeconds": 7,
-            "views": 445,
+            "views": 446,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1Pieh6UE4s/"
           },
@@ -1783,7 +1783,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】悬浮树的视角",
             "date": "2026-09-19",
             "durationSeconds": 19,
-            "views": 1736,
+            "views": 1738,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1Hreh6LEkT/"
           },
@@ -1794,7 +1794,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】你能找出10个错误吗？",
             "date": "2026-09-26",
             "durationSeconds": 25,
-            "views": 4459,
+            "views": 4467,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1Behm6VEj4/"
           },
@@ -1805,7 +1805,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】你会加入他们吗?",
             "date": "2026-09-26",
             "durationSeconds": 37,
-            "views": 1436,
+            "views": 1441,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1eChm6TExS/"
           },
@@ -1816,7 +1816,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】曾经有过一只鸡……",
             "date": "2026-09-26",
             "durationSeconds": 29,
-            "views": 609,
+            "views": 612,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1iBhm66EPR/"
           },
@@ -1827,7 +1827,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】来雪球大战？",
             "date": "2026-09-26",
             "durationSeconds": 18,
-            "views": 654,
+            "views": 657,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1v6hm6gEzd/"
           },
@@ -1838,7 +1838,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】为什么总是这样？",
             "date": "2026-12-01",
             "durationSeconds": 11,
-            "views": 107,
+            "views": 122,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1NQ1izVEUx/"
           },
@@ -1849,7 +1849,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】Minecraft Live 即将上线……今天！",
             "date": "2026-12-01",
             "durationSeconds": 18,
-            "views": 287,
+            "views": 406,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1Lh1izoEnY/"
           },
@@ -1860,7 +1860,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】Minecraft 即将迎来一个新的生物群落！",
             "date": "2026-12-01",
             "durationSeconds": 26,
-            "views": 657,
+            "views": 849,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV15h1izoEyK/"
           },
@@ -1871,7 +1871,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】新生物警报！",
             "date": "2026-12-01",
             "durationSeconds": 23,
-            "views": 498,
+            "views": 688,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV15h1izoEXy/"
           },
@@ -1882,7 +1882,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】音效包来袭！",
             "date": "2026-12-01",
             "durationSeconds": 24,
-            "views": 82,
+            "views": 99,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV15h1izoEZw/"
           },
@@ -1893,7 +1893,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】精彩瞬间 - Minecraft LIVE 2026 年 9 月",
             "date": "2026-12-01",
             "durationSeconds": 80,
-            "views": 49,
+            "views": 74,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1TU1izLEUR/"
           },
@@ -1904,7 +1904,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】你来吗？",
             "date": "2026-12-01",
             "durationSeconds": 5,
-            "views": 27,
+            "views": 36,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1Lh1izoEzy/"
           },
@@ -1915,7 +1915,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】我的世界地下城 II 预告片",
             "date": "2026-12-01",
             "durationSeconds": 82,
-            "views": 128,
+            "views": 150,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1TU1izLEAm/"
           },
@@ -1926,7 +1926,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】你玩过了吗？",
             "date": "2026-12-01",
             "durationSeconds": 36,
-            "views": 78,
+            "views": 112,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV14U1izLEd6/"
           },
@@ -1937,7 +1937,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】SIFT 概念 ➔ 最终游戏",
             "date": "2026-12-01",
             "durationSeconds": 13,
-            "views": 388,
+            "views": 486,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1TU1izLE1G/"
           },
@@ -1948,7 +1948,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】你是“英雄”",
             "date": "2026-12-01",
             "durationSeconds": 27,
-            "views": 62,
+            "views": 75,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1KU1izLEXd/"
           },
@@ -1959,7 +1959,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】光环📈",
             "date": "2026-12-01",
             "durationSeconds": 27,
-            "views": 35,
+            "views": 49,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1T21iz2EiZ/"
           },
@@ -1970,7 +1970,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】冰霜功能正在测试中！",
             "date": "2026-12-01",
             "durationSeconds": 22,
-            "views": 34,
+            "views": 46,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1T21iz2EDM/"
           },
@@ -1981,7 +1981,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】POV：你总是手忙脚乱",
             "date": "2026-12-01",
             "durationSeconds": 21,
-            "views": 28,
+            "views": 43,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV14U1izLEfu/"
           },
@@ -1992,7 +1992,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】停止滚动！",
             "date": "2026-12-01",
             "durationSeconds": 11,
-            "views": 22,
+            "views": 331,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1TU1izLEG8/"
           },
@@ -2003,7 +2003,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】新的冰霜功能正在测试中！",
             "date": "2026-12-01",
             "durationSeconds": 18,
-            "views": 172,
+            "views": 219,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1t21iz2Eu9/"
           },
@@ -2014,7 +2014,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】我的世界说唱",
             "date": "2026-12-01",
             "durationSeconds": 20,
-            "views": 50,
+            "views": 65,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1M21iz2EaH/"
           },
@@ -2025,7 +2025,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】完全没料到",
             "date": "2026-12-01",
             "durationSeconds": 15,
-            "views": 117,
+            "views": 241,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1M21iz2EFW/"
           },
@@ -2036,7 +2036,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】你的鞘翅？！",
             "date": "2026-12-01",
             "durationSeconds": 32,
-            "views": 72,
+            "views": 103,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1T21iz2E67/"
           },
@@ -2047,7 +2047,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】动作模式开启还是关闭？",
             "date": "2026-12-01",
             "durationSeconds": 17,
-            "views": 999,
+            "views": 1349,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1M21iz2E81/"
           },
@@ -2058,7 +2058,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】新的冰霜建筑方块即将推出！",
             "date": "2026-12-01",
             "durationSeconds": 34,
-            "views": 76,
+            "views": 96,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1M21iz2E88/"
           },
@@ -2069,7 +2069,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】太软了！！！",
             "date": "2026-12-01",
             "durationSeconds": 5,
-            "views": 70,
+            "views": 96,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1t21iz2EEq/"
           },
@@ -2080,7 +2080,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】当兄弟姐妹玩《我的世界》时",
             "date": "2026-12-01",
             "durationSeconds": 25,
-            "views": 60,
+            "views": 90,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1T21iz2ES4/"
           },
@@ -2091,7 +2091,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】你忠诚的狼",
             "date": "2026-12-01",
             "durationSeconds": 22,
-            "views": 43,
+            "views": 57,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1T21iz2EmZ/"
           },
@@ -2102,7 +2102,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】新的雪地功能即将到来！",
             "date": "2026-12-01",
             "durationSeconds": 27,
-            "views": 95,
+            "views": 129,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1T21iz2ECb/"
           },
@@ -2113,7 +2113,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】你的英雄就在这里！",
             "date": "2026-12-01",
             "durationSeconds": 27,
-            "views": 51,
+            "views": 72,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1t21iz2EGg/"
           },
@@ -2124,7 +2124,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】《我的世界》重返圣地亚哥 TwitchCon！",
             "date": "2026-12-01",
             "durationSeconds": 11,
-            "views": 21,
+            "views": 79,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1T21iz2EUx/"
           },
@@ -2135,7 +2135,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】有人在门口？！",
             "date": "2026-12-01",
             "durationSeconds": 24,
-            "views": 74,
+            "views": 83,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1T21iz2EZu/"
           },
@@ -2146,7 +2146,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】你敢进去吗？",
             "date": "2026-12-01",
             "durationSeconds": 28,
-            "views": 48,
+            "views": 63,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1T21iz2EYq/"
           },
@@ -2157,7 +2157,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】太优雅了！",
             "date": "2026-12-01",
             "durationSeconds": 9,
-            "views": 42,
+            "views": 82,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1t21iz2EBm/"
           },
@@ -2168,7 +2168,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】即将到来的游戏更新的最终特性！",
             "date": "2026-12-01",
             "durationSeconds": 18,
-            "views": 200,
+            "views": 223,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1T21iz2Edj/"
           },
@@ -2179,7 +2179,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】《我的世界地下城 II》中有哪些精彩内容？",
             "date": "2026-12-01",
             "durationSeconds": 6,
-            "views": 40,
+            "views": 83,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1T21iz2EeL/"
           },
@@ -2190,7 +2190,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】别误会，不是我挑事",
             "date": "2026-12-01",
             "durationSeconds": 31,
-            "views": 68,
+            "views": 79,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1M21iz2Etf/"
           },
@@ -2201,7 +2201,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】你和谁？",
             "date": "2026-12-01",
             "durationSeconds": 8,
-            "views": 32,
+            "views": 41,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1T21iz2EmN/"
           },
@@ -2212,7 +2212,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】新的投掷武器警报！",
             "date": "2026-12-01",
             "durationSeconds": 22,
-            "views": 54,
+            "views": 61,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1KQ1iz5EUk/"
           },
@@ -2223,7 +2223,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】基岩中的副手！ ✅",
             "date": "2026-12-01",
             "durationSeconds": 20,
-            "views": 289,
+            "views": 348,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV11Q1izVEBr/"
           },
@@ -2234,7 +2234,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】最酷的游戏更新终于有名字了！",
             "date": "2026-12-01",
             "durationSeconds": 14,
-            "views": 28,
+            "views": 78,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1xQ1izVEcZ/"
           },
@@ -2245,7 +2245,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】POV：你有一个最喜欢的生物群系",
             "date": "2026-12-01",
             "durationSeconds": 22,
-            "views": 51,
+            "views": 80,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1xQ1izVEKT/"
           },
@@ -2256,7 +2256,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】永远在一起",
             "date": "2026-12-01",
             "durationSeconds": 13,
-            "views": 54,
+            "views": 65,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1NQ1izVEye/"
           },
@@ -2267,7 +2267,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】玩得超开心",
             "date": "2026-12-01",
             "durationSeconds": 10,
-            "views": 56,
+            "views": 72,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1NQ1izVEhL/"
           },
@@ -2278,7 +2278,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】他们让一切变得更好",
             "date": "2026-12-01",
             "durationSeconds": 11,
-            "views": 54,
+            "views": 61,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1KQ1izVEnt/"
           },
@@ -2289,7 +2289,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】有人更重要",
             "date": "2026-12-01",
             "durationSeconds": 17,
-            "views": 109,
+            "views": 129,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1xQ1izVE8S/"
           },
@@ -2300,7 +2300,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】它在哪里？！？！",
             "date": "2026-12-01",
             "durationSeconds": 14,
-            "views": 65,
+            "views": 79,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1NQ1izVE4s/"
           },
@@ -2311,7 +2311,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】你会选择哪个基地？",
             "date": "2026-12-01",
             "durationSeconds": 14,
-            "views": 74,
+            "views": 101,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1KQ1izVEHM/"
           },
@@ -2322,7 +2322,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】哪一个会是你的？",
             "date": "2026-12-01",
             "durationSeconds": 7,
-            "views": 53,
+            "views": 70,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1NQ1izVE4N/"
           },
@@ -2333,7 +2333,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】今日收获",
             "date": "2026-12-01",
             "durationSeconds": 7,
-            "views": 53,
+            "views": 68,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1NQ1izVECE/"
           }
@@ -2350,7 +2350,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
     "cover": "/media/bilibili/v05.webp",
     "coverAlt": "Hypixel 官方短视频",
     "count": 49,
-    "fetchedAt": "2026-12-02T15:48:02.334Z",
+    "fetchedAt": "2026-12-03T20:16:34.660Z",
     "sections": [
       {
         "title": "正片",
@@ -2395,7 +2395,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Hypixel官方短视频】现代化挖矿体验现已在空岛生存中推出！",
             "date": "2024-09-27",
             "durationSeconds": 38,
-            "views": 469,
+            "views": 470,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV1bosfeKE1C/"
           },
@@ -2417,7 +2417,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Hypixel官方短视频】起床战争的气氛🫡🔥",
             "date": "2024-09-27",
             "durationSeconds": 13,
-            "views": 4803,
+            "views": 4804,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV11psfebEau/"
           },
@@ -2439,7 +2439,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Hypixel官方短视频】他们是对的",
             "date": "2024-09-27",
             "durationSeconds": 12,
-            "views": 512,
+            "views": 513,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV1MjsfeeEdw/"
           },
@@ -2450,7 +2450,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Hypixel官方短视频】在Hypixel参与我们的万圣节庆典，并与朋友分享你喜欢的装扮👻",
             "date": "2024-10-03",
             "durationSeconds": 43,
-            "views": 729,
+            "views": 730,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV1mQxSerE45/"
           },
@@ -2615,7 +2615,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Hypixel官方短视频】我明明只是只小田鼠，为什么他们都说我有害💔",
             "date": "2024-11-22",
             "durationSeconds": 14,
-            "views": 891,
+            "views": 892,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV1b7BiYSEGE/"
           },
@@ -2648,7 +2648,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Hypixel官方短视频】空岛生存0.20.8现已更新，害虫，巧克力工厂还有更多！",
             "date": "2024-11-22",
             "durationSeconds": 33,
-            "views": 820,
+            "views": 821,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV1MABzYoEqL/"
           },
@@ -2703,7 +2703,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Hypixel官方短视频】Hypixel空岛生存山顶现已推出！准备好加入巫师之旅了吗？",
             "date": "2024-12-15",
             "durationSeconds": 40,
-            "views": 1017,
+            "views": 1018,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV1yFqfYBE9C/"
           },
@@ -2714,7 +2714,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Hypixel官方短视频】作为巫师，你喜欢哪座塔？",
             "date": "2025-01-06",
             "durationSeconds": 32,
-            "views": 851,
+            "views": 852,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV12crgY7ED3/"
           },
@@ -2725,7 +2725,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Hypixel官方短视频】年末将近，来看看空岛生存全年回顾吧！",
             "date": "2025-01-06",
             "durationSeconds": 47,
-            "views": 788,
+            "views": 789,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV1mfruYUEYd/"
           },
@@ -2758,7 +2758,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Hypixel官方短视频】来看看这个完全基于Hypixel家园的UNO吧！",
             "date": "2025-01-06",
             "durationSeconds": 26,
-            "views": 1177,
+            "views": 1178,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV1CMrgYkEwA/"
           },
@@ -2791,7 +2791,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Hypixel官方短视频】新年新版本！空岛生存0.21.0现已更新！",
             "date": "2025-01-29",
             "durationSeconds": 21,
-            "views": 1081,
+            "views": 1082,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV17uFheMENc/"
           },
@@ -2813,7 +2813,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Hypixel官方短视频】空岛生存周年庆只有一周了！",
             "date": "2025-01-29",
             "durationSeconds": 17,
-            "views": 991,
+            "views": 993,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV1uWFheZEkX/"
           },
@@ -2857,7 +2857,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Hypixel官方短视频】记得领取空岛生存400年免费奖励（求求你了）",
             "date": "2025-02-06",
             "durationSeconds": 10,
-            "views": 1336,
+            "views": 1337,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV1xGNJeNE2a/"
           },
@@ -2868,7 +2868,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Hypixel官方短视频】你和我在一个随机的周五",
             "date": "2026-12-02",
             "durationSeconds": 15,
-            "views": 27,
+            "views": 37,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV1Sw1iz2ES6/"
           },
@@ -2879,7 +2879,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Hypixel官方短视频】《海豹之年》现已在 Hypixel SkyBlock 推出！ 🦭#hypixel",
             "date": "2026-12-02",
             "durationSeconds": 27,
-            "views": 472,
+            "views": 690,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV1Sw1iz2EFQ/"
           },
@@ -2890,7 +2890,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Hypixel官方短视频】真是一场灾难，对吗？",
             "date": "2026-12-02",
             "durationSeconds": 12,
-            "views": 91,
+            "views": 106,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV1uw1izmEBY/"
           }
@@ -2907,7 +2907,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
     "cover": "/media/bilibili/v255.webp",
     "coverAlt": "来福日常 - 全程录播",
     "count": 4,
-    "fetchedAt": "2026-12-02T15:48:02.574Z",
+    "fetchedAt": "2026-12-03T20:16:34.938Z",
     "sections": [
       {
         "title": "正片",
@@ -2930,7 +2930,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【1v6猎人游戏全程（追杀视角）】水鱼拉完了！（？！区区？！）",
             "date": "2026-10-29",
             "durationSeconds": 17566,
-            "views": 261,
+            "views": 264,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV1gYsR6iEGe/"
           },
@@ -2969,7 +2969,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
     "cover": "/media/bilibili/v256.webp",
     "coverAlt": "Hypixel日常 - 全程录播",
     "count": 3,
-    "fetchedAt": "2026-12-02T15:48:02.796Z",
+    "fetchedAt": "2026-12-03T20:16:35.215Z",
     "sections": [
       {
         "title": "正片",
@@ -2981,7 +2981,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【直播回放】Hypixel 2026年11月29日20点场-1",
             "date": "2026-11-29",
             "durationSeconds": 6878,
-            "views": 26,
+            "views": 28,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV1LW13zxEWy/"
           },
@@ -2992,7 +2992,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【直播回放】Hypixel 2026年11月29日20点场-2",
             "date": "2026-11-29",
             "durationSeconds": 4779,
-            "views": 91,
+            "views": 93,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV1dW13zsETg/"
           },
@@ -3003,7 +3003,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【直播回放】Hypixel 2026年11月29日20点场-3",
             "date": "2026-11-29",
             "durationSeconds": 2535,
-            "views": 111,
+            "views": 115,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV1jW13zxENe/"
           }

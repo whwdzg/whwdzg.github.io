@@ -90,7 +90,7 @@ export interface BilibiliArticle {
   words: number;
 }
 
-export const BILIBILI_PROFILE_SYNCED_AT = "2026-12-02T15:43:24.754Z";
+export const BILIBILI_PROFILE_SYNCED_AT = "2026-12-03T20:11:40.172Z";
 
 export interface BilibiliDynamicCommentProgress {
   covered: number;
@@ -101,27 +101,11 @@ export interface BilibiliDynamicCommentProgress {
 }
 
 export const BILIBILI_DYNAMIC_COMMENT_PROGRESS: BilibiliDynamicCommentProgress = {
-  "covered": 0,
+  "covered": 15,
   "total": 20,
   "cycle": 8,
-  "updatedAt": "2026-12-02T15:43:23.227Z",
-  "failed": [
-    "1248714561144487970",
-    "1244622432271073304",
-    "1241883016241872899",
-    "1235324708551917589",
-    "1229001597567107081",
-    "1223826406774931492",
-    "1221599895689887760",
-    "1208526681013223432",
-    "1172575768907087880",
-    "1170000334748123174",
-    "1152751724581093395",
-    "1123954050467889159",
-    "1119905330807963656",
-    "1119380807974125593",
-    "1117615082447044630"
-  ]
+  "updatedAt": "2026-12-03T20:11:39.131Z",
+  "failed": []
 };
 
 export const BILIBILI_PROFILE: BilibiliProfile = {
@@ -131,9 +115,9 @@ export const BILIBILI_PROFILE: BilibiliProfile = {
   "sign": "自信去尝试\n不定期更新，一咕咕很久的那种",
   "level": 6,
   "fans": 2165,
-  "following": 490,
-  "likes": 183273,
-  "videos": 275,
+  "following": 492,
+  "likes": 183402,
+  "videos": 372,
   "articles": 1,
   "opus": 48,
   "live": {
