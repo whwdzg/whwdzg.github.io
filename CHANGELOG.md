@@ -1,5 +1,12 @@
 # 更新日志
 
+## 3.29.1 — 2026-12-05
+
+### 自动部署
+
+- Deploy workflow 监听「Sync external data」与「Sync Bilibili collections」成功完成事件。
+- 修复 GITHUB_TOKEN 推送不触发 push 构建，导致数据已更新但 Pages 仍是旧版本的问题。
+
 ## 3.29.0 — 2026-11-30
 
 ### B 站归档

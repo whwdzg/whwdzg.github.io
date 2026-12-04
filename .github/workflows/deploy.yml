@@ -3,6 +3,14 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  # GITHUB_TOKEN pushes from the sync workflows do not trigger a push build.
+  # Rebuild Pages explicitly when a data sync finishes successfully.
+  workflow_run:
+    workflows:
+      - Sync external data (daily)
+      - Sync Bilibili collections
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -17,6 +25,7 @@ concurrency:
 jobs:
   build:
     name: Build, test and verify
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -76,6 +85,10 @@ jobs:
           test -f dist/tools/mc-projection/index.html
           test -f dist/tools/mc-datapack/index.html
           test -f dist/tools/mc-resourcepack/index.html
+          test -f dist/tools/ai-detect/index.html
+          test -f dist/tools/markdown-editor/index.html
+          test -f dist/tools/markdown-mindmap/index.html
+          test -f dist/privacy/index.html
           test -f dist/about/index.html
           test -f dist/sw.js
           test -f dist/manifest.webmanifest

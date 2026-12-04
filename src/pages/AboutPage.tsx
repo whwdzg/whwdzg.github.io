@@ -78,6 +78,14 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.29.1',
+    date: '2026-12-05',
+    items: [
+      '修复每日数据同步后未重新部署的问题：Deploy workflow 现在监听数据同步工作流完成事件。',
+      'GITHUB_TOKEN 推送不会触发 push 构建；改为 workflow_run 成功回调后重新构建并发布 Pages。',
+    ],
+  },
+  {
     version: '3.29.0',
     date: '2026-11-30',
     items: [
@@ -586,7 +594,7 @@ export default function AboutPage() {
   return (
     <div className="page page--about">
       <PageIntro
-        eyebrow="ABOUT · 3.29.0"
+        eyebrow="ABOUT · 3.29.1"
         title="关于本站"
         lead="一个个人向导览与存档站点，也是一次从零开始的前端练习。这里记录版本、提交、技术选择，以及为什么每一个视觉决定都要为性能让路。"
         meta={[
@@ -629,7 +637,7 @@ export default function AboutPage() {
             <div className="version-hero">
               <div>
                 <p className="version-hero__number">v{siteMeta.version}</p>
-                <p className="version-hero__label">3.29.0 · Fluent Sun Valley rebuild</p>
+                <p className="version-hero__label">3.29.1 · Fluent Sun Valley rebuild</p>
               </div>
               <div className="version-hero__actions">
                 <Button variant="secondary" icon={<CopyRegular aria-hidden />} onClick={copyVersion}>
