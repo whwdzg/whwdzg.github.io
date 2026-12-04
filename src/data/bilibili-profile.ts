@@ -90,7 +90,7 @@ export interface BilibiliArticle {
   words: number;
 }
 
-export const BILIBILI_PROFILE_SYNCED_AT = "2026-12-03T20:11:40.172Z";
+export const BILIBILI_PROFILE_SYNCED_AT = "2026-12-04T18:46:31.884Z";
 
 export interface BilibiliDynamicCommentProgress {
   covered: number;
@@ -104,8 +104,15 @@ export const BILIBILI_DYNAMIC_COMMENT_PROGRESS: BilibiliDynamicCommentProgress =
   "covered": 15,
   "total": 20,
   "cycle": 8,
-  "updatedAt": "2026-12-03T20:11:39.131Z",
-  "failed": []
+  "updatedAt": "2026-12-04T18:46:29.859Z",
+  "failed": [
+    "1278057146358956039",
+    "1152751724581093395",
+    "1123954050467889159",
+    "1119905330807963656",
+    "1119380807974125593",
+    "1117615082447044630"
+  ]
 };
 
 export const BILIBILI_PROFILE: BilibiliProfile = {
@@ -114,12 +121,12 @@ export const BILIBILI_PROFILE: BilibiliProfile = {
   "avatar": "/media/bilibili/avatar.webp",
   "sign": "自信去尝试\n不定期更新，一咕咕很久的那种",
   "level": 6,
-  "fans": 2165,
-  "following": 492,
-  "likes": 183402,
-  "videos": 372,
+  "fans": 2166,
+  "following": 494,
+  "likes": 183463,
+  "videos": 377,
   "articles": 1,
-  "opus": 48,
+  "opus": 49,
   "live": {
     "active": false,
     "roomStatus": 1,
@@ -132,6 +139,24 @@ export const BILIBILI_PROFILE: BilibiliProfile = {
 };
 
 export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
+  {
+    "id": "1278057146358956039",
+    "url": "https://www.bilibili.com/opus/1278057146358956039",
+    "text": "好消息：目前欠的Minecraft和Hypixel官方短视频都搬完了，不用担心再被每天轰炸50个视频了\n\n后面应该会正常跟着官方节奏搬了，大约1~2周搬一次[Phigros_诶嘿]",
+    "likes": 0,
+    "cover": "",
+    "date": "",
+    "emojis": [],
+    "images": [],
+    "stats": {
+      "like": 0,
+      "coin": 0,
+      "favorite": 0,
+      "share": 0,
+      "comment": 0
+    },
+    "comments": []
+  },
   {
     "id": "1248714561144487970",
     "url": "https://www.bilibili.com/opus/1248714561144487970",
@@ -834,30 +859,6 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "images": [],
     "stats": {
       "like": 11,
-      "coin": 0,
-      "favorite": 0,
-      "share": 0,
-      "comment": 0
-    },
-    "comments": []
-  },
-  {
-    "id": "1088506779148484614",
-    "url": "https://www.bilibili.com/opus/1088506779148484614",
-    "text": "不是？这是哪？谁这么大早把我hou过来了？\n[脱单doge]",
-    "likes": 4,
-    "cover": "",
-    "date": "2025-07-11T23:22:14.000Z",
-    "emojis": [
-      {
-        "token": "[脱单doge]",
-        "icon": "/media/bilibili/dynamic-emoji-1088506779148484614-0.png",
-        "jump": ""
-      }
-    ],
-    "images": [],
-    "stats": {
-      "like": 4,
       "coin": 0,
       "favorite": 0,
       "share": 0,
