@@ -11,7 +11,11 @@ describe('bilibili collection snapshot', () => {
       '来福日常 - 全程录播',
       'Hypixel日常 - 全程录播',
     ]);
-    expect(BILIBILI_COLLECTIONS.map((collection) => collection.count)).toEqual([161, 46, 4, 3]);
+    for (const collection of BILIBILI_COLLECTIONS) {
+      expect(collection.count).toBe(
+        collection.sections.reduce((sum, section) => sum + section.episodes.length, 0),
+      );
+    }
   });
 
   it('has all episodes with covers, titles and dates', () => {
