@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-05T01:52:32.619Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-05T10:55:47.400Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 105,
+  "covered": 120,
   "total": 372,
   "cycle": 2,
-  "updatedAt": "2026-12-05T01:52:32.618Z"
+  "updatedAt": "2026-12-05T10:55:47.400Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -4290,7 +4290,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "262042732929",
       "author": "野生xy-t",
-      "avatar": "https://i0.hdslb.com/bfs/face/76148372019191d9fa85ed1a3d6583385eeb359c.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
       "text": "以前把青色美西螈当蓝色还高兴好久",
       "likes": 36,
       "replyCount": 1,
@@ -4319,7 +4319,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "261713545793",
       "author": "剑士沐星玄",
-      "avatar": "https://i0.hdslb.com/bfs/face/61440400247cadbcc5b84ee082abd908a1a15cb9.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/eff30693282097b64a7378385004cd9a75e283e8.jpg",
       "text": "我在现场。我是那条蓝色的美西螈",
       "likes": 13,
       "replyCount": 0,
@@ -5020,7 +5020,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "261685942240",
           "author": "H3XB_XwX",
-          "avatar": "https://i0.hdslb.com/bfs/face/88e8c7ce80a3216b32844a268e2b61610cae3e26.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/8f0690d440ea2212252ada1761b228be4894c5b4.jpg",
           "text": "僵尸:来一个？",
           "likes": 1,
           "date": "2025-04-30T17:23:05.000Z",
@@ -5562,7 +5562,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "259020474977",
       "author": "本沃司Bird_yox",
-      "avatar": "https://i0.hdslb.com/bfs/face/644e0527071e6c4d033a2e2701c0180488097f43.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/045b0bbb530aaf489c070a4ced8b344f64fd7577.jpg",
       "text": "[吃瓜]",
       "likes": 1,
       "replyCount": 0,

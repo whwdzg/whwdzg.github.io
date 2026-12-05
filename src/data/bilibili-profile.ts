@@ -90,7 +90,7 @@ export interface BilibiliArticle {
   words: number;
 }
 
-export const BILIBILI_PROFILE_SYNCED_AT = "2026-12-05T01:47:24.412Z";
+export const BILIBILI_PROFILE_SYNCED_AT = "2026-12-05T10:50:50.487Z";
 
 export interface BilibiliDynamicCommentProgress {
   covered: number;
@@ -101,10 +101,10 @@ export interface BilibiliDynamicCommentProgress {
 }
 
 export const BILIBILI_DYNAMIC_COMMENT_PROGRESS: BilibiliDynamicCommentProgress = {
-  "covered": 21,
+  "covered": 15,
   "total": 20,
-  "cycle": 8,
-  "updatedAt": "2026-12-05T01:47:23.245Z",
+  "cycle": 9,
+  "updatedAt": "2026-12-05T10:50:49.803Z",
   "failed": []
 };
 
@@ -116,7 +116,7 @@ export const BILIBILI_PROFILE: BilibiliProfile = {
   "level": 6,
   "fans": 2166,
   "following": 494,
-  "likes": 183488,
+  "likes": 183517,
   "videos": 377,
   "articles": 1,
   "opus": 49,
@@ -136,7 +136,7 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "id": "1278057146358956039",
     "url": "https://www.bilibili.com/opus/1278057146358956039",
     "text": "好消息：目前欠的Minecraft和Hypixel官方短视频都搬完了，不用担心再被每天轰炸50个视频了\n\n后面应该会正常跟着官方节奏搬了，大约1~2周搬一次[Phigros_诶嘿]",
-    "likes": 5,
+    "likes": 6,
     "cover": "",
     "date": "2026-12-04T18:34:28.000Z",
     "emojis": [
@@ -148,7 +148,7 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     ],
     "images": [],
     "stats": {
-      "like": 5,
+      "like": 6,
       "coin": 0,
       "favorite": 0,
       "share": 0,
