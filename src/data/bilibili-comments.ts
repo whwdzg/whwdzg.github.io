@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-04T18:51:25.395Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-05T01:52:32.619Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 90,
+  "covered": 105,
   "total": 372,
   "cycle": 2,
-  "updatedAt": "2026-12-04T18:51:25.394Z"
+  "updatedAt": "2026-12-05T01:52:32.618Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -3192,7 +3192,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "265771435952",
       "author": "H3XB_XwX",
-      "avatar": "https://i0.hdslb.com/bfs/face/88e8c7ce80a3216b32844a268e2b61610cae3e26.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/8f0690d440ea2212252ada1761b228be4894c5b4.jpg",
       "text": "看来快乐恶魂要实装到游戏里了，不再是实验了[星星眼]",
       "likes": 11,
       "replyCount": 2,
@@ -3219,7 +3219,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "265811291008",
           "author": "H3XB_XwX",
-          "avatar": "https://i0.hdslb.com/bfs/face/88e8c7ce80a3216b32844a268e2b61610cae3e26.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/8f0690d440ea2212252ada1761b228be4894c5b4.jpg",
           "text": "回复 @DarkOrion_Wxy :太好了，改版能更新了[星星眼]",
           "likes": 0,
           "date": "2025-06-16T14:18:08.000Z",
@@ -4445,7 +4445,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "261844127361",
           "author": "微光桶装面",
-          "avatar": "https://i2.hdslb.com/bfs/face/1318c773165a156870f13811ee32476f2c953b2a.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/4bec9bc60afb99fb8cd663cfcc584192c7e5e06e.jpg",
           "text": "感觉是利大于弊",
           "likes": 4,
           "date": "2025-05-14T12:30:21.000Z",
@@ -4653,7 +4653,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "261773591217",
           "author": "野生xy-t",
-          "avatar": "https://i0.hdslb.com/bfs/face/76148372019191d9fa85ed1a3d6583385eeb359c.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
           "text": "事实证明新玩家一直都是有的，个人感觉两年来网易转电脑的越来越多了只不过大部分是离线版就是了（我原价买的正版[doge]）",
           "likes": 1,
           "date": "2025-05-13T13:25:43.000Z",
@@ -4709,7 +4709,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "262559572848",
       "author": "探究者阿莫斯",
-      "avatar": "https://i0.hdslb.com/bfs/face/c0e87b0d1ec314803440f3ca88477683464bac3a.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/6496c0efd95f1298b947e4920e6ba12c292448ce.jpg",
       "text": "油管看到过有一大帮子人因为蓝和红，导致搞不清楚幻魔者那一个是什么生物",
       "likes": 10,
       "replyCount": 0,
@@ -21538,6 +21538,13 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
   "261": [],
   "262": [],
   "263": [],
+  "264": [],
+  "265": [],
+  "266": [],
+  "267": [],
+  "268": [],
+  "269": [],
+  "270": [],
   "271": [],
   "272": [],
   "273": [],
