@@ -1,16 +1,32 @@
 {
   "name": "whwdzg-site",
-  "version": "3.29.1",
-  "description": "沧海水鱼内容站点 3.29.1 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.29.2",
+  "description": "沧海水鱼内容站点 3.29.2 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "97e855f8aa13594d27c114cc34b4b0bfc00ca450",
-  "commitShort": "97e855f",
-  "commitTime": "2026-11-30T01:19:26+08:00",
-  "buildTime": "2026-12-04T18:34:33.914Z",
+  "commit": "96e7474c1be6531566f12ead402dbb34ffb4e258",
+  "commitShort": "96e7474",
+  "commitTime": "2026-12-05T02:38:18+08:00",
+  "buildTime": "2026-12-05T10:44:21.396Z",
   "versionSource": "package.json",
   "commits": [
+    {
+      "hash": "96e7474c1be6531566f12ead402dbb34ffb4e258",
+      "short": "96e7474c",
+      "time": "2026-12-05T02:38:18+08:00",
+      "author": "Alex Yang",
+      "subject": "test: derive collection counts from synced episodes",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/96e7474c1be6531566f12ead402dbb34ffb4e258"
+    },
+    {
+      "hash": "4fae61f0c875c8d7c10367949240f1a1a80e2528",
+      "short": "4fae61f0",
+      "time": "2026-12-05T02:35:33+08:00",
+      "author": "Alex Yang",
+      "subject": "fix: rebuild Pages after scheduled data sync",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/4fae61f0c875c8d7c10367949240f1a1a80e2528"
+    },
     {
       "hash": "97e855f8aa13594d27c114cc34b4b0bfc00ca450",
       "short": "97e855f8",
@@ -234,22 +250,6 @@
       "author": "Alex Yang",
       "subject": "feat: show stale external data with expiry tooltip",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/288128a93dfb9c493cb5a7849e6fb660509d6f9f"
-    },
-    {
-      "hash": "0e5215ee1f33bab465b598f34a91588b23d102ec",
-      "short": "0e5215ee",
-      "time": "2026-11-20T00:08:17+08:00",
-      "author": "Alex Yang",
-      "subject": "chore: update user avatars from Bilibili profiles",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/0e5215ee1f33bab465b598f34a91588b23d102ec"
-    },
-    {
-      "hash": "de55f1c548be7b6ff36a28ecaca166d773b540b7",
-      "short": "de55f1c5",
-      "time": "2026-11-19T23:59:17+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: add Bilibili engagement stats and comments",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/de55f1c548be7b6ff36a28ecaca166d773b540b7"
     }
   ]
 }

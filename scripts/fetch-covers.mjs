@@ -75,7 +75,10 @@ async function fetchOne(video) {
     return { id: video.id, bvid, title: detail.title, saved: meta.local ?? 'kept-local' };
   } catch (error) {
     cache[bvid] = { ...(cache[bvid] ?? {}), lastError: { message: error.message, at: new Date().toISOString() } };
-    return { id: video.id, bvid, error: error.message };
+    const unavailable = /^Bilibili (62002|62012)/.test(error.message);
+    return unavailable
+      ? { id: video.id, bvid, skipped: 'unavailable', status: error.message.match(/\d+/)?.[0] }
+      : { id: video.id, bvid, error: error.message };
   }
 }
 
