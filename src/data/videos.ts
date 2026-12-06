@@ -51,10 +51,10 @@ export const videos: Video[] = [
     "label": "在哔哩哔哩观看",
     "disabled": false,
     "durationSeconds": 21,
-    "views": 10,
+    "views": 11,
     "aid": 117740421517781,
     "stats": {
-      "view": 10,
+      "view": 11,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -78,10 +78,10 @@ export const videos: Video[] = [
     "label": "在哔哩哔哩观看",
     "disabled": false,
     "durationSeconds": 31,
-    "views": 11,
+    "views": 13,
     "aid": 117740421520801,
     "stats": {
-      "view": 11,
+      "view": 13,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -186,10 +186,10 @@ export const videos: Video[] = [
     "label": "在哔哩哔哩观看",
     "disabled": false,
     "durationSeconds": 71,
-    "views": 949,
+    "views": 951,
     "aid": 117729432441185,
     "stats": {
-      "view": 949,
+      "view": 951,
       "danmaku": 0,
       "reply": 7,
       "favorite": 5,
@@ -294,10 +294,10 @@ export const videos: Video[] = [
     "label": "在哔哩哔哩观看",
     "disabled": false,
     "durationSeconds": 19,
-    "views": 629,
+    "views": 630,
     "aid": 117729415666128,
     "stats": {
-      "view": 629,
+      "view": 630,
       "danmaku": 0,
       "reply": 5,
       "favorite": 9,
@@ -321,10 +321,10 @@ export const videos: Video[] = [
     "label": "在哔哩哔哩观看",
     "disabled": false,
     "durationSeconds": 30,
-    "views": 148,
+    "views": 152,
     "aid": 117723744965996,
     "stats": {
-      "view": 148,
+      "view": 152,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -834,16 +834,16 @@ export const videos: Video[] = [
     "label": "在哔哩哔哩观看",
     "disabled": false,
     "durationSeconds": 29,
-    "views": 131,
+    "views": 132,
     "aid": 117723728187711,
     "stats": {
-      "view": 131,
+      "view": 132,
       "danmaku": 0,
       "reply": 0,
       "favorite": 1,
       "coin": 0,
       "share": 0,
-      "like": 4
+      "like": 5
     }
   },
   {
@@ -1212,10 +1212,10 @@ export const videos: Video[] = [
     "label": "在哔哩哔哩观看",
     "disabled": false,
     "durationSeconds": 45,
-    "views": 78,
+    "views": 79,
     "aid": 117723711411522,
     "stats": {
-      "view": 78,
+      "view": 79,
       "danmaku": 0,
       "reply": 0,
       "favorite": 1,
@@ -1644,10 +1644,10 @@ export const videos: Video[] = [
     "label": "在哔哩哔哩观看",
     "disabled": false,
     "durationSeconds": 9,
-    "views": 635,
+    "views": 636,
     "aid": 117723694635163,
     "stats": {
-      "view": 635,
+      "view": 636,
       "danmaku": 0,
       "reply": 4,
       "favorite": 1,
@@ -2814,7 +2814,7 @@ export const videos: Video[] = [
       "favorite": 0,
       "coin": 0,
       "share": 0,
-      "like": 1
+      "like": 0
     }
   },
   {
@@ -3831,10 +3831,10 @@ export const videos: Video[] = [
     "label": "在哔哩哔哩观看",
     "disabled": false,
     "durationSeconds": 15,
-    "views": 281,
+    "views": 283,
     "aid": 117711514376756,
     "stats": {
-      "view": 281,
+      "view": 283,
       "danmaku": 0,
       "reply": 0,
       "favorite": 5,
@@ -8754,7 +8754,7 @@ export const videos: Video[] = [
       "favorite": 9579,
       "coin": 228,
       "share": 1660,
-      "like": 17597
+      "like": 17598
     }
   },
   {

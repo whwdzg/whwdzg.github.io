@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-06T01:05:32.646Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-06T17:48:46.200Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 135,
-  "total": 372,
+  "covered": 150,
+  "total": 379,
   "cycle": 2,
-  "updatedAt": "2026-12-06T01:05:32.645Z"
+  "updatedAt": "2026-12-06T17:48:46.199Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -9238,7 +9238,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "254585514608",
           "author": "AIM752",
-          "avatar": "https://i2.hdslb.com/bfs/face/25e23b47e8334f14020219fa5f8d1e5af2a14c3a.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/cd3508c24b0de729b012920db00bdd62edfc1597.jpg",
           "text": "说过竖板砖不会加入的",
           "likes": 8,
           "date": "2025-02-06T11:20:55.000Z",
@@ -9298,7 +9298,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     },
     {
       "id": "253853418833",
-      "author": "9099-",
+      "author": "9099---",
       "avatar": "https://i2.hdslb.com/bfs/face/0993f70c8695f5de2de59b27ad08d2d004a033f5.jpg",
       "text": "盲猜会加入冷鸡暖鸡暖羊冷羊",
       "likes": 19,
@@ -9329,7 +9329,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         },
         {
           "id": "253943443329",
-          "author": "9099-",
+          "author": "9099---",
           "avatar": "https://i2.hdslb.com/bfs/face/0993f70c8695f5de2de59b27ad08d2d004a033f5.jpg",
           "text": "回复 @Mr_Bender :对",
           "likes": 0,
@@ -9764,7 +9764,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "253197323841",
           "author": "WWAAOwO",
-          "avatar": "https://i2.hdslb.com/bfs/face/7598016c0d806c83af6d0bca06d84b685f34f546.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/30f3dcaeeb215e9f90f816207c522fa4d2c6999e.jpg",
           "text": "经典配色才做好",
           "likes": 10,
           "date": "2025-01-29T12:23:39.000Z",
@@ -10183,7 +10183,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "254810414465",
           "author": "野生xy-t",
-          "avatar": "https://i0.hdslb.com/bfs/face/76148372019191d9fa85ed1a3d6583385eeb359c.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
           "text": "所以那个望远镜和弩怎么整[笑哭]",
           "likes": 0,
           "date": "2025-02-15T17:32:14.000Z",

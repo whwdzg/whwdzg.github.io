@@ -90,7 +90,7 @@ export interface BilibiliArticle {
   words: number;
 }
 
-export const BILIBILI_PROFILE_SYNCED_AT = "2026-12-06T01:00:16.545Z";
+export const BILIBILI_PROFILE_SYNCED_AT = "2026-12-06T17:43:33.708Z";
 
 export interface BilibiliDynamicCommentProgress {
   covered: number;
@@ -101,10 +101,10 @@ export interface BilibiliDynamicCommentProgress {
 }
 
 export const BILIBILI_DYNAMIC_COMMENT_PROGRESS: BilibiliDynamicCommentProgress = {
-  "covered": 20,
+  "covered": 15,
   "total": 20,
-  "cycle": 9,
-  "updatedAt": "2026-12-06T01:00:15.703Z",
+  "cycle": 10,
+  "updatedAt": "2026-12-06T17:43:33.007Z",
   "failed": []
 };
 
@@ -114,10 +114,10 @@ export const BILIBILI_PROFILE: BilibiliProfile = {
   "avatar": "/media/bilibili/avatar.webp",
   "sign": "自信去尝试\n不定期更新，一咕咕很久的那种",
   "level": 6,
-  "fans": 2167,
+  "fans": 2169,
   "following": 494,
-  "likes": 183544,
-  "videos": 380,
+  "likes": 183569,
+  "videos": 382,
   "articles": 1,
   "opus": 49,
   "live": {
