@@ -8,7 +8,7 @@
  * src/data/bilibili-collections.ts。运行时读取的是同一份在线 API 快照。
  */
 import { execFileSync } from 'node:child_process';
-import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { createBilibiliClient } from './lib/bilibili-request.mjs';
 
@@ -117,6 +117,50 @@ async function main() {
       sections,
     });
     console.log(`✓ ${season.title} (${season.id}) · ${total} 条 · ${sections.length} 个分区`);
+  }
+
+  // B 站合集有时会延迟收录刚发布的直播回放；按标题把 live 条目补进对应日常合集。
+  // 已存在于 B 站合集里的 BVID 不会重复添加，后续 B 站正式收录后自然去重。
+  const sourceEntries = JSON.parse(readFileSync(SOURCE, 'utf8'));
+  const cache = JSON.parse(readFileSync(path.join(ROOT, 'scripts/bilibili-cache.json'), 'utf8'));
+  const collectionBvids = new Set(
+    collections.flatMap((collection) => collection.sections.flatMap((section) => section.episodes.map((episode) => episode.bvid))),
+  );
+  for (const entry of sourceEntries) {
+    if (entry.badge !== 'live') continue;
+    const bvid = String(entry.href ?? '').match(/\/video\/(BV[0-9A-Za-z]+)/)?.[1];
+    if (!bvid || collectionBvids.has(bvid)) continue;
+    const title = String(entry.title ?? '');
+    const targetId = /来福|Bingo/i.test(title) ? 255 : /Hypixel/i.test(title) ? 256 : null;
+    const collection = targetId ? collections.find((item) => item.id === targetId) : null;
+    if (!collection) continue;
+    let section = collection.sections.find((item) => item.title === '直播回放补录');
+    if (!section) {
+      section = { title: '直播回放补录', episodes: [] };
+      collection.sections.push(section);
+    }
+    const localCover = `/media/bilibili/v${String(entry.id).padStart(2, '0')}.webp`;
+    const sourceCover = path.join(ROOT, 'public', localCover.slice(1));
+    const collectionCover = `/media/bilibili/collections/${collection.seasonId}/${bvid}.webp`;
+    const collectionCoverPath = path.join(ROOT, 'public', collectionCover.slice(1));
+    if (existsSync(sourceCover) && !existsSync(collectionCoverPath)) {
+      mkdirSync(path.dirname(collectionCoverPath), { recursive: true });
+      copyFileSync(sourceCover, collectionCoverPath);
+    }
+    section.episodes.push({
+      bvid,
+      title,
+      cover: existsSync(collectionCoverPath) ? collectionCover : null,
+      coverAlt: title,
+      date: entry.date || null,
+      durationSeconds: Number(cache[bvid]?.duration ?? 0) || null,
+      views: Number(cache[bvid]?.view ?? 0) || null,
+      section: section.title,
+      url: `https://www.bilibili.com/video/${bvid}/`,
+    });
+    collection.count += 1;
+    collectionBvids.add(bvid);
+    console.log(`  + 直播回放补录 ${collection.title}: ${bvid} ${title}`);
   }
 
   // 内容未变化时保留旧的 fetchedAt，避免定时任务每周产生无意义提交。
