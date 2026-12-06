@@ -63,6 +63,13 @@ async function recArchivesPage(page) {
   }) ?? {};
 }
 
+async function seriesList() {
+  return await client.json(
+    'https://api.bilibili.com/x/polymer/web-space/seasons_series_list?mid=' + MID + '&page_num=1&page_size=20',
+    { referer: 'https://space.bilibili.com/' + MID + '/video' },
+  ) ?? {};
+}
+
 async function searchPage(page) {
   const query = sign({ search_type: 'video', keyword: '沧海水鱼', order: 'pubdate', page, page_size: 50 });
   return await client.json(`https://api.bilibili.com/x/web-interface/wbi/search/type?${query}`, { referer: 'https://search.bilibili.com/' }) ?? {};
@@ -93,8 +100,24 @@ try {
   console.warn('[bilibili] archive list failed, falling back to search:', error.message);
 }
 
-// Fallback for the occasional case where the archive list endpoint is blocked.
-if (found.size === 0) {
+// 直播回放系列通常比 UGC 合集更早更新。空间合集/系列接口在 CI 中
+// 可用，优先级高于受风控影响的投稿搜索。
+try {
+  const data = await seriesList();
+  for (const series of data.items_lists?.series_list ?? []) {
+    if (!/直播回放/.test(String(series.meta?.name ?? ''))) continue;
+    for (const video of series.archives ?? []) {
+      if (video.bvid) found.set(video.bvid, video);
+    }
+    console.log(`[bilibili] series ${series.meta?.name}: ${(series.archives ?? []).length} results`);
+  }
+} catch (error) {
+  console.warn('[bilibili] series list failed:', error.message);
+}
+
+// Always merge the search index too: it catches normal uploads when the
+// archive endpoint is blocked, while the series/list endpoints catch lives.
+try {
   await initWbi();
   for (let page = 1; page <= 20; page += 1) {
     const data = await searchPage(page);
@@ -107,6 +130,8 @@ if (found.size === 0) {
     if (results.length < 50) break;
     await sleep(900);
   }
+} catch (error) {
+  console.warn('[bilibili] search fallback failed:', error.message);
 }
 
 const added = [];

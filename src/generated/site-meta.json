@@ -1,16 +1,24 @@
 {
   "name": "whwdzg-site",
-  "version": "3.30.1",
-  "description": "沧海水鱼内容站点 3.30.1 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.30.2",
+  "description": "沧海水鱼内容站点 3.30.2 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "a872052b654ed7ddb84d400fcb395b64cad6a1ca",
-  "commitShort": "a872052",
-  "commitTime": "2026-12-07T01:11:54+08:00",
-  "buildTime": "2026-12-06T17:38:15.221Z",
+  "commit": "5d5597921fb12a63e342abb8e1683ff88d101294",
+  "commitShort": "5d55979",
+  "commitTime": "2026-12-07T01:39:27+08:00",
+  "buildTime": "2026-12-06T17:54:04.302Z",
   "versionSource": "package.json",
   "commits": [
+    {
+      "hash": "5d5597921fb12a63e342abb8e1683ff88d101294",
+      "short": "5d559792",
+      "time": "2026-12-07T01:39:27+08:00",
+      "author": "Alex Yang",
+      "subject": "fix: auto-sync all Bilibili uploads and live replays",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/5d5597921fb12a63e342abb8e1683ff88d101294"
+    },
     {
       "hash": "a872052b654ed7ddb84d400fcb395b64cad6a1ca",
       "short": "a872052b",
@@ -242,14 +250,6 @@
       "author": "Alex Yang",
       "subject": "feat: render Bilibili dynamic emojis and images",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/004f58bc95b64564dfb6367b658858e58c2fad69"
-    },
-    {
-      "hash": "91d18ce470313c06fb1ab5b2581347a1fbd4b9da",
-      "short": "91d18ce4",
-      "time": "2026-11-20T00:36:03+08:00",
-      "author": "Alex Yang",
-      "subject": "style: polish inline media sliders and controls",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/91d18ce470313c06fb1ab5b2581347a1fbd4b9da"
     }
   ]
 }
