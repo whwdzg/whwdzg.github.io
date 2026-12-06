@@ -32,12 +32,12 @@ jobs:
 
       - name: Commit changed snapshot
         run: |
-          if git diff --quiet -- src/data/bilibili-collections.ts public/media/bilibili/collections; then
+          if git diff --quiet -- src/data/bilibili-collections.ts src/data/videos.ts public/media/bilibili/collections; then
             echo "No collection changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/data/bilibili-collections.ts public/media/bilibili/collections
+          git add src/data/bilibili-collections.ts src/data/videos.ts public/media/bilibili/collections
           git commit -m "chore: sync Bilibili collections"
           git push

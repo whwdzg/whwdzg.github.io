@@ -7,6 +7,7 @@
  * 通过公开 view 接口读取合集与全部成员视频，把封面下载到本地并生成
  * src/data/bilibili-collections.ts。运行时读取的是同一份在线 API 快照。
  */
+import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { createBilibiliClient } from './lib/bilibili-request.mjs';
@@ -183,6 +184,9 @@ export function collectionForBvid(bvid: string): BilibiliCollection | undefined 
 `;
   writeFileSync(OUTPUT, output);
   console.log(`写入 ${path.relative(ROOT, OUTPUT)}`);
+  // Collection cards live in videos.ts; rebuild them so counts/ranges match the
+  // newly synced UGC season snapshot (also when run from the weekly workflow).
+  execFileSync(process.execPath, [path.join(ROOT, 'scripts/build-videos-data.mjs')], { cwd: ROOT, stdio: 'inherit' });
 }
 
 await main();

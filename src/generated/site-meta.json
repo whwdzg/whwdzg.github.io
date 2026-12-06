@@ -1,16 +1,24 @@
 {
   "name": "whwdzg-site",
-  "version": "3.29.2",
-  "description": "沧海水鱼内容站点 3.29.2 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.30.0",
+  "description": "沧海水鱼内容站点 3.30.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "96e7474c1be6531566f12ead402dbb34ffb4e258",
-  "commitShort": "96e7474",
-  "commitTime": "2026-12-05T02:38:18+08:00",
-  "buildTime": "2026-12-05T10:44:21.396Z",
+  "commit": "ca70890dc61dbf87edf580e0f9f69c5ff60f7eec",
+  "commitShort": "ca70890",
+  "commitTime": "2026-12-05T18:46:20+08:00",
+  "buildTime": "2026-12-06T17:10:48.521Z",
   "versionSource": "package.json",
   "commits": [
+    {
+      "hash": "ca70890dc61dbf87edf580e0f9f69c5ff60f7eec",
+      "short": "ca70890d",
+      "time": "2026-12-05T18:46:20+08:00",
+      "author": "Alex Yang",
+      "subject": "ci: upgrade Page actions and quiet Bilibili skips",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/ca70890dc61dbf87edf580e0f9f69c5ff60f7eec"
+    },
     {
       "hash": "96e7474c1be6531566f12ead402dbb34ffb4e258",
       "short": "96e7474c",
@@ -242,14 +250,6 @@
       "author": "Alex Yang",
       "subject": "style: rebuild occultation page as archive interface",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/0ca4d3b0e778ca3c44cdc5913511e0e1ae04e2bb"
-    },
-    {
-      "hash": "288128a93dfb9c493cb5a7849e6fb660509d6f9f",
-      "short": "288128a9",
-      "time": "2026-11-20T00:19:09+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: show stale external data with expiry tooltip",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/288128a93dfb9c493cb5a7849e6fb660509d6f9f"
     }
   ]
 }

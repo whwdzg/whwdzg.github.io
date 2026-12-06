@@ -17,6 +17,24 @@ const ROOT = path.resolve(import.meta.dirname, '..');
 const source = JSON.parse(readFileSync(path.join(ROOT, 'scripts/bilibili-source.json'), 'utf8'));
 const cache = JSON.parse(readFileSync(path.join(ROOT, 'scripts/bilibili-cache.json'), 'utf8'));
 
+let collections = [];
+try {
+  const text = readFileSync(path.join(ROOT, 'src/data/bilibili-collections.ts'), 'utf8');
+  const json = text.match(/BILIBILI_COLLECTIONS: BilibiliCollection\[\] = (\[[\s\S]*?\]);/)?.[1];
+  if (json) collections = JSON.parse(json);
+} catch {
+  // Collection snapshot is optional for a plain archive build.
+}
+const collectionByBvid = new Map(collections.map((collection) => [collection.videoBvid, collection]));
+function collectionRange(collection) {
+  const dates = collection.sections
+    .flatMap((section) => section.episodes)
+    .map((episode) => episode.date)
+    .filter(Boolean)
+    .sort();
+  return dates.length ? { date: dates[0], range: `${dates[0]} ~ ${dates[dates.length - 1]}` } : {};
+}
+
 const pad = (id) => `v${String(id).padStart(2, '0')}.webp`;
 
 function isoDate(timestamp) {
@@ -57,9 +75,12 @@ const videos = source.map((video) => {
   // id 3 的旧链接指向了另一条视频，也不能使用它的接口数据。
   const apiOk = Boolean(meta && meta.code === 0 && status !== 'collection' && video.id !== 3);
 
-  const date = video.date || (apiOk ? isoDate(meta.pubdate) : null) || null;
-  const endDate = video.range ? video.range.split(' ~ ')[1] : null;
-  const count = video.count ? Number(video.count) : null;
+  const collection = status === 'collection' ? collectionByBvid.get(bvid) : null;
+  const collectionInfo = collection ? collectionRange(collection) : {};
+  const range = collection ? collectionInfo.range ?? video.range : video.range;
+  const date = collection ? collectionInfo.date ?? video.date : video.date || (apiOk ? isoDate(meta.pubdate) : null) || null;
+  const endDate = range ? range.split(' ~ ')[1] : null;
+  const count = collection ? collection.count : video.count ? Number(video.count) : null;
   const disabled =
     status === 'offline' || /失效|丢失/.test(video.linkText || '') || !url;
 

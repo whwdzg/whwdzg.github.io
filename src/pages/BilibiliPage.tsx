@@ -1,13 +1,13 @@
 /**
  * 哔哩哔哩影像归档 / Bilibili archive.
  *
- * 数据来自 src/data/videos.ts（构建期生成，包含 251 条记录与本地 WebP 封面）。
+ * 数据来自 src/data/videos.ts（构建期生成，包含最新归档记录与本地 WebP 封面）。
  * 页面提供：
  * - 标题 / 简介 / BV 号搜索（useDeferredValue 防抖）
  * - 状态筛选、年份筛选、排序
  * - 网格 / 列表视图（记忆到 localStorage）
  * - 详情弹窗、上一条 / 下一条、随机一条
- * - 分批渲染（首屏 12 条），避免一次插入 251 张卡片
+ * - 分批渲染（首屏 12 条），避免一次插入全部卡片
  */
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import {
@@ -31,9 +31,11 @@ import { BILIBILI_COMMENT_PROGRESS } from '../data/bilibili-comments';
 import { StaleBadge } from '../components/common/StaleBadge';
 import { useRouter } from '../lib/router';
 import { readStorage, writeStorage } from '../lib/storage';
+import { formatDate } from '../lib/format';
 import { videos, videosById, videoStats, type Video } from '../data/videos';
 import { BILIBILI_COLLECTIONS } from '../data/bilibili-collections';
 import { LINKS } from '../data/site';
+import { SYNC_STATUS } from '../data/sync-status';
 
 type StatusFilter = 'all' | 'playable' | 'collection' | 'live' | 'private' | 'offline';
 type SortMode = 'newest' | 'oldest' | 'title' | 'views';
@@ -107,6 +109,7 @@ export default function BilibiliPage() {
     setLimit(PAGE_SIZE);
   }, [deferredQuery, status, year, sort, collapseCollections]);
 
+  const foldedMembers = useMemo(() => videos.filter((video) => isCollectionMember(video)).length, []);
   const yearCounts = useMemo(() => {
     const map = new Map<string, number>();
     for (const video of videos) {
@@ -216,7 +219,7 @@ export default function BilibiliPage() {
         meta={[
           { icon: 'tv', label: '沧海水鱼' },
           { icon: 'calendar', label: '起始 2021-06-29' },
-          { icon: 'refresh', label: '同步 2026-11-17' },
+          { icon: 'refresh', label: `同步 ${formatDate(SYNC_STATUS.sources.bilibili.at)}` },
           { icon: 'image', label: '本地 WebP 封面' },
         ]}
         actions={
@@ -368,7 +371,14 @@ export default function BilibiliPage() {
             <p aria-live="polite">
               显示 <strong>{visible.length}</strong> / {filtered.length} 条
               {hasFilters && <span className="archive-result-bar__filtered">（已筛选）</span>}
-              {collapseCollections && <span className="archive-result-bar__filtered"> · 合集已折叠</span>}
+              {collapseCollections && (
+                <>
+                  <span className="archive-result-bar__filtered"> · 合集已折叠</span>
+                  <button type="button" className="archive-result-bar__expand" onClick={() => setCollapseCollections(false)}>
+                    展开 {foldedMembers} 条合集成员
+                  </button>
+                </>
+              )}
             </p>
             {hasFilters && (
               <button type="button" className="text-btn" onClick={resetFilters}>

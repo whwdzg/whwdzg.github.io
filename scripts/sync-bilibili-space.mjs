@@ -71,7 +71,7 @@ let maxId = source.reduce((max, video) => Math.max(max, Number(video.id) || 0), 
 
 await initWbi();
 const found = new Map();
-for (let page = 1; page <= 8; page += 1) {
+for (let page = 1; page <= 20; page += 1) {
   const data = await searchPage(page);
   const results = data.result ?? [];
   for (const video of results) {

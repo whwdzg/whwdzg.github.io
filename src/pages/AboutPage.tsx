@@ -78,6 +78,15 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.30.0',
+    date: '2026-12-07',
+    items: [
+      'B 站空间同步不再只取前 8 页，新增视频会进入归档；本次补入 12 月 6 日新视频。',
+      '归档同步时间改为读取每日同步状态，不再写死；合集卡片数量 / 区间从最新 UGC 合集快照生成。',
+      '折叠合集时显示「展开 N 条合集成员」按钮，避免误以为新视频消失。',
+    ],
+  },
+  {
     version: '3.29.2',
     date: '2026-12-05',
     items: [
@@ -602,7 +611,7 @@ export default function AboutPage() {
   return (
     <div className="page page--about">
       <PageIntro
-        eyebrow="ABOUT · 3.29.2"
+        eyebrow="ABOUT · 3.30.0"
         title="关于本站"
         lead="一个个人向导览与存档站点，也是一次从零开始的前端练习。这里记录版本、提交、技术选择，以及为什么每一个视觉决定都要为性能让路。"
         meta={[
@@ -645,7 +654,7 @@ export default function AboutPage() {
             <div className="version-hero">
               <div>
                 <p className="version-hero__number">v{siteMeta.version}</p>
-                <p className="version-hero__label">3.29.2 · Fluent Sun Valley rebuild</p>
+                <p className="version-hero__label">3.30.0 · Fluent Sun Valley rebuild</p>
               </div>
               <div className="version-hero__actions">
                 <Button variant="secondary" icon={<CopyRegular aria-hidden />} onClick={copyVersion}>

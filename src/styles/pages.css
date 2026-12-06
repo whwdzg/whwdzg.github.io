@@ -725,6 +725,22 @@
   color: var(--text-3);
 }
 
+.archive-result-bar__expand {
+  margin-left: 6px;
+  padding: 1px 6px;
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--stroke));
+  border-radius: var(--r-pill);
+  background: var(--accent-softer);
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  cursor: pointer;
+}
+
+.archive-result-bar__expand:hover {
+  border-color: var(--accent);
+}
+
 .archive-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));
