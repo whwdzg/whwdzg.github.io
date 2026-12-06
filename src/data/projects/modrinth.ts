@@ -27,10 +27,10 @@ export interface ModrinthProjectSnapshot {
   modrinthUrl: string;
 }
 
-export const MODRINTH_SYNCED_AT = "2026-12-06T17:42:50.143Z";
+export const MODRINTH_SYNCED_AT = "2026-12-06T17:57:33.527Z";
 
 export const MODRINTH_TOTALS = {
-  "downloads": 184217,
+  "downloads": 184219,
   "followers": 113
 } as const;
 
@@ -378,7 +378,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
     "icon": "/media/projects/better-mob-drop.webp",
     "title": "Better Mob Drop",
     "description": "A Minecraft mod/data pack which provide more reasonable mob drop",
-    "downloads": 93488,
+    "downloads": 93490,
     "followers": 32,
     "latestVersion": "1.2.6.4",
     "latestVersionName": "1.2.6.4",

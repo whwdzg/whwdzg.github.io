@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-06T17:48:46.200Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-06T18:03:52.889Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 150,
+  "covered": 165,
   "total": 379,
   "cycle": 2,
-  "updatedAt": "2026-12-06T17:48:46.199Z"
+  "updatedAt": "2026-12-06T18:03:52.888Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -10714,7 +10714,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "252047905777",
           "author": "野生xy-t",
-          "avatar": "https://i0.hdslb.com/bfs/face/76148372019191d9fa85ed1a3d6583385eeb359c.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
           "text": "典中典懒狗微软[吃瓜]",
           "likes": 3,
           "date": "2025-01-17T08:32:30.000Z",
@@ -11288,7 +11288,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     },
     {
       "id": "251104062001",
-      "author": "充气河豚Fish",
+      "author": "充河的豚Fish",
       "avatar": "https://i0.hdslb.com/bfs/face/5301eb504322218304e71df4b5d63374c4268879.jpg",
       "text": "1.沙漠群系有樱花树\n2.沙漠神殿门口顶上多出的橙色陶瓦(见图,取自wiki)\n3.沙漠神殿有金合欢木门\n4.骆驼会发出羊驼叫\n5.地窖上面的陶瓦是红色\n6.不会爆炸的tnt\n7.神殿里的梯子\n8.箱子战利品里有狼铠",
       "likes": 51,
@@ -11306,7 +11306,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "replies": [
         {
           "id": "251105178177",
-          "author": "充气河豚Fish",
+          "author": "充河的豚Fish",
           "avatar": "https://i0.hdslb.com/bfs/face/5301eb504322218304e71df4b5d63374c4268879.jpg",
           "text": "添加\n9.陶瓦没有进入物品栏\n10.骆驼有17颗心",
           "likes": 18,
@@ -11332,7 +11332,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         },
         {
           "id": "251540865681",
-          "author": "充气河豚Fish",
+          "author": "充河的豚Fish",
           "avatar": "https://i0.hdslb.com/bfs/face/5301eb504322218304e71df4b5d63374c4268879.jpg",
           "text": "回复 @Doctor--K :00:11打开箱子时没有陶瓦",
           "likes": 1,
@@ -11716,8 +11716,8 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     },
     {
       "id": "250918314640",
-      "author": "正天旅",
-      "avatar": "https://i2.hdslb.com/bfs/face/c8c08cd8ea7aa851d788c143478dab6048a1de5f.jpg",
+      "author": "人不是人是人不是",
+      "avatar": "https://i2.hdslb.com/bfs/face/586f1b05d1d8b06d6555d6935c5814d70a613cc2.jpg",
       "text": "流浪击败，铁击败，发光击败",
       "likes": 34,
       "replyCount": 0,
@@ -11728,7 +11728,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     },
     {
       "id": "250458978401",
-      "author": "该账号不再使用20",
+      "author": "串子浮木",
       "avatar": "https://i1.hdslb.com/bfs/face/b5a14678ce7dead922fa757cecc9baf00c7ebb35.jpg",
       "text": "我的世界本来就是像素游戏，你把它怎么压缩都知道[doge]",
       "likes": 19,

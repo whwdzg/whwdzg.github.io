@@ -26,7 +26,7 @@ export interface McmodComment {
 
 export type McmodComments = Record<string, McmodComment[]>;
 
-export const MCMOD_COMMENTS_SYNCED_AT = "2026-12-06T17:43:04.232Z";
+export const MCMOD_COMMENTS_SYNCED_AT = "2026-12-06T17:57:45.602Z";
 
 export const MCMOD_COMMENTS: McmodComments = {
   "better-crafting-recipes": [
@@ -239,7 +239,18 @@ export const MCMOD_COMMENTS: McmodComments = {
       "replyCount": 1,
       "likes": 0,
       "text": "mdr链接没了",
-      "replies": []
+      "replies": [
+        {
+          "id": "1814155",
+          "author": "whwdzg",
+          "avatar": "https://i.mcmod.cn/user/avatar/21/216083/216083_1735461919_nOaW.png@60x60.jpg",
+          "replyTo": "",
+          "date": "2025-09-18 20:35:58",
+          "relative": "1年前",
+          "likes": 2,
+          "text": "当前更名为更好的合成配方，对应链接变更为https://modrinth.com/datapack/better-crafting-recipes，百科编辑审核尚未通过"
+        }
+      ]
     },
     {
       "id": "1435228",
@@ -439,7 +450,18 @@ export const MCMOD_COMMENTS: McmodComments = {
       "replyCount": 1,
       "likes": 0,
       "text": "作者大大会更新26的fabric版本的吗，",
-      "replies": []
+      "replies": [
+        {
+          "id": "2418976",
+          "author": "whwdzg",
+          "avatar": "https://i.mcmod.cn/user/avatar/21/216083/216083_1735461919_nOaW.png@60x60.jpg",
+          "replyTo": "",
+          "date": "2026-11-18 23:37:20",
+          "relative": "18天前",
+          "likes": 0,
+          "text": "已更新"
+        }
+      ]
     },
     {
       "id": "2216025",
@@ -498,7 +520,7 @@ export const MCMOD_COMMENTS: McmodComments = {
       "channel": 1,
       "replyCount": 1,
       "likes": 1,
-      "text": "纠错纠错\n“最新版本的Minecraft中，Mojang为了所谓保护生物，很多生物都没有对应的凋落物，而这个数据包/模组就是为了解决这个问题的！”https://modrinth.com/datapack/better-mob-drop\n“掉落物”写成了“调落物”\n$(\"#link_BiNMrAgNYYWeXmWQ\").webuiPopover({title:\"这是一个站外链接\",content:\"此链接会跳转到:\nhttps://modrinth.com/datapack/better-mob-drop\n\n前往链接不要再提示我\n\",trigger:\"click\",closeable:true,delay:0});",
+      "text": "纠错纠错\n“最新版本的Minecraft中，Mojang为了所谓保护生物，很多生物都没有对应的凋落物，而这个数据包/模组就是为了解决这个问题的！”https://modrinth.com/datapack/better-mob-drop\n“掉落物”写成了“调落物”\n$(\"#link_kFEvVWBMFVDDVdCx\").webuiPopover({title:\"这是一个站外链接\",content:\"此链接会跳转到:\nhttps://modrinth.com/datapack/better-mob-drop\n\n前往链接不要再提示我\n\",trigger:\"click\",closeable:true,delay:0});",
       "replies": [
         {
           "id": "1901857",

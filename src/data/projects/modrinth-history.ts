@@ -293,7 +293,7 @@ export const MODRINTH_HISTORY: Record<string, ModrinthHistoryPoint[]> = {
     },
     {
       "date": "2026-12-06",
-      "downloads": 93488,
+      "downloads": 93490,
       "followers": 32
     }
   ],
