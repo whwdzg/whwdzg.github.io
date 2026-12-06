@@ -90,7 +90,7 @@ export interface BilibiliArticle {
   words: number;
 }
 
-export const BILIBILI_PROFILE_SYNCED_AT = "2026-12-05T10:50:50.487Z";
+export const BILIBILI_PROFILE_SYNCED_AT = "2026-12-06T01:00:16.545Z";
 
 export interface BilibiliDynamicCommentProgress {
   covered: number;
@@ -101,10 +101,10 @@ export interface BilibiliDynamicCommentProgress {
 }
 
 export const BILIBILI_DYNAMIC_COMMENT_PROGRESS: BilibiliDynamicCommentProgress = {
-  "covered": 15,
+  "covered": 20,
   "total": 20,
   "cycle": 9,
-  "updatedAt": "2026-12-05T10:50:49.803Z",
+  "updatedAt": "2026-12-06T01:00:15.703Z",
   "failed": []
 };
 
@@ -114,16 +114,16 @@ export const BILIBILI_PROFILE: BilibiliProfile = {
   "avatar": "/media/bilibili/avatar.webp",
   "sign": "自信去尝试\n不定期更新，一咕咕很久的那种",
   "level": 6,
-  "fans": 2166,
+  "fans": 2167,
   "following": 494,
-  "likes": 183517,
-  "videos": 377,
+  "likes": 183544,
+  "videos": 380,
   "articles": 1,
   "opus": 49,
   "live": {
     "active": false,
     "roomStatus": 1,
-    "title": "Hypixel 密室murder~",
+    "title": "来福日常~~",
     "cover": "/media/bilibili/live-cover.jpg",
     "online": 0,
     "roomId": 23655191,

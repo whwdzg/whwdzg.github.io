@@ -47,7 +47,7 @@ export interface GithubProfileSnapshot {
   };
 }
 
-export const GITHUB_SYNCED_AT = "2026-12-05T10:50:27.014Z";
+export const GITHUB_SYNCED_AT = "2026-12-06T00:58:05.213Z";
 
 export const GITHUB_PROFILE: GithubProfileSnapshot = {
   "avatar": "https://avatars.githubusercontent.com/u/91038761?v=4",
@@ -64,45 +64,6 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
   "contributions": {
     "total": 414,
     "weeks": [
-      {
-        "days": [
-          {
-            "date": "2025-11-30",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-01",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-02",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-03",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-04",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-05",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-06",
-            "count": 0,
-            "color": "#ebedf0"
-          }
-        ]
-      },
       {
         "days": [
           {
@@ -2130,6 +2091,15 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
             "color": "#9be9a8"
           }
         ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-12-06",
+            "count": 0,
+            "color": "#ebedf0"
+          }
+        ]
       }
     ]
   }
@@ -2147,7 +2117,7 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "openIssues": 1,
     "language": "TypeScript",
     "updatedAt": "2026-11-16T17:14:31Z",
-    "pushedAt": "2026-12-05T10:46:42Z",
+    "pushedAt": "2026-12-05T10:55:48Z",
     "archived": false
   },
   {
