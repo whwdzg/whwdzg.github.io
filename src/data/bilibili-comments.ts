@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-06T18:03:52.889Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-07T01:18:33.473Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 165,
+  "covered": 180,
   "total": 379,
   "cycle": 2,
-  "updatedAt": "2026-12-06T18:03:52.888Z"
+  "updatedAt": "2026-12-07T01:18:33.473Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -12177,7 +12177,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "250941752848",
           "author": "野生xy-t",
-          "avatar": "https://i0.hdslb.com/bfs/face/76148372019191d9fa85ed1a3d6583385eeb359c.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
           "text": "回复 @爬行者末影 :我c你多打的那个捺我看成头发了",
           "likes": 4,
           "date": "2024-12-29T04:33:44.000Z",
@@ -12232,7 +12232,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "250941880144",
           "author": "野生xy-t",
-          "avatar": "https://i0.hdslb.com/bfs/face/76148372019191d9fa85ed1a3d6583385eeb359c.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
           "text": "宣传组≠制作组[doge]",
           "likes": 37,
           "date": "2024-12-29T04:34:23.000Z",
@@ -12418,7 +12418,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "251417892017",
           "author": "-LKH-",
-          "avatar": "https://i0.hdslb.com/bfs/face/9e353950f2becf56448154a1f9aa86e3a6f40c95.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/bf26870088e679c5e02e6776cbd192e68e22010f.jpg",
           "text": "我也没有",
           "likes": 1,
           "date": "2025-01-09T23:40:39.000Z",
@@ -12491,7 +12491,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "249932051872",
           "author": "_魔方少年_",
-          "avatar": "https://i0.hdslb.com/bfs/face/f8bbb3dd2ff21bb8883b2ccfd74690e0a5952c2c.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/b53971c904a1dcf1b51a901c83d1d96b203846e4.jpg",
           "text": "所以是如何生成两次[笑哭]我之前一直不知道",
           "likes": 0,
           "date": "2024-12-17T08:30:10.000Z",
@@ -12517,7 +12517,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "249958429248",
           "author": "_魔方少年_",
-          "avatar": "https://i0.hdslb.com/bfs/face/f8bbb3dd2ff21bb8883b2ccfd74690e0a5952c2c.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/b53971c904a1dcf1b51a901c83d1d96b203846e4.jpg",
           "text": "回复 @纸片Kinopico :OK感谢你，这就去试试",
           "likes": 0,
           "date": "2024-12-17T13:41:03.000Z",
@@ -12529,7 +12529,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "248614243600",
       "author": "谁知道呢-owo",
-      "avatar": "https://i0.hdslb.com/bfs/face/8f8557b1312216e3dc0044642064d726373e99b1.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/b0407ab27adc302779f37766a4b84bdd06392428.jpg",
       "text": "都是重力方块，刷沙机能不能刷龙蛋呢[吃瓜]",
       "likes": 7,
       "replyCount": 4,
@@ -13243,7 +13243,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "247813587984",
       "author": "多玩MC盒子复仇",
-      "avatar": "https://i1.hdslb.com/bfs/face/6af02cef7a3f34f06b0b3c541cc9143055ed01ed.jpg",
+      "avatar": "https://i1.hdslb.com/bfs/face/fa7430e3edb8728d8f9fda98f8ea4f743566d984.jpg",
       "text": "官方视频应该很少有第三方皮肤的玩家",
       "likes": 20,
       "replyCount": 2,
@@ -13270,7 +13270,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "248509419904",
           "author": "多玩MC盒子复仇",
-          "avatar": "https://i1.hdslb.com/bfs/face/6af02cef7a3f34f06b0b3c541cc9143055ed01ed.jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/fa7430e3edb8728d8f9fda98f8ea4f743566d984.jpg",
           "text": "回复 @直视雪暴 :但是自家皮肤看起来像是新手玩家[滑稽]",
           "likes": 2,
           "date": "2024-11-30T23:04:17.000Z",
