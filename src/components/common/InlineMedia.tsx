@@ -119,14 +119,20 @@ export function InlineMusicPlayer({ src, title, artist, cover, lyrics = [] }: In
         {cover ? <img src={cover} alt="" loading="lazy" /> : <span aria-hidden>♪</span>}
       </div>
       <div className="inline-media__main">
-        <p className="inline-media__eyebrow">INLINE AUDIO · ASTERIA STYLE</p>
-        <div className="inline-media__title-row">
-          <strong>{title}</strong>
-          <span>{artist}</span>
+        <div className="inline-media__head">
+          <div className="inline-media__identity">
+            <strong>{title}</strong>
+            <span>{artist}</span>
+          </div>
+          <button type="button" className="inline-media__play" aria-label={playing ? '暂停' : '播放'} onClick={toggle}>
+            {playing ? <PauseRegular aria-hidden /> : <PlayRegular aria-hidden />}
+          </button>
         </div>
-        <p className={`inline-media__lyric ${activeLine ? 'is-active' : ''}`} key={activeLine?.text ?? 'empty'}>
-          {failed ? '音频加载失败' : activeLine?.text ?? '等待歌词…'}
-        </p>
+        {(lyrics.length > 0 || failed) && (
+          <p className={`inline-media__lyric ${activeLine ? 'is-active' : ''}`} key={activeLine?.text ?? 'empty'}>
+            {failed ? '音频加载失败' : activeLine?.text ?? ''}
+          </p>
+        )}
         <div className="inline-media__progress">
           <span>{formatTime(current)}</span>
           <MediaRange
@@ -142,20 +148,24 @@ export function InlineMusicPlayer({ src, title, artist, cover, lyrics = [] }: In
           />
           <span>{formatTime(duration)}</span>
         </div>
-      </div>
-      <div className="inline-media__controls">
-        <button type="button" className="inline-media__play" aria-label={playing ? '暂停' : '播放'} onClick={toggle}>
-          {playing ? <PauseRegular aria-hidden /> : <PlayRegular aria-hidden />}
-        </button>
-        <div className="inline-media__volume">
-          <button type="button" aria-label={muted ? '取消静音' : '静音'} onClick={() => setMuted((value) => !value)}>
-            {muted ? <SpeakerMuteRegular aria-hidden /> : <Speaker2Regular aria-hidden />}
-          </button>
-          <MediaRange value={volume} min={0} max={1} step={0.01} label="音量" onChange={setVolume} />
+        <div className="inline-media__foot">
+          <div className="inline-media__volume">
+            <button type="button" aria-label={muted ? '取消静音' : '静音'} onClick={() => setMuted((value) => !value)}>
+              {muted ? <SpeakerMuteRegular aria-hidden /> : <Speaker2Regular aria-hidden />}
+            </button>
+            <MediaRange value={volume} min={0} max={1} step={0.01} label="音量" onChange={setVolume} />
+          </div>
+          <a
+            className="inline-media__external"
+            href={asteriaLink(src, 'audio')}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="在 Asteria Player 中打开音频"
+            title="在 Asteria Player 中打开"
+          >
+            <OpenRegular aria-hidden />
+          </a>
         </div>
-        <a className="inline-media__asteria" href={asteriaLink(src, 'audio')} target="_blank" rel="noopener noreferrer">
-          <OpenRegular aria-hidden /> Asteria Player
-        </a>
       </div>
     </div>
   );
@@ -234,6 +244,7 @@ export function InlineVideoPlayer({ src, poster, title, subtitles = [] }: Inline
         poster={poster}
         preload="metadata"
         playsInline
+        aria-label={title}
         style={{ filter: `brightness(${brightness})` }}
         onClick={toggle}
         onPlay={() => setPlaying(true)}
@@ -246,10 +257,11 @@ export function InlineVideoPlayer({ src, poster, title, subtitles = [] }: Inline
           <track key={track.src} kind="subtitles" src={track.src} label={track.label} srcLang={track.lang} default={track.default} />
         ))}
       </video>
-      <div className="inline-media__video-head">
-        <span>INLINE VIDEO</span>
-        <strong>{title}</strong>
-      </div>
+      {!playing && (
+        <button type="button" className="inline-media__center-play" aria-label={`播放：${title}`} onClick={toggle}>
+          <PlayRegular aria-hidden />
+        </button>
+      )}
       <div className="inline-media__video-controls">
         <div className="inline-media__video-progress">
           <span>{formatTime(current)}</span>
@@ -302,8 +314,15 @@ export function InlineVideoPlayer({ src, poster, title, subtitles = [] }: Inline
           <button type="button" className="inline-media__icon" aria-label={fullscreen ? '退出全屏' : '全屏'} onClick={toggleFullscreen}>
             <FullScreenMaximizeRegular aria-hidden />
           </button>
-          <a className="inline-media__asteria" href={asteriaLink(src, 'video')} target="_blank" rel="noopener noreferrer">
-            <OpenRegular aria-hidden /> Asteria
+          <a
+            className="inline-media__external"
+            href={asteriaLink(src, 'video')}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="在 Asteria Player 中打开视频"
+            title="在 Asteria Player 中打开"
+          >
+            <OpenRegular aria-hidden />
           </a>
         </div>
       </div>

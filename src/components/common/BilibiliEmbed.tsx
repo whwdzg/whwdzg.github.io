@@ -1,5 +1,5 @@
-/** Bilibili 正文视频 / Inline Bilibili embed with Asteria-style chrome. */
-import { useRef, useState } from 'react';
+/** Bilibili 正文视频 / Inline Bilibili embed with a minimal player chrome. */
+import { useEffect, useRef, useState } from 'react';
 import { FullScreenMaximizeRegular, OpenRegular, PlayRegular } from '@fluentui/react-icons';
 import '../../styles/bilibili-embed.css';
 
@@ -24,24 +24,20 @@ export function BilibiliEmbed({ bvid, title, cover, duration, url }: BilibiliEmb
   const [fullscreen, setFullscreen] = useState(false);
   const shellRef = useRef<HTMLDivElement>(null);
 
+  useEffect(() => {
+    const onChange = () => setFullscreen(Boolean(document.fullscreenElement));
+    document.addEventListener('fullscreenchange', onChange);
+    return () => document.removeEventListener('fullscreenchange', onChange);
+  }, []);
+
   const toggleFullscreen = async () => {
     if (!shellRef.current) return;
-    if (!document.fullscreenElement) {
-      await shellRef.current.requestFullscreen().catch(() => undefined);
-      setFullscreen(true);
-    } else {
-      await document.exitFullscreen().catch(() => undefined);
-      setFullscreen(false);
-    }
+    if (!document.fullscreenElement) await shellRef.current.requestFullscreen().catch(() => undefined);
+    else await document.exitFullscreen().catch(() => undefined);
   };
 
   return (
     <div className="bili-embed" ref={shellRef}>
-      <div className="bili-embed__head">
-        <span>BILIBILI · VIDEO</span>
-        <strong>{title}</strong>
-        {duration ? <small>{duration}</small> : null}
-      </div>
       <div className={`bili-embed__frame ${active ? 'is-active' : ''}`}>
         {active ? (
           <iframe
@@ -56,13 +52,12 @@ export function BilibiliEmbed({ bvid, title, cover, duration, url }: BilibiliEmb
           <button type="button" className="bili-embed__poster" onClick={() => setActive(true)} aria-label={`播放：${title}`}>
             <img src={cover} alt="" loading="lazy" />
             <span className="bili-embed__play"><PlayRegular aria-hidden /></span>
-            <span className="bili-embed__badge">BILIBILI</span>
+            {duration && <span className="bili-embed__duration">{duration}</span>}
           </button>
         )}
       </div>
       <div className="bili-embed__bar">
-        <span>{duration ? `时长 ${duration}` : 'B 站播放器'}</span>
-        <label className="bili-embed__brightness">
+        <label className="bili-embed__brightness" title="亮度">
           <span aria-hidden>☀</span>
           <input
             type="range"
@@ -74,14 +69,14 @@ export function BilibiliEmbed({ bvid, title, cover, duration, url }: BilibiliEmb
             onChange={(event) => setBrightness(Number(event.currentTarget.value))}
           />
         </label>
-        <button type="button" className="bili-embed__icon" aria-label={fullscreen ? '退出全屏' : '全屏'} onClick={toggleFullscreen}>
+        <button type="button" className="bili-embed__icon" aria-label={fullscreen ? '退出全屏' : '全屏'} title={fullscreen ? '退出全屏' : '全屏'} onClick={toggleFullscreen}>
           <FullScreenMaximizeRegular aria-hidden />
         </button>
-        <a className="bili-embed__link" href={url} target="_blank" rel="noopener noreferrer">
-          哔哩哔哩 <OpenRegular aria-hidden />
+        <a className="bili-embed__icon" href={url} target="_blank" rel="noopener noreferrer" aria-label="在哔哩哔哩打开" title="在哔哩哔哩打开">
+          <OpenRegular aria-hidden />
         </a>
-        <a className="bili-embed__link" href={asteriaLink(url)} target="_blank" rel="noopener noreferrer">
-          Asteria Player <OpenRegular aria-hidden />
+        <a className="bili-embed__icon" href={asteriaLink(url)} target="_blank" rel="noopener noreferrer" aria-label="在 Asteria Player 中打开" title="在 Asteria Player 中打开">
+          <PlayRegular aria-hidden />
         </a>
       </div>
     </div>

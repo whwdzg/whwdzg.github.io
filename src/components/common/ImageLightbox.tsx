@@ -50,7 +50,7 @@ export function ImageLightbox() {
   const [open, setOpen] = useState(false);
   const [scale, setScale] = useState(1);
   const [position, setPosition] = useState({ x: 0, y: 0 });
-  const [filmstripOpen, setFilmstripOpen] = useState(true);
+  const [filmstripOpen, setFilmstripOpen] = useState(false);
   const drag = useRef<{ x: number; y: number; px: number; py: number } | null>(null);
   const pointers = useRef(new Map<number, { x: number; y: number }>());
   const pinch = useRef<{ distance: number; scale: number } | null>(null);
@@ -162,28 +162,27 @@ export function ImageLightbox() {
       <div className="image-lightbox__top" onClick={(event) => event.stopPropagation()}>
         <span className="image-lightbox__count">{index + 1} / {items.length}</span>
         <p className="image-lightbox__title" title={current.caption || current.alt}>{current.caption || current.alt}</p>
-        <span className="image-lightbox__hint">滚轮 / 双指缩放 · 拖动查看</span>
       </div>
 
       <button ref={closeButton} type="button" className="image-lightbox__close" aria-label="关闭" onClick={close}>
         <DismissRegular aria-hidden />
       </button>
 
-      <div className="image-lightbox__rail" onClick={(event) => event.stopPropagation()}>
-        <button type="button" className="image-lightbox__rail-btn" onClick={locateSource} title="关闭查看器并定位到原文位置">
+      <div className="image-lightbox__toolbar" onClick={(event) => event.stopPropagation()}>
+        <button type="button" className="image-lightbox__icon" onClick={locateSource} title="定位到原文" aria-label="定位到原文">
           <LocationRegular aria-hidden />
-          <span>定位原文</span>
         </button>
         <a
-          className="image-lightbox__rail-btn"
+          className="image-lightbox__icon"
           href={current.src}
           download={downloadName(current, index)}
-          title="下载当前图片"
+          title="下载图片"
+          aria-label="下载图片"
           onClick={(event) => event.stopPropagation()}
         >
           <ArrowDownloadRegular aria-hidden />
-          <span>下载</span>
         </a>
+        <span className="image-lightbox__divider" aria-hidden />
         <div className="image-lightbox__zoom" aria-label="缩放">
           <button type="button" aria-label="缩小" onClick={() => setScale((value) => clampScale(value - 0.1))}>−</button>
           <input
@@ -202,14 +201,17 @@ export function ImageLightbox() {
           <span>%</span>
           <button type="button" aria-label="放大" onClick={() => setScale((value) => clampScale(value + 0.1))}>+</button>
         </div>
+        <span className="image-lightbox__divider" aria-hidden />
         <button
           type="button"
-          className={cn("image-lightbox__rail-btn", filmstripOpen && "is-on")}
+          className={cn('image-lightbox__icon', filmstripOpen && 'is-on')}
+          aria-label={filmstripOpen ? '隐藏图片列表' : '显示图片列表'}
           aria-expanded={filmstripOpen}
+          title={filmstripOpen ? '隐藏图片列表' : '显示图片列表'}
           onClick={() => setFilmstripOpen((value) => !value)}
         >
           <span className="image-lightbox__filmstrip-icon" aria-hidden>▦</span>
-          <span>胶片条</span>
+          <span className="image-lightbox__filmstrip-count">{items.length}</span>
         </button>
       </div>
       <div
@@ -311,14 +313,6 @@ export function ImageLightbox() {
       )}
 
       <div className="image-lightbox__filmstrip" onClick={(event) => event.stopPropagation()}>
-        <button
-          type="button"
-          className="image-lightbox__filmstrip-toggle"
-          aria-expanded={filmstripOpen}
-          onClick={() => setFilmstripOpen((value) => !value)}
-        >
-          胶片条 · {items.length} 张 {filmstripOpen ? '收起' : '展开'}
-        </button>
         {filmstripOpen && (
           <div className="image-lightbox__filmstrip-scroll" ref={filmstrip}>
             {items.map((item, itemIndex) => (
@@ -331,7 +325,6 @@ export function ImageLightbox() {
                 onClick={() => goTo(itemIndex)}
               >
                 <img src={item.src} alt="" loading="lazy" draggable={false} />
-                <span>{itemIndex + 1}</span>
               </button>
             ))}
           </div>

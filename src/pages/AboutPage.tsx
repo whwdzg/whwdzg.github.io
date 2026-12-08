@@ -78,6 +78,15 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.32.0',
+    date: '2026-12-10',
+    items: [
+      '重新设计正文内嵌音频 / 视频与 B 站视频组件：移除重复标签文字，收紧为文章内媒体卡片。',
+      '音频改为轻量浅色卡片，视频与 B 站播放器保留播放、进度、音量、亮度、字幕、全屏与外部打开功能。',
+      '图片查看器改为顶部标题 + 底部悬浮工具栏，去掉常驻提示、侧边文字按钮和编号胶片文字，保留缩放、拖动、下载、定位、缩略图导航。',
+    ],
+  },
+  {
     version: '3.31.2',
     date: '2026-12-09',
     items: [
@@ -652,7 +661,7 @@ export default function AboutPage() {
   return (
     <div className="page page--about">
       <PageIntro
-        eyebrow="ABOUT · 3.31.2"
+        eyebrow="ABOUT · 3.32.0"
         title="关于本站"
         lead="一个个人向导览与存档站点，也是一次从零开始的前端练习。这里记录版本、提交、技术选择，以及为什么每一个视觉决定都要为性能让路。"
         meta={[
@@ -695,7 +704,7 @@ export default function AboutPage() {
             <div className="version-hero">
               <div>
                 <p className="version-hero__number">v{siteMeta.version}</p>
-                <p className="version-hero__label">3.31.2 · Fluent Sun Valley rebuild</p>
+                <p className="version-hero__label">3.32.0 · Fluent Sun Valley rebuild</p>
               </div>
               <div className="version-hero__actions">
                 <Button variant="secondary" icon={<CopyRegular aria-hidden />} onClick={copyVersion}>
