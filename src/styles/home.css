@@ -1364,3 +1364,9 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Display type needs extra leading for CJK ink; tight leading can make
+   adjacent lines or the preceding eyebrow overlap the glyphs. */
+.hero__title {
+  line-height: 1.1;
+}

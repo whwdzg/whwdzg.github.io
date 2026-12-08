@@ -1552,3 +1552,7 @@
 .stale-row { display: flex; align-items: center; min-height: 0; margin: 10px 0 0; }
 
 .is-stale .bili-engagement__item b, .is-stale .bili-dynamic-card__likes { color: #a76a00; }
+
+.page-intro__title {
+  line-height: 1.1;
+}

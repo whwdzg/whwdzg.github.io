@@ -571,3 +571,7 @@ kbd {
   }
 }
 
+
+.display-title {
+  line-height: 1.1;
+}

@@ -78,6 +78,14 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.33.2',
+    date: '2026-12-10',
+    items: [
+      '首页主视觉、页面标题与来福 / 掩星大字增加行高，避免中文字形在多行或与上方标注靠近时被裁切、压叠。',
+      '平板宽度下隐藏掩星页左上角装饰 HUD，避免与主标题上方的小字重叠。',
+    ],
+  },
+  {
     version: '3.33.1',
     date: '2026-12-10',
     items: [
@@ -685,7 +693,7 @@ export default function AboutPage() {
   return (
     <div className="page page--about">
       <PageIntro
-        eyebrow="ABOUT · 3.33.1"
+        eyebrow="ABOUT · 3.33.2"
         title="关于本站"
         lead="一个个人向导览与存档站点，也是一次从零开始的前端练习。这里记录版本、提交、技术选择，以及为什么每一个视觉决定都要为性能让路。"
         meta={[
@@ -728,7 +736,7 @@ export default function AboutPage() {
             <div className="version-hero">
               <div>
                 <p className="version-hero__number">v{siteMeta.version}</p>
-                <p className="version-hero__label">3.33.1 · Fluent Sun Valley rebuild</p>
+                <p className="version-hero__label">3.33.2 · Fluent Sun Valley rebuild</p>
               </div>
               <div className="version-hero__actions">
                 <Button variant="secondary" icon={<CopyRegular aria-hidden />} onClick={copyVersion}>

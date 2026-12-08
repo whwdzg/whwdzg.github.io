@@ -852,3 +852,18 @@
   .occultation-shell { min-height: calc(100svh - var(--header-offset)); padding: 78px 16px 58px; }
   .occultation-dossier { padding: 11px 12px 10px; }
 }
+
+.occultation-title {
+  line-height: 1.08;
+}
+.occultation-title__cn {
+  line-height: 1.04;
+}
+
+/* At tablet widths the core becomes flow-positioned under the HUD; the
+   decorative top-left readout would overlap the kicker/title. */
+@media (max-width: 820px) {
+  .occultation-hud--tl {
+    display: none;
+  }
+}
