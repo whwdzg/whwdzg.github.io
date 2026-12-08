@@ -42,7 +42,21 @@
     "count": "",
     "href": "https://www.bilibili.com/video/BV1Zz42187pF",
     "linkText": "在哔哩哔哩观看",
-    "disabled": false
+    "disabled": false,
+    "staff": [
+      {
+        "mid": 588003657,
+        "name": "沧海水鱼",
+        "role": "UP主",
+        "avatar": "https://i0.hdslb.com/bfs/face/d4e2a7ff7dfaa7b4ef58267299888be69aeceb64.webp"
+      },
+      {
+        "mid": 484813176,
+        "name": "Jiwoniverse",
+        "role": "参演",
+        "avatar": "https://i0.hdslb.com/bfs/face/519c9d6d6e50eaa65030e90050637195264b9c8d.jpg"
+      }
+    ]
   },
   {
     "id": 4,
@@ -247,7 +261,7 @@
     "badge": "offline",
     "badgeText": "已失效",
     "desc": "",
-    "date": "",
+    "date": "2023-12-16",
     "range": "",
     "count": "",
     "href": "https://www.bilibili.com/video/BV1dN4y1z76f",
@@ -277,7 +291,7 @@
     "badge": "offline",
     "badgeText": "已失效",
     "desc": "",
-    "date": "",
+    "date": "2023-12-21",
     "range": "",
     "count": "",
     "href": "https://www.bilibili.com/video/BV1ej411p7Tf",
@@ -352,7 +366,7 @@
     "badge": "offline",
     "badgeText": "已失效",
     "desc": "论如何当Bing的猫",
-    "date": "",
+    "date": "2023-04-25",
     "range": "",
     "count": "",
     "href": "",

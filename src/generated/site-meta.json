@@ -1,16 +1,24 @@
 {
   "name": "whwdzg-site",
-  "version": "3.33.2",
-  "description": "沧海水鱼内容站点 3.33.2 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.33.3",
+  "description": "沧海水鱼内容站点 3.33.3 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "76a23b9262cfbc9416da22b3033b74757d0dfa4d",
-  "commitShort": "76a23b9",
-  "commitTime": "2026-12-09T00:23:33+08:00",
-  "buildTime": "2026-12-08T16:32:29.064Z",
+  "commit": "5b9eea38f8733239948bea07536c67cefbb7e9b4",
+  "commitShort": "5b9eea3",
+  "commitTime": "2026-12-09T00:33:34+08:00",
+  "buildTime": "2026-12-08T16:38:12.636Z",
   "versionSource": "package.json",
   "commits": [
+    {
+      "hash": "5b9eea38f8733239948bea07536c67cefbb7e9b4",
+      "short": "5b9eea38",
+      "time": "2026-12-09T00:33:34+08:00",
+      "author": "Alex Yang",
+      "subject": "fix: give display headings room for CJK glyphs",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/5b9eea38f8733239948bea07536c67cefbb7e9b4"
+    },
     {
       "hash": "76a23b9262cfbc9416da22b3033b74757d0dfa4d",
       "short": "76a23b92",
@@ -242,14 +250,6 @@
       "author": "Alex Yang",
       "subject": "feat: support 10 nested comments and images",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/ce2f2f5a85ac0e8071ef06a6b4dba006d49b0293"
-    },
-    {
-      "hash": "7a7d9b660dd465bc6a936705dff121a70d3d7745",
-      "short": "7a7d9b66",
-      "time": "2026-11-20T22:59:35+08:00",
-      "author": "Alex Yang",
-      "subject": "fix: collapse collection members instead of collections",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/7a7d9b660dd465bc6a936705dff121a70d3d7745"
     }
   ]
 }

@@ -59,6 +59,7 @@ const videos = source.map((video) => {
 
   const bvid = bvidOf(url);
   const meta = bvid ? cache[bvid] : null;
+  const sourceStaff = Array.isArray(video.staff) ? video.staff : [];
 
   const status =
     video.badge === 'collection'
@@ -124,7 +125,7 @@ const videos = source.map((video) => {
       share: Number(meta.stat.share ?? 0),
       like: Number(meta.stat.like ?? 0),
     } : null,
-    staff: apiOk && Array.isArray(meta.staff) && meta.staff.length ? meta.staff : undefined,
+    staff: sourceStaff.length ? sourceStaff : apiOk && Array.isArray(meta.staff) && meta.staff.length ? meta.staff : undefined,
     note,
   };
 });
