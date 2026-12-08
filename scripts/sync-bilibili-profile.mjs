@@ -197,10 +197,10 @@ function parseDynamicContent(item) {
     for (const picture of node.pics ?? []) addImage(picture.url ?? picture.src, picture.width, picture.height);
   }
   const author = modules.module_author ?? {};
-  const jump = item?.basic?.jump_url
-    || opus.jump_url
+  const jump = opus.jump_url
     || archive.jump_url
     || article.jump_url
+    || item?.basic?.jump_url
     || (item?.id_str ? '//www.bilibili.com/opus/' + item.id_str : '');
   return {
     id: String(item?.id_str ?? ''),

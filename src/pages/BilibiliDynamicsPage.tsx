@@ -114,7 +114,7 @@ export default function BilibiliDynamicsPage() {
           ))}
         </div>
         <p className="bili-subpage-note">
-          <CommentRegular aria-hidden /> 动态来自 B 站公开接口快照，最近同步 {formatDateTime(BILIBILI_PROFILE_SYNCED_AT)}。共 {BILIBILI_PROFILE.opus} 条动态。
+          <CommentRegular aria-hidden /> 动态来自 B 站公开接口快照，最近同步 {formatDateTime(BILIBILI_PROFILE_SYNCED_AT)}。共 {BILIBILI_DYNAMICS.length} 条动态。
         </p>
       </div>
     </div>
