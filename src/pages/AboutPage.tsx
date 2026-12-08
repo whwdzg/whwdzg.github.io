@@ -78,6 +78,14 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.32.1',
+    date: '2026-12-10',
+    items: [
+      '修复 B 站视频页内容条未加载样式的问题，并收紧内容条与归档工具栏之间的大段空白。',
+      '视频页内容加入与个人主页 / 动态 / 专栏一致的 Reveal 入场动画。',
+    ],
+  },
+  {
     version: '3.32.0',
     date: '2026-12-10',
     items: [
@@ -661,7 +669,7 @@ export default function AboutPage() {
   return (
     <div className="page page--about">
       <PageIntro
-        eyebrow="ABOUT · 3.32.0"
+        eyebrow="ABOUT · 3.32.1"
         title="关于本站"
         lead="一个个人向导览与存档站点，也是一次从零开始的前端练习。这里记录版本、提交、技术选择，以及为什么每一个视觉决定都要为性能让路。"
         meta={[
@@ -704,7 +712,7 @@ export default function AboutPage() {
             <div className="version-hero">
               <div>
                 <p className="version-hero__number">v{siteMeta.version}</p>
-                <p className="version-hero__label">3.32.0 · Fluent Sun Valley rebuild</p>
+                <p className="version-hero__label">3.32.1 · Fluent Sun Valley rebuild</p>
               </div>
               <div className="version-hero__actions">
                 <Button variant="secondary" icon={<CopyRegular aria-hidden />} onClick={copyVersion}>

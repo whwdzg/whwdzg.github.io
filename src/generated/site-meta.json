@@ -1,16 +1,24 @@
 {
   "name": "whwdzg-site",
-  "version": "3.32.0",
-  "description": "沧海水鱼内容站点 3.32.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.32.1",
+  "description": "沧海水鱼内容站点 3.32.1 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "cc535f2d3483422a754a26a3bc0f29eec7904bb6",
-  "commitShort": "cc535f2",
-  "commitTime": "2026-12-08T23:35:19+08:00",
-  "buildTime": "2026-12-08T15:48:31.505Z",
+  "commit": "6cf095e2da03399c14f162ad0b1cedef9beb0b41",
+  "commitShort": "6cf095e",
+  "commitTime": "2026-12-08T23:50:22+08:00",
+  "buildTime": "2026-12-08T16:00:21.479Z",
   "versionSource": "package.json",
   "commits": [
+    {
+      "hash": "6cf095e2da03399c14f162ad0b1cedef9beb0b41",
+      "short": "6cf095e2",
+      "time": "2026-12-08T23:50:22+08:00",
+      "author": "Alex Yang",
+      "subject": "feat: streamline inline media and lightbox UI",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/6cf095e2da03399c14f162ad0b1cedef9beb0b41"
+    },
     {
       "hash": "cc535f2d3483422a754a26a3bc0f29eec7904bb6",
       "short": "cc535f2d",
@@ -242,14 +250,6 @@
       "author": "Alex Yang",
       "subject": "feat: add nested Bilibili comments and fix video nav",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/1b85c7bad65e3025e337d14f7e37cfb6f4fe9aec"
-    },
-    {
-      "hash": "448945f173b4f57f7ca47ed15fe9fd4e5fdcc5a1",
-      "short": "448945f1",
-      "time": "2026-11-20T21:50:07+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: redesign site icon and apply across site",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/448945f173b4f57f7ca47ed15fe9fd4e5fdcc5a1"
     }
   ]
 }

@@ -29,6 +29,7 @@ import { Select } from '../components/common/Select';
 import { BilibiliTabs } from '../components/bilibili/BilibiliTabs';
 import { BILIBILI_COMMENT_PROGRESS } from '../data/bilibili-comments';
 import { StaleBadge } from '../components/common/StaleBadge';
+import { Reveal } from '../components/common/Reveal';
 import { useRouter } from '../lib/router';
 import { readStorage, writeStorage } from '../lib/storage';
 import { formatDate } from '../lib/format';
@@ -36,6 +37,7 @@ import { videos, videosById, videoStats, type Video } from '../data/videos';
 import { BILIBILI_COLLECTIONS } from '../data/bilibili-collections';
 import { LINKS } from '../data/site';
 import { SYNC_STATUS } from '../data/sync-status';
+import '../styles/bilibili-profile.css';
 
 type StatusFilter = 'all' | 'playable' | 'collection' | 'live' | 'private' | 'offline';
 type SortMode = 'newest' | 'oldest' | 'title' | 'views';
@@ -290,9 +292,9 @@ export default function BilibiliPage() {
         }
       />
 
-      <div className="container"><BilibiliTabs active="videos" /><div className="bili-stale-row"><StaleBadge source="bilibili" label="影像数据已过期" /></div></div>
+      <div className="container"><Reveal><BilibiliTabs active="videos" /></Reveal><div className="bili-stale-row"><StaleBadge source="bilibili" label="影像数据已过期" /></div></div>
 
-      <section className="section archive" aria-labelledby="archive-title">
+      <section className="section archive archive--bilibili" aria-labelledby="archive-title">
         <div className="container">
           <div className="archive-toolbar" id="archive-toolbar">
             <div className="archive-search">
@@ -399,8 +401,10 @@ export default function BilibiliPage() {
             </div>
           ) : (
             <div className={`archive-grid archive-grid--${view}`} id="archive-list">
-              {visible.map((video) => (
-                <VideoCard key={video.id} video={video} view={view} onOpen={openDetail} />
+              {visible.map((video, index) => (
+                <Reveal key={video.id} delay={Math.min(index, 8) * 35}>
+                  <VideoCard video={video} view={view} onOpen={openDetail} />
+                </Reveal>
               ))}
             </div>
           )}
