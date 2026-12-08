@@ -2,7 +2,7 @@
 import { CalendarLtrRegular, ClockRegular, EyeRegular, OpenRegular, PlayRegular, NumberSymbolRegular } from '@fluentui/react-icons';
 import type { Video } from '../../data/videos';
 import { formatDate, formatDuration, formatViews } from '../../lib/format';
-import { isRepostVideo } from '../../lib/video';
+import { isCollabVideo, isRepostVideo } from '../../lib/video';
 
 export const STATUS_LABELS: Record<Video['status'], string> = {
   public: '视频',
@@ -39,7 +39,12 @@ export function VideoCard({ video, view, onOpen }: VideoCardProps) {
           decoding="async"
         />
         <span className={`video-badge video-badge--${video.status}`}>{STATUS_LABELS[video.status]}</span>
-        {isRepostVideo(video) && <span className="video-badge video-badge--repost">搬运</span>}
+        {(isCollabVideo(video) || isRepostVideo(video)) && (
+          <span className="video-badge-stack">
+            {isCollabVideo(video) && <span className="video-badge video-badge--collab">合作</span>}
+            {isRepostVideo(video) && <span className="video-badge video-badge--repost">搬运</span>}
+          </span>
+        )}
         {duration && <span className="video-card__duration">{duration}</span>}
         <span className="video-card__play" aria-hidden>
           <PlayRegular />

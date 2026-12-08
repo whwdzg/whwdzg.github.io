@@ -124,6 +124,7 @@ const videos = source.map((video) => {
       share: Number(meta.stat.share ?? 0),
       like: Number(meta.stat.like ?? 0),
     } : null,
+    staff: apiOk && Array.isArray(meta.staff) && meta.staff.length ? meta.staff : undefined,
     note,
   };
 });
@@ -185,6 +186,7 @@ export interface Video {
   views: number | null;
   aid?: number | null;
   stats?: { view: number; danmaku: number; reply: number; favorite: number; coin: number; share: number; like: number } | null;
+  staff?: Array<{ mid: number; name: string; role: string; avatar: string }>;
   note?: string;
 }
 

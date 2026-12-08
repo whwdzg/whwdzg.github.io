@@ -2177,3 +2177,68 @@
 .archive-grid > .reveal > .video-card {
   height: 100%;
 }
+
+/* Collaboration videos */
+.video-badge-stack {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 3px;
+  pointer-events: none;
+}
+.video-badge-stack .video-badge {
+  position: static;
+  inset: auto;
+}
+.video-badge--collab {
+  border-color: rgba(150, 240, 220, 0.32);
+  background: rgba(13, 72, 66, 0.84);
+  color: #b8f5e5;
+  letter-spacing: 0.08em;
+}
+
+.video-collab {
+  margin-top: 14px;
+  padding-top: 13px;
+  border-top: 1px solid var(--stroke);
+}
+.video-collab__head {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--text-2);
+}
+.video-collab__head svg { width: 15px; height: 15px; color: var(--accent); }
+.video-collab__head strong { font-size: 12px; }
+.video-collab__head span { color: var(--text-3); font-family: var(--font-mono); font-size: 8px; }
+.video-collab__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 6px;
+  margin-top: 8px;
+}
+.video-collab__member {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 7px 8px;
+  border: 1px solid var(--stroke);
+  border-radius: 8px;
+  background: var(--surface-2);
+  color: var(--text-2);
+  transition: border-color var(--dur-fast) var(--ease), background var(--dur-fast) var(--ease);
+}
+.video-collab__member:hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--stroke)); background: var(--surface); color: var(--text); }
+.video-collab__member img { width: 30px; height: 30px; flex: 0 0 auto; border-radius: 50%; object-fit: cover; background: var(--surface-solid); }
+.video-collab__identity { display: grid; min-width: 0; flex: 1; gap: 1px; }
+.video-collab__identity strong { overflow: hidden; font-size: 10px; text-overflow: ellipsis; white-space: nowrap; }
+.video-collab__identity small { overflow: hidden; color: var(--text-3); font-size: 8px; text-overflow: ellipsis; white-space: nowrap; }
+.video-collab__member > svg { width: 11px; height: 11px; flex: 0 0 auto; color: var(--text-3); }
+@media (max-width: 640px) {
+  .video-collab__list { grid-template-columns: repeat(auto-fill, minmax(145px, 1fr)); }
+}

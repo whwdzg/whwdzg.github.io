@@ -1,16 +1,24 @@
 {
   "name": "whwdzg-site",
-  "version": "3.32.1",
-  "description": "沧海水鱼内容站点 3.32.1 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.33.0",
+  "description": "沧海水鱼内容站点 3.33.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "6cf095e2da03399c14f162ad0b1cedef9beb0b41",
-  "commitShort": "6cf095e",
-  "commitTime": "2026-12-08T23:50:22+08:00",
-  "buildTime": "2026-12-08T16:00:21.479Z",
+  "commit": "e281d1fdc4990834e85dcd31e94438c2d775ef06",
+  "commitShort": "e281d1f",
+  "commitTime": "2026-12-09T00:01:27+08:00",
+  "buildTime": "2026-12-08T16:14:49.110Z",
   "versionSource": "package.json",
   "commits": [
+    {
+      "hash": "e281d1fdc4990834e85dcd31e94438c2d775ef06",
+      "short": "e281d1fd",
+      "time": "2026-12-09T00:01:27+08:00",
+      "author": "Alex Yang",
+      "subject": "fix: align Bilibili archive tabs and add reveal animation",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/e281d1fdc4990834e85dcd31e94438c2d775ef06"
+    },
     {
       "hash": "6cf095e2da03399c14f162ad0b1cedef9beb0b41",
       "short": "6cf095e2",
@@ -242,14 +250,6 @@
       "author": "Alex Yang",
       "subject": "feat: redesign site icon in pixel-tech style",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/bde4f1b5fb56e78eae01938260d83ea633d811b4"
-    },
-    {
-      "hash": "1b85c7bad65e3025e337d14f7e37cfb6f4fe9aec",
-      "short": "1b85c7ba",
-      "time": "2026-11-20T22:29:13+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: add nested Bilibili comments and fix video nav",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/1b85c7bad65e3025e337d14f7e37cfb6f4fe9aec"
     }
   ]
 }

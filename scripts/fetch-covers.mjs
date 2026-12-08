@@ -44,6 +44,20 @@ async function fetchOne(video) {
       'https://api.bilibili.com/x/web-interface/view?bvid=' + bvid,
       { referer: video.href || 'https://www.bilibili.com/' },
     );
+    const staff = (detail.staff ?? []).map((member) => ({
+      mid: Number(member.mid ?? 0),
+      name: String(member.name ?? ''),
+      role: String(member.title ?? '').trim() || '合作者',
+      avatar: String(member.face ?? '').replace(/^http:/, 'https:'),
+    })).filter((member) => member.mid && member.name);
+    if (staff.length && detail.owner?.mid && !staff.some((member) => member.mid === Number(detail.owner.mid))) {
+      staff.unshift({
+        mid: Number(detail.owner.mid),
+        name: String(detail.owner.name ?? ''),
+        role: 'UP主',
+        avatar: String(detail.owner.face ?? '').replace(/^http:/, 'https:'),
+      });
+    }
     const meta = {
       code: 0,
       bvid,
@@ -56,6 +70,7 @@ async function fetchOne(video) {
       danmaku: detail.stat?.danmaku,
       stat: detail.stat ?? null,
       owner: detail.owner?.name,
+      staff,
       pic: String(detail.pic).replace(/^http:/, 'https:') + '@640w_360h.webp',
     };
 

@@ -8,6 +8,7 @@ import {
   OpenRegular,
   ChevronLeftRegular,
   ChevronRightRegular,
+  PersonRegular,
 } from '@fluentui/react-icons';
 import { Modal } from '../common/Modal';
 import { Button } from '../common/Button';
@@ -16,7 +17,7 @@ import { copyText } from '../../lib/clipboard';
 import { formatDate, formatDuration, formatViews } from '../../lib/format';
 import type { Video } from '../../data/videos';
 import { STATUS_LABELS } from './VideoCard';
-import { isRepostVideo } from '../../lib/video';
+import { isCollabVideo, isRepostVideo } from '../../lib/video';
 import { BilibiliStats } from './BilibiliStats';
 import { BilibiliComments } from './BilibiliComments';
 import { BILIBILI_VIDEO_COMMENTS } from '../../data/bilibili-comments';
@@ -60,7 +61,12 @@ export function VideoDetail({ video, onClose, onPrev, onNext, onOpenCollection, 
           <div className="video-detail__cover">
             <img src={video.cover} alt={video.coverAlt} width={1280} height={720} data-lightbox="on" />
             <span className={`video-badge video-badge--${video.status}`}>{STATUS_LABELS[video.status]}</span>
-            {isRepostVideo(video) && <span className="video-badge video-badge--repost">搬运</span>}
+            {(isCollabVideo(video) || isRepostVideo(video)) && (
+              <span className="video-badge-stack">
+                {isCollabVideo(video) && <span className="video-badge video-badge--collab">合作</span>}
+                {isRepostVideo(video) && <span className="video-badge video-badge--repost">搬运</span>}
+              </span>
+            )}
             {duration && <span className="video-detail__duration">{duration}</span>}
           </div>
 
@@ -95,6 +101,35 @@ export function VideoDetail({ video, onClose, onPrev, onNext, onOpenCollection, 
 
             {video.description && <p className="video-detail__desc">{video.description}</p>}
             {video.note && <p className="video-detail__note">{video.note}</p>}
+
+            {video.staff && video.staff.length > 0 && (
+              <section className="video-collab" aria-label="合作者">
+                <div className="video-collab__head">
+                  <PersonRegular aria-hidden />
+                  <strong>合作者</strong>
+                  <span>{video.staff.length} 人</span>
+                </div>
+                <div className="video-collab__list">
+                  {video.staff.map((member) => (
+                    <a
+                      key={member.mid}
+                      className="video-collab__member"
+                      href={`https://space.bilibili.com/${member.mid}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title={`${member.name} · ${member.role}`}
+                    >
+                      <img src={member.avatar} alt={`${member.name} 的头像`} width={30} height={30} loading="lazy" referrerPolicy="no-referrer" />
+                      <span className="video-collab__identity">
+                        <strong>{member.name}</strong>
+                        <small>{member.role}</small>
+                      </span>
+                      <OpenRegular aria-hidden />
+                    </a>
+                  ))}
+                </div>
+              </section>
+            )}
 
             <div className="video-detail__actions">
               {video.url ? (
