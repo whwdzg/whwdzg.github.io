@@ -1,7 +1,7 @@
 /** 哔哩哔哩动态 / Bilibili dynamics. */
 import { useState } from 'react';
 import { CommentRegular, OpenRegular } from '@fluentui/react-icons';
-import { BILIBILI_DYNAMICS, BILIBILI_PROFILE, BILIBILI_PROFILE_SYNCED_AT } from '../data/bilibili-profile';
+import { BILIBILI_DYNAMICS, BILIBILI_PROFILE, BILIBILI_PROFILE_SYNCED_AT, type BilibiliDynamicForward } from '../data/bilibili-profile';
 import { formatDate, formatDateTime, formatViews, relativeTime } from '../lib/format';
 import { PageIntro } from '../components/layout/PageIntro';
 import { BilibiliTabs } from '../components/bilibili/BilibiliTabs';
@@ -11,6 +11,41 @@ import { BilibiliComments } from '../components/bilibili/BilibiliComments';
 import { BilibiliDynamicText } from '../components/bilibili/BilibiliDynamicText';
 import { StaleBadge, isSyncSourceStale } from '../components/common/StaleBadge';
 import '../styles/bilibili-profile.css';
+
+function DynamicForward({ forward }: { forward: BilibiliDynamicForward }) {
+  return (
+    <div className="bili-dynamic-forward">
+      <div className="bili-dynamic-forward__head">
+        <a className="bili-dynamic-forward__author" href={forward.url || undefined} target="_blank" rel="noopener noreferrer">
+          {forward.avatar && <img src={forward.avatar} alt="" width={22} height={22} loading="lazy" decoding="async" referrerPolicy="no-referrer" />}
+          <strong>{forward.author}</strong>
+        </a>
+        <span className="bili-dynamic-forward__label">原动态</span>
+        {forward.date && <span>{formatDate(forward.date)}</span>}
+      </div>
+      {forward.title && (
+        <a className="bili-dynamic-forward__title" href={forward.url || undefined} target="_blank" rel="noopener noreferrer">
+          {forward.title}
+        </a>
+      )}
+      {forward.text && <BilibiliDynamicText dynamic={forward} className="bili-dynamic-forward__text" />}
+      {forward.images.length > 0 && (
+        <div className="bili-dynamic-forward__images">
+          {forward.images.map((image, index) => (
+            <a key={image.url} href={forward.url || undefined} target="_blank" rel="noopener noreferrer" aria-label={`查看原动态图片 ${index + 1}`}>
+              <img src={image.url} alt="" width={image.width || 480} height={image.height || 480} loading="lazy" decoding="async" referrerPolicy="no-referrer" data-lightbox="on" />
+            </a>
+          ))}
+        </div>
+      )}
+      {!forward.images.length && forward.cover && (
+        <a className="bili-dynamic-forward__cover" href={forward.url || undefined} target="_blank" rel="noopener noreferrer">
+          <img src={forward.cover} alt="" width={640} height={360} loading="lazy" decoding="async" referrerPolicy="no-referrer" />
+        </a>
+      )}
+    </div>
+  );
+}
 
 export default function BilibiliDynamicsPage() {
   const stale = isSyncSourceStale('bilibili');
@@ -49,9 +84,10 @@ export default function BilibiliDynamicsPage() {
               <article className="bili-dynamic-card">
                 <div className="bili-dynamic-card__head">
                   <a className="badge" href={dynamic.url} target="_blank" rel="noopener noreferrer">动态 #{dynamic.id}</a>
+                  {dynamic.forward && <span className="badge badge--muted bili-dynamic-card__forward-tag">转发</span>}
                   <span className="bili-dynamic-card__likes">{formatViews(dynamic.stats.like)} 赞</span>
                 </div>
-                <BilibiliDynamicText dynamic={dynamic} className="bili-dynamic-card__text" />
+                {dynamic.text && <BilibiliDynamicText dynamic={dynamic} className="bili-dynamic-card__text" />}
                 {dynamic.images.length > 0 && (
                   <div className="bili-dynamic-images">
                     {dynamic.images.map((image, imageIndex) => (
@@ -61,6 +97,7 @@ export default function BilibiliDynamicsPage() {
                     ))}
                   </div>
                 )}
+                {dynamic.forward && <DynamicForward forward={dynamic.forward} />}
                 <BilibiliStats stats={dynamic.stats} sourceUrl={dynamic.url} />
                 <div className="bili-dynamic-card__foot">
                   <span>{dynamic.date ? `发布于 ${formatDate(dynamic.date)}` : '发布日期未记录'}</span>

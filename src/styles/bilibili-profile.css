@@ -113,6 +113,24 @@
 .bili-engagement__item.is-coin svg, .bili-engagement__item.is-favorite svg { color: #e6a23c; }
 .bili-engagement__source { display: inline-flex; align-items: center; gap: 3px; margin-left: auto; color: var(--accent); font-family: var(--font-mono); font-size: 8px; }
 .bili-engagement__source svg { width: 11px; height: 11px; }
+.bili-dynamic-card__forward-tag { border-color: color-mix(in srgb, var(--accent) 30%, var(--stroke)); color: var(--accent); }
+
+.bili-dynamic-forward { margin-top: 9px; padding: 9px 10px; border: 1px solid var(--stroke); border-left: 3px solid color-mix(in srgb, var(--accent) 48%, var(--stroke)); border-radius: 6px; background: var(--surface-2); }
+.bili-dynamic-forward__head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; color: var(--text-3); font-family: var(--font-mono); font-size: 7.5px; }
+.bili-dynamic-forward__author { display: inline-flex; align-items: center; gap: 4px; color: var(--text-2); }
+.bili-dynamic-forward__author:hover { color: var(--accent); }
+.bili-dynamic-forward__author img { width: 22px; height: 22px; flex: 0 0 auto; border-radius: 50%; object-fit: cover; background: var(--surface-solid); }
+.bili-dynamic-forward__author strong { font-family: var(--font-body); font-size: 9.5px; }
+.bili-dynamic-forward__label { padding: 1px 4px; border: 1px solid var(--stroke); border-radius: 3px; color: var(--accent); }
+.bili-dynamic-forward__title { display: block; margin-top: 5px; color: var(--text); font-size: 12px; font-weight: 650; line-height: 1.5; }
+.bili-dynamic-forward__title:hover { color: var(--accent); }
+.bili-dynamic-forward__text { margin: 5px 0 0; color: var(--text-2); font-size: 11px; line-height: 1.75; white-space: pre-line; }
+.bili-dynamic-forward__images { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+.bili-dynamic-forward__images a { display: block; overflow: hidden; border: 1px solid var(--stroke); border-radius: 5px; background: var(--surface-solid); }
+.bili-dynamic-forward__images img { display: block; width: auto; max-width: 145px; max-height: 110px; object-fit: cover; cursor: zoom-in; }
+.bili-dynamic-forward__cover { display: block; margin-top: 6px; overflow: hidden; border: 1px solid var(--stroke); border-radius: 5px; background: var(--surface-solid); }
+.bili-dynamic-forward__cover img { display: block; width: 100%; max-height: 220px; object-fit: cover; }
+
 .bili-dynamic-card__toggle { display: inline-flex; align-items: center; gap: 3px; padding: 2px 0; color: var(--accent); font-family: var(--font-mono); font-size: 8px; }
 .bili-dynamic-card__toggle svg { width: 12px; height: 12px; }
 .bili-dynamic-card__toggle:hover { text-decoration: underline; }

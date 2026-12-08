@@ -150,9 +150,101 @@ function extractContent(detail) {
   };
 }
 
+function dynamicModules(item) {
+  return item?.modules && !Array.isArray(item.modules) ? item.modules : {};
+}
+
+function richTextContent(source) {
+  const emojis = new Map();
+  for (const node of source?.rich_text_nodes ?? []) {
+    if (node.type !== 'RICH_TEXT_NODE_TYPE_EMOJI' || !node.emoji) continue;
+    const token = String(node.text ?? node.emoji.text ?? '');
+    if (!token || emojis.has(token)) continue;
+    emojis.set(token, {
+      token,
+      icon: String(node.emoji.icon_url ?? node.icon_url ?? '').replace(/^\/\//, 'https://'),
+      jump: String(node.jump_url ?? node.emoji.jump_url ?? '').replace(/^\/\//, 'https://'),
+    });
+  }
+  return {
+    text: String(source?.text ?? '').replace(/\n{3,}/g, '\n\n').trim(),
+    emojis: [...emojis.values()],
+  };
+}
+
+/** Read one dynamic in either the current web-dynamic API shape or the older opus detail shape. */
+function parseDynamicContent(item) {
+  const modules = dynamicModules(item);
+  const dynamic = modules.module_dynamic ?? {};
+  const major = dynamic.major ?? {};
+  const opus = major.opus ?? {};
+  const archive = major.archive ?? {};
+  const article = major.article ?? {};
+  const source = dynamic.desc ?? opus.summary ?? {};
+  const rich = richTextContent(source);
+  const text = rich.text || String(archive.desc ?? '').trim() || String(article.summary ?? '').trim();
+  const images = [];
+  const seen = new Set();
+  const addImage = (url, width, height) => {
+    const normalized = String(url ?? '').replace(/^http:/, 'https:');
+    if (!normalized || seen.has(normalized)) return;
+    seen.add(normalized);
+    images.push({ url: normalized, width: Number(width ?? 0), height: Number(height ?? 0) });
+  };
+  for (const picture of opus.pics ?? []) addImage(picture.url ?? picture.src, picture.width, picture.height);
+  for (const picture of major.draw?.items ?? []) addImage(picture.src ?? picture.url, picture.width, picture.height);
+  for (const node of source.rich_text_nodes ?? []) {
+    for (const picture of node.pics ?? []) addImage(picture.url ?? picture.src, picture.width, picture.height);
+  }
+  const author = modules.module_author ?? {};
+  const jump = item?.basic?.jump_url
+    || opus.jump_url
+    || archive.jump_url
+    || article.jump_url
+    || (item?.id_str ? '//www.bilibili.com/opus/' + item.id_str : '');
+  return {
+    id: String(item?.id_str ?? ''),
+    type: String(item?.type ?? ''),
+    url: absolute(jump),
+    title: String(opus.title || archive.title || article.title || '').trim(),
+    text,
+    cover: String(archive.cover || article.covers?.[0]?.url || images[0]?.url || '').replace(/^http:/, 'https:'),
+    date: author.pub_ts ? new Date(Number(author.pub_ts) * 1000).toISOString() : '',
+    author: String(author.name ?? 'B 站用户'),
+    avatar: String(author.face ?? '').replace(/^http:/, 'https:'),
+    emojis: rich.emojis,
+    images,
+  };
+}
+
+function parseDynamicDetail(item) {
+  const modules = dynamicModules(item);
+  const author = modules.module_author ?? {};
+  return {
+    stat: modules.module_stat ?? {},
+    basic: item?.basic ?? {},
+    pubTs: Number(author.pub_ts ?? 0) || null,
+    content: parseDynamicContent(item),
+    forward: item?.orig ? parseDynamicContent(item.orig) : null,
+  };
+}
+
 async function fetchOpusDetail(id) {
   let lastError;
   for (let attempt = 0; attempt < 3; attempt += 1) {
+    try {
+      const data = await json('https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=' + id + '&features=itemOpusStyle,opusBigCover');
+      const item = data?.item;
+      if (!item) throw new Error('no dynamic item');
+      return parseDynamicDetail(item);
+    } catch (error) {
+      lastError = error;
+      await refreshCookie();
+      await sleep(800 * (attempt + 1));
+    }
+  }
+  // Older opus pages still expose a usable detail object; keep this as a fallback.
+  for (let attempt = 0; attempt < 2; attempt += 1) {
     try {
       await refreshCookie();
       const response = await fetch('https://www.bilibili.com/opus/' + id + '?spm_id_from=333.1007.0.0', { headers: MOBILE_HEADERS });
@@ -162,21 +254,21 @@ async function fetchOpusDetail(id) {
       if (start < 0) throw new Error('no initial state');
       const end = html.indexOf(';(function()', start);
       const state = JSON.parse(html.slice(start + 'window.__INITIAL_STATE__='.length, end).trim());
-      const detail = state.opus?.detail;
+      const detail = state.detail ?? state.opus?.detail;
       if (!detail) throw new Error('no opus detail');
-      const stat = detail.modules?.find((module) => module.module_type === 'MODULE_TYPE_STAT')?.module_stat;
-      const author = detail.modules?.find((module) => module.module_type === 'MODULE_TYPE_AUTHOR')?.module_author;
-      const basic = detail.basic ?? {};
+      const moduleList = Array.isArray(detail.modules) ? detail.modules : [];
+      const stat = moduleList.find((module) => module.module_type === 'MODULE_TYPE_STAT')?.module_stat;
+      const author = moduleList.find((module) => module.module_type === 'MODULE_TYPE_AUTHOR')?.module_author;
       return {
         stat: stat ?? {},
-        basic,
+        basic: detail.basic ?? {},
         pubTs: Number(author?.pub_ts ?? 0) || null,
         content: extractContent(detail),
+        forward: null,
       };
     } catch (error) {
       lastError = error;
-      await refreshCookie();
-      await sleep(2200 * (attempt + 1));
+      await sleep(1500 * (attempt + 1));
     }
   }
   throw lastError;
@@ -280,6 +372,19 @@ const dynamics = (opus.items ?? []).map((item) => ({
   comments: [],
 }));
 
+async function fetchForwardFeed(mid) {
+  // The opus feed excludes forwarded dynamics. This endpoint is partially
+  // risk-controlled, so treat it as best-effort and merge only forwards.
+  const url = 'https://api.bilibili.com/x/polymer/web-dynamic/v1/feed/space?host_mid=' + mid + '&offset=&features=itemOpusStyle';
+  try {
+    const data = await json(url);
+    return (data?.items ?? []).filter((item) => item?.orig || item?.type === 'DYNAMIC_TYPE_FORWARD');
+  } catch (error) {
+    console.warn('[bilibili-profile] forward feed unavailable: ' + error.message);
+    return [];
+  }
+}
+
 const previousDynamicList = previousDynamics();
 const previousCommentsById = new Map(previousDynamicList.map((item) => [String(item.id), item.comments ?? []]));
 const previousDynamicById = new Map(previousDynamicList.map((item) => [String(item.id), item]));
@@ -321,6 +426,7 @@ for (const dynamic of dynamics) {
     dynamic.stats = previousDynamic.stats ?? dynamic.stats;
     dynamic.emojis = previousDynamic.emojis ?? [];
     dynamic.images = previousDynamic.images ?? [];
+    dynamic.forward = previousDynamic.forward;
   }
   dynamic.comments = (previousCommentsById.get(dynamic.id) ?? []).map((comment) => ({
     ...comment,
@@ -347,6 +453,32 @@ for (const dynamic of dynamics) {
     dynamic.images = [];
     for (const [index, image] of (detail.content?.images ?? []).entries()) {
       dynamic.images.push({ ...image, url: await cacheImage(image.url, 'dynamic-' + dynamic.id + '-' + index + '.png') });
+    }
+    if (detail.content?.cover) dynamic.cover = detail.content.cover;
+    if (detail.forward) {
+      const forward = detail.forward;
+      const cachedForward = {
+        ...forward,
+        avatar: await cacheImage(forward.avatar, 'dynamic-forward-avatar-' + forward.id + '.webp'),
+        cover: forward.cover
+          ? await cacheImage(forward.cover, 'dynamic-forward-cover-' + forward.id + '.webp')
+          : '',
+        emojis: [],
+        images: [],
+      };
+      for (const [index, emoji] of (forward.emojis ?? []).entries()) {
+        cachedForward.emojis.push({
+          ...emoji,
+          icon: await cacheImage(emoji.icon, 'dynamic-forward-emoji-' + forward.id + '-' + index + '.png'),
+        });
+      }
+      for (const [index, image] of (forward.images ?? []).entries()) {
+        cachedForward.images.push({
+          ...image,
+          url: await cacheImage(image.url, 'dynamic-forward-' + forward.id + '-' + index + '.png'),
+        });
+      }
+      dynamic.forward = cachedForward;
     }
     if (selectedDynamicIds.has(dynamic.id)) {
       if (Number(detail.stat.comment?.count ?? 0) > 0) {
@@ -459,6 +591,20 @@ export interface BilibiliDynamicComment {
   replies: BilibiliDynamicCommentReply[];
 }
 
+export interface BilibiliDynamicForward {
+  id: string;
+  type: string;
+  url: string;
+  title: string;
+  text: string;
+  cover: string;
+  date: string;
+  author: string;
+  avatar: string;
+  emojis: Array<{ token: string; icon: string; jump: string }>;
+  images: Array<{ url: string; width: number; height: number }>;
+}
+
 export interface BilibiliDynamic {
   id: string;
   url: string;
@@ -468,6 +614,7 @@ export interface BilibiliDynamic {
   date: string;
   emojis: Array<{ token: string; icon: string; jump: string }>;
   images: Array<{ url: string; width: number; height: number }>;
+  forward?: BilibiliDynamicForward;
   stats: {
     like: number;
     coin: number;

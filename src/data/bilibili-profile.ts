@@ -59,6 +59,20 @@ export interface BilibiliDynamicComment {
   replies: BilibiliDynamicCommentReply[];
 }
 
+export interface BilibiliDynamicForward {
+  id: string;
+  type: string;
+  url: string;
+  title: string;
+  text: string;
+  cover: string;
+  date: string;
+  author: string;
+  avatar: string;
+  emojis: Array<{ token: string; icon: string; jump: string }>;
+  images: Array<{ url: string; width: number; height: number }>;
+}
+
 export interface BilibiliDynamic {
   id: string;
   url: string;
@@ -68,6 +82,7 @@ export interface BilibiliDynamic {
   date: string;
   emojis: Array<{ token: string; icon: string; jump: string }>;
   images: Array<{ url: string; width: number; height: number }>;
+  forward?: BilibiliDynamicForward;
   stats: {
     like: number;
     coin: number;
@@ -90,7 +105,7 @@ export interface BilibiliArticle {
   words: number;
 }
 
-export const BILIBILI_PROFILE_SYNCED_AT = "2026-12-08T06:27:39.200Z";
+export const BILIBILI_PROFILE_SYNCED_AT = "2026-12-08T15:16:49.642Z";
 
 export interface BilibiliDynamicCommentProgress {
   covered: number;
@@ -101,10 +116,10 @@ export interface BilibiliDynamicCommentProgress {
 }
 
 export const BILIBILI_DYNAMIC_COMMENT_PROGRESS: BilibiliDynamicCommentProgress = {
-  "covered": 20,
+  "covered": 15,
   "total": 20,
-  "cycle": 11,
-  "updatedAt": "2026-12-08T06:27:38.367Z",
+  "cycle": 2,
+  "updatedAt": "2026-12-08T15:16:49.497Z",
   "failed": []
 };
 
@@ -116,7 +131,7 @@ export const BILIBILI_PROFILE: BilibiliProfile = {
   "level": 6,
   "fans": 2169,
   "following": 494,
-  "likes": 183609,
+  "likes": 183615,
   "videos": 382,
   "articles": 1,
   "opus": 49,
