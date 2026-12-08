@@ -78,6 +78,15 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.34.0',
+    date: '2026-12-10',
+    items: [
+      'B 站动态改用完整动态 feed 分页同步，不再局限前 20 条，并支持转发动态。',
+      '动态列表展示视频 / 专栏类动态的标题和封面；转发动态展示原动态作者、正文、日期与媒体。',
+      '动态详情仅为每日评论批次请求，普通动态直接使用 feed 数据，避免全量详情请求。',
+    ],
+  },
+  {
     version: '3.33.3',
     date: '2026-12-10',
     items: [
@@ -701,7 +710,7 @@ export default function AboutPage() {
   return (
     <div className="page page--about">
       <PageIntro
-        eyebrow="ABOUT · 3.33.3"
+        eyebrow="ABOUT · 3.34.0"
         title="关于本站"
         lead="一个个人向导览与存档站点，也是一次从零开始的前端练习。这里记录版本、提交、技术选择，以及为什么每一个视觉决定都要为性能让路。"
         meta={[
@@ -744,7 +753,7 @@ export default function AboutPage() {
             <div className="version-hero">
               <div>
                 <p className="version-hero__number">v{siteMeta.version}</p>
-                <p className="version-hero__label">3.33.3 · Fluent Sun Valley rebuild</p>
+                <p className="version-hero__label">3.34.0 · Fluent Sun Valley rebuild</p>
               </div>
               <div className="version-hero__actions">
                 <Button variant="secondary" icon={<CopyRegular aria-hidden />} onClick={copyVersion}>

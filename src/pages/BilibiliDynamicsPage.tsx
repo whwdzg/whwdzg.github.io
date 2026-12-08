@@ -88,6 +88,17 @@ export default function BilibiliDynamicsPage() {
                   <span className="bili-dynamic-card__likes">{formatViews(dynamic.stats.like)} 赞</span>
                 </div>
                 {dynamic.text && <BilibiliDynamicText dynamic={dynamic} className="bili-dynamic-card__text" />}
+                {dynamic.title && !dynamic.cover && (
+                  <a className="bili-dynamic-title" href={dynamic.url} target="_blank" rel="noopener noreferrer">
+                    {dynamic.title}
+                  </a>
+                )}
+                {dynamic.cover && !dynamic.images.length && !dynamic.forward && (
+                  <a className="bili-dynamic-cover" href={dynamic.url} target="_blank" rel="noopener noreferrer">
+                    <img src={dynamic.cover} alt="" width={640} height={360} loading="lazy" decoding="async" referrerPolicy="no-referrer" />
+                    {dynamic.title && <strong>{dynamic.title}</strong>}
+                  </a>
+                )}
                 {dynamic.images.length > 0 && (
                   <div className="bili-dynamic-images">
                     {dynamic.images.map((image, imageIndex) => (

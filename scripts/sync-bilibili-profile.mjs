@@ -19,8 +19,8 @@ const HEADERS = {
   'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36',
   Referer: 'https://space.bilibili.com/588003657',
 };
-const json = async (url) => {
-  const response = await fetch(url, { headers: HEADERS });
+const json = async (url, referer = HEADERS.Referer) => {
+  const response = await fetch(url, { headers: { ...HEADERS, Referer: referer } });
   if (!response.ok) throw new Error('HTTP ' + response.status);
   const data = await response.json();
   if (data.code !== 0) throw new Error('Bilibili ' + data.code);
@@ -192,6 +192,7 @@ function parseDynamicContent(item) {
     images.push({ url: normalized, width: Number(width ?? 0), height: Number(height ?? 0) });
   };
   for (const picture of opus.pics ?? []) addImage(picture.url ?? picture.src, picture.width, picture.height);
+  for (const picture of draw.items ?? []) addImage(picture.src ?? picture.url, picture.width, picture.height);
   for (const picture of major.draw?.items ?? []) addImage(picture.src ?? picture.url, picture.width, picture.height);
   for (const node of source.rich_text_nodes ?? []) {
     for (const picture of node.pics ?? []) addImage(picture.url ?? picture.src, picture.width, picture.height);
@@ -353,67 +354,151 @@ const live = await json('https://api.live.bilibili.com/room/v1/Room/getRoomInfoO
 const opus = await json('https://api.bilibili.com/x/polymer/web-dynamic/v1/opus/feed/space?host_mid=' + MID + '&page=1');
 const article = await json('https://api.bilibili.com/x/space/article?mid=' + MID + '&pn=1&ps=10');
 
-const dynamics = (opus.items ?? []).map((item) => ({
-  id: String(item.opus_id ?? ''),
-  url: absolute(item.jump_url),
-  text: String(item.content ?? '').trim(),
-  likes: Number(item.stat?.like ?? 0),
-  cover: absolute(item.cover ?? ''),
-  date: '',
-  emojis: [],
-  images: [],
-  stats: {
-    like: Number(item.stat?.like ?? 0),
-    coin: 0,
-    favorite: 0,
-    share: 0,
-    comment: 0,
-  },
-  comments: [],
-}));
-
-async function fetchForwardFeed(mid) {
-  // The opus feed excludes forwarded dynamics. This endpoint is partially
-  // risk-controlled, so treat it as best-effort and merge only forwards.
-  const url = 'https://api.bilibili.com/x/polymer/web-dynamic/v1/feed/space?host_mid=' + mid + '&offset=&features=itemOpusStyle';
-  try {
-    const data = await json(url);
-    return (data?.items ?? []).filter((item) => item?.orig || item?.type === 'DYNAMIC_TYPE_FORWARD');
-  } catch (error) {
-    console.warn('[bilibili-profile] forward feed unavailable: ' + error.message);
-    return [];
+async function fetchDynamicFeed(mid) {
+  const base = 'https://api.bilibili.com/x/polymer/web-dynamic/desktop/v1/feed/space';
+  const items = [];
+  const seen = new Set();
+  let offset = '';
+  for (let page = 0; page < 50; page += 1) {
+    let data = null;
+    for (let attempt = 0; attempt < 12; attempt += 1) {
+      try {
+        const url = base + '?host_mid=' + mid + (offset ? '&offset=' + encodeURIComponent(offset) : '');
+        data = await json(url, 'https://space.bilibili.com/' + mid + '/dynamic');
+        if (data?.items?.length) break;
+      } catch (error) {
+        console.warn('[bilibili-profile] dynamic feed page ' + page + ' attempt ' + attempt + ': ' + error.message);
+      }
+      await refreshCookie(true);
+      await sleep(1600);
+    }
+    if (!data?.items?.length) break;
+    for (const item of data.items) {
+      const id = String(item.id_str ?? '');
+      if (!id || seen.has(id)) continue;
+      seen.add(id);
+      items.push(item);
+    }
+    console.log('[bilibili-profile] dynamic feed page ' + page + ': ' + data.items.length + ' items, total ' + items.length);
+    if (!data.has_more || !data.offset) break;
+    offset = String(data.offset);
+    await sleep(650);
   }
+  return items;
 }
 
-for (const item of await fetchForwardFeed(MID)) {
-  const id = String(item.id_str ?? '');
-  if (!id || dynamics.some((dynamic) => dynamic.id === id)) continue;
-  const modules = item.modules ?? {};
-  const author = modules.module_author ?? {};
-  const dynamic = modules.module_dynamic ?? {};
-  const stat = modules.module_stat ?? {};
-  dynamics.push({
-    id,
-    url: absolute(item.basic?.jump_url),
-    text: String(dynamic.desc?.text ?? '').trim(),
-    likes: Number(stat.like?.count ?? 0),
-    cover: '',
+function desktopModule(item, type) {
+  return (Array.isArray(item?.modules) ? item.modules : []).find((module) => module.module_type === type) ?? {};
+}
+
+function desktopContent(item) {
+  const author = desktopModule(item, 'MODULE_TYPE_AUTHOR').module_author ?? {};
+  const desc = desktopModule(item, 'MODULE_TYPE_DESC').module_desc ?? {};
+  const dynamic = desktopModule(item, 'MODULE_TYPE_DYNAMIC').module_dynamic ?? {};
+  const major = dynamic.major ?? {};
+  const opus = dynamic.dyn_opus ?? major.opus ?? {};
+  const archive = dynamic.dyn_archive ?? major.archive ?? {};
+  const draw = dynamic.dyn_draw ?? major.draw ?? {};
+  const article = dynamic.dyn_article ?? major.article ?? {};
+  const richText = desc.text ?? opus.summary?.text ?? String(archive.desc ?? '').trim();
+  const emojis = new Map();
+  for (const node of [...(desc.rich_text_nodes ?? []), ...(opus.summary?.rich_text_nodes ?? [])]) {
+    if (node.type !== 'RICH_TEXT_NODE_TYPE_EMOJI' || !node.emoji) continue;
+    const token = String(node.text ?? node.emoji.text ?? '');
+    if (!token || emojis.has(token)) continue;
+    emojis.set(token, {
+      token,
+      icon: String(node.emoji.icon_url ?? node.icon_url ?? '').replace(/^\/\//, 'https://'),
+      jump: String(node.jump_url ?? node.emoji.jump_url ?? '').replace(/^\/\//, 'https://'),
+    });
+  }
+  const images = [];
+  const seen = new Set();
+  const addImage = (url, width, height) => {
+    const normalized = String(url ?? '').replace(/^http:/, 'https:');
+    if (!normalized || seen.has(normalized)) return;
+    seen.add(normalized);
+    images.push({ url: normalized, width: Number(width ?? 0), height: Number(height ?? 0) });
+  };
+  for (const picture of opus.pics ?? []) addImage(picture.url ?? picture.src, picture.width, picture.height);
+  for (const picture of major.draw?.items ?? []) addImage(picture.src ?? picture.url, picture.width, picture.height);
+  for (const node of desc.rich_text_nodes ?? []) {
+    for (const picture of node.pics ?? []) addImage(picture.url ?? picture.src, picture.width, picture.height);
+  }
+  const jump = archive.jump_url || opus.jump_url || article.jump_url || ('//www.bilibili.com/opus/' + String(item?.id_str ?? ''));
+  return {
+    id: String(item?.id_str ?? ''),
+    url: absolute(jump),
+    title: String(opus.title || archive.title || article.title || '').trim(),
+    text: String(richText).replace(/\n{3,}/g, '\n\n').trim(),
+    cover: String(archive.cover || article.covers?.[0]?.url || images[0]?.url || '').replace(/^http:/, 'https:'),
     date: author.pub_ts ? new Date(Number(author.pub_ts) * 1000).toISOString() : '',
-    emojis: [],
-    images: [],
+    author: String(author.user?.name ?? author.name ?? 'B 站用户'),
+    avatar: String(author.user?.face ?? author.face ?? '').replace(/^http:/, 'https:'),
+    emojis: [...emojis.values()],
+    images,
+  };
+}
+
+function fromDesktopItem(item) {
+  const author = desktopModule(item, 'MODULE_TYPE_AUTHOR').module_author ?? {};
+  const stat = desktopModule(item, 'MODULE_TYPE_STAT').module_stat ?? {};
+  const content = desktopContent(item);
+  const dynamic = desktopModule(item, 'MODULE_TYPE_DYNAMIC').module_dynamic ?? {};
+  const forwardItem = dynamic.dyn_forward?.item;
+  const forward = forwardItem ? desktopContent(forwardItem) : undefined;
+  const like = Number(stat.like?.count ?? 0);
+  return {
+    id: String(item.id_str ?? ''),
+    url: content.url,
+    title: content.title,
+    text: content.text,
+    likes: like,
+    cover: content.cover,
+    date: content.date,
+    emojis: content.emojis,
+    images: content.images,
+    forward,
     stats: {
-      like: Number(stat.like?.count ?? 0),
+      like,
       coin: Number(stat.coin?.count ?? 0),
       favorite: Number(stat.favorite?.count ?? 0),
       share: Number(stat.forward?.count ?? 0),
       comment: Number(stat.comment?.count ?? 0),
     },
     comments: [],
-  });
-  console.log('[bilibili-profile] forward candidate ' + id);
+  };
 }
 
 const previousDynamicList = previousDynamics();
+const feedItems = await fetchDynamicFeed(MID);
+const dynamics = feedItems.length
+  ? feedItems.map(fromDesktopItem)
+  : previousDynamicList.length
+  ? previousDynamicList.map((item) => ({ ...item, comments: [] }))
+  : (opus.items ?? []).map((item) => ({
+      id: String(item.opus_id ?? ''),
+      url: absolute(item.jump_url),
+      text: String(item.content ?? '').trim(),
+      likes: Number(item.stat?.like ?? 0),
+      cover: absolute(item.cover ?? ''),
+      date: '',
+      emojis: [],
+      images: [],
+      stats: {
+        like: Number(item.stat?.like ?? 0),
+        coin: 0,
+        favorite: 0,
+        share: 0,
+        comment: 0,
+      },
+      comments: [],
+    }));
+
+if (!feedItems.length) {
+  console.warn('[bilibili-profile] desktop dynamic feed unavailable; using opus feed fallback');
+}
+
 const previousCommentsById = new Map(previousDynamicList.map((item) => [String(item.id), item.comments ?? []]));
 const previousDynamicById = new Map(previousDynamicList.map((item) => [String(item.id), item]));
 const oldDynamicState = readJson(DYNAMIC_STATE, null);
@@ -449,12 +534,14 @@ if (ALL_DYNAMIC_COMMENTS) {
 for (const dynamic of dynamics) {
   const previousDynamic = previousDynamicById.get(dynamic.id);
   if (previousDynamic) {
-    dynamic.text = previousDynamic.text || dynamic.text;
-    dynamic.date = previousDynamic.date || '';
-    dynamic.stats = previousDynamic.stats ?? dynamic.stats;
-    dynamic.emojis = previousDynamic.emojis ?? [];
-    dynamic.images = previousDynamic.images ?? [];
-    dynamic.forward = previousDynamic.forward;
+    dynamic.text = dynamic.text || previousDynamic.text;
+    dynamic.title = dynamic.title || previousDynamic.title;
+    dynamic.cover = dynamic.cover || previousDynamic.cover;
+    dynamic.date = dynamic.date || previousDynamic.date;
+    if (!dynamic.stats?.like && previousDynamic.stats) dynamic.stats = previousDynamic.stats;
+    if (!dynamic.emojis.length && previousDynamic.emojis?.length) dynamic.emojis = previousDynamic.emojis;
+    if (!dynamic.images.length && previousDynamic.images?.length) dynamic.images = previousDynamic.images;
+    dynamic.forward = previousDynamic.forward ?? dynamic.forward;
   }
   dynamic.comments = (previousCommentsById.get(dynamic.id) ?? []).map((comment) => ({
     ...comment,
@@ -463,62 +550,69 @@ for (const dynamic of dynamics) {
     images: comment.images ?? [],
     replies: comment.replies ?? [],
   }));
-  try {
-    const detail = await fetchOpusDetail(dynamic.id);
-    dynamic.date = detail.pubTs ? new Date(detail.pubTs * 1000).toISOString() : '';
-    dynamic.stats = {
-      like: Number(detail.stat.like?.count ?? dynamic.stats.like),
-      coin: Number(detail.stat.coin?.count ?? 0),
-      favorite: Number(detail.stat.favorite?.count ?? 0),
-      share: Number(detail.stat.forward?.count ?? 0),
-      comment: Number(detail.stat.comment?.count ?? 0),
-    };
-    if (detail.content?.text) dynamic.text = detail.content.text;
-    dynamic.emojis = [];
-    for (const [index, emoji] of (detail.content?.emojis ?? []).entries()) {
-      dynamic.emojis.push({ ...emoji, icon: await cacheImage(emoji.icon, 'dynamic-emoji-' + dynamic.id + '-' + index + '.png') });
-    }
-    dynamic.images = [];
-    for (const [index, image] of (detail.content?.images ?? []).entries()) {
-      dynamic.images.push({ ...image, url: await cacheImage(image.url, 'dynamic-' + dynamic.id + '-' + index + '.png') });
-    }
-    if (detail.content?.cover) dynamic.cover = detail.content.cover;
-    if (detail.forward) {
-      const forward = detail.forward;
-      const cachedForward = {
-        ...forward,
-        avatar: await cacheImage(forward.avatar, 'dynamic-forward-avatar-' + forward.id + '.webp'),
-        cover: forward.cover
-          ? await cacheImage(forward.cover, 'dynamic-forward-cover-' + forward.id + '.webp')
-          : '',
-        emojis: [],
-        images: [],
+
+  // Only the daily comment batch needs the detail endpoint. The feed itself
+  // already carries author, text, media, stats and forward originals.
+  if (selectedDynamicIds.has(dynamic.id)) {
+    try {
+      const detail = await fetchOpusDetail(dynamic.id);
+      if (detail.pubTs) dynamic.date = new Date(detail.pubTs * 1000).toISOString();
+      dynamic.stats = {
+        like: Number(detail.stat.like?.count ?? dynamic.stats.like),
+        coin: Number(detail.stat.coin?.count ?? 0),
+        favorite: Number(detail.stat.favorite?.count ?? 0),
+        share: Number(detail.stat.forward?.count ?? 0),
+        comment: Number(detail.stat.comment?.count ?? dynamic.stats.comment),
       };
-      for (const [index, emoji] of (forward.emojis ?? []).entries()) {
-        cachedForward.emojis.push({
-          ...emoji,
-          icon: await cacheImage(emoji.icon, 'dynamic-forward-emoji-' + forward.id + '-' + index + '.png'),
-        });
+      if (detail.content?.text) dynamic.text = detail.content.text;
+      if (detail.content?.title) dynamic.title = detail.content.title;
+      if (detail.content?.cover) dynamic.cover = detail.content.cover;
+      if (detail.content?.url) dynamic.url = detail.content.url;
+      dynamic.emojis = [];
+      for (const [index, emoji] of (detail.content?.emojis ?? []).entries()) {
+        dynamic.emojis.push({ ...emoji, icon: await cacheImage(emoji.icon, 'dynamic-emoji-' + dynamic.id + '-' + index + '.png') });
       }
-      for (const [index, image] of (forward.images ?? []).entries()) {
-        cachedForward.images.push({
-          ...image,
-          url: await cacheImage(image.url, 'dynamic-forward-' + forward.id + '-' + index + '.png'),
-        });
+      dynamic.images = [];
+      for (const [index, image] of (detail.content?.images ?? []).entries()) {
+        dynamic.images.push({ ...image, url: await cacheImage(image.url, 'dynamic-' + dynamic.id + '-' + index + '.png') });
       }
-      dynamic.forward = cachedForward;
-    }
-    if (selectedDynamicIds.has(dynamic.id)) {
+      if (detail.forward) {
+        const forward = detail.forward;
+        const cachedForward = {
+          ...forward,
+          avatar: await cacheImage(forward.avatar, 'dynamic-forward-avatar-' + forward.id + '.webp'),
+          cover: forward.cover
+            ? await cacheImage(forward.cover, 'dynamic-forward-cover-' + forward.id + '.webp')
+            : '',
+          emojis: [],
+          images: [],
+        };
+        for (const [index, emoji] of (forward.emojis ?? []).entries()) {
+          cachedForward.emojis.push({
+            ...emoji,
+            icon: await cacheImage(emoji.icon, 'dynamic-forward-emoji-' + forward.id + '-' + index + '.png'),
+          });
+        }
+        for (const [index, image] of (forward.images ?? []).entries()) {
+          cachedForward.images.push({
+            ...image,
+            url: await cacheImage(image.url, 'dynamic-forward-' + forward.id + '-' + index + '.png'),
+          });
+        }
+        dynamic.forward = cachedForward;
+      }
       if (Number(detail.stat.comment?.count ?? 0) > 0) {
         dynamic.comments = await fetchDynamicComments(detail.basic.comment_type, detail.basic.comment_id_str);
       }
       dynamicCovered.add(dynamic.id);
+      console.log('[bilibili-profile] dynamic ' + dynamic.id + ' · like ' + dynamic.stats.like + ' · comments ' + dynamic.comments.length + ' · updated');
+    } catch (error) {
+      console.warn('[bilibili-profile] dynamic ' + dynamic.id + ' detail failed: ' + error.message);
     }
-    console.log('[bilibili-profile] dynamic ' + dynamic.id + ' · like ' + dynamic.stats.like + ' · comments ' + dynamic.comments.length + (selectedDynamicIds.has(dynamic.id) ? ' · updated' : ' · kept'));
-  } catch (error) {
-    console.warn('[bilibili-profile] dynamic ' + dynamic.id + ' detail failed: ' + error.message);
+  } else {
+    console.log('[bilibili-profile] dynamic ' + dynamic.id + ' · like ' + dynamic.stats.like + ' · feed cached');
   }
-  await sleep(RETRY_DYNAMIC_FAILED ? 2200 : 120);
+  await sleep(selectedDynamicIds.has(dynamic.id) ? 120 : 25);
 }
 
 if (selectedDynamicIds.size) dynamicCursor = ALL_DYNAMIC_COMMENTS ? 0 : (() => {
@@ -621,7 +715,7 @@ export interface BilibiliDynamicComment {
 
 export interface BilibiliDynamicForward {
   id: string;
-  type: string;
+  type?: string;
   url: string;
   title: string;
   text: string;
@@ -637,6 +731,7 @@ export interface BilibiliDynamic {
   id: string;
   url: string;
   text: string;
+  title?: string;
   likes: number;
   cover: string;
   date: string;
