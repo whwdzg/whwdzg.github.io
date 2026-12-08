@@ -57,9 +57,9 @@ const TOC_ITEMS = [
 ];
 
 const TECH_STACK = [
-  { name: 'React 19', note: '并发渲染、Suspense、按需加载页面' },
-  { name: 'Vite 7', note: '多入口构建、代码分割、极速 HMR' },
-  { name: 'TypeScript 5.8', note: '严格模式、可维护的数据类型' },
+  { name: `React ${siteMeta.dependencies.react}`, note: '并发渲染、Suspense、按需加载页面' },
+  { name: `Vite ${siteMeta.dependencies.vite}`, note: '多入口构建、代码分割、极速 HMR' },
+  { name: `TypeScript ${siteMeta.dependencies.typescript}`, note: '严格模式、可维护的数据类型' },
   { name: 'Fluent UI Icons', note: '微软 Fluent System Icons，按需 tree-shake' },
   { name: '原生 CSS', note: 'CSS 变量、color-mix、容器查询、无 UI 框架' },
   { name: 'Service Worker', note: '静态资源缓存与离线回退' },
@@ -77,6 +77,15 @@ const LOAD_STEPS = [
 ];
 
 const CHANGELOG = [
+  {
+    version: '3.35.0',
+    date: '2026-12-11',
+    items: [
+      '首页统计、精选视频、动态数、子站 / 工具数与技术栈版本改为构建期从实际页面数据生成。',
+      '首页主视觉与内容区按当前 414 条影像、216 条动态、4 个合集和当前依赖版本更新。',
+      '五张头图在同一主题下不再重复使用，技术栈版本从 package.json 读取。',
+    ],
+  },
   {
     version: '3.34.0',
     date: '2026-12-10',
@@ -710,7 +719,7 @@ export default function AboutPage() {
   return (
     <div className="page page--about">
       <PageIntro
-        eyebrow="ABOUT · 3.34.0"
+        eyebrow={`ABOUT · ${siteMeta.version}`}
         title="关于本站"
         lead="一个个人向导览与存档站点，也是一次从零开始的前端练习。这里记录版本、提交、技术选择，以及为什么每一个视觉决定都要为性能让路。"
         meta={[
@@ -753,7 +762,7 @@ export default function AboutPage() {
             <div className="version-hero">
               <div>
                 <p className="version-hero__number">v{siteMeta.version}</p>
-                <p className="version-hero__label">3.34.0 · Fluent Sun Valley rebuild</p>
+                <p className="version-hero__label">{siteMeta.version} · Fluent Sun Valley rebuild</p>
               </div>
               <div className="version-hero__actions">
                 <Button variant="secondary" icon={<CopyRegular aria-hidden />} onClick={copyVersion}>
@@ -953,7 +962,7 @@ export default function AboutPage() {
               </div>
               <div>
                 <strong>图片</strong>
-                <span>251 张封面共约 3.0MB，单张平均 12KB，进入视口才加载。</span>
+                <span>{siteMeta.home.videos} 张封面全部本地化，进入视口才加载。</span>
               </div>
               <div>
                 <strong>字体</strong>
@@ -973,7 +982,7 @@ export default function AboutPage() {
               title="src/"
               code={`src/
 ├─ components/     # 布局、通用组件、首页 / 视频 / 设置
-├─ pages/          # 34 个路由级页面（懒加载）
+├─ pages/          # 路由级页面（懒加载）
 ├─ hooks/          # 设置、搜索、页眉自动收起、计数等
 ├─ lib/            # 路由、设置、格式化、搜索、PWA
 ├─ data/           # 站点内容、留言、视频、GitHub / 同步状态
@@ -987,7 +996,7 @@ scripts/
 └─ fetch-covers.mjs        # 抓取封面与元数据（Actions 每天）
 
 public/
-├─ media/bilibili/  # 251 张 640×360 WebP
+├─ media/bilibili/  # ${siteMeta.home.videos} 张 640×360 WebP
 ├─ media/wallpapers/# 8 张 1920px WebP
 ├─ icons/           # logo / favicon
 ├─ manifest.webmanifest

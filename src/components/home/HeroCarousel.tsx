@@ -20,6 +20,9 @@ import {
 import { Link } from '../../lib/router';
 import { useSettings } from '../../hooks/useSettings';
 import { FluentIcon } from '../common/FluentIcon';
+import { PROJECTS, SUBSITES } from '../../data/site';
+import { TOOLS } from '../../data/tools';
+import { siteMeta } from '../../lib/meta';
 
 interface SlideAction {
   label: string;
@@ -40,18 +43,21 @@ interface Slide {
   actions: SlideAction[];
 }
 
+const HOME = siteMeta.home;
+const VERSION = siteMeta.version;
+
 const SLIDES: Slide[] = [
   {
     id: 'rebuild',
-    kicker: '3.34.0 · FLUENT REBUILD',
+    kicker: `${VERSION} · FLUENT REBUILD`,
     title: '重新开始，',
     accent: '以更轻盈的方式。',
     lead: 'Fluent Design Sun Valley 的秩序感，加一点液态玻璃的悬浮感。没有框架堆叠，只有更快的加载、更少的资源与更清楚的导航。',
     light: '/media/hero/light-4.webp',
     dark: '/media/hero/dark-1.webp',
-    meta: ['2026 · 3.34.0', 'React + Vite', 'GPL-3.0'],
+    meta: [`2026 · ${VERSION}`, `React ${siteMeta.dependencies.react} + Vite ${siteMeta.dependencies.vite}`, 'GPL-3.0'],
     actions: [
-      { label: '了解 3.34.0', to: '/about/', primary: true },
+      { label: `了解 ${VERSION}`, to: '/about/', primary: true },
       { label: '查看更新轨迹', to: '/#timeline' },
     ],
   },
@@ -60,10 +66,10 @@ const SLIDES: Slide[] = [
     kicker: 'ARCHIVE · BILIBILI',
     title: '影像、动态与专栏，',
     accent: '都收进同一份档案。',
-    lead: '251 条视频归档，加上个人主页、动态与专栏三条子线；三连 / 分享、评论快照和每日同步一起进入档案。封面全部本地 WebP 化。',
+    lead: `${HOME.videos} 条视频归档，加上个人主页、${HOME.dynamics} 条动态与专栏三条子线；三连 / 分享、评论快照和每日同步一起进入档案。封面全部本地 WebP 化。`,
     light: '/media/hero/light-1.webp',
     dark: '/media/hero/dark-2.webp',
-    meta: ['251 条影像', '动态 / 专栏', '评论快照'],
+    meta: [`${HOME.videos} 条影像`, `${HOME.dynamics} 条动态`, '评论快照'],
     actions: [
       { label: '浏览影像归档', to: '/bilibili/videos/', primary: true },
       { label: '打开个人主页', to: '/bilibili/' },
@@ -76,8 +82,8 @@ const SLIDES: Slide[] = [
     accent: '多一点可能。',
     lead: '更好的合成配方、更好附魔、更好的生物掉落，以及一个很认真的愚人节数据包。都可以在 Modrinth 与 GitHub 找到。',
     light: '/media/hero/light-5.webp',
-    dark: '/media/hero/dark-1.webp',
-    meta: ['6 个 Modrinth 项目', '1.13+', '数据包 / 模组'],
+    dark: '/media/hero/light-2.webp',
+    meta: [`${PROJECTS.length} 个 Modrinth 项目`, '1.13+', '数据包 / 模组'],
     actions: [
       { label: '查看精选项目', to: '/#projects', primary: true },
       { label: 'Modrinth 主页', to: 'https://modrinth.com/user/whwdzg', external: true },
@@ -88,10 +94,10 @@ const SLIDES: Slide[] = [
     kicker: 'SUB-SITES · TOOLS',
     title: '播放器、笔记与 Wiki，',
     accent: '也放进站点。',
-    lead: 'Asteria Player 负责本地音视频，Paligraph Canvas 把笔迹与 Markdown 放上无限画布，来福 Simulation Wiki 保留 451 个页面；编码、计算器、投影工具与掩星世界观也都在这里。',
+    lead: 'Asteria Player 负责本地音视频，Paligraph Canvas 把笔迹与 Markdown 放上无限画布，来福 Simulation Wiki 保留完整镜像；编码、计算器、投影工具与掩星世界观也都在这里。',
     light: '/media/hero/light-3.webp',
-    dark: '/media/hero/dark-2.webp',
-    meta: ['3 个子站', '8 个工具', '451 页 Wiki'],
+    dark: '/media/hero/light-6.webp',
+    meta: [`${SUBSITES.length} 个子站`, `${TOOLS.length} 个工具`, 'Wiki 镜像'],
     actions: [
       { label: '浏览子站', to: '/projects/github/', primary: true },
       { label: '打开工具', to: '/tools/' },
@@ -103,8 +109,8 @@ const SLIDES: Slide[] = [
     title: '留下一点，',
     accent: '你来过的痕迹。',
     lead: '静态站没有服务端，但留言从未消失。这里保留人工整理的留言摘录，也提供一个更顺手的写作入口：写好、复制、去 B 站私信。',
-    light: '/media/hero/light-3.webp',
-    dark: '/media/hero/dark-2.webp',
+    light: '/media/hero/light-6.webp',
+    dark: '/media/hero/light-5.webp',
     meta: ['2024 开启', '人工整理', 'B 站私信'],
     actions: [
       { label: '打开留言板', to: '/comments/', primary: true },
@@ -190,10 +196,10 @@ export function HeroCarousel() {
 
   const facts = useMemo(
     () => [
-      { value: '251', label: '影像归档' },
-      { value: '06', label: 'Modrinth 项目' },
-      { value: '03', label: '直播回放' },
-      { value: '3.34.0', label: '当前版本' },
+      { value: String(HOME.videos), label: '影像归档' },
+      { value: String(PROJECTS.length).padStart(2, '0'), label: 'Modrinth 项目' },
+      { value: String(HOME.live).padStart(2, '0'), label: '直播回放' },
+      { value: VERSION, label: '当前版本' },
     ],
     [],
   );

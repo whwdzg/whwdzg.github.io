@@ -82,6 +82,33 @@ const commits = parseCommits(
   ]),
 );
 
+function readArray(file, pattern) {
+  try {
+    const text = readFileSync(path.join(ROOT, file), 'utf8');
+    const json = text.match(pattern)?.[1];
+    return json ? JSON.parse(json) : [];
+  } catch {
+    return [];
+  }
+}
+
+const archiveVideos = readArray('src/data/videos.ts', /videos: Video\[\] = (\[[\s\S]*?\]);/);
+const archiveCollections = readArray('src/data/bilibili-collections.ts', /BILIBILI_COLLECTIONS: BilibiliCollection\[\] = (\[[\s\S]*?\]);/);
+const archiveDynamics = readArray('src/data/bilibili-profile.ts', /BILIBILI_DYNAMICS: BilibiliDynamic\[\] = (\[[\s\S]*?\]);/);
+const playableArchive = archiveVideos.filter((video) => !video.disabled);
+const datedVideos = archiveVideos.filter((video) => video.date).sort((a, b) => String(a.date).localeCompare(String(b.date)));
+const latestVideos = playableArchive
+  .filter((video) => video.status !== 'collection' && video.bvid && (video.status === 'public' || video.status === 'live'))
+  .slice(0, 6)
+  .map((video) => ({
+    id: video.id,
+    title: video.title,
+    date: video.date,
+    durationSeconds: video.durationSeconds,
+    cover: video.cover,
+  }));
+const cleanVersion = (value) => String(value ?? '').replace(/^[\^~]/, '');
+
 const meta = {
   name: pkg.name,
   version: pkg.version,
@@ -94,6 +121,23 @@ const meta = {
   commitTime,
   buildTime: new Date().toISOString(),
   versionSource: 'package.json',
+  dependencies: {
+    react: cleanVersion(pkg.dependencies?.react),
+    reactDom: cleanVersion(pkg.dependencies?.['react-dom']),
+    vite: cleanVersion(pkg.devDependencies?.vite),
+    typescript: cleanVersion(pkg.devDependencies?.typescript),
+    node: String(pkg.engines?.node ?? ''),
+  },
+  home: {
+    videos: archiveVideos.length,
+    playable: playableArchive.length,
+    live: archiveVideos.filter((video) => video.status === 'live').length,
+    collections: archiveCollections.length,
+    dynamics: archiveDynamics.length,
+    yearStart: datedVideos[0]?.date?.slice(0, 4) ?? '',
+    yearEnd: datedVideos[datedVideos.length - 1]?.date?.slice(0, 4) ?? '',
+    latestVideos,
+  },
   commits,
 };
 

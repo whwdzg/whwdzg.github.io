@@ -147,7 +147,7 @@ export default function BilibiliProfilePage() {
               <h2>内容分区</h2>
               <Link to="/bilibili/videos/" className="bili-side-link">
                 <PlayRegular aria-hidden />
-                <span><strong>视频</strong><small>251 条影像归档</small></span>
+                <span><strong>视频</strong><small>{videos.length} 条影像归档</small></span>
                 <ArrowRightRegular aria-hidden />
               </Link>
               <Link to="/bilibili/dynamics/" className="bili-side-link">

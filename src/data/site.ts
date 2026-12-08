@@ -269,7 +269,7 @@ export const SUBSITES: Subsite[] = [
     id: 'life-simulation-wiki',
     title: '来福 Simulation Wiki',
     subtitle: 'Life Simulation Wiki 镜像',
-    description: '来福 Simulation 的全量静态 Wiki 镜像：451 个页面、195 个媒体文件、离线浏览与全文搜索。',
+    description: '来福 Simulation 的全量静态 Wiki 镜像：页面、媒体文件、离线浏览与全文搜索。',
     icon: '/media/projects/life-simulation-wiki.webp',
     path: '/projects/life-simulation-wiki/',
     url: 'https://whwdzg.github.io/Life-Simulation-Wiki/',
@@ -331,8 +331,8 @@ export const TIMELINE: TimelineEntry[] = [
   {
     year: '2026.11',
     label: '现在',
-    title: '3.17 档案、评论与笔记',
-    text: 'B 站拆分为个人主页、视频、动态与专栏；Paligraph Canvas 加入子站；评论轮换、互动数据、Modrinth 趋势与 GitHub 贡献图同步上线。',
+    title: '持续更新：档案、评论与笔记',
+    text: 'B 站个人主页 / 视频 / 动态 / 专栏持续同步；Paligraph Canvas、评论轮换、互动数据、Modrinth 趋势与 GitHub 贡献图一同维护。',
     tone: 'a',
   },
 ];
@@ -371,8 +371,8 @@ export const HIGHLIGHTS: Highlight[] = [
   },
   {
     icon: 'rocket',
-    title: '34 个路由与 251 条归档',
-    text: '34 个真实 HTML 页面、路由级代码分割、B 站个人主页 / 视频 / 动态 / 专栏、PWA 缓存与空闲预取。',
+    title: '多入口与影像归档',
+    text: '真实 HTML 页面、路由级代码分割、B 站个人主页 / 视频 / 动态 / 专栏、PWA 缓存与空闲预取。',
   },
 ];
 
@@ -383,20 +383,7 @@ export const QUICK_LINKS: SiteLink[] = [
   { label: 'MCMOD', href: LINKS.mcmod, external: true },
 ];
 
-/**
- * 首页“最近影像”的轻量切片。
- *
- * 首页不 import 完整的 251 条 videos.ts，否则数据会进入首屏 chunk；
- * 这里只保留 6 条精选，完整数据在哔哩哔哩页按需加载。
- */
-export const FEATURED_VIDEOS = [
-  { id: 44, title: '【1v6猎人游戏全程（追杀视角）】水鱼拉完了！', date: '2026-10-29', duration: '4:52:46', cover: '/media/bilibili/v44.webp' },
-  { id: 45, title: '【Minecraft官方短视频】你能找出10个错误吗？', date: '2026-09-26', duration: '0:25', cover: '/media/bilibili/v45.webp' },
-  { id: 46, title: '【Minecraft官方短视频】你会加入他们吗?', date: '2026-09-26', duration: '0:37', cover: '/media/bilibili/v46.webp' },
-  { id: 47, title: '【Minecraft官方短视频】曾经有过一只鸡……', date: '2026-09-26', duration: '0:29', cover: '/media/bilibili/v47.webp' },
-  { id: 48, title: '【Minecraft官方短视频】来雪球大战？', date: '2026-09-26', duration: '0:18', cover: '/media/bilibili/v48.webp' },
-  { id: 49, title: '【Minecraft官方短视频】悬浮树的视角', date: '2026-09-19', duration: '0:19', cover: '/media/bilibili/v49.webp' },
-] as const;
+
 
 
 export interface NavItem {
@@ -417,7 +404,7 @@ export const PRIMARY_NAV: NavItem[] = [
 export const ARCHIVE_LINKS: SiteLink[] = [
   { label: '2.0 源码分支', href: LINKS.repo2, description: '2.0-final 完整静态站', external: true },
   { label: 'Legacy 1.0', href: LINKS.legacy, description: '最初的静态页面', external: true },
-  { label: '本站源码', href: LINKS.repo, description: '3.34.0 的 React + Vite 源码', external: true },
+  { label: '本站源码', href: LINKS.repo, description: '当前版本的 React + Vite 源码', external: true },
 ];
 
 export type FluentIconName = keyof typeof FLUENT_ICON_NAMES;
@@ -497,6 +484,30 @@ export type SiteMetaShape = {
   commitShort: string;
   commitTime: string;
   buildTime: string;
+  versionSource: string;
+  dependencies: {
+    react: string;
+    reactDom: string;
+    vite: string;
+    typescript: string;
+    node: string;
+  };
+  home: {
+    videos: number;
+    playable: number;
+    live: number;
+    collections: number;
+    dynamics: number;
+    yearStart: string;
+    yearEnd: string;
+    latestVideos: Array<{
+      id: number;
+      title: string;
+      date: string | null;
+      durationSeconds: number | null;
+      cover: string;
+    }>;
+  };
   commits: Array<{
     hash: string;
     short: string;

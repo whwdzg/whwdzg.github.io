@@ -19,9 +19,12 @@ import { useCountUp } from '../../hooks/useCountUp';
 import { Reveal } from '../common/Reveal';
 import { SectionHeading } from '../common/SectionHeading';
 import { SpotlightCard } from '../common/SpotlightCard';
-import { FEATURED_VIDEOS, HIGHLIGHTS, PROJECTS, QUICK_LINKS, SUBSITES, TIMELINE, LINKS, SITE } from '../../data/site';
+import { HIGHLIGHTS, PROJECTS, QUICK_LINKS, SUBSITES, TIMELINE, LINKS, SITE } from '../../data/site';
 import { TOOLS } from '../../data/tools';
 import { siteMeta } from '../../lib/meta';
+import { formatDuration } from '../../lib/format';
+
+const HOME = siteMeta.home;
 
 /** 数字统计卡 */
 function Stat({ value, suffix, label, note }: { value: number; suffix?: string; label: string; note?: string }) {
@@ -69,10 +72,10 @@ export function NowSection() {
                 <CheckmarkCircleRegular aria-hidden /> 圆角悬浮侧栏与全屏自动收起页眉
               </li>
               <li>
-                <CheckmarkCircleRegular aria-hidden /> 251 条影像归档，含 3 条直播回放与 2 个合集
+                <CheckmarkCircleRegular aria-hidden /> {HOME.videos} 条影像归档，含 {HOME.live} 条直播回放与 {HOME.collections} 个合集
               </li>
               <li>
-                <CheckmarkCircleRegular aria-hidden /> Paligraph 笔记、451 页 Wiki 镜像、掩星世界观页与 GitHub Pages 部署
+                <CheckmarkCircleRegular aria-hidden /> Paligraph 笔记、Wiki 镜像、掩星世界观页与 GitHub Pages 部署
               </li>
             </ul>
           </div>
@@ -80,15 +83,15 @@ export function NowSection() {
 
         <div className="now__stats">
           <Reveal delay={0}>
-            <Stat value={251} label="影像归档" note="2021 → 2026" />
+            <Stat value={HOME.videos} label="影像归档" note={`${HOME.yearStart || SITE.startYear} → ${HOME.yearEnd || '2026'}`} />
           </Reveal>
           <Reveal delay={70}>
-            <Stat value={6} label="Modrinth 项目" note="数据包 / 模组" />
+            <Stat value={PROJECTS.length} label="Modrinth 项目" note="数据包 / 模组" />
           </Reveal>
           <Reveal delay={140}>
             <div className="stat-card">
               <p className="stat-card__value">
-                20<span>22</span>
+                {SITE.startYear}
               </p>
               <p className="stat-card__label">开始记录</p>
               <p className="stat-card__note">Legacy 1.0</p>
@@ -140,7 +143,7 @@ export function ProjectGrid() {
         <SectionHeading
           eyebrow="PROJECTS"
           title="精选项目"
-          description="给 Minecraft 原版补一点顺手的东西。六个项目全部开源，站内可以查看完整配方、附魔与掉落表。"
+          description={`给 Minecraft 原版补一点顺手的东西。${PROJECTS.length} 个项目全部开源，站内可以查看完整配方、附魔与掉落表。`}
           actions={
             <Link className="text-link" to="/projects/modrinth/">
               全部项目 <ArrowRightRegular aria-hidden />
@@ -193,7 +196,7 @@ export function SubsitesAndTools() {
         <SectionHeading
           eyebrow="SUB-SITES · TOOLS"
           title="子站与站内工具"
-          description="播放器、Paligraph 笔记、451 页 Wiki 镜像、掩星世界观与 8 个站内工具都做成了独立页面；主站只负责导览。"
+          description={`播放器、Paligraph 笔记、Wiki 镜像、掩星世界观与 ${TOOLS.length} 个站内工具都做成了独立页面；主站只负责导览。`}
           actions={
             <Link className="text-link" to="/projects/github/">
               GitHub 项目页 <ArrowRightRegular aria-hidden />
@@ -253,31 +256,31 @@ export function LatestVideos() {
         <SectionHeading
           eyebrow="LATEST"
           title="最近影像"
-          description="从哔哩哔哩归档里挑出的 6 条。点击卡片可以直接打开归档详情。"
+          description={`从哔哩哔哩归档里挑出的 ${HOME.latestVideos.length} 条。点击卡片可以直接打开归档详情。`}
           actions={
             <Link className="text-link" to="/bilibili/videos/">
-              全部 251 条 <ArrowRightRegular aria-hidden />
+              全部 {HOME.videos} 条 <ArrowRightRegular aria-hidden />
             </Link>
           }
         />
         <div className="video-rail" role="list">
-          {FEATURED_VIDEOS.map((video, index) => (
+          {HOME.latestVideos.map((video, index) => (
             <Reveal key={video.id} delay={index * 50} className="video-rail__item">
               <Link
                 to={`/bilibili/videos/?video=${video.id}`}
                 className="video-mini"
-                aria-label={`${video.title}，${video.date}`}
+                aria-label={`${video.title}，${video.date ?? ''}`}
               >
                 <div className="video-mini__cover">
                   <img src={video.cover} alt="" width={320} height={180} loading="lazy" decoding="async" />
                   <span className="video-mini__play">
                     <PlayRegular aria-hidden />
                   </span>
-                  <span className="video-mini__duration">{video.duration}</span>
+                  {video.durationSeconds != null && <span className="video-mini__duration">{formatDuration(video.durationSeconds)}</span>}
                 </div>
                 <div className="video-mini__body">
                   <p className="video-mini__date">
-                    <ClockRegular aria-hidden /> {video.date}
+                    <ClockRegular aria-hidden /> {video.date ?? '日期未知'}
                   </p>
                   <h3>{video.title}</h3>
                 </div>
@@ -305,7 +308,7 @@ export function TimelineSection() {
         <SectionHeading
           eyebrow="CHANGELOG"
           title="更新轨迹"
-          description="从传统静态页面到 3.17 档案、评论与笔记。完整版本号与提交时间在关于页。"
+          description={`从传统静态页面到 ${siteMeta.version} 档案、评论与笔记。完整版本号与提交时间在关于页。`}
         />
         <ol className="timeline__list">
           {TIMELINE.map((entry, index) => (
