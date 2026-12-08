@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-07T01:18:33.473Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-08T06:33:04.073Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 180,
+  "covered": 195,
   "total": 379,
   "cycle": 2,
-  "updatedAt": "2026-12-07T01:18:33.473Z"
+  "updatedAt": "2026-12-08T06:33:04.073Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -12810,7 +12810,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "247507228433",
           "author": "bro甚至不存在",
-          "avatar": "https://i2.hdslb.com/bfs/face/066d0b81ac5fd9b311d744301a18a3aeddcc351b.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/113800abdde9de13df314fa027b1632a21940f3b.webp",
           "text": "本人？",
           "likes": 2,
           "date": "2024-11-23T07:14:36.000Z",
@@ -13921,7 +13921,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "246413231009",
           "author": "事已至此_先吃草吧",
-          "avatar": "https://i2.hdslb.com/bfs/face/6337839f9c003d255135697d10fc3b7eb216261f.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/fe2c94ae25a56b14ddc74c0cf780bb20e407b8d8.jpg",
           "text": "高版本能/gamemode 1是吧",
           "likes": 0,
           "date": "2024-11-09T15:51:11.000Z",
@@ -13951,7 +13951,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "246563561057",
           "author": "事已至此_先吃草吧",
-          "avatar": "https://i2.hdslb.com/bfs/face/6337839f9c003d255135697d10fc3b7eb216261f.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/fe2c94ae25a56b14ddc74c0cf780bb20e407b8d8.jpg",
           "text": "回复 @毛球第一One_Mao_qiu :关键视频就是高版本啊",
           "likes": 1,
           "date": "2024-11-11T13:59:05.000Z",
@@ -14228,7 +14228,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "245751667089",
       "author": "Shadow_Herobrine",
-      "avatar": "https://i2.hdslb.com/bfs/face/0b639d4968e768ce4384317ef9146c99a060699e.jpg",
+      "avatar": "https://i2.hdslb.com/bfs/face/dfd1058b83a50e3de53b9c4a9a022c642c49d6b5.jpg",
       "text": "猜到了",
       "likes": 3,
       "replyCount": 0,

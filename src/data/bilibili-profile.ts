@@ -90,7 +90,7 @@ export interface BilibiliArticle {
   words: number;
 }
 
-export const BILIBILI_PROFILE_SYNCED_AT = "2026-12-07T01:13:02.455Z";
+export const BILIBILI_PROFILE_SYNCED_AT = "2026-12-08T06:27:39.200Z";
 
 export interface BilibiliDynamicCommentProgress {
   covered: number;
@@ -101,10 +101,10 @@ export interface BilibiliDynamicCommentProgress {
 }
 
 export const BILIBILI_DYNAMIC_COMMENT_PROGRESS: BilibiliDynamicCommentProgress = {
-  "covered": 15,
+  "covered": 20,
   "total": 20,
   "cycle": 11,
-  "updatedAt": "2026-12-07T01:13:01.855Z",
+  "updatedAt": "2026-12-08T06:27:38.367Z",
   "failed": []
 };
 
@@ -116,7 +116,7 @@ export const BILIBILI_PROFILE: BilibiliProfile = {
   "level": 6,
   "fans": 2169,
   "following": 494,
-  "likes": 183579,
+  "likes": 183609,
   "videos": 382,
   "articles": 1,
   "opus": 49,
