@@ -385,6 +385,34 @@ async function fetchForwardFeed(mid) {
   }
 }
 
+for (const item of await fetchForwardFeed(MID)) {
+  const id = String(item.id_str ?? '');
+  if (!id || dynamics.some((dynamic) => dynamic.id === id)) continue;
+  const modules = item.modules ?? {};
+  const author = modules.module_author ?? {};
+  const dynamic = modules.module_dynamic ?? {};
+  const stat = modules.module_stat ?? {};
+  dynamics.push({
+    id,
+    url: absolute(item.basic?.jump_url),
+    text: String(dynamic.desc?.text ?? '').trim(),
+    likes: Number(stat.like?.count ?? 0),
+    cover: '',
+    date: author.pub_ts ? new Date(Number(author.pub_ts) * 1000).toISOString() : '',
+    emojis: [],
+    images: [],
+    stats: {
+      like: Number(stat.like?.count ?? 0),
+      coin: Number(stat.coin?.count ?? 0),
+      favorite: Number(stat.favorite?.count ?? 0),
+      share: Number(stat.forward?.count ?? 0),
+      comment: Number(stat.comment?.count ?? 0),
+    },
+    comments: [],
+  });
+  console.log('[bilibili-profile] forward candidate ' + id);
+}
+
 const previousDynamicList = previousDynamics();
 const previousCommentsById = new Map(previousDynamicList.map((item) => [String(item.id), item.comments ?? []]));
 const previousDynamicById = new Map(previousDynamicList.map((item) => [String(item.id), item]));
