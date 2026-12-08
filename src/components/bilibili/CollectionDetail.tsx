@@ -9,7 +9,7 @@ import {
   SearchRegular,
 } from '@fluentui/react-icons';
 import { Modal } from '../common/Modal';
-import type { Video } from '../../data/videos';
+import { videos, type Video } from '../../data/videos';
 import type {
   BilibiliCollection,
   BilibiliCollectionEpisode,
@@ -28,17 +28,14 @@ function loadCollections() {
 interface CollectionDetailProps {
   video: Video | null;
   onClose: () => void;
+  onOpenEpisode?: (bvid: string) => void;
 }
 
-function EpisodeCard({ episode }: { episode: BilibiliCollectionEpisode }) {
-  return (
-    <a
-      className="collection-episode"
-      href={episode.url}
-      target="_blank"
-      rel="noopener noreferrer"
-      title={`${episode.title} · ${formatDate(episode.date)}`}
-    >
+const VIDEO_BY_BVID = new Map(videos.filter((item) => item.bvid).map((item) => [item.bvid, item]));
+
+function EpisodeCard({ episode, onOpen }: { episode: BilibiliCollectionEpisode; onOpen?: () => void }) {
+  const content = (
+    <>
       <span className="collection-episode__cover">
         {episode.cover ? (
           <img src={episode.cover} alt={episode.coverAlt} width={640} height={360} loading="lazy" decoding="async" />
@@ -55,11 +52,34 @@ function EpisodeCard({ episode }: { episode: BilibiliCollectionEpisode }) {
         <span><CalendarLtrRegular aria-hidden /> {formatDate(episode.date)}</span>
         {episode.views != null && <span><EyeRegular aria-hidden /> {formatViews(episode.views)}</span>}
       </span>
+    </>
+  );
+  if (onOpen) {
+    return (
+      <button
+        type="button"
+        className="collection-episode collection-episode--internal"
+        onClick={onOpen}
+        title={`${episode.title} · ${formatDate(episode.date)}`}
+      >
+        {content}
+      </button>
+    );
+  }
+  return (
+    <a
+      className="collection-episode"
+      href={episode.url}
+      target="_blank"
+      rel="noopener noreferrer"
+      title={`${episode.title} · ${formatDate(episode.date)}`}
+    >
+      {content}
     </a>
   );
 }
 
-export function CollectionDetail({ video, onClose }: CollectionDetailProps) {
+export function CollectionDetail({ video, onClose, onOpenEpisode }: CollectionDetailProps) {
   const [collection, setCollection] = useState<BilibiliCollection | null>(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
@@ -190,7 +210,16 @@ export function CollectionDetail({ video, onClose }: CollectionDetailProps) {
               <span>{section.episodes.length} 条</span>
             </div>
             <div className="collection-grid">
-              {section.episodes.map((episode) => <EpisodeCard key={episode.bvid} episode={episode} />)}
+              {section.episodes.map((episode) => {
+                const archived = VIDEO_BY_BVID.get(episode.bvid);
+                return (
+                  <EpisodeCard
+                    key={episode.bvid}
+                    episode={episode}
+                    onOpen={archived && onOpenEpisode ? () => onOpenEpisode(episode.bvid) : undefined}
+                  />
+                );
+              })}
             </div>
           </section>
         ))}

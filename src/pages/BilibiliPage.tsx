@@ -434,7 +434,14 @@ export default function BilibiliPage() {
         hasPrev={Boolean(prev)}
         hasNext={Boolean(next)}
       />
-      <CollectionDetail video={collectionVideo} onClose={() => setCollectionVideo(null)} />
+      <CollectionDetail
+        video={collectionVideo}
+        onClose={() => setCollectionVideo(null)}
+        onOpenEpisode={(bvid) => {
+          const target = videos.find((item) => item.bvid === bvid);
+          if (target) openDetail(target);
+        }}
+      />
     </div>
   );
 }

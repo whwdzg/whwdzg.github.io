@@ -2242,3 +2242,20 @@
 @media (max-width: 640px) {
   .video-collab__list { grid-template-columns: repeat(auto-fill, minmax(145px, 1fr)); }
 }
+
+/* Collection episode buttons open the archived video detail in-site. */
+.collection-episode {
+  width: 100%;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.collection-episode--internal {
+  appearance: none;
+}
+
+/* Keep the detail cover edge-to-edge when max-height clamps the aspect ratio. */
+.video-detail__cover {
+  width: 100%;
+}
