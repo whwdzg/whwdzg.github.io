@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-08T06:33:04.073Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-08T17:30:00.154Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 195,
+  "covered": 210,
   "total": 379,
   "cycle": 2,
-  "updatedAt": "2026-12-08T06:33:04.073Z"
+  "updatedAt": "2026-12-08T17:30:00.154Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -271,7 +271,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "author": "安东尤丁采夫-official",
       "avatar": "https://i2.hdslb.com/bfs/face/e8ff6c831b0c6ae123d70d03c4f0f6f69c5d6f75.jpg",
       "text": "⚠️无法识别的usb设备\n     可能是太小导致的:)",
-      "likes": 3480,
+      "likes": 3481,
       "replyCount": 35,
       "date": "2024-10-21T00:22:50.000Z",
       "emojis": [],
@@ -282,7 +282,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
           "author": "月伴丛雨吾伴绫aya",
           "avatar": "https://i2.hdslb.com/bfs/face/593bbbc86c70a8ea5edd02a559998b012b7fedd0.jpg",
           "text": "你都是萝莉了还嫌我小[吃瓜]",
-          "likes": 260,
+          "likes": 261,
           "date": "2024-10-21T00:58:06.000Z",
           "emojis": [
             {
@@ -330,7 +330,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
           "author": "2884omgpy",
           "avatar": "https://i2.hdslb.com/bfs/face/518bc8540a2c82c5d3e7bad188599b08974a5c1a.jpg",
           "text": "直接插一个1TB的u盘上去肯定能认的吧",
-          "likes": 134,
+          "likes": 135,
           "date": "2024-10-21T03:05:59.000Z",
           "emojis": [],
           "images": []
@@ -423,7 +423,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "245183123840",
           "author": "FeatherWtr",
-          "avatar": "https://i2.hdslb.com/bfs/face/f6ab8c47ecd59d3ec4335f25a80b949002effa4b.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/634fe730965b986d47d9543230228330be2bdc56.jpg",
           "text": "回复 @月伴丛雨吾伴绫aya :萝莉都嫌你小了你就该好好反思了[Mygo表情包_让我看看]",
           "likes": 66,
           "date": "2024-10-22T00:55:23.000Z",
@@ -580,7 +580,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "author": "小音的jio香香的",
       "avatar": "https://i2.hdslb.com/bfs/face/68a2ee3960f7b9b9b23984ba522b61aef9d54637.jpg",
       "text": "[蟑小螂_快来]",
-      "likes": 1484,
+      "likes": 1485,
       "replyCount": 32,
       "date": "2024-10-20T15:24:16.000Z",
       "emojis": [
@@ -604,7 +604,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
           "author": "44娘の游戏",
           "avatar": "https://i0.hdslb.com/bfs/face/31c5ba0103fe2231215e65e56ea8ae4927700597.jpg",
           "text": "可爱的宝宝",
-          "likes": 32,
+          "likes": 33,
           "date": "2024-10-20T17:49:20.000Z",
           "emojis": [],
           "images": []
@@ -621,8 +621,8 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         },
         {
           "id": "244877461969",
-          "author": "黑康HK",
-          "avatar": "https://i1.hdslb.com/bfs/face/c0234d7435cb70c49c0d68ef27d09376e3f13003.jpg",
+          "author": "黑康Hk",
+          "avatar": "https://i1.hdslb.com/bfs/face/818a6b1621ec71539bf52666212a40b5fa03cf1e.jpg",
           "text": "好图[doge]拿了",
           "likes": 7,
           "date": "2024-10-20T23:58:18.000Z",
@@ -656,7 +656,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
           "author": "bili_36319782382",
           "avatar": "https://i0.hdslb.com/bfs/face/33b81c8b5b7db39137dcabb8c3e4ab30c8c2b33c.jpg",
           "text": "为什么一直摇？是任务管理器卡死了吗[微笑]",
-          "likes": 232,
+          "likes": 233,
           "date": "2024-10-21T01:18:51.000Z",
           "emojis": [
             {
@@ -721,8 +721,8 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         },
         {
           "id": "244885183505",
-          "author": "黑康HK",
-          "avatar": "https://i1.hdslb.com/bfs/face/c0234d7435cb70c49c0d68ef27d09376e3f13003.jpg",
+          "author": "黑康Hk",
+          "avatar": "https://i1.hdslb.com/bfs/face/818a6b1621ec71539bf52666212a40b5fa03cf1e.jpg",
           "text": "回复 @天枝叶 :长按后就有保存图片的按钮",
           "likes": 0,
           "date": "2024-10-21T02:56:36.000Z",
@@ -14473,8 +14473,8 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         },
         {
           "id": "245485465392",
-          "author": "夜鹭是傻子",
-          "avatar": "https://i2.hdslb.com/bfs/face/13640dc27ce6af62455720f76a8034fc98339d80.jpg",
+          "author": "Yeluyelu667",
+          "avatar": "https://i2.hdslb.com/bfs/face/49ddfaacc11ab8ba68d502a8885b0d134e8cb3b8.jpg",
           "text": "是手机基岩版还是Java版怎么下想玩",
           "likes": 0,
           "date": "2024-10-26T00:32:59.000Z",
@@ -14495,8 +14495,8 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     },
     {
       "id": "245464381968",
-      "author": "正天旅",
-      "avatar": "https://i2.hdslb.com/bfs/face/c8c08cd8ea7aa851d788c143478dab6048a1de5f.jpg",
+      "author": "人不是人是人不是",
+      "avatar": "https://i2.hdslb.com/bfs/face/586f1b05d1d8b06d6555d6935c5814d70a613cc2.jpg",
       "text": "花机制无趣",
       "likes": 17,
       "replyCount": 26,
@@ -14516,8 +14516,8 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         },
         {
           "id": "245482740224",
-          "author": "正天旅",
-          "avatar": "https://i2.hdslb.com/bfs/face/c8c08cd8ea7aa851d788c143478dab6048a1de5f.jpg",
+          "author": "人不是人是人不是",
+          "avatar": "https://i2.hdslb.com/bfs/face/586f1b05d1d8b06d6555d6935c5814d70a613cc2.jpg",
           "text": "回复 @寒鸦于拂晓时分哀鸣 :希望这个花能限制特殊刷怪，这样还有用一点",
           "likes": 3,
           "date": "2024-10-25T23:09:17.000Z",
@@ -14543,7 +14543,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "245241476209",
           "author": "野生xy-t",
-          "avatar": "https://i0.hdslb.com/bfs/face/76148372019191d9fa85ed1a3d6583385eeb359c.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
           "text": "回复 @哦_又活了一天 :迷之炖菜确实挺迷的[笑哭]",
           "likes": 3,
           "date": "2024-10-26T01:48:15.000Z",
@@ -14616,8 +14616,8 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         },
         {
           "id": "245517378688",
-          "author": "正天旅",
-          "avatar": "https://i2.hdslb.com/bfs/face/c8c08cd8ea7aa851d788c143478dab6048a1de5f.jpg",
+          "author": "人不是人是人不是",
+          "avatar": "https://i2.hdslb.com/bfs/face/586f1b05d1d8b06d6555d6935c5814d70a613cc2.jpg",
           "text": "回复 @Vermis_Lead :怎么利用[doge]",
           "likes": 0,
           "date": "2024-10-26T08:29:47.000Z",
@@ -14941,7 +14941,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "245545289536",
           "author": "AAAAACob-Cannon",
-          "avatar": "https://i2.hdslb.com/bfs/face/afcbdd670119e54bd427c4b4eb068328e09a8a62.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/d64c3dd768bc56d38c03130518853162b5a7ba5b.jpg",
           "text": "生电玩家表示能再生=能量产",
           "likes": 0,
           "date": "2024-10-26T14:14:36.000Z",
@@ -15209,7 +15209,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "244708464241",
           "author": "结霜寒螈Koolasuchus",
-          "avatar": "https://i0.hdslb.com/bfs/face/0b7b2eb8bd02674aa31df159b8ed2bcfe71a78c2.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/162819eb2d401efb4013d372a4b25960e1024a38.jpg",
           "text": "回复 @Kai_BrickStudio :Java版要塞有铁门的",
           "likes": 1,
           "date": "2024-10-18T19:16:56.000Z",
@@ -15487,7 +15487,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "244899880224",
       "author": "探究者阿莫斯",
-      "avatar": "https://i0.hdslb.com/bfs/face/c0e87b0d1ec314803440f3ca88477683464bac3a.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/6496c0efd95f1298b947e4920e6ba12c292448ce.jpg",
       "text": "所以最难的，居然是最简单的[笑哭]",
       "likes": 36,
       "replyCount": 1,
@@ -15703,7 +15703,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
           "author": "尚--尚",
           "avatar": "https://i1.hdslb.com/bfs/face/ec4155ddc0f3f0fc292c7aebc75c0b426af61380.jpg",
           "text": "现实也是半夜，史蒂夫以为不玩了就下线现实睡觉去了[笑哭]",
-          "likes": 39,
+          "likes": 40,
           "date": "2024-10-10T19:12:39.000Z",
           "emojis": [
             {

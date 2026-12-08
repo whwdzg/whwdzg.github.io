@@ -47,7 +47,7 @@ export interface GithubProfileSnapshot {
   };
 }
 
-export const GITHUB_SYNCED_AT = "2026-12-08T06:27:14.368Z";
+export const GITHUB_SYNCED_AT = "2026-12-08T17:19:49.945Z";
 
 export const GITHUB_PROFILE: GithubProfileSnapshot = {
   "avatar": "https://avatars.githubusercontent.com/u/91038761?v=4",
@@ -62,7 +62,7 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
   "location": "Shanghai",
   "blog": "whwdzg.github.io",
   "contributions": {
-    "total": 417,
+    "total": 421,
     "weeks": [
       {
         "days": [
@@ -2106,8 +2106,8 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
           },
           {
             "date": "2026-12-08",
-            "count": 0,
-            "color": "#ebedf0"
+            "count": 4,
+            "color": "#9be9a8"
           }
         ]
       }
@@ -2127,7 +2127,7 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "openIssues": 1,
     "language": "TypeScript",
     "updatedAt": "2026-11-16T17:14:31Z",
-    "pushedAt": "2026-12-07T13:30:23Z",
+    "pushedAt": "2026-12-08T17:16:29Z",
     "archived": false
   },
   {
