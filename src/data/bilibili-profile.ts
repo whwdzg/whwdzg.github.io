@@ -106,7 +106,7 @@ export interface BilibiliArticle {
   words: number;
 }
 
-export const BILIBILI_PROFILE_SYNCED_AT = "2026-12-08T17:24:22.378Z";
+export const BILIBILI_PROFILE_SYNCED_AT = "2026-12-09T04:11:33.415Z";
 
 export interface BilibiliDynamicCommentProgress {
   covered: number;
@@ -120,23 +120,23 @@ export const BILIBILI_DYNAMIC_COMMENT_PROGRESS: BilibiliDynamicCommentProgress =
   "covered": 15,
   "total": 216,
   "cycle": 3,
-  "updatedAt": "2026-12-08T17:24:21.283Z",
+  "updatedAt": "2026-12-09T04:11:31.067Z",
   "failed": [
-    "1277681100505743360",
-    "1277681096182464516",
-    "1277680980223590403",
-    "1277680709640650774",
-    "1277680597940043785",
-    "1277680555035459588",
-    "1277680456213463063",
-    "1277680451913252865",
-    "1277680284449374208",
-    "1277680245773697029",
-    "1277680138421534721",
-    "1277680125529292825",
-    "1277680095461376004",
-    "1277679996641476609",
-    "1277679945131229185"
+    "1277679932235841554",
+    "1277679923665829896",
+    "1277679906489106450",
+    "1277679842057256961",
+    "1277679708904882181",
+    "1277679700339064832",
+    "1277679678864228361",
+    "1277679635898826757",
+    "1277679618709520388",
+    "1277679614409310214",
+    "1277679537090461699",
+    "1277679361008336920",
+    "1277679352418402311",
+    "1277679322331611138",
+    "1277679124798767144"
   ]
 };
 
@@ -148,7 +148,7 @@ export const BILIBILI_PROFILE: BilibiliProfile = {
   "level": 6,
   "fans": 2169,
   "following": 494,
-  "likes": 183616,
+  "likes": 183621,
   "videos": 382,
   "articles": 1,
   "opus": 49,
@@ -810,13 +810,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1277681096182464516",
     "title": "【Hypixel官方短视频】我们修复了金龙蛋！",
     "text": "https://www.youtube.com/shorts/0Alsf9sQ4eQ\n本视频转载自YouTube，原始上传时间：20260917，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
-    "likes": 1,
+    "likes": 3,
     "cover": "https://i1.hdslb.com/bfs/archive/3ebff79eff0854d28fd22787fe71916eba86651e.png",
     "date": "2026-12-03T18:15:12.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 1,
+      "like": 3,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -829,13 +829,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1277680980223590403",
     "title": "【Hypixel官方短视频】SkyBlock 社区展示：AveragePepega 的赛博城市",
     "text": "https://www.youtube.com/shorts/NdJVBzE5AKE\n本视频转载自YouTube，原始上传时间：20260914，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
-    "likes": 5,
+    "likes": 6,
     "cover": "https://i2.hdslb.com/bfs/archive/b7e293dc97f65a610378d0070d76c0401548fa57.png",
     "date": "2026-12-03T18:14:45.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 5,
+      "like": 6,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -1266,13 +1266,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1277679537090461699",
     "title": "【Hypixel官方短视频】再见 Abiphone Flip，你好 Abiphone Flip PLUS 📱💞",
     "text": "https://www.youtube.com/shorts/-U6dC4Xhf9c\n本视频转载自YouTube，原始上传时间：20250909，UP主：Hypixel Server for Minecraft\n\n本视频为搬运视频，原作者：Hypixel Server for Minecraft（YouTube @hypixel）\n原视频：https://youtu.be/-U6dC4Xhf9c",
-    "likes": 3,
+    "likes": 4,
     "cover": "https://i0.hdslb.com/bfs/archive/22ab0e9e8097095e9c444e2dd95a9b413541af3a.png",
     "date": "2026-12-03T18:09:09.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 3,
+      "like": 4,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -1399,17 +1399,17 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1277678927237611545",
     "title": "【Hypixel官方短视频】当你不小心说“精确终结者”而不是“完美”时😔💔#hypixel",
     "text": "https://www.youtube.com/shorts/w6e79JBKIu8\n本视频转载自YouTube，原始上传时间：20250827，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
-    "likes": 11,
+    "likes": 13,
     "cover": "https://i1.hdslb.com/bfs/archive/d76ab633a30ff1eff0f66b669d96875ed9266a6c.png",
     "date": "2026-12-03T18:06:47.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 11,
+      "like": 13,
       "coin": 0,
       "favorite": 0,
       "share": 0,
-      "comment": 5
+      "comment": 6
     },
     "comments": []
   },
@@ -1551,13 +1551,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1277291787456610304",
     "title": "【Hypixel官方短视频】你接听电话吗？ 📞",
     "text": "https://www.youtube.com/shorts/1AtK8mZvu9w\n本视频转载自YouTube，原始上传时间：20250802，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
-    "likes": 2,
+    "likes": 3,
     "cover": "https://i2.hdslb.com/bfs/archive/e6d1e7408ab7e1c97e9e5d52435e93745d3338fa.png",
     "date": "2026-12-02T17:04:29.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 2,
+      "like": 3,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -3223,13 +3223,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1276878804895137796",
     "title": "【Minecraft官方短视频】Minecraft Live 即将上线……今天！",
     "text": "https://www.youtube.com/shorts/ZXEPAI4MCiQ\n本视频转载自YouTube，原始上传时间：20260926，UP主：Minecraft\n\n#minecraft #minecraftlive\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/ZXEPAI4MCiQ",
-    "likes": 10,
+    "likes": 11,
     "cover": "https://i2.hdslb.com/bfs/archive/0cfa76ff3f47a44dcbf36fd687dc5f180503eac8.png",
     "date": "2026-12-01T14:21:54.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 10,
+      "like": 11,
       "coin": 0,
       "favorite": 0,
       "share": 0,

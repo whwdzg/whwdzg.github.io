@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-08T17:30:00.154Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-09T04:17:09.774Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 210,
+  "covered": 225,
   "total": 379,
   "cycle": 2,
-  "updatedAt": "2026-12-08T17:30:00.154Z"
+  "updatedAt": "2026-12-09T04:17:09.773Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -15991,7 +15991,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "243702300272",
           "author": "海绵宝宝梦梦儿",
-          "avatar": "https://i2.hdslb.com/bfs/face/d63a941b73f3ada69102e862d33d224691498dbb.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/ac65da5b2afeac15ffa7f8a9b9f7e75c6a8569d4.jpg",
           "text": "回复 @hx_hej :梯子",
           "likes": 1,
           "date": "2024-10-03T05:52:38.000Z",
@@ -16384,7 +16384,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "243547515296",
       "author": "佟苏乌",
-      "avatar": "https://i0.hdslb.com/bfs/face/9c822b3bc428dfd56bb9254e5e0ac3b9f4302f4a.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/21f6e0ce24c59674b152234d2efc74a91028fe9c.jpg",
       "text": "我:站着不动\n对面:布豪😨",
       "likes": 20,
       "replyCount": 3,
@@ -16447,7 +16447,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "243504090993",
       "author": "_WTD",
-      "avatar": "https://i0.hdslb.com/bfs/face/1017d3ee3d26fd408797dcb9d15e3e4ee9875e08.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/4a3c1c2251d13bf2c7110a100b2c07369d136b4a.jpg",
       "text": "bro以为奶羊可以给对面上毒💀💀💀",
       "likes": 14,
       "replyCount": 0,
@@ -16624,7 +16624,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "243292674992",
           "author": "探究者阿莫斯",
-          "avatar": "https://i0.hdslb.com/bfs/face/c0e87b0d1ec314803440f3ca88477683464bac3a.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/6496c0efd95f1298b947e4920e6ba12c292448ce.jpg",
           "text": "纯和平也没有那么空[笑哭]",
           "likes": 4,
           "date": "2024-09-27T23:21:47.000Z",
