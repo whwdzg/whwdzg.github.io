@@ -450,6 +450,8 @@ function fromDesktopItem(item) {
   const like = Number(stat.like?.count ?? 0);
   return {
     id: String(item.id_str ?? ''),
+    type: String(item.type ?? ''),
+    pinned: Boolean(author.is_top),
     url: content.url,
     title: content.title,
     text: content.text,
@@ -536,6 +538,8 @@ for (const dynamic of dynamics) {
   if (previousDynamic) {
     dynamic.text = dynamic.text || previousDynamic.text;
     dynamic.title = dynamic.title || previousDynamic.title;
+    dynamic.type = dynamic.type || previousDynamic.type;
+    dynamic.pinned = Boolean(dynamic.pinned || previousDynamic.pinned);
     dynamic.cover = dynamic.cover || previousDynamic.cover;
     dynamic.date = dynamic.date || previousDynamic.date;
     if (!dynamic.stats?.like && previousDynamic.stats) dynamic.stats = previousDynamic.stats;
@@ -732,6 +736,8 @@ export interface BilibiliDynamic {
   url: string;
   text: string;
   title?: string;
+  type?: string;
+  pinned?: boolean;
   likes: number;
   cover: string;
   date: string;

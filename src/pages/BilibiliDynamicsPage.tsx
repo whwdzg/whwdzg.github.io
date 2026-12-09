@@ -1,5 +1,5 @@
 /** 哔哩哔哩动态 / Bilibili dynamics. */
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { CommentRegular, OpenRegular } from '@fluentui/react-icons';
 import { BILIBILI_DYNAMICS, BILIBILI_PROFILE, BILIBILI_PROFILE_SYNCED_AT, type BilibiliDynamicForward } from '../data/bilibili-profile';
 import { formatDate, formatDateTime, formatViews, relativeTime } from '../lib/format';
@@ -11,6 +11,20 @@ import { BilibiliComments } from '../components/bilibili/BilibiliComments';
 import { BilibiliDynamicText } from '../components/bilibili/BilibiliDynamicText';
 import { StaleBadge, isSyncSourceStale } from '../components/common/StaleBadge';
 import '../styles/bilibili-profile.css';
+
+type DynamicFilter = 'text' | 'forward' | 'video';
+
+const DYNAMIC_FILTERS: Array<{ id: DynamicFilter; label: string }> = [
+  { id: 'text', label: '图文' },
+  { id: 'forward', label: '转发' },
+  { id: 'video', label: '视频' },
+];
+
+function dynamicKind(dynamic: (typeof BILIBILI_DYNAMICS)[number]): DynamicFilter {
+  if (dynamic.forward || dynamic.type === 'DYNAMIC_TYPE_FORWARD') return 'forward';
+  if (dynamic.type === 'DYNAMIC_TYPE_AV' || dynamic.type === 'DYNAMIC_TYPE_PGC' || dynamic.type === 'DYNAMIC_TYPE_LIVE_RCMD') return 'video';
+  return 'text';
+}
 
 function DynamicForward({ forward }: { forward: BilibiliDynamicForward }) {
   return (
@@ -49,7 +63,25 @@ function DynamicForward({ forward }: { forward: BilibiliDynamicForward }) {
 
 export default function BilibiliDynamicsPage() {
   const stale = isSyncSourceStale('bilibili');
+  const [activeFilters, setActiveFilters] = useState<Set<DynamicFilter>>(() => new Set(['text', 'forward']));
   const [openComments, setOpenComments] = useState<Set<string>>(() => new Set());
+  const filterCounts = useMemo(() => {
+    const counts: Record<DynamicFilter, number> = { text: 0, forward: 0, video: 0 };
+    for (const dynamic of BILIBILI_DYNAMICS) counts[dynamicKind(dynamic)] += 1;
+    return counts;
+  }, []);
+  const filteredDynamics = useMemo(
+    () => BILIBILI_DYNAMICS.filter((dynamic) => activeFilters.has(dynamicKind(dynamic))),
+    [activeFilters],
+  );
+  const toggleFilter = (filter: DynamicFilter) => {
+    setActiveFilters((current) => {
+      const next = new Set(current);
+      if (next.has(filter)) next.delete(filter);
+      else next.add(filter);
+      return next;
+    });
+  };
   const toggleComments = (id: string) => {
     setOpenComments((current) => {
       const next = new Set(current);
@@ -78,13 +110,32 @@ export default function BilibiliDynamicsPage() {
       <div className={`container bili-subpage${stale ? ' is-stale' : ''}`}>
         <BilibiliTabs active="dynamics" />
         <div className="bili-stale-row"><StaleBadge source="bilibili" label="动态数据已过期" /></div>
+        <div className="bili-dynamic-filters" role="group" aria-label="筛选动态类型">
+          {DYNAMIC_FILTERS.map((filter) => (
+            <button
+              key={filter.id}
+              type="button"
+              className={`chip ${activeFilters.has(filter.id) ? 'is-active' : ''}`}
+              aria-pressed={activeFilters.has(filter.id)}
+              onClick={() => toggleFilter(filter.id)}
+            >
+              {filter.label}
+              <span>{filterCounts[filter.id]}</span>
+            </button>
+          ))}
+          <span className="bili-dynamic-filters__count">显示 {filteredDynamics.length} / {BILIBILI_DYNAMICS.length}</span>
+        </div>
+        {filteredDynamics.length ? (
         <div className="bili-dynamic-list">
-          {BILIBILI_DYNAMICS.map((dynamic, index) => (
+          {filteredDynamics.map((dynamic, index) => (
             <Reveal key={dynamic.id} delay={Math.min(index, 6) * 30}>
               <article className="bili-dynamic-card">
                 <div className="bili-dynamic-card__head">
-                  <a className="badge" href={dynamic.url} target="_blank" rel="noopener noreferrer">动态 #{dynamic.id}</a>
-                  {dynamic.forward && <span className="badge badge--muted bili-dynamic-card__forward-tag">转发</span>}
+                  <div className="bili-dynamic-card__badges">
+                    <a className="badge" href={dynamic.url} target="_blank" rel="noopener noreferrer">动态 #{dynamic.id}</a>
+                    {dynamic.pinned && <span className="badge badge--pinned">置顶</span>}
+                    {dynamic.forward && <span className="badge badge--muted bili-dynamic-card__forward-tag">转发</span>}
+                  </div>
                   <span className="bili-dynamic-card__likes">{formatViews(dynamic.stats.like)} 赞</span>
                 </div>
                 {dynamic.text && <BilibiliDynamicText dynamic={dynamic} className="bili-dynamic-card__text" />}
@@ -124,6 +175,9 @@ export default function BilibiliDynamicsPage() {
             </Reveal>
           ))}
         </div>
+        ) : (
+          <div className="bili-dynamic-empty">当前筛选下没有动态。</div>
+        )}
         <p className="bili-subpage-note">
           <CommentRegular aria-hidden /> 动态来自 B 站公开接口快照，最近同步 {formatDateTime(BILIBILI_PROFILE_SYNCED_AT)}。共 {BILIBILI_DYNAMICS.length} 条动态。
         </p>

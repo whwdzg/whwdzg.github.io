@@ -78,6 +78,8 @@ export interface BilibiliDynamic {
   url: string;
   text: string;
   title?: string;
+  type?: string;
+  pinned?: boolean;
   likes: number;
   cover: string;
   date: string;
@@ -106,7 +108,7 @@ export interface BilibiliArticle {
   words: number;
 }
 
-export const BILIBILI_PROFILE_SYNCED_AT = "2026-12-09T04:11:33.415Z";
+export const BILIBILI_PROFILE_SYNCED_AT = "2026-12-09T13:49:02.137Z";
 
 export interface BilibiliDynamicCommentProgress {
   covered: number;
@@ -120,23 +122,23 @@ export const BILIBILI_DYNAMIC_COMMENT_PROGRESS: BilibiliDynamicCommentProgress =
   "covered": 15,
   "total": 216,
   "cycle": 3,
-  "updatedAt": "2026-12-09T04:11:31.067Z",
+  "updatedAt": "2026-12-09T13:49:01.834Z",
   "failed": [
-    "1277679932235841554",
-    "1277679923665829896",
-    "1277679906489106450",
-    "1277679842057256961",
-    "1277679708904882181",
-    "1277679700339064832",
-    "1277679678864228361",
-    "1277679635898826757",
-    "1277679618709520388",
-    "1277679614409310214",
-    "1277679537090461699",
-    "1277679361008336920",
-    "1277679352418402311",
-    "1277679322331611138",
-    "1277679124798767144"
+    "1277681100505743360",
+    "1277681096182464516",
+    "1277680980223590403",
+    "1277680709640650774",
+    "1277680597940043785",
+    "1277680555035459588",
+    "1277680456213463063",
+    "1277680451913252865",
+    "1277680284449374208",
+    "1277680245773697029",
+    "1277680138421534721",
+    "1277680125529292825",
+    "1277680095461376004",
+    "1277679996641476609",
+    "1277679945131229185"
   ]
 };
 
@@ -148,7 +150,7 @@ export const BILIBILI_PROFILE: BilibiliProfile = {
   "level": 6,
   "fans": 2169,
   "following": 494,
-  "likes": 183621,
+  "likes": 183627,
   "videos": 382,
   "articles": 1,
   "opus": 49,
@@ -166,6 +168,8 @@ export const BILIBILI_PROFILE: BilibiliProfile = {
 export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   {
     "id": "1248714561144487970",
+    "type": "DYNAMIC_TYPE_DRAW",
+    "pinned": true,
     "url": "https://www.bilibili.com/opus/1248714561144487970",
     "text": "关于更新&直播（26/11/8 更新版）\n\n首先给不太认识的朋友介绍一下，这里是沧海水鱼（原 滄海水魚），主要搬运Minecraft官方账号的短视频内容，同时制作一些实用向数据包，并且在剪辑新系列（来福simulation系列）\n\n鉴于一些现生问题，接下来一年内本账号和数据包会进入缓慢维持状态，不保证更新时间和频率、不保证视频翻译、不保证自制内容发布、不保证数据包更新\n\n预计周六晚上会直播（但看具体情况）\n\n一年内的话主要就是偶尔搬运短视频内容，但不会进行翻译工作，总之就是更新会缓慢，短期内我会尽量每周末搬运一波，但这也得看情况了。如果你关注我了，也许，我是说也许也没必要取关，毕竟不定期更新，关注能第一时间看到，而且等我复活也是第一时间\n[东方收藏集·浮生若梦_吃桃]",
     "likes": 6,
@@ -214,6 +218,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1279475267251732532",
+    "type": "DYNAMIC_TYPE_FORWARD",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1279475267251732532",
     "title": "",
     "text": "他只是去了死后世界战线了对吧[大哭]",
@@ -251,6 +257,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1278775608465162249",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1278775608465162249",
     "title": "【Hypixel官方短视频】斯科皮斯之后的生活可能是一场梦",
     "text": "https://www.youtube.com/shorts/FRstY0u3lQA\n本视频转载自YouTube，原始上传时间：20261205，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -270,25 +278,29 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1278775350767124517",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1278775350767124517",
     "title": "【Minecraft官方短视频】我的房子，你的房子？",
     "text": "https://www.youtube.com/shorts/4WLyU3y6Nq0\n本视频转载自YouTube，原始上传时间：20261206，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/4WLyU3y6Nq0",
-    "likes": 6,
+    "likes": 8,
     "cover": "https://i2.hdslb.com/bfs/archive/152a9267f6b365963993b90a1072861788f55310.png",
     "date": "2026-12-06T17:01:28.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 6,
+      "like": 8,
       "coin": 0,
       "favorite": 0,
       "share": 0,
-      "comment": 0
+      "comment": 1
     },
     "comments": []
   },
   {
     "id": "1278393502414143496",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1278393502414143496",
     "title": "【直播回放】来福Bingo 2026年12月05日20点场",
     "text": "",
@@ -308,16 +320,18 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1278393218922184712",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1278393218922184712",
     "title": "【Minecraft官方短视频】我还好吗？？？",
     "text": "https://www.youtube.com/shorts/_hdr0o7qzQM\n本视频转载自YouTube，原始上传时间：20261205，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
-    "likes": 12,
+    "likes": 13,
     "cover": "https://i2.hdslb.com/bfs/archive/460d795a31fab36adb0541da9af37c0d67c98b22.png",
     "date": "2026-12-05T16:18:36.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 12,
+      "like": 13,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -327,6 +341,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1278389873172021255",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1278389873172021255",
     "title": "【直播回放】来福Bingo 2026年12月05日23点场",
     "text": "",
@@ -346,6 +362,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1278057146358956039",
+    "type": "DYNAMIC_TYPE_DRAW",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1278057146358956039",
     "text": "好消息：目前欠的Minecraft和Hypixel官方短视频都搬完了，不用担心再被每天轰炸50个视频了\n\n后面应该会正常跟着官方节奏搬了，大约1~2周搬一次[Phigros_诶嘿]",
     "likes": 6,
@@ -370,16 +388,18 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1278055299531407367",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1278055299531407367",
     "title": "【Hypixel官方短视频】SkyBlock 的新时代即将来临",
     "text": "https://www.youtube.com/shorts/tUnxJUAfoWM\n本视频转载自YouTube，原始上传时间：20261202，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
-    "likes": 22,
+    "likes": 24,
     "cover": "https://i0.hdslb.com/bfs/archive/301e60bfcb0f39ec084dc955dca7a598fc0dc9ed.png",
     "date": "2026-12-04T18:27:18.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 22,
+      "like": 24,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -389,6 +409,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1278055063280943126",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1278055063280943126",
     "title": "【Hypixel官方短视频】小天狼星请求你帮助释放斯科皮斯",
     "text": "https://www.youtube.com/shorts/9SYH8mxaibs\n本视频转载自YouTube，原始上传时间：20261201，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -408,6 +430,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1278054839925866503",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1278054839925866503",
     "title": "【Hypixel官方短视频】当选市长斯科皮斯发表获奖感言",
     "text": "https://www.youtube.com/shorts/NKI3GIkhuyo\n本视频转载自YouTube，原始上传时间：20261130，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -427,6 +451,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1278054616598052866",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1278054616598052866",
     "title": "【Hypixel官方短视频】戴安娜投票赞成农业经济变革。",
     "text": "https://www.youtube.com/shorts/d-9M48sovbA\n本视频转载自YouTube，原始上传时间：20261130，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -446,6 +472,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1278054187131731976",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1278054187131731976",
     "title": "【Minecraft官方短视频】深度冻结即将到来...🥶",
     "text": "https://www.youtube.com/shorts/m6uC7bJwWLY\n本视频转载自YouTube，原始上传时间：20261204，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/m6uC7bJwWLY",
@@ -465,6 +493,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277682187083186184",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277682187083186184",
     "title": "【Hypixel官方短视频】投票给 Scorpius，获胜后可赚取高达 250 万 SkyBlock 硬币。",
     "text": "https://www.youtube.com/shorts/Khb5pdMXaxA\n本视频转载自YouTube，原始上传时间：20261127，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -484,6 +514,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277682131275874307",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277682131275874307",
     "title": "【Hypixel官方短视频】世界不足以摆脱斯科皮斯。",
     "text": "https://www.youtube.com/shorts/9Hr087BSGCg\n本视频转载自YouTube，原始上传时间：20261126，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -503,6 +535,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277682092630605831",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277682092630605831",
     "title": "【Hypixel官方短视频】快行动吧！黑色星期五优惠将于 11 月 30 日结束",
     "text": "https://www.youtube.com/shorts/ilsoPSznStk\n本视频转载自YouTube，原始上传时间：20261125，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -522,6 +556,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277682062533328904",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277682062533328904",
     "title": "【Hypixel官方短视频】拉文加德这个星期五想要你",
     "text": "https://www.youtube.com/shorts/3VQCvDdvzus\n本视频转载自YouTube，原始上传时间：20261028，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -541,6 +577,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277681985267957765",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277681985267957765",
     "title": "【Hypixel官方短视频】没有比这更好的了，不是吗？",
     "text": "https://www.youtube.com/shorts/p0fOBVaHHUQ\n本视频转载自YouTube，原始上传时间：20261124，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -560,6 +598,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277681976674877462",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277681976674877462",
     "title": "【Hypixel官方短视频】Ravengard 回归第三次公开游戏测试！",
     "text": "https://www.youtube.com/shorts/zkuF0oTpoiU\n本视频转载自YouTube，原始上传时间：20261022，UP主：Hypixel Server for Minecraft\n\nExplore a New Map, Fight New Foes, and Find New Treasures ⚔️🌲\nOctober 30th - November 2nd\n\nPlay today on the Hypixel Minecraft Server at play.hypixe",
@@ -579,6 +619,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277681972363132932",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277681972363132932",
     "title": "【Hypixel官方短视频】你最喜欢的 SkyBlock 假期是什么？",
     "text": "https://www.youtube.com/shorts/Ih3MPgTYOK0\n本视频转载自YouTube，原始上传时间：20261019，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -598,6 +640,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277681907936526345",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277681907936526345",
     "title": "【Hypixel官方短视频】11 月 4 日 Ravengard 问答！",
     "text": "https://www.youtube.com/shorts/35vfMukQ7To\n本视频转载自YouTube，原始上传时间：20261103，UP主：Hypixel Server for Minecraft\n\nHypixel Ravengard Q&A on November 4th at 12pm ET in the Hypixel Discord!\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to",
@@ -617,6 +661,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277681852115582978",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277681852115582978",
     "title": "【Hypixel官方短视频】我们的邻居发生了一些奇怪的事情......",
     "text": "https://www.youtube.com/shorts/wGX0-uYQoaQ\n本视频转载自YouTube，原始上传时间：20261027，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -636,6 +682,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277681675999903760",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277681675999903760",
     "title": "【Hypixel官方短视频】你会成为第一个解决狩猎问题的人吗？",
     "text": "https://www.youtube.com/shorts/O1iKvCbcC5g\n本视频转载自YouTube，原始上传时间：20261014，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -655,6 +703,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277681637368266754",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277681637368266754",
     "title": "【Hypixel官方短视频】部长更新来了！",
     "text": "https://www.youtube.com/shorts/KFKZ2K2UC6g\n本视频转载自YouTube，原始上传时间：20261006，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -674,6 +724,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277681547140399126",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277681547140399126",
     "title": "【Hypixel官方短视频】万圣节来了！",
     "text": "https://www.youtube.com/shorts/ShMzXKf-4u0\n本视频转载自YouTube，原始上传时间：20261005，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -693,6 +745,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277681461268316165",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277681461268316165",
     "title": "【Hypixel官方短视频】如何在 Hypixel 上领取免费奖励！",
     "text": "https://www.youtube.com/shorts/ONKt5Zj8FsA\n本视频转载自YouTube，原始上传时间：20260930，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -712,6 +766,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277681461245247496",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277681461245247496",
     "title": "【Hypixel官方短视频】泰勒的秋季套装来了！",
     "text": "https://www.youtube.com/shorts/fsWioGaR3zk\n本视频转载自YouTube，原始上传时间：20260928，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -731,6 +787,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277681345300004865",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277681345300004865",
     "title": "【Hypixel官方短视频】SkyBlock 将于美国东部时间 10 月 6 日上午 8 点至下午 2 点进行维护！",
     "text": "https://www.youtube.com/shorts/usCN4_Tfucc\n本视频转载自YouTube，原始上传时间：20261004，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -750,6 +808,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277681306626424840",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277681306626424840",
     "title": "【Hypixel官方短视频】在 SkyBlock 上切换任务从未如此简单！",
     "text": "https://www.youtube.com/shorts/pye8rOeWsbs\n本视频转载自YouTube，原始上传时间：20260918，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -769,6 +829,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277681130547445800",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277681130547445800",
     "title": "【Hypixel官方短视频】即将推出 Hypixel SkyBlock...",
     "text": "https://www.youtube.com/shorts/sXtmFb530FQ\n本视频转载自YouTube，原始上传时间：20260923，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -788,6 +850,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277681100505743360",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277681100505743360",
     "title": "【Hypixel官方短视频】关于 SkyBlock 治疗重做",
     "text": "https://www.youtube.com/shorts/nsm9-qFT8rY\n本视频转载自YouTube，原始上传时间：20260911，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -807,6 +871,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277681096182464516",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277681096182464516",
     "title": "【Hypixel官方短视频】我们修复了金龙蛋！",
     "text": "https://www.youtube.com/shorts/0Alsf9sQ4eQ\n本视频转载自YouTube，原始上传时间：20260917，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -826,6 +892,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277680980223590403",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277680980223590403",
     "title": "【Hypixel官方短视频】SkyBlock 社区展示：AveragePepega 的赛博城市",
     "text": "https://www.youtube.com/shorts/NdJVBzE5AKE\n本视频转载自YouTube，原始上传时间：20260914，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -845,6 +913,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277680709640650774",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277680709640650774",
     "title": "【Hypixel官方短视频】SkyBlock 花园幕后花絮",
     "text": "https://www.youtube.com/shorts/5S6rjkXxEJY\n本视频转载自YouTube，原始上传时间：20260909，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -864,6 +934,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277680597940043785",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277680597940043785",
     "title": "【Hypixel官方短视频】Hypixel SkyBlock 0.27.1 更新！",
     "text": "https://www.youtube.com/shorts/ECWuh3fnL7Q\n本视频转载自YouTube，原始上传时间：20260901，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -883,6 +955,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277680555035459588",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277680555035459588",
     "title": "【Hypixel官方短视频】第二次 Ravengard 游戏测试持续至 8 月 31 日！",
     "text": "https://www.youtube.com/shorts/XTQ353hW4E8\n本视频转载自YouTube，原始上传时间：20260828，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -902,6 +976,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277680456213463063",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277680456213463063",
     "title": "【Hypixel官方短视频】他只是一个小家伙……浑身都是战利品……",
     "text": "https://www.youtube.com/shorts/vB-26sOvNrI\n本视频转载自YouTube，原始上传时间：20260806，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -921,6 +997,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277680451913252865",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277680451913252865",
     "title": "【Hypixel官方短视频】新的拉文加德游戏测试！",
     "text": "https://www.youtube.com/shorts/9cbSfNx6Kqo\n本视频转载自YouTube，原始上传时间：20260827，UP主：Hypixel Server for Minecraft\n\nRavengard's next playtest runs from Friday, August 28th, to Monday, August 31st.\nLog on to the Main Network to play Ravengard early!\n\nPlay today on",
@@ -940,6 +1018,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277680284449374208",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277680284449374208",
     "title": "【Hypixel官方短视频】Hypixel 的 Ravengard 将于 7 月 31 日进入公开测试",
     "text": "https://www.youtube.com/shorts/OOn-785lu6I\n本视频转载自YouTube，原始上传时间：20260717，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -959,6 +1039,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277680245773697029",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277680245773697029",
     "title": "【Hypixel官方短视频】这场起床战争比赛感觉有点不对劲……",
     "text": "https://www.youtube.com/shorts/6HtgBuEAZFU\n本视频转载自YouTube，原始上传时间：20260805，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -978,6 +1060,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277680138421534721",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277680138421534721",
     "title": "【Hypixel官方短视频】POV：你的合作社去托拉斯一次，回来时听起来像这样",
     "text": "https://www.youtube.com/shorts/FyI7NhN7t0o\n本视频转载自YouTube，原始上传时间：20260722，UP主：Hypixel Server for Minecraft\n\nTorrhus Canyon and the Safari Zone are back up on the Hypixel Alpha Network now!\n\nWe’ve made plenty of changes since the first Alpha testing, so get",
@@ -997,6 +1081,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277680125529292825",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277680125529292825",
     "title": "【Hypixel官方短视频】在拉文加德抢劫就像",
     "text": "https://www.youtube.com/shorts/uAZBYt5iq7M\n本视频转载自YouTube，原始上传时间：20260803，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1016,6 +1102,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277680095461376004",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277680095461376004",
     "title": "【Hypixel官方短视频】这是我们黑色星期五促销的内幕消息……",
     "text": "https://www.youtube.com/shorts/WZ9qz8jzIvE\n本视频转载自YouTube，原始上传时间：20251123，UP主：Hypixel Server for Minecraft\n\n本视频为搬运视频，原作者：Hypixel Server for Minecraft（YouTube @hypixel）\n原视频：https://youtu.be/WZ9qz8jzIvE",
@@ -1035,6 +1123,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277679996641476609",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277679996641476609",
     "title": "【Hypixel官方短视频】500 年活动延期",
     "text": "https://www.youtube.com/shorts/OS1xD7CaYy4\n本视频转载自YouTube，原始上传时间：20260707，UP主：Hypixel Server for Minecraft\n\nThank you all for your support and patience when we were fixing the issues during the initial release of the event! ❤️\n\nAs a gift to all of you, we’",
@@ -1054,6 +1144,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277679945131229185",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277679945131229185",
     "title": "【Hypixel官方短视频】巅峰住宅装饰",
     "text": "https://www.youtube.com/shorts/5TM8Pf6QxLs\n本视频转载自YouTube，原始上传时间：20260714，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1073,6 +1165,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277679932235841554",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277679932235841554",
     "title": "【Hypixel官方短视频】园丁们，时间到了：The Greenhouse 已经进入 Hypixel SkyBlock 0.24！ 🌱",
     "text": "https://www.youtube.com/shorts/T7mYAuuhvvg\n本视频转载自YouTube，原始上传时间：20251215，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1092,6 +1186,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277679923665829896",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277679923665829896",
     "title": "【Hypixel官方短视频】Hypixel SkyBlock 更新 0.23.6：探索经过改进的更新，其中包含新物品、怪物等！",
     "text": "https://www.youtube.com/shorts/PFsULvRGaBU\n本视频转载自YouTube，原始上传时间：20251104，UP主：Hypixel Server for Minecraft\n\n本视频为搬运视频，原作者：Hypixel Server for Minecraft（YouTube @hypixel）\n原视频：https://youtu.be/PFsULvRGaBU",
@@ -1111,6 +1207,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277679906489106450",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277679906489106450",
     "title": "【Hypixel官方短视频】托拉斯峡谷就在拐角处！",
     "text": "https://www.youtube.com/shorts/03drOCAQlN4\n本视频转载自YouTube，原始上传时间：20260703，UP主：Hypixel Server for Minecraft\n\nIt's been a whole year since the Moonglade Marsh was released, and Torrhus Canyon is just around the corner! We've posted a special sneak peek on th",
@@ -1130,6 +1228,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277679842057256961",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277679842057256961",
     "title": "【Hypixel官方短视频】在《床之战》中保卫我的床？不……",
     "text": "https://www.youtube.com/shorts/x8UzE4GoNos\n本视频转载自YouTube，原始上传时间：20260203，UP主：Hypixel Server for Minecraft\n\ndefend my bed in Bed Wars? nah...\n\n#bedwars\n\n本视频为搬运视频，原作者：Hypixel Server for Minecraft（YouTube @hypixel）\n原视频：https://youtu.be/x8UzE4GoNos",
@@ -1149,6 +1249,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277679708904882181",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277679708904882181",
     "title": "【Hypixel官方短视频】这发生在我们最好的人身上，对吧？！",
     "text": "https://www.youtube.com/shorts/G7OOEH_zUxI\n本视频转载自YouTube，原始上传时间：20251026，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1168,6 +1270,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277679700339064832",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277679700339064832",
     "title": "【Hypixel官方短视频】Hypixel SkyBlock 更新，补丁 0.23.5 现已发布！",
     "text": "https://www.youtube.com/shorts/SPOQM-KJr2Y\n本视频转载自YouTube，原始上传时间：20251015，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1187,6 +1291,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277679678864228361",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277679678864228361",
     "title": "【Hypixel官方短视频】花点时间探索这个由 Johnson0000 建造的 SkyBlock 岛！",
     "text": "https://www.youtube.com/shorts/8usJYFrvb9s\n本视频转载自YouTube，原始上传时间：20250929，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1206,6 +1312,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277679635898826757",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277679635898826757",
     "title": "【Hypixel官方短视频】是时候购物了……并在最新的 Disasters v0.4 更新中生存！",
     "text": "https://www.youtube.com/shorts/joZFQQ8ML6E\n本视频转载自YouTube，原始上传时间：20250918，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1225,6 +1333,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277679618709520388",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277679618709520388",
     "title": "【Hypixel官方短视频】跟上节拍，赢得一些比赛，轻松",
     "text": "https://www.youtube.com/shorts/EIwJRKC6cl0\n本视频转载自YouTube，原始上传时间：20251019，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1244,6 +1354,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277679614409310214",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277679614409310214",
     "title": "【Hypixel官方短视频】幽灵季节即将来临，万圣节活动正在 Hypixel 上直播！如果你敢的话就来看看吧🎃",
     "text": "https://www.youtube.com/shorts/rb5Q3PaVI2Y\n本视频转载自YouTube，原始上传时间：20251001，UP主：Hypixel Server for Minecraft\n\n本视频为搬运视频，原作者：Hypixel Server for Minecraft（YouTube @hypixel）\n原视频：https://youtu.be/rb5Q3PaVI2Y",
@@ -1263,6 +1375,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277679537090461699",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277679537090461699",
     "title": "【Hypixel官方短视频】再见 Abiphone Flip，你好 Abiphone Flip PLUS 📱💞",
     "text": "https://www.youtube.com/shorts/-U6dC4Xhf9c\n本视频转载自YouTube，原始上传时间：20250909，UP主：Hypixel Server for Minecraft\n\n本视频为搬运视频，原作者：Hypixel Server for Minecraft（YouTube @hypixel）\n原视频：https://youtu.be/-U6dC4Xhf9c",
@@ -1282,6 +1396,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277679361008336920",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277679361008336920",
     "title": "【Hypixel官方短视频】起床战争 v1.10 现已推出！具有新的梦想模式：一张起床战争等等！",
     "text": "https://www.youtube.com/shorts/XpA_6-K4ats\n本视频转载自YouTube，原始上传时间：20250915，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1301,6 +1417,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277679352418402311",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277679352418402311",
     "title": "【Hypixel官方短视频】跟着节拍“赢得”一场Hypixel起床战争游戏！ 🌟",
     "text": "https://www.youtube.com/shorts/R3c6Sln-WfY\n本视频转载自YouTube，原始上传时间：20250926，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1320,6 +1438,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277679322331611138",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277679322331611138",
     "title": "【Hypixel官方短视频】看看这个 Hypixel 房屋建筑：VaruxOmega 设计的 Despa 王国！",
     "text": "https://www.youtube.com/shorts/M0GfQaSKQEA\n本视频转载自YouTube，原始上传时间：20250905，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1339,6 +1459,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277679124798767144",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277679124798767144",
     "title": "【Hypixel官方短视频】别担心，我们有杰瑞起床战争防御😌。",
     "text": "https://www.youtube.com/shorts/RhOU9N89ivM\n本视频转载自YouTube，原始上传时间：20250912，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1358,6 +1480,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277679086158741524",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277679086158741524",
     "title": "【Hypixel官方短视频】看看 Sinple 设计的这款水生 Hypixel SkyBlock 岛展示柜！ 🐠",
     "text": "https://www.youtube.com/shorts/kGvKs3489Gw\n本视频转载自YouTube，原始上传时间：20250822，UP主：Hypixel Server for Minecraft\n\n本视频为搬运视频，原作者：Hypixel Server for Minecraft（YouTube @hypixel）\n原视频：https://youtu.be/kGvKs3489Gw",
@@ -1377,6 +1501,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277679026000887817",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277679026000887817",
     "title": "【Hypixel官方短视频】这就是理想的轻松日玩 Hypixel 的样子",
     "text": "https://www.youtube.com/shorts/NBE1KwgGZFU\n本视频转载自YouTube，原始上传时间：20250830，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1396,6 +1522,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277678927237611545",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277678927237611545",
     "title": "【Hypixel官方短视频】当你不小心说“精确终结者”而不是“完美”时😔💔#hypixel",
     "text": "https://www.youtube.com/shorts/w6e79JBKIu8\n本视频转载自YouTube，原始上传时间：20250827，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1415,6 +1543,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277292509035233280",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277292509035233280",
     "title": "【Hypixel官方短视频】有牛肉吗？在《决斗：战争与灵魂》中解决它，现已推出！",
     "text": "https://www.youtube.com/shorts/Hw_74RbENR0\n本视频转载自YouTube，原始上传时间：20250813，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1434,6 +1564,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277292178311217174",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277292178311217174",
     "title": "【Hypixel官方短视频】你会选择哪个泳池派对？ ☀️",
     "text": "https://www.youtube.com/shorts/GwdZOrUf6P8\n本视频转载自YouTube，原始上传时间：20250818，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1453,6 +1585,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277292096699498500",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277292096699498500",
     "title": "【Hypixel官方短视频】等一下，这两个玩家真的在决斗..🤺",
     "text": "https://www.youtube.com/shorts/Zu7Gcbtejmg\n本视频转载自YouTube，原始上传时间：20250811，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1472,6 +1606,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277291937778368517",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277291937778368517",
     "title": "【Hypixel官方短视频】看看这个迷你空岛战争烧焦的建筑延时摄影！ 🔥",
     "text": "https://www.youtube.com/shorts/L_D4q9V6f_c\n本视频转载自YouTube，原始上传时间：20250728，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1491,6 +1627,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277291933515907091",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277291933515907091",
     "title": "【Hypixel官方短视频】玩谋杀之谜时，没有人可以信任🥀",
     "text": "https://www.youtube.com/shorts/HU-4c4ow2-M\n本视频转载自YouTube，原始上传时间：20250808，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1510,6 +1648,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277291890560991250",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277291890560991250",
     "title": "【Hypixel官方短视频】我们希望你🫵提交剪辑！在 Hypixel 论坛中查找剪辑提交内容！",
     "text": "https://www.youtube.com/shorts/VtQuMmoKabA\n本视频转载自YouTube，原始上传时间：20250730，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1529,6 +1669,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277291869063086085",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277291869063086085",
     "title": "【Hypixel官方短视频】在镜头外做了一些工作...🪓",
     "text": "https://www.youtube.com/shorts/eyHoKw2v7eY\n本视频转载自YouTube，原始上传时间：20250724，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1548,6 +1690,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277291787456610304",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277291787456610304",
     "title": "【Hypixel官方短视频】你接听电话吗？ 📞",
     "text": "https://www.youtube.com/shorts/1AtK8mZvu9w\n本视频转载自YouTube，原始上传时间：20250802，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1567,6 +1711,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277291744526860322",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277291744526860322",
     "title": "【Hypixel官方短视频】水肺模拟器现已推出！ 🐟 现在就来看看吧！",
     "text": "https://www.youtube.com/shorts/5NAUorqt4WY\n本视频转载自YouTube，原始上传时间：20250716，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1586,6 +1732,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277291714459992072",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277291714459992072",
     "title": "【Hypixel官方短视频】在此 Hypixel 艺术家展示中欣赏 Coco 的一些创意作品！ 🐝",
     "text": "https://www.youtube.com/shorts/ulbvFZF86d4\n本视频转载自YouTube，原始上传时间：20250719，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1605,6 +1753,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277291697279074311",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277291697279074311",
     "title": "【Hypixel官方短视频】你已经砍掉它了 - Hypixel SkyBlock：伐木更新就在这里！",
     "text": "https://www.youtube.com/shorts/2VJBneItCKQ\n本视频转载自YouTube，原始上传时间：20250625，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1624,6 +1774,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277291551229214736",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277291551229214736",
     "title": "【Hypixel官方短视频】选择你的小鸡骑师战士：A、B、C 还是 D？",
     "text": "https://www.youtube.com/shorts/cVcoX-Aw4-k\n本视频转载自YouTube，原始上传时间：20250714，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1643,6 +1795,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277291499689607192",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277291499689607192",
     "title": "【Hypixel官方短视频】Hypixel 正值夏季！ 🌞",
     "text": "https://www.youtube.com/shorts/batQ_8ju_ds\n本视频转载自YouTube，原始上传时间：20250627，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1662,6 +1816,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277291486827773955",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277291486827773955",
     "title": "【Hypixel官方短视频】在这场建造之战中你最喜欢哪种螃蟹建造？ 🦀",
     "text": "https://www.youtube.com/shorts/KWuTMmCsGKU\n本视频转载自YouTube，原始上传时间：20250630，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1681,6 +1837,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277291418099908615",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277291418099908615",
     "title": "【Hypixel官方短视频】除了伐木什么都可以——等等🤯",
     "text": "https://www.youtube.com/shorts/kw8tSqLRRQ0\n本视频转载自YouTube，原始上传时间：20250710，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1700,6 +1858,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277291362260090887",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277291362260090887",
     "title": "【Hypixel官方短视频】在凉爽的夏日里，没有什么比《Hypixel Disasters》更好的了🏖️",
     "text": "https://www.youtube.com/shorts/0UMUG8WTeHk\n本视频转载自YouTube，原始上传时间：20250706，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1719,6 +1879,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277291293566828553",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277291293566828553",
     "title": "【Hypixel官方短视频】我们听说你喜欢树，所以评论一下你最喜欢哪种树建筑🌲",
     "text": "https://www.youtube.com/shorts/FueyCQhWjb4\n本视频转载自YouTube，原始上传时间：20250610，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1738,6 +1900,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277291263459065911",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277291263459065911",
     "title": "【Hypixel官方短视频】今天就是这一天了！伐木更新：Galatea 现已在 Hypixel SkyBlock 上线！",
     "text": "https://www.youtube.com/shorts/XK75RQaD5qo\n本视频转载自YouTube，原始上传时间：20250623，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1757,6 +1921,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277291057344675859",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277291057344675859",
     "title": "【Hypixel官方短视频】看看这个《SkyWars Build Timelapse》！ 🌵",
     "text": "https://www.youtube.com/shorts/Mv85WOIZ8yM\n本视频转载自YouTube，原始上传时间：20250516，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1776,6 +1942,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277291018679484419",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277291018679484419",
     "title": "【Hypixel官方短视频】《Hypixel SkyBlock：伐木》预告片将于明天在 YouTube 上首映。 🌳",
     "text": "https://www.youtube.com/shorts/h5YnIWDUqFw\n本视频转载自YouTube，原始上传时间：20250602，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1795,6 +1963,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277290932749729814",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277290932749729814",
     "title": "【Hypixel官方短视频】我们出去走走，这就是我们发现的👀",
     "text": "https://www.youtube.com/shorts/TMsC027iYSk\n本视频转载自YouTube，原始上传时间：20250530，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1814,6 +1984,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277290889794813954",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277290889794813954",
     "title": "【Hypixel官方短视频】在我的伐木工弧里🪓",
     "text": "https://www.youtube.com/shorts/NTQFB99owXQ\n本视频转载自YouTube，原始上传时间：20250601，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1833,6 +2005,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277290855432978432",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277290855432978432",
     "title": "【Hypixel官方短视频】看看这个空岛战争 1v1！访问 Hypixel 论坛提交你自己的！",
     "text": "https://www.youtube.com/shorts/cDjA2v9RSmQ\n本视频转载自YouTube，原始上传时间：20250513，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1852,6 +2026,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277290735221080086",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277290735221080086",
     "title": "【Hypixel官方短视频】每天玩 1 分钟 Hypixel SkyBlock 🙂‍↕️",
     "text": "https://www.youtube.com/shorts/rKsbwbvg54E\n本视频转载自YouTube，原始上传时间：20250520，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1871,6 +2047,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277290730911432709",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277290730911432709",
     "title": "【Hypixel官方短视频】为传奇的绵羊战争地图打造传奇的构建延时摄影🐑#hypixel",
     "text": "https://www.youtube.com/shorts/0RfhXMvu-lU\n本视频转载自YouTube，原始上传时间：20250510，UP主：Hypixel Server for Minecraft\n\n本视频为搬运视频，原作者：Hypixel Server for Minecraft（YouTube @hypixel）\n原视频：https://youtu.be/0RfhXMvu-lU",
@@ -1890,6 +2068,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277290713710592002",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277290713710592002",
     "title": "【Hypixel官方短视频】每天玩 1 分钟 Hypixel SkyBlock。这是一个好的开始吗？",
     "text": "https://www.youtube.com/shorts/LUfH9dy73LA\n本视频转载自YouTube，原始上传时间：20250508，UP主：Hypixel Server for Minecraft\n\n本视频为搬运视频，原作者：Hypixel Server for Minecraft（YouTube @hypixel）\n原视频：https://youtu.be/LUfH9dy73LA",
@@ -1909,6 +2089,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277290653576855553",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277290653576855553",
     "title": "【Hypixel官方短视频】只是一个悠闲的杰瑞在种一棵树🥰🌳#minecraft",
     "text": "https://www.youtube.com/shorts/LIP38SQ3odw\n本视频转载自YouTube，原始上传时间：20250529，UP主：Hypixel Server for Minecraft\n\n本视频为搬运视频，原作者：Hypixel Server for Minecraft（YouTube @hypixel）\n原视频：https://youtu.be/LIP38SQ3odw",
@@ -1928,6 +2110,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277290563417145352",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277290563417145352",
     "title": "【Hypixel官方短视频】我们对阵 100 名玩家？轻松。",
     "text": "https://www.youtube.com/shorts/xvTDn_cSb74\n本视频转载自YouTube，原始上传时间：20250506，UP主：Hypixel Server for Minecraft\n\n本视频为搬运视频，原作者：Hypixel Server for Minecraft（YouTube @hypixel）\n原视频：https://youtu.be/xvTDn_cSb74",
@@ -1947,6 +2131,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277290430268964869",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277290430268964869",
     "title": "【Hypixel官方短视频】再次回到另一张《Build Timelapse：SkyWars Railwork》地图！ 🚂",
     "text": "https://www.youtube.com/shorts/sEe_JLZnaRo\n本视频转载自YouTube，原始上传时间：20250502，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1966,6 +2152,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277290279925186567",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277290279925186567",
     "title": "【Hypixel官方短视频】观看这部 Minecraft 电影动画，庆祝 Hypixel 成立 12 周年！",
     "text": "https://www.youtube.com/shorts/eu9U6q_zAxc\n本视频转载自YouTube，原始上传时间：20250330，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -1985,6 +2173,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277290254132314112",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277290254132314112",
     "title": "【Hypixel官方短视频】水灾是我最大的敌人💔",
     "text": "https://www.youtube.com/shorts/vxAkMEoRETM\n本视频转载自YouTube，原始上传时间：20250421，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -2004,6 +2194,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277290232697323525",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277290232697323525",
     "title": "【Hypixel官方短视频】SkyWars：天使的重生更新就在这里！",
     "text": "https://www.youtube.com/shorts/VuZm6RD2F6A\n本视频转载自YouTube，原始上传时间：20250407，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -2023,6 +2215,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277290202615775233",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277290202615775233",
     "title": "【Hypixel官方短视频】12周年庆和复活节活动终于来了！",
     "text": "https://www.youtube.com/shorts/iFy8hvOwEhc\n本视频转载自YouTube，原始上传时间：20250408，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -2042,6 +2236,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277290078091083781",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277290078091083781",
     "title": "【Hypixel官方短视频】你在滚动吗？在这里停留片刻，旅行者。",
     "text": "https://www.youtube.com/shorts/fyhnYd3AnJY\n本视频转载自YouTube，原始上传时间：20250425，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -2061,6 +2257,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277290047965495299",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277290047965495299",
     "title": "【Hypixel官方短视频】Hypixel 跑酷：完美平衡😌",
     "text": "https://www.youtube.com/shorts/CWLCa3yOKBA\n本视频转载自YouTube，原始上传时间：20250417，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -2080,6 +2278,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277289987839098881",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277289987839098881",
     "title": "【Hypixel官方短视频】隆重推出... Hypixel 的新排名！",
     "text": "https://www.youtube.com/shorts/N0GxA93-pPU\n本视频转载自YouTube，原始上传时间：20250401，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -2099,6 +2299,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277289889107279891",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277289889107279891",
     "title": "【Hypixel官方短视频】起床战争玩家：火石与钢铁🗣️",
     "text": "https://www.youtube.com/shorts/d-k_vcyUesc\n本视频转载自YouTube，原始上传时间：20250411，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -2118,6 +2320,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277289588459569160",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277289588459569160",
     "title": "【Hypixel官方短视频】Backwater Bayou 更新现已在 Hypixel SkyBlock 上线！ 🎣🐟",
     "text": "https://www.youtube.com/shorts/on1K7kjxnxA\n本视频转载自YouTube，原始上传时间：20250318，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -2137,6 +2341,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277289532612411397",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277289532612411397",
     "title": "【Hypixel官方短视频】即将到来：灾难更新 📣🚨 包含新的灾难、地图等！",
     "text": "https://www.youtube.com/shorts/GsBENv0yXSc\n本视频转载自YouTube，原始上传时间：20250218，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -2156,6 +2362,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277289498257915910",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277289498257915910",
     "title": "【Hypixel官方短视频】隆重推出迷你空岛战争！准备好在 4 人大厅等场所战斗！ ⚔️",
     "text": "https://www.youtube.com/shorts/8Rk9fNQPXtg\n本视频转载自YouTube，原始上传时间：20250325，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -2175,6 +2383,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277289347916234755",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277289347916234755",
     "title": "【Hypixel官方短视频】顺便说一句，这是你在 Bed Wars 中扔出 50 个火球后清理的人。",
     "text": "https://www.youtube.com/shorts/DlaVftpW3U4\n本视频转载自YouTube，原始上传时间：20250310，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -2194,6 +2404,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277289296376627204",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277289296376627204",
     "title": "【Hypixel官方短视频】评价一下《Bed Wars》普通玩家的时尚趋势⭐️",
     "text": "https://www.youtube.com/shorts/Mq2xmikLjUc\n本视频转载自YouTube，原始上传时间：20250321，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -2213,6 +2425,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277289158907265031",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277289158907265031",
     "title": "【Hypixel官方短视频】准备好捕捉这个渔获吧，回水河口更新即将完成！#hypixel",
     "text": "https://www.youtube.com/shorts/vv8ONbfYO6A\n本视频转载自YouTube，原始上传时间：20250314，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -2232,6 +2446,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277289085932666889",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277289085932666889",
     "title": "【Hypixel官方短视频】说实话..你完成了大厅钓鱼成就了吗？ 🎣",
     "text": "https://www.youtube.com/shorts/6-oE3PKEroE\n本视频转载自YouTube，原始上传时间：20250304，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -2251,6 +2467,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277288991445483527",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277288991445483527",
     "title": "【Hypixel官方短视频】突发新闻：来自 Hypixel Bed Wars 玩家的不幸悲剧😔#hypixel",
     "text": "https://www.youtube.com/shorts/dXHbM38mn9c\n本视频转载自YouTube，原始上传时间：20250220，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -2270,6 +2488,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277288974237302786",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277288974237302786",
     "title": "【Hypixel官方短视频】标记一位总是在 Build Battle 中获得第一名的朋友🏠",
     "text": "https://www.youtube.com/shorts/px5niymzw1A\n本视频转载自YouTube，原始上传时间：20250227，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -2289,6 +2509,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1277288845416595463",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1277288845416595463",
     "title": "【Hypixel官方短视频】这是终极 Hypixel 起床战争防御",
     "text": "https://www.youtube.com/shorts/0xekSfwnzOc\n本视频转载自YouTube，原始上传时间：20250224，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -2308,6 +2530,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276916738042101781",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276916738042101781",
     "title": "【Hypixel官方短视频】《海豹之年》现已在 Hypixel SkyBlock 推出！ 🦭#hypixel",
     "text": "https://www.youtube.com/shorts/s9YNo-1KYrA\n本视频转载自YouTube，原始上传时间：20250211，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -2327,6 +2551,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276916596319715337",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276916596319715337",
     "title": "【Hypixel官方短视频】真是一场灾难，对吗？",
     "text": "https://www.youtube.com/shorts/CBkjQrpl3rc\n本视频转载自YouTube，原始上传时间：20250213，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -2346,6 +2572,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276916493241548823",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276916493241548823",
     "title": "【Hypixel官方短视频】你和我在一个随机的周五",
     "text": "https://www.youtube.com/shorts/u47jsIkIQ1I\n本视频转载自YouTube，原始上传时间：20250207，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
@@ -2365,6 +2593,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276881940207632391",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276881940207632391",
     "title": "【Minecraft官方短视频】有人更重要",
     "text": "https://www.youtube.com/shorts/O0G7RbwI_ZM\n本视频转载自YouTube，原始上传时间：20261128，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/O0G7RbwI_ZM",
@@ -2384,6 +2614,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276881935928393751",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276881935928393751",
     "title": "【Minecraft官方短视频】今日收获",
     "text": "https://www.youtube.com/shorts/aRsaW4zMw54\n本视频转载自YouTube，原始上传时间：20261127，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
@@ -2403,6 +2635,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276881888646004736",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276881888646004736",
     "title": "【Minecraft官方短视频】为什么总是这样？",
     "text": "https://www.youtube.com/shorts/kXxvvECTzw0\n本视频转载自YouTube，原始上传时间：20261129，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/kXxvvECTzw0",
@@ -2422,6 +2656,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276881682523226119",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276881682523226119",
     "title": "【Minecraft官方短视频】哪一个会是你的？",
     "text": "https://www.youtube.com/shorts/OoErNC0z520\n本视频转载自YouTube，原始上传时间：20261126，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
@@ -2441,6 +2677,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276881682492817426",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276881682492817426",
     "title": "【Minecraft官方短视频】你会选择哪个基地？",
     "text": "https://www.youtube.com/shorts/7ZqkfxuemWU\n本视频转载自YouTube，原始上传时间：20261123，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/7ZqkfxuemWU",
@@ -2460,6 +2698,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276881536477560854",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276881536477560854",
     "title": "【Minecraft官方短视频】他们让一切变得更好",
     "text": "https://www.youtube.com/shorts/D7w16EP409g\n本视频转载自YouTube，原始上传时间：20261121，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
@@ -2479,6 +2719,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276881532172107776",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276881532172107776",
     "title": "【Minecraft官方短视频】它在哪里？！？！",
     "text": "https://www.youtube.com/shorts/ErIB1rWIitQ\n本视频转载自YouTube，原始上传时间：20261122，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
@@ -2498,6 +2740,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276881497832292355",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276881497832292355",
     "title": "【Minecraft官方短视频】POV：你有一个最喜欢的生物群系",
     "text": "https://www.youtube.com/shorts/vUj1480vLU8\n本视频转载自YouTube，原始上传时间：20261117，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
@@ -2517,6 +2761,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276881476357455891",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276881476357455891",
     "title": "【Minecraft官方短视频】玩得超开心",
     "text": "https://www.youtube.com/shorts/CBwbzoPRnUE\n本视频转载自YouTube，原始上传时间：20261120，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/CBwbzoPRnUE",
@@ -2536,6 +2782,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276881424832528390",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276881424832528390",
     "title": "【Minecraft官方短视频】永远在一起",
     "text": "https://www.youtube.com/shorts/7j6XGxArsfU\n本视频转载自YouTube，原始上传时间：20261119，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
@@ -2555,6 +2803,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276881377582645249",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276881377582645249",
     "title": "【Minecraft官方短视频】基岩中的副手！ ✅",
     "text": "https://www.youtube.com/shorts/6Uc11RCwXZI\n本视频转载自YouTube，原始上传时间：20261114，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/6Uc11RCwXZI",
@@ -2574,6 +2824,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276881364683063333",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276881364683063333",
     "title": "【Minecraft官方短视频】别误会，不是我挑事",
     "text": "https://www.youtube.com/shorts/JRq2K81D1gc\n本视频转载自YouTube，原始上传时间：20261107，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
@@ -2593,6 +2845,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276881321710321685",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276881321710321685",
     "title": "【Minecraft官方短视频】最酷的游戏更新终于有名字了！",
     "text": "https://www.youtube.com/shorts/lOZdBywFfKc\n本视频转载自YouTube，原始上传时间：20261115，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/lOZdBywFfKc",
@@ -2612,6 +2866,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276881313170718726",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276881313170718726",
     "title": "【Minecraft官方短视频】新的投掷武器警报！",
     "text": "https://www.youtube.com/shorts/ySaY4J72kEs\n本视频转载自YouTube，原始上传时间：20261114，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/ySaY4J72kEs",
@@ -2631,6 +2887,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276881145660702740",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276881145660702740",
     "title": "【Minecraft官方短视频】你和谁？",
     "text": "https://www.youtube.com/shorts/blMFy8P6ORU\n本视频转载自YouTube，原始上传时间：20261108，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
@@ -2650,6 +2908,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276881076925497346",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276881076925497346",
     "title": "【Minecraft官方短视频】你敢进去吗？",
     "text": "https://www.youtube.com/shorts/KGIGpi07EEM\n本视频转载自YouTube，原始上传时间：20261031，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
@@ -2669,6 +2929,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276881064058421264",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276881064058421264",
     "title": "【Minecraft官方短视频】即将到来的游戏更新的最终特性！",
     "text": "https://www.youtube.com/shorts/XJlkhdX7a0s\n本视频转载自YouTube，原始上传时间：20261103，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/XJlkhdX7a0s",
@@ -2688,6 +2950,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276881012511473698",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276881012511473698",
     "title": "【Minecraft官方短视频】《我的世界地下城 II》中有哪些精彩内容？",
     "text": "https://www.youtube.com/shorts/SWG_2mVIgjI\n本视频转载自YouTube，原始上传时间：20261106，UP主：Minecraft\n\nThe journey continues at TwitchCon on November 15 at 10:35 AM PT.\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/SWG_2mVIgjI",
@@ -2707,6 +2971,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276880991010422792",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276880991010422792",
     "title": "【Minecraft官方短视频】你的英雄就在这里！",
     "text": "https://www.youtube.com/shorts/rGwR9EuoD20\n本视频转载自YouTube，原始上传时间：20261029，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
@@ -2726,6 +2992,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276880952372494343",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276880952372494343",
     "title": "【Minecraft官方短视频】太优雅了！",
     "text": "https://www.youtube.com/shorts/W3r9fyws0dw\n本视频转载自YouTube，原始上传时间：20261101，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
@@ -2745,6 +3013,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276880948056555541",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276880948056555541",
     "title": "【Minecraft官方短视频】有人在门口？！",
     "text": "https://www.youtube.com/shorts/O-R8JoZa-Q4\n本视频转载自YouTube，原始上传时间：20261030，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
@@ -2764,6 +3034,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276880819241091072",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276880819241091072",
     "title": "【Minecraft官方短视频】《我的世界》重返圣地亚哥 TwitchCon！",
     "text": "https://www.youtube.com/shorts/3U4EcRwUiWc\n本视频转载自YouTube，原始上传时间：20261029，UP主：Minecraft\n\nThere will be Announcements, Live PvP, Speedruns, Creator competitions, Panels and more! See you November 13-15! https://aka.ms/TwitchConNov2026\n\n本视频为搬运视频，原作者：Minecraf",
@@ -2783,6 +3055,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276880750498545682",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276880750498545682",
     "title": "【Minecraft官方短视频】新的雪地功能即将到来！",
     "text": "https://www.youtube.com/shorts/hj-xkb75YZA\n本视频转载自YouTube，原始上传时间：20261027，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/hj-xkb75YZA",
@@ -2802,6 +3076,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276880733300850690",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276880733300850690",
     "title": "【Minecraft官方短视频】你忠诚的狼",
     "text": "https://www.youtube.com/shorts/5E5LLzKH_BI\n本视频转载自YouTube，原始上传时间：20261025，UP主：Minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/5E5LLzKH_BI",
@@ -2821,6 +3097,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276880686078230529",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276880686078230529",
     "title": "【Minecraft官方短视频】当兄弟姐妹玩《我的世界》时",
     "text": "https://www.youtube.com/shorts/B896_dClqzU\n本视频转载自YouTube，原始上传时间：20261024，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/B896_dClqzU",
@@ -2840,6 +3118,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276880630257287187",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276880630257287187",
     "title": "【Minecraft官方短视频】新的冰霜建筑方块即将推出！",
     "text": "https://www.youtube.com/shorts/3q9Bbc7cuQQ\n本视频转载自YouTube，原始上传时间：20261020，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/3q9Bbc7cuQQ",
@@ -2859,6 +3139,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276880583003209730",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276880583003209730",
     "title": "【Minecraft官方短视频】我的世界地下城 II 预告片",
     "text": "https://www.youtube.com/shorts/qOqL8NsmzmE\n本视频转载自YouTube，原始上传时间：20260929，UP主：Minecraft\n\n#MinecraftDungeonsII #MinecraftDungeons2 #MinecraftDungeonsIItrailer #MinecraftDungeonsIIlaunchtrailer #MinecraftDungeonsIIgameplay, #MinecraftDungeonssequel #Minecraf",
@@ -2878,6 +3160,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276880544360038406",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276880544360038406",
     "title": "【Minecraft官方短视频】太软了！！！",
     "text": "https://www.youtube.com/shorts/BKrARLgls5U\n本视频转载自YouTube，原始上传时间：20261023，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
@@ -2897,6 +3181,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276880518547243016",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276880518547243016",
     "title": "【Minecraft官方短视频】你的鞘翅？！",
     "text": "https://www.youtube.com/shorts/L7mKYUbGGUU\n本视频转载自YouTube，原始上传时间：20261017，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/L7mKYUbGGUU",
@@ -2916,6 +3202,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276880445536993285",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276880445536993285",
     "title": "【Minecraft官方短视频】动作模式开启还是关闭？",
     "text": "https://www.youtube.com/shorts/sFB-gRa4iSw\n本视频转载自YouTube，原始上传时间：20261018，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/sFB-gRa4iSw",
@@ -2935,6 +3223,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276880329620062216",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276880329620062216",
     "title": "【Minecraft官方短视频】完全没料到",
     "text": "https://www.youtube.com/shorts/NEVGds5swT8\n本视频转载自YouTube，原始上传时间：20261016，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/NEVGds5swT8",
@@ -2954,6 +3244,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276880316724674564",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276880316724674564",
     "title": "【Minecraft官方短视频】我的世界说唱",
     "text": "https://www.youtube.com/shorts/jZqxxv6u0hU\n本视频转载自YouTube，原始上传时间：20261015，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
@@ -2973,6 +3265,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276880213611905025",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276880213611905025",
     "title": "【Minecraft官方短视频】新的冰霜功能正在测试中！",
     "text": "https://www.youtube.com/shorts/SIL0qWOm35I\n本视频转载自YouTube，原始上传时间：20261013，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/SIL0qWOm35I",
@@ -2992,6 +3286,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276880192180060165",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276880192180060165",
     "title": "【Minecraft官方短视频】冰霜功能正在测试中！",
     "text": "https://www.youtube.com/shorts/6rDZeJECF78\n本视频转载自YouTube，原始上传时间：20261006，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/6rDZeJECF78",
@@ -3011,6 +3307,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276880162112143368",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276880162112143368",
     "title": "【Minecraft官方短视频】SIFT 概念 ➔ 最终游戏",
     "text": "https://www.youtube.com/shorts/uy4ODVT6-fk\n本视频转载自YouTube，原始上传时间：20261002，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
@@ -3030,6 +3328,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276880157782573062",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276880157782573062",
     "title": "【Minecraft官方短视频】你玩过了吗？",
     "text": "https://www.youtube.com/shorts/9he0d0mwQZ0\n本视频转载自YouTube，原始上传时间：20260930，UP主：Minecraft\n\n#minecraft #minecraftdungeons2 #minecraftdungeons\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/9he0d0mwQZ0",
@@ -3049,6 +3349,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276880153471877161",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276880153471877161",
     "title": "【Minecraft官方短视频】光环📈",
     "text": "https://www.youtube.com/shorts/GpPG74nNR_0\n本视频转载自YouTube，原始上传时间：20261004，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
@@ -3068,6 +3370,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276880050395807752",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276880050395807752",
     "title": "【Minecraft官方短视频】精彩瞬间 - Minecraft LIVE 2026 年 9 月",
     "text": "https://www.youtube.com/shorts/pUbc3BD1tPc\n本视频转载自YouTube，原始上传时间：20260928，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
@@ -3087,6 +3391,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276879200023740417",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276879200023740417",
     "title": "【Minecraft官方短视频】你是“英雄”",
     "text": "https://www.youtube.com/shorts/d1l3jkw2eMs\n本视频转载自YouTube，原始上传时间：20261003，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/d1l3jkw2eMs",
@@ -3106,6 +3412,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276879195740307478",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276879195740307478",
     "title": "【Minecraft官方短视频】POV：你总是手忙脚乱",
     "text": "https://www.youtube.com/shorts/TgCZFUlHlog\n本视频转载自YouTube，原始上传时间：20261010，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
@@ -3125,6 +3433,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276879096934039577",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276879096934039577",
     "title": "【Minecraft官方短视频】停止滚动！",
     "text": "https://www.youtube.com/shorts/OtJzJBZ8DVs\n本视频转载自YouTube，原始上传时间：20261011，UP主：Minecraft\n\n#minecraftdungeons #minecraftdungeonsii #minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstren",
@@ -3144,6 +3454,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276878993841192968",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276878993841192968",
     "title": "【Minecraft官方短视频】新生物警报！",
     "text": "https://www.youtube.com/shorts/x8ZJS5HHdfE\n本视频转载自YouTube，原始上传时间：20260927，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
@@ -3163,6 +3475,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276878830670184482",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276878830670184482",
     "title": "【Minecraft官方短视频】音效包来袭！",
     "text": "https://www.youtube.com/shorts/mTHdBKYQnE0\n本视频转载自YouTube，原始上传时间：20260927，UP主：Minecraft\n\n#minecraft #minecraftsounds\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/mTHdBKYQnE0",
@@ -3182,6 +3496,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276878817745436695",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276878817745436695",
     "title": "【Minecraft官方短视频】Minecraft 即将迎来一个新的生物群落！",
     "text": "https://www.youtube.com/shorts/Cc6mUPJL6yk\n本视频转载自YouTube，原始上传时间：20260926，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
@@ -3201,6 +3517,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276878813450469384",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276878813450469384",
     "title": "【Minecraft官方短视频】你来吗？",
     "text": "https://www.youtube.com/shorts/wVqhXvYvsDQ\n本视频转载自YouTube，原始上传时间：20260928，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
@@ -3220,6 +3538,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1276878804895137796",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1276878804895137796",
     "title": "【Minecraft官方短视频】Minecraft Live 即将上线……今天！",
     "text": "https://www.youtube.com/shorts/ZXEPAI4MCiQ\n本视频转载自YouTube，原始上传时间：20260926，UP主：Minecraft\n\n#minecraft #minecraftlive\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/ZXEPAI4MCiQ",
@@ -3239,6 +3559,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1275806725219287042",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1275806725219287042",
     "title": "【直播回放】Hypixel 2026年11月29日20点场-1",
     "text": "",
@@ -3258,6 +3580,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1275806587787673603",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1275806587787673603",
     "title": "【直播回放】Hypixel 2026年11月29日20点场-2",
     "text": "",
@@ -3277,6 +3601,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1275806119602683909",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1275806119602683909",
     "title": "【直播回放】Hypixel 2026年11月29日20点场-3",
     "text": "",
@@ -3296,6 +3622,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1273195071574900745",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1273195071574900745",
     "title": "【直播回放】来福日常~~ 2026年11月21日20点场",
     "text": "",
@@ -3315,6 +3643,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1270615905050558467",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1270615905050558467",
     "title": "【直播回放】来福日常~~玩bingo 2026年11月14日19点场",
     "text": "",
@@ -3334,6 +3664,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1268027349750775812",
+    "type": "DYNAMIC_TYPE_FORWARD",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1268027349750775812",
     "title": "",
     "text": "救命我发现我最后一个小时没刷新出来弹幕导致我没看到[大哭]\n然后最后一个小时我闭麦忘记开了[大哭]\n\n对不起第一次开播不熟，求求各位原谅我[大哭]",
@@ -3371,6 +3703,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1268012579358244873",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1268012579358244873",
     "title": "【直播回放】一起来玩bingo！ 2026年11月07日19点场",
     "text": "",
@@ -3390,6 +3724,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1264339566270087176",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1264339566270087176",
     "title": "【1v6猎人游戏全程（追杀视角）】水鱼拉完了！（？！区区？！）",
     "text": "水鱼拉完了！",
@@ -3409,6 +3745,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1252052863104843785",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1252052863104843785",
     "title": "【Minecraft官方短视频】你能找出10个错误吗？",
     "text": "https://www.youtube.com/watch?v=rNzz_U0NgSI\n本视频转载自YouTube，原始上传时间：20260920，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingv",
@@ -3428,6 +3766,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1252050088597913601",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1252050088597913601",
     "title": "【Minecraft官方短视频】你会加入他们吗?",
     "text": "https://www.youtube.com/watch?v=9xjrC6nOZPc\n本视频转载自YouTube，原始上传时间：20260925，UP主：Minecraft\n\n#minecraft #minecraftlive",
@@ -3447,6 +3787,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1252049882389151768",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1252049882389151768",
     "title": "【Minecraft官方短视频】曾经有过一只鸡……",
     "text": "https://www.youtube.com/watch?v=F-krrMBXtko\n本视频转载自YouTube，原始上传时间：20260923，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingv",
@@ -3466,6 +3808,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1252048220242051072",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1252048220242051072",
     "title": "【Minecraft官方短视频】来雪球大战？",
     "text": "https://www.youtube.com/watch?v=-NvmHU3s9MI\n本视频转载自YouTube，原始上传时间：20260924，UP主：Minecraft\n\n#minecraft #minecraftlive",
@@ -3485,6 +3829,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1249776358664437764",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1249776358664437764",
     "title": "【Minecraft官方短视频】悬浮树的视角",
     "text": "https://www.youtube.com/watch?v=YeqXWz83ufU\n本视频转载自YouTube，原始上传时间：20260918，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingv",
@@ -3504,6 +3850,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1249775684343037977",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1249775684343037977",
     "title": "【Minecraft官方短视频】你那个“小贴士助手”朋友",
     "text": "https://www.youtube.com/watch?v=gfvjdKoEWCA\n本视频转载自YouTube，原始上传时间：20260913，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos",
@@ -3523,6 +3871,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1249775229058678806",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1249775229058678806",
     "title": "【Minecraft官方短视频】你能别在坐垫上转了吗",
     "text": "https://www.youtube.com/watch?v=s4QfjCkDXtA\n本视频转载自YouTube，原始上传时间：20260916，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingv",
@@ -3542,6 +3892,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1246833511454736393",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1246833511454736393",
     "title": "【Minecraft官方短视频】奔赴荒野即将到来……",
     "text": "https://www.youtube.com/watch?v=pX5w2cyZnCA\n本视频转载自YouTube，原始上传时间：20260910，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #wildernessbound",
@@ -3561,6 +3913,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1246833429906980882",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1246833429906980882",
     "title": "【Minecraft官方短视频】又做梦了，梦见经验自由了",
     "text": "https://www.youtube.com/watch?v=aURd5DtnnJY\n本视频转载自YouTube，原始上传时间：20260906，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingv",
@@ -3580,6 +3934,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1246833335393583112",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1246833335393583112",
     "title": "【Minecraft官方短视频】背包怎么又满了（哭",
     "text": "https://www.youtube.com/watch?v=muTYVC9Cgck\n本视频转载自YouTube，原始上传时间：20260908，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos",
@@ -3599,6 +3955,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1246831570142101511",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1246831570142101511",
     "title": "【Minecraft官方短视频】为我们的新更新命名！",
     "text": "https://www.youtube.com/watch?v=QKS7BAcKpm8\n本视频转载自YouTube，原始上传时间：20260905，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos",
@@ -3618,6 +3976,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1244633831068139536",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1244633831068139536",
     "title": "【Minecraft官方短视频】MINECRAFT DIGGING SONG",
     "text": "https://www.youtube.com/watch?v=OO1S6MMStZ4\n本视频转载自YouTube，原始上传时间：20260815，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingv",
@@ -3637,6 +3997,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1244633393028661256",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1244633393028661256",
     "title": "【Minecraft官方短视频】I DON'T HOLD GRUDGES...",
     "text": "https://www.youtube.com/watch?v=rhMnR-miCto\n本视频转载自YouTube，原始上传时间：20260814，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos",
@@ -3656,6 +4018,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1244631816757837833",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1244631816757837833",
     "title": "【Minecraft官方短视频】SAVE YOUR FRIEND OR GET DIAMONDS?",
     "text": "https://www.youtube.com/watch?v=Dy5NxZeAX0w\n本视频转载自YouTube，原始上传时间：20260826，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingv",
@@ -3675,6 +4039,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1244631030787211272",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1244631030787211272",
     "title": "【Minecraft官方短视频】IS THIS YOU?",
     "text": "https://www.youtube.com/watch?v=q79944OARbQ\n本视频转载自YouTube，原始上传时间：20260816，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingv",
@@ -3694,6 +4060,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1244630163203817488",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1244630163203817488",
     "title": "【Minecraft官方短视频】SKILL ISSUE?",
     "text": "https://www.youtube.com/watch?v=r5HKeVE0wMI\n本视频转载自YouTube，原始上传时间：20260818，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingv",
@@ -3713,6 +4081,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1244628952008359942",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1244628952008359942",
     "title": "【Minecraft官方短视频】20 MILLION VILLAGER SONG",
     "text": "https://www.youtube.com/watch?v=u-DCa0hyG-I\n本视频转载自YouTube，原始上传时间：20260824，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingv",
@@ -3732,6 +4102,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1244627968471334914",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1244627968471334914",
     "title": "【Minecraft官方短视频】IN YOUR REVENGE ERA?",
     "text": "https://www.youtube.com/watch?v=_iOimwXbqBY\n本视频转载自YouTube，原始上传时间：20260901，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingv",
@@ -3751,6 +4123,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1244627036440363016",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1244627036440363016",
     "title": "【Minecraft官方短视频】PROBLEM SOLVED",
     "text": "https://www.youtube.com/watch?v=G0jzV4GWldU\n本视频转载自YouTube，原始上传时间：20260829，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingv",
@@ -3770,6 +4144,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1244626198949003266",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1244626198949003266",
     "title": "【Minecraft官方短视频】IF MINECRAFT HAD RADIO...",
     "text": "https://www.youtube.com/watch?v=8aw1n9uuyXo\n本视频转载自YouTube，原始上传时间：20260828，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingv",
@@ -3789,6 +4165,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1244623703591878661",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1244623703591878661",
     "title": "【Minecraft官方短视频】MINECRAFT ELYTRA SONG",
     "text": "https://www.youtube.com/watch?v=9IjFFWiiQLc\n本视频转载自YouTube，原始上传时间：20260830，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingv",
@@ -3808,6 +4186,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1244622505266642953",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1244622505266642953",
     "title": "【Minecraft官方短视频】NEVER LET THEM KNOW YOUR NEXT MOVE",
     "text": "https://www.youtube.com/watch?v=tUoh5xCR9jE\n本视频转载自YouTube，原始上传时间：20260903，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos",
@@ -3827,6 +4207,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1244622432271073304",
+    "type": "DYNAMIC_TYPE_DRAW",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1244622432271073304",
     "text": "来福视频一时半会是剪不出来了，重操旧业搬一下视频",
     "likes": 2,
@@ -3845,6 +4227,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1244620877474037768",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1244620877474037768",
     "title": "【Minecraft官方短视频】THAT ONE LUCKY FRIEND",
     "text": "https://www.youtube.com/watch?v=PZB4DuQtQUw\n本视频转载自YouTube，原始上传时间：20260904，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingv",
@@ -3864,6 +4248,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1241883016241872899",
+    "type": "DYNAMIC_TYPE_DRAW",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1241883016241872899",
     "text": "视频什么的。。。我咕咕咕咕咕咕咕咕咕咕咕咕咕",
     "likes": 1,
@@ -3882,6 +4268,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1240724350001217592",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1240724350001217592",
     "title": "节食[来福S3第7场]",
     "text": "本场扣血计数：\n-0.5❤窒息\n-2❤近战攻击(卫道士)\n-1❤摔落\n-0.5❤摔落\n-0.5❤爆炸(烟花火箭)\n-0.5❤投射物攻击(掠夺者的箭)\n-0.5❤近战攻击(幼年僵尸)\n-0.5❤窒息\n+10❤任务奖励\n本场结束后刘拾叶剩余28.5❤",
@@ -3901,6 +4289,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1238891623060865030",
+    "type": "DYNAMIC_TYPE_FORWARD",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1238891623060865030",
     "title": "",
     "text": "演示完limit的血回满了，怎么就掉血了呢[吃瓜]",
@@ -3938,6 +4328,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1235324708551917589",
+    "type": "DYNAMIC_TYPE_DRAW",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1235324708551917589",
     "text": "如果顺利的话。。应该这周会把来福S3EP2的视频剪出来\n不顺利的话。。那就很不顺利了\n顺带一提，更新模组后，我ep5又没有录上语音[微笑]",
     "likes": 3,
@@ -4017,6 +4409,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1235255276084396087",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1235255276084396087",
     "title": "AAA黄金批发🍎[来福S3第5场]",
     "text": "https://lifesimulation.fandom.com/zh/wiki/S3_Secret_Life\n\n我现在是来福上最富有的玩家。\n\n本场扣血计数：\n-0.5❤窒息\n-0.5❤摔落\n-0.5❤摔落\n-1.5❤熔岩\n+3❤任务奖励\n本场结束后刘拾叶剩余30❤",
@@ -4036,6 +4430,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1229001597567107081",
+    "type": "DYNAMIC_TYPE_DRAW",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1229001597567107081",
     "text": "原谅我咕咕，感觉8月能剪出来第一期视频就不错了[笑哭]",
     "likes": 1,
@@ -4060,6 +4456,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1223826406774931492",
+    "type": "DYNAMIC_TYPE_DRAW",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1223826406774931492",
     "text": "新视频录上了，新视频路上了",
     "likes": 4,
@@ -4102,6 +4500,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1221617848664719397",
+    "type": "DYNAMIC_TYPE_FORWARD",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1221617848664719397",
     "title": "",
     "text": "开幕深板岩[支持]",
@@ -4139,6 +4539,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1221599895689887760",
+    "type": "DYNAMIC_TYPE_DRAW",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1221599895689887760",
     "text": "坏消息：素材录废了\n不是也没人告诉我flashback录制还有去设置里打开svc录制啊！\n什么叫你适配了但是需要我手动打开啊[藏狐]",
     "likes": 5,
@@ -4188,6 +4590,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1208526681013223432",
+    "type": "DYNAMIC_TYPE_DRAW",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1208526681013223432",
     "text": "好消息：新视频素材已经录完了\n坏消息：没时间剪\n\n如果这期效果还可以的话，以后应该会做成系列\n也是正式转向自制稿件了",
     "likes": 4,
@@ -4260,6 +4664,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1186292090557956117",
+    "type": "DYNAMIC_TYPE_FORWARD",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1186292090557956117",
     "title": "",
     "text": "又是一个四月，一个没有你的四月",
@@ -4291,6 +4697,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1172575768907087880",
+    "type": "DYNAMIC_TYPE_DRAW",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1172575768907087880",
     "text": "更好的合成配方，更好的生物掉落，更好附魔等数据包已上线官网，支持查看数据包具体内容\nwhwdzg.github.io/projects/modrinth",
     "likes": 2,
@@ -4309,6 +4717,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1170603820592398357",
+    "type": "DYNAMIC_TYPE_FORWARD",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1170603820592398357",
     "title": "",
     "text": "冷知识更好的合成配方中也有石头切圆石等功能[doge]",
@@ -4346,6 +4756,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1170000334748123174",
+    "type": "DYNAMIC_TYPE_DRAW",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1170000334748123174",
     "text": "[Phigros_phi]",
     "likes": 3,
@@ -4370,6 +4782,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1152751724581093395",
+    "type": "DYNAMIC_TYPE_DRAW",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1152751724581093395",
     "text": "新年快乐啊各位！[Phigros_诶嘿]",
     "likes": 5,
@@ -4394,6 +4808,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1152577305955008583",
+    "type": "DYNAMIC_TYPE_FORWARD",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1152577305955008583",
     "title": "",
     "text": "晚安05老师[大哭]",
@@ -4437,6 +4853,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1151801248344702979",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1151801248344702979",
     "title": "【Minecraft官方短视频】就再一个！",
     "text": "https://www.youtube.com/shorts/hjOXkONRnXA",
@@ -4456,6 +4874,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1151801033557540885",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1151801033557540885",
     "title": "【Minecraft官方短视频】联机时候的你是咋样的？",
     "text": "https://www.youtube.com/shorts/BmVHun09sw8",
@@ -4475,6 +4895,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1151800685667287042",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1151800685667287042",
     "title": "【Minecraft官方短视频】猜音效？",
     "text": "https://www.youtube.com/shorts/v_kGNhOKals",
@@ -4494,6 +4916,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1151800264746860569",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1151800264746860569",
     "title": "【Minecraft官方短视频】你觉得他们真的有机会吗",
     "text": "https://www.youtube.com/shorts/C-T-rfjSwOA",
@@ -4513,6 +4937,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1151798722895544354",
+    "type": "DYNAMIC_TYPE_AV",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1151798722895544354",
     "title": "【Minecraft官方短视频】他们的命运改变了！",
     "text": "https://www.youtube.com/shorts/IrOFOcTwG70",
@@ -4532,6 +4958,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1130568171267293202",
+    "type": "DYNAMIC_TYPE_FORWARD",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1130568171267293202",
     "title": "",
     "text": "群贤汇至这块",
@@ -4563,6 +4991,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1123954050467889159",
+    "type": "DYNAMIC_TYPE_DRAW",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1123954050467889159",
     "text": "更改一些原版附魔的效果和适用范围\nMCMOD：https://www.mcmod.cn/class/22543.html\nModrinth：https://modrinth.com/datapack/better-enchantment",
     "likes": 2,
@@ -4612,6 +5042,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1119905330807963656",
+    "type": "DYNAMIC_TYPE_DRAW",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1119905330807963656",
     "text": "更好的生物掉落1.2.4\n更好的合成配方1.9.1\n\n适配了1.21.9+版本的pack.mcmeta格式",
     "likes": 2,
@@ -4643,6 +5075,8 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
   },
   {
     "id": "1119380807974125593",
+    "type": "DYNAMIC_TYPE_DRAW",
+    "pinned": false,
     "url": "https://www.bilibili.com/opus/1119380807974125593",
     "text": "这几天看看有没有空，如果1.21.9/1.21.10需要重新适配的话会做一下适配（不需要适配直接可以用那我直接逃课）",
     "likes": 0,

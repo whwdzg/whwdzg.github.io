@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.35.0",
-  "description": "沧海水鱼内容站点 3.35.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.35.1",
+  "description": "沧海水鱼内容站点 3.35.1 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "f99b34835b9911132ccc4d2d9c1a319f170f728c",
-  "commitShort": "f99b348",
-  "commitTime": "2026-12-09T01:16:13+08:00",
-  "buildTime": "2026-12-08T17:44:04.382Z",
+  "commit": "9b979582dabffb5e1d5f00e1aa921214232c2bac",
+  "commitShort": "9b97958",
+  "commitTime": "2026-12-09T01:45:23+08:00",
+  "buildTime": "2026-12-09T13:56:24.045Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -71,6 +71,14 @@
     ]
   },
   "commits": [
+    {
+      "hash": "9b979582dabffb5e1d5f00e1aa921214232c2bac",
+      "short": "9b979582",
+      "time": "2026-12-09T01:45:23+08:00",
+      "author": "Alex Yang",
+      "subject": "feat: refresh homepage from live site data",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/9b979582dabffb5e1d5f00e1aa921214232c2bac"
+    },
     {
       "hash": "f99b34835b9911132ccc4d2d9c1a319f170f728c",
       "short": "f99b3483",
@@ -302,14 +310,6 @@
       "author": "Alex Yang",
       "subject": "feat: add Markdown mind map tool",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/96d327103e4dcc591366079370c7c63822e3acf0"
-    },
-    {
-      "hash": "8db7184ea2b2f398146e41844ea9a0cbd154e64d",
-      "short": "8db7184e",
-      "time": "2026-11-20T23:39:29+08:00",
-      "author": "Alex Yang",
-      "subject": "fix: portal image lightbox above video modal",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/8db7184ea2b2f398146e41844ea9a0cbd154e64d"
     }
   ]
 }

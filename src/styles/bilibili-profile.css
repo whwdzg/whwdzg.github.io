@@ -267,3 +267,58 @@ button.bili-comment-replies__more { border: 0; background: transparent; padding:
   text-overflow: ellipsis;
   white-space: nowrap;
 }
+
+/* Dynamic type filters */
+.bili-dynamic-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  margin-top: 12px;
+}
+.bili-dynamic-filters .chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  border: 1px solid var(--stroke);
+  border-radius: var(--r-pill);
+  background: var(--surface-2);
+  color: var(--text-3);
+  font-size: 9px;
+  transition: border-color var(--dur-fast) var(--ease), background var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
+}
+.bili-dynamic-filters .chip span { font-family: var(--font-mono); font-size: 7px; opacity: 0.75; }
+.bili-dynamic-filters .chip:hover { border-color: color-mix(in srgb, var(--accent) 38%, var(--stroke)); color: var(--text); }
+.bili-dynamic-filters .chip.is-active {
+  border-color: color-mix(in srgb, var(--accent) 48%, var(--stroke));
+  background: var(--accent-softer);
+  color: var(--accent);
+}
+.bili-dynamic-filters__count {
+  margin-left: auto;
+  color: var(--text-3);
+  font-family: var(--font-mono);
+  font-size: 8px;
+}
+.bili-dynamic-empty {
+  margin-top: 14px;
+  padding: 28px 16px;
+  border: 1px dashed var(--stroke);
+  border-radius: var(--r-lg);
+  color: var(--text-3);
+  font-size: 10px;
+  text-align: center;
+}
+.badge--pinned {
+  border-color: color-mix(in srgb, var(--accent) 34%, var(--stroke));
+  background: var(--accent-softer);
+  color: var(--accent);
+}
+
+.bili-dynamic-card__badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}

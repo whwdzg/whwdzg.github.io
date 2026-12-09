@@ -78,6 +78,14 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.35.1',
+    date: '2026-12-11',
+    items: [
+      'B 站动态增加置顶标识。',
+      '动态页支持图文 / 转发 / 视频筛选，默认只显示图文与转发。',
+    ],
+  },
+  {
     version: '3.35.0',
     date: '2026-12-11',
     items: [
