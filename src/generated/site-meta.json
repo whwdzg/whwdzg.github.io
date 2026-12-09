@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.35.1",
-  "description": "沧海水鱼内容站点 3.35.1 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.36.0",
+  "description": "沧海水鱼内容站点 3.36.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "9b979582dabffb5e1d5f00e1aa921214232c2bac",
-  "commitShort": "9b97958",
-  "commitTime": "2026-12-09T01:45:23+08:00",
-  "buildTime": "2026-12-09T13:56:24.045Z",
+  "commit": "572d9110f9f934e2facd4e1f989bd38816b3180f",
+  "commitShort": "572d911",
+  "commitTime": "2026-12-09T21:57:31+08:00",
+  "buildTime": "2026-12-09T14:20:29.940Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -71,6 +71,14 @@
     ]
   },
   "commits": [
+    {
+      "hash": "572d9110f9f934e2facd4e1f989bd38816b3180f",
+      "short": "572d9110",
+      "time": "2026-12-09T21:57:31+08:00",
+      "author": "Alex Yang",
+      "subject": "feat: mark pinned dynamics and add type filters",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/572d9110f9f934e2facd4e1f989bd38816b3180f"
+    },
     {
       "hash": "9b979582dabffb5e1d5f00e1aa921214232c2bac",
       "short": "9b979582",
@@ -302,14 +310,6 @@
       "author": "Alex Yang",
       "subject": "feat: add immersive PWA titlebar and header drag",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/64c8e56e2da63742a7716aa8bd78b67645ff9bff"
-    },
-    {
-      "hash": "96d327103e4dcc591366079370c7c63822e3acf0",
-      "short": "96d32710",
-      "time": "2026-11-21T00:14:32+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: add Markdown mind map tool",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/96d327103e4dcc591366079370c7c63822e3acf0"
     }
   ]
 }

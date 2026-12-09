@@ -1,7 +1,7 @@
 /** 哔哩哔哩个人主页 / Bilibili profile hub. */
-import { ArrowRightRegular, ArrowSyncRegular, CalendarLtrRegular, OpenRegular, PlayRegular } from '@fluentui/react-icons';
+import { ArrowRightRegular, ArrowSyncRegular, CalendarLtrRegular, MoviesAndTvRegular, OpenRegular, PlayRegular, StarRegular, VideoRegular } from '@fluentui/react-icons';
 import { Link } from '../lib/router';
-import { BILIBILI_PROFILE, BILIBILI_PROFILE_SYNCED_AT, BILIBILI_DYNAMICS } from '../data/bilibili-profile';
+import { BILIBILI_PROFILE, BILIBILI_PROFILE_SYNCED_AT, BILIBILI_DYNAMICS, BILIBILI_FAVORITES, BILIBILI_BANGUMI } from '../data/bilibili-profile';
 import { videos } from '../data/videos';
 import { formatDate, formatDateTime, formatViews, relativeTime } from '../lib/format';
 import { BilibiliTabs } from '../components/bilibili/BilibiliTabs';
@@ -158,6 +158,21 @@ export default function BilibiliProfilePage() {
               <Link to="/bilibili/columns/" className="bili-side-link">
                 <OpenRegular aria-hidden />
                 <span><strong>专栏</strong><small>{profile.articles} 篇 B 站专栏</small></span>
+                <ArrowRightRegular aria-hidden />
+              </Link>
+              <Link to="/bilibili/live/" className="bili-side-link">
+                <VideoRegular aria-hidden />
+                <span><strong>直播</strong><small>{profile.live.active ? '正在直播' : '直播间与回放'}</small></span>
+                <ArrowRightRegular aria-hidden />
+              </Link>
+              <Link to="/bilibili/favorites/" className="bili-side-link">
+                <StarRegular aria-hidden />
+                <span><strong>收藏夹</strong><small>{BILIBILI_FAVORITES.length} 个公开收藏夹</small></span>
+                <ArrowRightRegular aria-hidden />
+              </Link>
+              <Link to="/bilibili/bangumi/" className="bili-side-link">
+                <MoviesAndTvRegular aria-hidden />
+                <span><strong>订阅追番</strong><small>{BILIBILI_BANGUMI.length} 部追番</small></span>
                 <ArrowRightRegular aria-hidden />
               </Link>
             </div>

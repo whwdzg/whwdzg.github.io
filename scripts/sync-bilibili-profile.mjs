@@ -334,6 +334,82 @@ async function fetchDynamicComments(commentType, commentOid) {
   return list;
 }
 
+async function fetchFavorites() {
+  const data = await json('https://api.bilibili.com/x/v3/fav/folder/created/list-all?up_mid=' + MID);
+  const folders = Array.isArray(data?.list) ? data.list : [];
+  const result = [];
+  for (const folder of folders) {
+    let info = null;
+    let medias = [];
+    try {
+      const mediaData = await json('https://api.bilibili.com/x/v3/fav/resource/list?media_id=' + folder.id + '&pn=1&ps=20&platform=web');
+      info = mediaData?.info ?? null;
+      medias = (mediaData?.medias ?? []).map((media) => ({
+        id: String(media.id ?? ''),
+        title: String(media.title ?? ''),
+        cover: String(media.cover ?? '').replace(/^http:/, 'https:'),
+        url: media.bvid ? 'https://www.bilibili.com/video/' + media.bvid : 'https://www.bilibili.com/medialist/detail/ml' + folder.id,
+        bvid: String(media.bvid ?? ''),
+        duration: Number(media.duration ?? 0) || null,
+        author: String(media.upper?.name ?? ''),
+      })).filter((media) => media.title);
+    } catch (error) {
+      console.warn('[bilibili-profile] favorite folder ' + folder.id + ' failed: ' + error.message);
+    }
+    result.push({
+      id: String(folder.id),
+      fid: String(folder.fid ?? ''),
+      title: String(folder.title ?? ''),
+      intro: String(folder.intro ?? ''),
+      count: Number(folder.media_count ?? 0),
+      cover: String(info?.cover ?? medias[0]?.cover ?? '').replace(/^http:/, 'https:'),
+      url: 'https://www.bilibili.com/medialist/detail/ml' + folder.id,
+      medias,
+    });
+    await sleep(120);
+  }
+  return result;
+}
+
+async function fetchBangumi() {
+  const all = [];
+  let total = 0;
+  for (let pn = 1; pn <= 10; pn += 1) {
+    const data = await json('https://api.bilibili.com/x/space/bangumi/follow/list?type=1&follow_status=0&pn=' + pn + '&ps=30&vmid=' + MID);
+    const list = Array.isArray(data?.list) ? data.list : [];
+    total = Number(data?.total ?? total);
+    for (const item of list) {
+      all.push({
+        seasonId: String(item.season_id ?? ''),
+        mediaId: String(item.media_id ?? ''),
+        title: String(item.title ?? ''),
+        cover: String(item.cover ?? '').replace(/^http:/, 'https:'),
+        url: String(item.url ?? ('https://www.bilibili.com/bangumi/play/ss' + item.season_id)),
+        type: String(item.season_type_name ?? '番剧'),
+        badge: String(item.badge ?? ''),
+        total: Number(item.total_count ?? 0),
+        newEp: String(item.new_ep?.index_show ?? ''),
+        score: Number(item.rating?.score ?? 0) || null,
+        follow: Number(item.stat?.follow ?? 0),
+        isFinish: Boolean(item.is_finish),
+      });
+    }
+    if (!list.length || all.length >= total) break;
+    await sleep(120);
+  }
+  return all;
+}
+
+function previousArray(name) {
+  try {
+    const text = readFileSync(OUTPUT, 'utf8');
+    const json = text.match(new RegExp(name + ': [A-Za-z]+\\[\\] = (\\[[\\s\\S]*?\\]);'))?.[1];
+    return json ? JSON.parse(json) : [];
+  } catch {
+    return [];
+  }
+}
+
 function readJson(file, fallback) {
   try { return JSON.parse(readFileSync(file, 'utf8')); } catch { return fallback; }
 }
@@ -353,6 +429,10 @@ const nav = await json('https://api.bilibili.com/x/space/navnum?mid=' + MID);
 const live = await json('https://api.live.bilibili.com/room/v1/Room/getRoomInfoOld?mid=' + MID);
 const opus = await json('https://api.bilibili.com/x/polymer/web-dynamic/v1/opus/feed/space?host_mid=' + MID + '&page=1');
 const article = await json('https://api.bilibili.com/x/space/article?mid=' + MID + '&pn=1&ps=10');
+let favorites = [];
+let bangumi = [];
+try { favorites = await fetchFavorites(); } catch (error) { console.warn('[bilibili-profile] favorites failed: ' + error.message); favorites = previousArray('BILIBILI_FAVORITES'); }
+try { bangumi = await fetchBangumi(); } catch (error) { console.warn('[bilibili-profile] bangumi failed: ' + error.message); bangumi = previousArray('BILIBILI_BANGUMI'); }
 
 async function fetchDynamicFeed(mid) {
   const base = 'https://api.bilibili.com/x/polymer/web-dynamic/desktop/v1/feed/space';
@@ -766,6 +846,42 @@ export interface BilibiliArticle {
   words: number;
 }
 
+export interface BilibiliFavoriteMedia {
+  id: string;
+  title: string;
+  cover: string;
+  url: string;
+  bvid: string;
+  duration: number | null;
+  author: string;
+}
+
+export interface BilibiliFavoriteFolder {
+  id: string;
+  fid: string;
+  title: string;
+  intro: string;
+  count: number;
+  cover: string;
+  url: string;
+  medias: BilibiliFavoriteMedia[];
+}
+
+export interface BilibiliBangumi {
+  seasonId: string;
+  mediaId: string;
+  title: string;
+  cover: string;
+  url: string;
+  type: string;
+  badge: string;
+  total: number;
+  newEp: string;
+  score: number | null;
+  follow: number;
+  isFinish: boolean;
+}
+
 export const BILIBILI_PROFILE_SYNCED_AT = "${new Date().toISOString()}";
 
 export interface BilibiliDynamicCommentProgress {
@@ -804,6 +920,10 @@ export const BILIBILI_PROFILE: BilibiliProfile = ${JSON.stringify({
 export const BILIBILI_DYNAMICS: BilibiliDynamic[] = ${JSON.stringify(dynamics, null, 2)};
 
 export const BILIBILI_ARTICLES: BilibiliArticle[] = ${JSON.stringify(articles, null, 2)};
+
+export const BILIBILI_FAVORITES: BilibiliFavoriteFolder[] = ${JSON.stringify(favorites, null, 2)};
+
+export const BILIBILI_BANGUMI: BilibiliBangumi[] = ${JSON.stringify(bangumi, null, 2)};
 `;
 writeFileSync(OUTPUT, content, 'utf8');
-console.log('[bilibili-profile] ' + dynamics.length + ' dynamics, ' + articles.length + ' articles');
+console.log('[bilibili-profile] ' + dynamics.length + ' dynamics, ' + articles.length + ' articles, ' + favorites.length + ' favorite folders, ' + bangumi.length + ' bangumi');

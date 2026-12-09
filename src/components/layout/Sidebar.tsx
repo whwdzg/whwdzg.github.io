@@ -171,6 +171,9 @@ export function Sidebar() {
                           <li><Link to="/bilibili/videos/" className="sidebar-group__link" onNavigate={close}><FluentIcon name="play" size={18} aria-hidden /><span>视频</span><FluentIcon name="right" size={13} className="sidebar-group__external" aria-hidden /></Link></li>
                           <li><Link to="/bilibili/dynamics/" className="sidebar-group__link" onNavigate={close}><FluentIcon name="comment" size={18} aria-hidden /><span>动态</span><FluentIcon name="right" size={13} className="sidebar-group__external" aria-hidden /></Link></li>
                           <li><Link to="/bilibili/columns/" className="sidebar-group__link" onNavigate={close}><FluentIcon name="document" size={18} aria-hidden /><span>专栏</span><FluentIcon name="right" size={13} className="sidebar-group__external" aria-hidden /></Link></li>
+                          <li><Link to="/bilibili/live/" className="sidebar-group__link" onNavigate={close}><FluentIcon name="tv" size={18} aria-hidden /><span>直播</span><FluentIcon name="right" size={13} className="sidebar-group__external" aria-hidden /></Link></li>
+                          <li><Link to="/bilibili/favorites/" className="sidebar-group__link" onNavigate={close}><FluentIcon name="star" size={18} aria-hidden /><span>收藏夹</span><FluentIcon name="right" size={13} className="sidebar-group__external" aria-hidden /></Link></li>
+                          <li><Link to="/bilibili/bangumi/" className="sidebar-group__link" onNavigate={close}><FluentIcon name="play" size={18} aria-hidden /><span>订阅追番</span><FluentIcon name="right" size={13} className="sidebar-group__external" aria-hidden /></Link></li>
                         </>
                       )}
                       {group.id === 'columns' && (

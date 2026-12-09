@@ -419,6 +419,7 @@ export const FLUENT_ICON_NAMES = {
   comment: 'Comment',
   info: 'Info',
   sparkle: 'Sparkle',
+  star: 'Star',
   glass: 'Layer',
   panel: 'PanelLeft',
   fullscreen: 'FullScreenMaximize',
