@@ -78,6 +78,14 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.36.1',
+    date: '2026-12-09',
+    items: [
+      '修复 GitHub 项目页在手机等窄屏下被贡献图撑宽的问题。',
+      '项目页网格列改为 minmax(0, 1fr)，贡献图保留内部横向滚动。',
+    ],
+  },
+  {
     version: '3.36.0',
     date: '2026-12-09',
     items: [

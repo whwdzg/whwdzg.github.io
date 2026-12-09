@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.36.0",
-  "description": "沧海水鱼内容站点 3.36.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.36.1",
+  "description": "沧海水鱼内容站点 3.36.1 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "572d9110f9f934e2facd4e1f989bd38816b3180f",
-  "commitShort": "572d911",
-  "commitTime": "2026-12-09T21:57:31+08:00",
-  "buildTime": "2026-12-09T14:20:29.940Z",
+  "commit": "1754189ce559b863edb54494b09640159fc1b3db",
+  "commitShort": "1754189",
+  "commitTime": "2026-12-09T22:21:34+08:00",
+  "buildTime": "2026-12-09T16:00:20.443Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -71,6 +71,14 @@
     ]
   },
   "commits": [
+    {
+      "hash": "1754189ce559b863edb54494b09640159fc1b3db",
+      "short": "1754189c",
+      "time": "2026-12-09T22:21:34+08:00",
+      "author": "Alex Yang",
+      "subject": "feat: add Bilibili live favorites and bangumi pages",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/1754189ce559b863edb54494b09640159fc1b3db"
+    },
     {
       "hash": "572d9110f9f934e2facd4e1f989bd38816b3180f",
       "short": "572d9110",
@@ -302,14 +310,6 @@
       "author": "Alex Yang",
       "subject": "feat: add AI content trace inspection tool",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/166b31309a2266f8c1b88d7d3484568611a029c3"
-    },
-    {
-      "hash": "64c8e56e2da63742a7716aa8bd78b67645ff9bff",
-      "short": "64c8e56e",
-      "time": "2026-11-21T00:25:07+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: add immersive PWA titlebar and header drag",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/64c8e56e2da63742a7716aa8bd78b67645ff9bff"
     }
   ]
 }

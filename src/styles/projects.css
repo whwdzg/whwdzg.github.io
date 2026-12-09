@@ -1466,6 +1466,7 @@
 
 .modrinth-page {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 14px;
   padding-top: 10px;
 }
