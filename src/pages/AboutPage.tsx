@@ -78,6 +78,13 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.41.3',
+    date: '2026-12-11',
+    items: [
+      '修复 Windows 安装版 PWA 的页眉被原生标题栏按钮遮住的问题，右侧预留窗口控制按钮空间。',
+    ],
+  },
+  {
     version: '3.41.2',
     date: '2026-12-11',
     items: [

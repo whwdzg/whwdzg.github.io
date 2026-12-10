@@ -198,6 +198,19 @@
 }
 
 /* ---------------- Installed PWA title bar / WCO ---------------- */
+
+/* Windows 原生标题栏按钮占位：min / max / close 三个按钮。 */
+@media (display-mode: window-controls-overlay) {
+  html.pwa-windows {
+    --pwa-window-controls: 140px;
+  }
+
+  html.pwa-windows .site-header {
+    left: 0;
+    width: calc(100vw - var(--pwa-window-controls));
+  }
+}
+
 @media (display-mode: standalone), (display-mode: window-controls-overlay) {
   .site-header {
     -webkit-app-region: drag;

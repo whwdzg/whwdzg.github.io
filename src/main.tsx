@@ -30,6 +30,13 @@ if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   document.documentElement.classList.add('motion-ready');
 }
 
+// Windows 安装版（含 Window Controls Overlay）给最小化 / 最大化 / 关闭
+// 按钮留出右侧空间，避免页眉内容被原生标题栏盖住。
+const isPwaDisplay = window.matchMedia('(display-mode: standalone)').matches || window.matchMedia('(display-mode: window-controls-overlay)').matches;
+if (isPwaDisplay && /Windows/i.test(navigator.userAgent)) {
+  document.documentElement.classList.add('pwa-windows');
+}
+
 // 多入口 HTML 已经确定了首屏路径；在 React 树挂载前就开始下载对应页面 chunk，
 // 避免 Suspense 先渲染骨架、再等待 chunk 的往返。Rollup 会与 React.lazy 去重。
 void ROUTE_MAP.get(normalizePath(window.location.pathname))?.load();
