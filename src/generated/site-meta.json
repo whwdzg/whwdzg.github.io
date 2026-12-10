@@ -5,10 +5,10 @@
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "3541c18b2e545f11f82448bc6bad71a5f5eeae14",
-  "commitShort": "3541c18",
-  "commitTime": "2026-12-11T00:55:26+08:00",
-  "buildTime": "2026-12-10T17:29:25.561Z",
+  "commit": "2a1e8ae4f642a002b7636e24ad41da2f7cad69a9",
+  "commitShort": "2a1e8ae",
+  "commitTime": "2026-12-11T01:52:50+08:00",
+  "buildTime": "2026-12-10T17:56:17.673Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -71,6 +71,30 @@
     ]
   },
   "commits": [
+    {
+      "hash": "2a1e8ae4f642a002b7636e24ad41da2f7cad69a9",
+      "short": "2a1e8ae4",
+      "time": "2026-12-11T01:52:50+08:00",
+      "author": "Alex Yang",
+      "subject": "feat: add Seitokai no Ana external follow",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/2a1e8ae4f642a002b7636e24ad41da2f7cad69a9"
+    },
+    {
+      "hash": "48c98abdc495c8bda52bec9c24f5bd54c2632b66",
+      "short": "48c98abd",
+      "time": "2026-12-11T01:46:46+08:00",
+      "author": "Alex Yang",
+      "subject": "fix: rename Bilibili bangumi route title",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/48c98abdc495c8bda52bec9c24f5bd54c2632b66"
+    },
+    {
+      "hash": "59f8774f16ea5f6dcd3b8244c0985031951c199f",
+      "short": "59f8774f",
+      "time": "2026-12-11T01:31:03+08:00",
+      "author": "Alex Yang",
+      "subject": "feat: add Bilibili drama page and external Bangumi follows",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/59f8774f16ea5f6dcd3b8244c0985031951c199f"
+    },
     {
       "hash": "3541c18b2e545f11f82448bc6bad71a5f5eeae14",
       "short": "3541c18b",
@@ -286,30 +310,6 @@
       "author": "Alex Yang",
       "subject": "style: use card layout for Bilibili comments",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/e0fdf1ae013d67b8944d30bf6392b7ef9d919ea9"
-    },
-    {
-      "hash": "0dfec0163743094e4fbeef932f6ccb99da065dd7",
-      "short": "0dfec016",
-      "time": "2026-11-30T00:14:43+08:00",
-      "author": "Alex Yang",
-      "subject": "test: assert Bilibili archive size dynamically",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/0dfec0163743094e4fbeef932f6ccb99da065dd7"
-    },
-    {
-      "hash": "6a93e0255f8b3cd4bab0e2b4a593970a816333d2",
-      "short": "6a93e025",
-      "time": "2026-11-30T00:07:23+08:00",
-      "author": "Alex Yang",
-      "subject": "fix: isolate PWA identities and restore Bilibili sync",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/6a93e0255f8b3cd4bab0e2b4a593970a816333d2"
-    },
-    {
-      "hash": "50162c6c5bf084fb9c055ac6628b0df7ab730722",
-      "short": "50162c6c",
-      "time": "2026-11-24T23:50:35+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: complete manifest for PWABuilder",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/50162c6c5bf084fb9c055ac6628b0df7ab730722"
     }
   ]
 }
