@@ -53,6 +53,7 @@ const TARGETS = [
   { title: '关于我转生变成史莱姆这档事 沧海之泪篇', id: 515595 },
   { title: '新 · 乱马 1/2 第一季', id: 489820 },
   { title: '银河特急 银河地铁', id: 545328 },
+  { title: '学生会也有洞', id: 554779 },
 ];
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 

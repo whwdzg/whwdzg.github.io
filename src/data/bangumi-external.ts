@@ -522,5 +522,18 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "type": "TV",
     "total": 12,
     "date": "2025-07-03"
+  },
+  {
+    "id": 554779,
+    "title": "学生会也有洞",
+    "originalTitle": "生徒会にも穴はある！",
+    "cover": "https://lain.bgm.tv/pic/cover/l/17/c7/554779_oPitO.jpg",
+    "url": "https://bgm.tv/subject/554779",
+    "score": 7.8,
+    "rank": 399,
+    "votes": 4162,
+    "type": "TV",
+    "total": 12,
+    "date": "2026-10-03"
   }
 ];
