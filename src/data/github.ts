@@ -47,7 +47,7 @@ export interface GithubProfileSnapshot {
   };
 }
 
-export const GITHUB_SYNCED_AT = "2026-12-10T16:06:16.515Z";
+export const GITHUB_SYNCED_AT = "2026-12-10T17:32:37.914Z";
 
 export const GITHUB_PROFILE: GithubProfileSnapshot = {
   "avatar": "https://avatars.githubusercontent.com/u/91038761?v=4",
@@ -62,125 +62,8 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
   "location": "Shanghai",
   "blog": "whwdzg.github.io",
   "contributions": {
-    "total": 345,
+    "total": 431,
     "weeks": [
-      {
-        "days": [
-          {
-            "date": "2025-11-16",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-11-17",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-11-18",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-11-19",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-11-20",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-11-21",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-11-22",
-            "count": 0,
-            "color": "#ebedf0"
-          }
-        ]
-      },
-      {
-        "days": [
-          {
-            "date": "2025-11-23",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-11-24",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-11-25",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-11-26",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-11-27",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-11-28",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-11-29",
-            "count": 0,
-            "color": "#ebedf0"
-          }
-        ]
-      },
-      {
-        "days": [
-          {
-            "date": "2025-11-30",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-01",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-02",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-03",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-04",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-05",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-06",
-            "count": 0,
-            "color": "#ebedf0"
-          }
-        ]
-      },
       {
         "days": [
           {
@@ -2121,7 +2004,119 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
           },
           {
             "date": "2026-11-20",
+            "count": 31,
+            "color": "#216e39"
+          },
+          {
+            "date": "2026-11-21",
+            "count": 12,
+            "color": "#40c463"
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-11-22",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2026-11-23",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2026-11-24",
+            "count": 8,
+            "color": "#9be9a8"
+          },
+          {
+            "date": "2026-11-25",
             "count": 6,
+            "color": "#9be9a8"
+          },
+          {
+            "date": "2026-11-26",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2026-11-27",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2026-11-28",
+            "count": 0,
+            "color": "#ebedf0"
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-11-29",
+            "count": 2,
+            "color": "#9be9a8"
+          },
+          {
+            "date": "2026-11-30",
+            "count": 9,
+            "color": "#9be9a8"
+          },
+          {
+            "date": "2026-12-01",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2026-12-02",
+            "count": 4,
+            "color": "#9be9a8"
+          },
+          {
+            "date": "2026-12-03",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2026-12-04",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2026-12-05",
+            "count": 3,
+            "color": "#9be9a8"
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-12-06",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2026-12-07",
+            "count": 3,
+            "color": "#9be9a8"
+          },
+          {
+            "date": "2026-12-08",
+            "count": 4,
+            "color": "#9be9a8"
+          },
+          {
+            "date": "2026-12-09",
+            "count": 9,
+            "color": "#9be9a8"
+          },
+          {
+            "date": "2026-12-10",
+            "count": 1,
             "color": "#9be9a8"
           }
         ]
@@ -2156,7 +2151,7 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "openIssues": 1,
     "language": "TypeScript",
     "updatedAt": "2026-11-16T17:14:31Z",
-    "pushedAt": "2026-12-10T08:27:32Z",
+    "pushedAt": "2026-12-10T17:31:58Z",
     "archived": false
   },
   {

@@ -26,7 +26,7 @@ export interface McmodComment {
 
 export type McmodComments = Record<string, McmodComment[]>;
 
-export const MCMOD_COMMENTS_SYNCED_AT = "2026-12-10T08:17:26.118Z";
+export const MCMOD_COMMENTS_SYNCED_AT = "2026-12-10T17:32:36.089Z";
 
 export const MCMOD_COMMENTS: McmodComments = {
   "better-crafting-recipes": [
@@ -48,7 +48,7 @@ export const MCMOD_COMMENTS: McmodComments = {
           "avatar": "https://i.mcmod.cn/user/avatar/21/216083/216083_1735461919_nOaW.png@60x60.jpg",
           "replyTo": "",
           "date": "2026-11-16 22:59:54",
-          "relative": "23天前",
+          "relative": "24天前",
           "likes": 0,
           "text": "这个没有模组联动内容awa"
         },
@@ -58,7 +58,7 @@ export const MCMOD_COMMENTS: McmodComments = {
           "avatar": "https://i.mcmod.cn/user/avatar/21/216083/216083_1735461919_nOaW.png@60x60.jpg",
           "replyTo": "",
           "date": "2026-11-16 23:01:46",
-          "relative": "23天前",
+          "relative": "24天前",
           "likes": 0,
           "text": "但是因为是采用数据包，兼容性最好且轻量"
         }
@@ -263,138 +263,7 @@ export const MCMOD_COMMENTS: McmodComments = {
       "replyCount": 13,
       "likes": 0,
       "text": "1.20.1没有这个进度树啊，是不是因为模组数量太多导致的？（模组数量300个左右）",
-      "replies": [
-        {
-          "id": "1436086",
-          "author": "whwdzg",
-          "avatar": "https://i.mcmod.cn/user/avatar/21/216083/216083_1735461919_nOaW.png@60x60.jpg",
-          "replyTo": "",
-          "date": "2025-01-02 23:51:50",
-          "relative": "1年前",
-          "likes": 0,
-          "text": "进度树只做了1.21+的新版本，1.20-以后可能下放"
-        },
-        {
-          "id": "1436094",
-          "author": "whwdzg",
-          "avatar": "https://i.mcmod.cn/user/avatar/21/216083/216083_1735461919_nOaW.png@60x60.jpg",
-          "replyTo": "",
-          "date": "2025-01-03 00:01:52",
-          "relative": "1年前",
-          "likes": 0,
-          "text": "这周末就出个版本下放进度树"
-        },
-        {
-          "id": "1436147",
-          "author": "涅槃",
-          "avatar": "https://i.mcmod.cn/user/avatar/63/633045/633045_1684741245_akvW.png@60x60.jpg",
-          "replyTo": "whwdzg",
-          "date": "2025-01-03 01:30:39",
-          "relative": "1年前",
-          "likes": 0,
-          "text": "哦，原来如此，我还以为是我这边卡bug了（毕竟模组太多）"
-        },
-        {
-          "id": "1437145",
-          "author": "whwdzg",
-          "avatar": "https://i.mcmod.cn/user/avatar/21/216083/216083_1735461919_nOaW.png@60x60.jpg",
-          "replyTo": "",
-          "date": "2025-01-04 00:04:22",
-          "relative": "1年前",
-          "likes": 2,
-          "text": "已更新1.7.0.0，为1.20.4-版本下放了进度树"
-        },
-        {
-          "id": "1438078",
-          "author": "涅槃",
-          "avatar": "https://i.mcmod.cn/user/avatar/63/633045/633045_1684741245_akvW.png@60x60.jpg",
-          "replyTo": "whwdzg",
-          "date": "2025-01-04 19:06:45",
-          "relative": "1年前",
-          "likes": 0,
-          "text": "经过测试，1.7.0.0在客户端上貌似没啥问题，但在服务端上会导致服务端产生报错。\n服务端启动日志（初次启动）：https://mclo.gs/1cahZmE"
-        },
-        {
-          "id": "1438245",
-          "author": "whwdzg",
-          "avatar": "https://i.mcmod.cn/user/avatar/21/216083/216083_1735461919_nOaW.png@60x60.jpg",
-          "replyTo": "涅槃",
-          "date": "2025-01-04 20:07:44",
-          "relative": "1年前",
-          "likes": 0,
-          "text": "报错是因为里面模组里包含了一些函数，但是本身功能没有调用函数，所以报错没关系"
-        },
-        {
-          "id": "1438600",
-          "author": "涅槃",
-          "avatar": "https://i.mcmod.cn/user/avatar/63/633045/633045_1684741245_akvW.png@60x60.jpg",
-          "replyTo": "whwdzg",
-          "date": "2025-01-04 21:52:56",
-          "relative": "1年前",
-          "likes": 0,
-          "text": "嗯，不过要是能解决那再好不过了。毕竟看着报错心里膈应总担心出问题"
-        },
-        {
-          "id": "1439510",
-          "author": "whwdzg",
-          "avatar": "https://i.mcmod.cn/user/avatar/21/216083/216083_1735461919_nOaW.png@60x60.jpg",
-          "replyTo": "涅槃",
-          "date": "2025-01-05 15:04:11",
-          "relative": "1年前",
-          "likes": 0,
-          "text": "下个版本有空解决"
-        },
-        {
-          "id": "1439686",
-          "author": "涅槃",
-          "avatar": "https://i.mcmod.cn/user/avatar/63/633045/633045_1684741245_akvW.png@60x60.jpg",
-          "replyTo": "whwdzg",
-          "date": "2025-01-05 16:59:59",
-          "relative": "1年前",
-          "likes": 0,
-          "text": "好的，感激不尽"
-        },
-        {
-          "id": "1441986",
-          "author": "我是一只虫单QAQ",
-          "avatar": "https://i.mcmod.cn/user/avatar/73/730107/730107_1723906575_acwJ.png@60x60.jpg",
-          "replyTo": "whwdzg",
-          "date": "2025-01-07 12:18:39",
-          "relative": "1年前",
-          "likes": 0,
-          "text": "头骨移植成就怎么做呀QWQ"
-        },
-        {
-          "id": "1446129",
-          "author": "whwdzg",
-          "avatar": "https://i.mcmod.cn/user/avatar/21/216083/216083_1735461919_nOaW.png@60x60.jpg",
-          "replyTo": "我是一只虫单QAQ",
-          "date": "2025-01-10 20:51:35",
-          "relative": "1年前",
-          "likes": 0,
-          "text": "目前有bug，无法触发，请忽略"
-        },
-        {
-          "id": "1446641",
-          "author": "whwdzg",
-          "avatar": "https://i.mcmod.cn/user/avatar/21/216083/216083_1735461919_nOaW.png@60x60.jpg",
-          "replyTo": "whwdzg",
-          "date": "2025-01-11 09:52:41",
-          "relative": "1年前",
-          "likes": 0,
-          "text": "1.7.1已解决"
-        },
-        {
-          "id": "1446642",
-          "author": "whwdzg",
-          "avatar": "https://i.mcmod.cn/user/avatar/21/216083/216083_1735461919_nOaW.png@60x60.jpg",
-          "replyTo": "我是一只虫单QAQ",
-          "date": "2025-01-11 09:53:02",
-          "relative": "1年前",
-          "likes": 0,
-          "text": "1.7.1暂时隐藏"
-        }
-      ]
+      "replies": []
     },
     {
       "id": "1434162",
@@ -445,7 +314,7 @@ export const MCMOD_COMMENTS: McmodComments = {
       "avatar": "https://www.mcmod.cn/static/public/images/identicons/df.jpg",
       "floor": "9楼",
       "date": "2026-11-14 20:42:28",
-      "relative": "25天前",
+      "relative": "26天前",
       "channel": 1,
       "replyCount": 1,
       "likes": 0,
@@ -457,7 +326,7 @@ export const MCMOD_COMMENTS: McmodComments = {
           "avatar": "https://i.mcmod.cn/user/avatar/21/216083/216083_1735461919_nOaW.png@60x60.jpg",
           "replyTo": "",
           "date": "2026-11-18 23:37:20",
-          "relative": "21天前",
+          "relative": "22天前",
           "likes": 0,
           "text": "已更新"
         }
@@ -520,7 +389,7 @@ export const MCMOD_COMMENTS: McmodComments = {
       "channel": 1,
       "replyCount": 1,
       "likes": 1,
-      "text": "纠错纠错\n“最新版本的Minecraft中，Mojang为了所谓保护生物，很多生物都没有对应的凋落物，而这个数据包/模组就是为了解决这个问题的！”https://modrinth.com/datapack/better-mob-drop\n“掉落物”写成了“调落物”\n$(\"#link_eVfZSLIVKirFrMFB\").webuiPopover({title:\"这是一个站外链接\",content:\"此链接会跳转到:\nhttps://modrinth.com/datapack/better-mob-drop\n\n前往链接不要再提示我\n\",trigger:\"click\",closeable:true,delay:0});",
+      "text": "纠错纠错\n“最新版本的Minecraft中，Mojang为了所谓保护生物，很多生物都没有对应的凋落物，而这个数据包/模组就是为了解决这个问题的！”https://modrinth.com/datapack/better-mob-drop\n“掉落物”写成了“调落物”\n$(\"#link_NyXMpmDsRXfdLzji\").webuiPopover({title:\"这是一个站外链接\",content:\"此链接会跳转到:\nhttps://modrinth.com/datapack/better-mob-drop\n\n前往链接不要再提示我\n\",trigger:\"click\",closeable:true,delay:0});",
       "replies": [
         {
           "id": "1901857",

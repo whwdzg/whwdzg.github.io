@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-10T08:27:31.125Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-10T17:42:59.182Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 240,
+  "covered": 255,
   "total": 380,
   "cycle": 2,
-  "updatedAt": "2026-12-10T08:27:31.124Z"
+  "updatedAt": "2026-12-10T17:42:59.181Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -18996,7 +18996,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "237610238496",
           "author": "探究者阿莫斯",
-          "avatar": "https://i0.hdslb.com/bfs/face/c0e87b0d1ec314803440f3ca88477683464bac3a.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/6496c0efd95f1298b947e4920e6ba12c292448ce.jpg",
           "text": "大的像树木多，尽管云山也多但是如果出生在平原或者森林找到云山又是一回事了，我平时比较喜欢砍大型像树[笑哭]",
           "likes": 1,
           "date": "2024-08-14T00:53:54.000Z",
@@ -19415,7 +19415,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "237902786656",
       "author": "prayingMUSE",
-      "avatar": "https://i0.hdslb.com/bfs/face/a90d601c6f2e59bd9c91e6411f83b3003f8b73f2.webp",
+      "avatar": "https://i0.hdslb.com/bfs/face/ef6ea2cbfe5e43ed406b5e0394bcb3eb9766fb1a.jpg",
       "text": "当菜的发慌的你国际基岩版试图完成锤子的某个成就时[笑哭]",
       "likes": 29,
       "replyCount": 1,
@@ -19508,7 +19508,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "235664642784",
           "author": "矿泉水3",
-          "avatar": "https://i2.hdslb.com/bfs/face/ae2be9bb87b9f53e1a00b1dd788a0d609738c59d.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/d9f047118791df5c81fe86a182974180a3bdf632.jpg",
           "text": "UP主是搬运的",
           "likes": 0,
           "date": "2024-08-04T10:46:39.000Z",
@@ -20605,7 +20605,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "235273408512",
       "author": "探究者阿莫斯",
-      "avatar": "https://i0.hdslb.com/bfs/face/c0e87b0d1ec314803440f3ca88477683464bac3a.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/6496c0efd95f1298b947e4920e6ba12c292448ce.jpg",
       "text": "没看对题目以为这些猜谜连在一起是一个生物还在想什么生活在三个维度之间的生物会掉落鞍和曲奇有什么关系[笑哭]",
       "likes": 38,
       "replyCount": 0,
@@ -20637,7 +20637,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "236518949632",
       "author": "我是MEYKO-RBG",
-      "avatar": "https://i1.hdslb.com/bfs/face/baa39ff35756424097a8990f4bfc435f34d5fe97.jpg",
+      "avatar": "https://i1.hdslb.com/bfs/face/c8432764d7ab77364ff0ed75a7977d4ca753615b.jpg",
       "text": "太真实了，试炼之地的怪物简直就是成堆的",
       "likes": 16,
       "replyCount": 1,
@@ -20763,7 +20763,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "235972634016",
           "author": "探究者阿莫斯",
-          "avatar": "https://i0.hdslb.com/bfs/face/c0e87b0d1ec314803440f3ca88477683464bac3a.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/6496c0efd95f1298b947e4920e6ba12c292448ce.jpg",
           "text": "我的基地是在一座岛屿上距离出生点-400格几乎没有人来[doge]",
           "likes": 7,
           "date": "2024-08-06T00:23:58.000Z",
@@ -20795,7 +20795,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "247019579857",
           "author": "_鹤川nef",
-          "avatar": "https://i1.hdslb.com/bfs/face/b2d53e2fa367888a57ae825c604ddff5ce8a4132.jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/5984a47950a75021f326922e99600ef519ec1ffa.jpg",
           "text": "@wkfi3fe2560 哈哈哈哈哈",
           "likes": 0,
           "date": "2024-11-17T06:34:54.000Z",
@@ -20896,7 +20896,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "235972614560",
           "author": "探究者阿莫斯",
-          "avatar": "https://i0.hdslb.com/bfs/face/c0e87b0d1ec314803440f3ca88477683464bac3a.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/6496c0efd95f1298b947e4920e6ba12c292448ce.jpg",
           "text": "几个月后才回归的服务器数千格已经被探索完，管理员们全在搞猪人塔和工会基地，其他人都发展成下界合金了到处都忙活着，想加入但完全没有人搭理我，身上也只剩下2组钻石了升级模板还是借别人的[笑哭]",
           "likes": 2,
           "date": "2024-08-06T00:23:21.000Z",
