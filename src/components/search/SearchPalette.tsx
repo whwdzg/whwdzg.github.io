@@ -228,6 +228,7 @@ export function SearchPalette() {
       import('../../data/bangumi-external'),
     ]).then(([profile, external]) => {
       if (cancelled) return;
+      const biliTitles = new Set(profile.BILIBILI_BANGUMI.map((item) => item.title.trim().toLowerCase()));
       const items: SearchableItem[] = [
         ...profile.BILIBILI_BANGUMI.map((item) => ({
           id: `bangumi:${item.seasonId}`,
@@ -240,7 +241,7 @@ export function SearchPalette() {
           icon: 'play',
           meta: item.score != null ? `${item.score.toFixed(1)} 分` : '追番',
         })),
-        ...external.BANGUMI_EXTERNAL.map((item) => ({
+        ...external.BANGUMI_EXTERNAL.filter((item) => !biliTitles.has(item.title.trim().toLowerCase())).map((item) => ({
           id: `bangumi-external:${item.id}`,
           title: item.title,
           subtitle: 'Bangumi · 站外追番',

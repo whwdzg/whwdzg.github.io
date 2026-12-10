@@ -27,6 +27,8 @@ interface BangumiCard {
   rank: number | null;
 }
 
+const normalizedTitle = (value: string) => value.normalize('NFKC').toLowerCase().replace(/[\s\-_:：!！?？·・.,，。~～'"“”‘’()（）\[\]【】]/g, '');
+
 export default function BilibiliBangumiPage() {
   const stale = isSyncSourceStale('bilibili');
   const [activeType, setActiveType] = useState('全部');
@@ -47,7 +49,8 @@ export default function BilibiliBangumiPage() {
       external: false,
       rank: null,
     }));
-    const external = BANGUMI_EXTERNAL.map((item) => ({
+    const biliTitles = new Set(bili.map((item) => normalizedTitle(item.title)));
+    const external = BANGUMI_EXTERNAL.filter((item) => !biliTitles.has(normalizedTitle(item.title))).map((item) => ({
       key: `bgm-${item.id}`,
       title: item.title,
       originalTitle: item.originalTitle,
@@ -86,7 +89,7 @@ export default function BilibiliBangumiPage() {
         lead="B 站追番列表与站外补充条目。B 站条目显示站内评分，站外条目使用 Bangumi 的封面、评分与页面。"
         meta={[
           { icon: 'tv', label: `${BILIBILI_BANGUMI.length} 部 B 站追番` },
-          { icon: 'star', label: `${BANGUMI_EXTERNAL.length} 部站外` },
+          { icon: 'star', label: `${cards.filter((item) => item.external).length} 部站外` },
           { icon: 'refresh', label: `同步于 ${relativeTime(BILIBILI_PROFILE_SYNCED_AT)}` },
         ]}
         actions={

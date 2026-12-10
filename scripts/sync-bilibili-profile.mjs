@@ -8,6 +8,7 @@ import path from 'node:path';
 const ROOT = path.resolve(import.meta.dirname, '..');
 const OUTPUT = path.join(ROOT, 'src/data/bilibili-profile.ts');
 const DYNAMIC_STATE = path.join(ROOT, 'scripts/bilibili-dynamics-comments-state.json');
+const ANIME_MOVIE_WHITELIST = new Set(JSON.parse(readFileSync(path.join(ROOT, 'scripts/bilibili-anime-movies.json'), 'utf8')).map((item) => Number(item.id)));
 const ALL_DYNAMIC_COMMENTS = process.argv.includes('--all-comments');
 const RETRY_DYNAMIC_FAILED = process.argv.includes('--retry-failed');
 const DYNAMIC_COMMENT_BATCH = 15;
@@ -435,6 +436,12 @@ let drama = [];
 try { favorites = await fetchFavorites(); } catch (error) { console.warn('[bilibili-profile] favorites failed: ' + error.message); favorites = previousArray('BILIBILI_FAVORITES'); }
 try { bangumi = await fetchBangumi(1); } catch (error) { console.warn('[bilibili-profile] bangumi failed: ' + error.message); bangumi = previousArray('BILIBILI_BANGUMI'); }
 try { drama = await fetchBangumi(2); } catch (error) { console.warn('[bilibili-profile] drama failed: ' + error.message); drama = previousArray('BILIBILI_DRAMA'); }
+const animeMovies = drama.filter((item) => ANIME_MOVIE_WHITELIST.has(Number(item.seasonId))).map((item) => ({ ...item, type: '动漫电影' }));
+if (animeMovies.length) {
+  drama = drama.filter((item) => !ANIME_MOVIE_WHITELIST.has(Number(item.seasonId)));
+  bangumi = [...bangumi, ...animeMovies];
+  console.log('[bilibili-profile] moved ' + animeMovies.length + ' anime movies to bangumi');
+}
 
 async function fetchDynamicFeed(mid) {
   const base = 'https://api.bilibili.com/x/polymer/web-dynamic/desktop/v1/feed/space';

@@ -78,6 +78,13 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.40.0',
+    date: '2026-12-11',
+    items: [
+      '追剧新增动漫电影白名单，33 部动画电影移到追番并标记为「动漫电影」。',
+    ],
+  },
+  {
     version: '3.39.1',
     date: '2026-12-11',
     items: [
