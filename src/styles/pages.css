@@ -2259,3 +2259,12 @@
 .video-detail__cover {
   width: 100%;
 }
+
+/* Video detail: keep the bare close button above and clear of collab/repost badges. */
+.video-detail-modal .modal__header--bare {
+  z-index: 5;
+}
+.video-detail-modal .video-badge-stack {
+  top: 50px;
+  right: 10px;
+}

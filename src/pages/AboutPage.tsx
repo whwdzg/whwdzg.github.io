@@ -78,6 +78,13 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.41.1',
+    date: '2026-12-11',
+    items: [
+      'B 站视频详情的合作与搬运标签移出关闭按钮区域。',
+    ],
+  },
+  {
     version: '3.41.0',
     date: '2026-12-11',
     items: [
