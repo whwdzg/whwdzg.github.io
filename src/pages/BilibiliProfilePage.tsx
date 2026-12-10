@@ -32,10 +32,21 @@ export default function BilibiliProfilePage() {
         <header className="bili-profile-hero">
           <div className="bili-profile-hero__cover" aria-hidden />
           <div className="bili-profile-hero__body">
-            <img className="bili-profile-avatar" src={profile.avatar} alt={`${profile.name}的头像`} width={96} height={96} />
+            <div className="bili-profile-avatar-wrap">
+              <img className="bili-profile-avatar" src={profile.avatar} alt={`${profile.name}的头像`} width={96} height={96} />
+              {profile.avatarFrame && <img className="bili-profile-avatar-frame" src={profile.avatarFrame} alt="" width={136} height={136} aria-hidden />}
+            </div>
             <div className="bili-profile-identity">
               <p className="eyebrow">BILIBILI · UID {profile.uid}</p>
-              <h1>{profile.name}</h1>
+              <div className="bili-profile-name-row">
+                <h1>{profile.name}</h1>
+                {profile.nameplate?.image && <img className="bili-profile-nameplate" src={profile.nameplate.image} alt={profile.nameplate.name || 'B 站小角标'} title={profile.nameplate.name || 'B 站小角标'} width={20} height={20} />}
+                {profile.vip?.active && (profile.vip.image
+                  ? <img className="bili-profile-vip-label" src={profile.vip.image} alt={profile.vip.label || '大会员'} title={profile.vip.label || '大会员'} width={69} height={20} />
+                  : <span className="bili-profile-vip-text">{profile.vip.label || '大会员'}</span>)}
+                {profile.official?.active && <span className="bili-profile-bolt bili-profile-bolt--official" title={profile.official.title || 'B 站认证'} aria-label={profile.official.title || 'B 站认证'}>⚡</span>}
+                {profile.seniorMember && <span className="bili-profile-bolt bili-profile-bolt--senior" title="硬核会员" aria-label="硬核会员">⚡</span>}
+              </div>
               <p className="bili-profile-sign">{profile.sign}</p>
               <div className="bili-profile-badges">
                 <span>Lv.{profile.level}</span>

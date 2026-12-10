@@ -420,3 +420,72 @@ button.bili-comment-replies__more { border: 0; background: transparent; padding:
   .bili-live-replay-grid { grid-template-columns: 1fr; }
   .bili-bangumi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* Profile avatar frame and Bilibili subscriber badges */
+.bili-profile-avatar-wrap {
+  position: relative;
+  width: 96px;
+  height: 96px;
+  flex: 0 0 auto;
+  margin-top: -48px;
+  z-index: 1;
+}
+.bili-profile-avatar-wrap .bili-profile-avatar {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+.bili-profile-avatar-frame {
+  position: absolute;
+  top: -21%;
+  left: -21%;
+  width: 142%;
+  height: 142%;
+  object-fit: contain;
+  pointer-events: none;
+  z-index: 2;
+}
+.bili-profile-name-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 2px;
+}
+.bili-profile-name-row h1 { margin: 0; }
+.bili-profile-nameplate {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
+  object-fit: contain;
+  border-radius: 50%;
+}
+.bili-profile-vip-label {
+  width: auto;
+  height: 17px;
+  flex: 0 0 auto;
+  object-fit: contain;
+}
+.bili-profile-vip-text {
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: #fb7299;
+  color: #fff;
+  font-size: 8px;
+  font-weight: 700;
+}
+.bili-profile-bolt {
+  display: inline-grid;
+  place-items: center;
+  width: 17px;
+  height: 17px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  font-size: 10px;
+  line-height: 1;
+}
+.bili-profile-bolt--official { background: #ffd84d; color: #5b4300; }
+.bili-profile-bolt--senior { background: #8ecdf5; color: #073b5c; }
+@media (max-width: 760px) {
+  .bili-profile-avatar-wrap { width: 76px; height: 76px; margin-top: -38px; }
+}

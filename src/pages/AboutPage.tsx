@@ -78,6 +78,14 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.38.0',
+    date: '2026-12-11',
+    items: [
+      'B 站个人主页支持头像框、小角标、年度大会员与认证标识。',
+      '头像框、小角标与大会员标签使用本地缓存图片。',
+    ],
+  },
+  {
     version: '3.37.2',
     date: '2026-12-11',
     items: [

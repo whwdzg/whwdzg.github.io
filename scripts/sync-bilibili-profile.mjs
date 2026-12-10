@@ -735,6 +735,12 @@ for (const item of articleList) {
 }
 const avatar = await cacheImage(absolute(card.card?.face ?? ''), 'avatar.webp');
 const liveCover = await cacheImage(absolute(live.cover ?? ''), 'live-cover.jpg');
+const avatarFrame = await cacheImage(absolute(card.card?.pendant?.image_enhance_frame || card.card?.pendant?.image_enhance || card.card?.pendant?.image), 'avatar-frame.png');
+const nameplateImage = await cacheImage(absolute(card.card?.nameplate?.image), 'nameplate.webp');
+const vipLabel = card.card?.vip?.label ?? {};
+const vipLabelImage = await cacheImage(absolute(vipLabel.img_label_uri_hans_static || vipLabel.path), 'vip-label.png');
+const official = card.card?.Official ?? {};
+const officialVerify = card.card?.official_verify ?? {};
 
 const content = `/* 由 scripts/sync-bilibili-profile.mjs 生成，请勿手动编辑。 */
 export interface BilibiliProfile {
@@ -743,6 +749,11 @@ export interface BilibiliProfile {
   avatar: string;
   sign: string;
   level: number;
+  avatarFrame: string;
+  nameplate: { name: string; image: string } | null;
+  vip: { active: boolean; label: string; image: string; textColor: string; bgColor: string } | null;
+  official: { active: boolean; role: number; title: string; desc: string } | null;
+  seniorMember: boolean;
   fans: number;
   following: number;
   likes: number;
@@ -898,6 +909,11 @@ export const BILIBILI_PROFILE: BilibiliProfile = ${JSON.stringify({
   name: card.card?.name ?? '沧海水鱼',
   uid: String(card.card?.mid ?? MID),
   avatar,
+  avatarFrame,
+  nameplate: card.card?.nameplate?.image ? { name: String(card.card.nameplate.name ?? ''), image: nameplateImage } : null,
+  vip: Number(card.card?.vip?.status ?? 0) === 1 ? { active: true, label: String(vipLabel.text ?? '大会员'), image: vipLabelImage, textColor: String(vipLabel.text_color ?? ''), bgColor: String(vipLabel.bg_color ?? '') } : null,
+  official: (Number(official.role ?? 0) > 0 || Number(officialVerify.type ?? -1) === 0) ? { active: true, role: Number(official.role ?? 0), title: String(official.title ?? officialVerify.desc ?? ''), desc: String(official.desc ?? officialVerify.desc ?? '') } : null,
+  seniorMember: Boolean(card.card?.is_senior_member),
   sign: String(card.card?.sign ?? ''),
   level: Number(card.card?.level_info?.current_level ?? 0),
   fans: Number(card.follower ?? card.card?.fans ?? 0),
