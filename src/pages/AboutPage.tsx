@@ -78,6 +78,13 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.37.1',
+    date: '2026-12-11',
+    items: [
+      '侧边栏工具分组新增「MC 工具」子分区，集中列出全部 Minecraft 工具。',
+    ],
+  },
+  {
     version: '3.37.0',
     date: '2026-12-11',
     items: [

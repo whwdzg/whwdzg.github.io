@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.37.0",
-  "description": "沧海水鱼内容站点 3.37.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.37.1",
+  "description": "沧海水鱼内容站点 3.37.1 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "8c2322d80a98b5efff17429b55b01797ba941b07",
-  "commitShort": "8c2322d",
-  "commitTime": "2026-12-10T00:02:45+08:00",
-  "buildTime": "2026-12-10T16:11:48.535Z",
+  "commit": "8f016e55fc740bcbfa4fb069c0910caf61546a5d",
+  "commitShort": "8f016e5",
+  "commitTime": "2026-12-11T00:13:50+08:00",
+  "buildTime": "2026-12-10T16:24:03.333Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -71,6 +71,14 @@
     ]
   },
   "commits": [
+    {
+      "hash": "8f016e55fc740bcbfa4fb069c0910caf61546a5d",
+      "short": "8f016e55",
+      "time": "2026-12-11T00:13:50+08:00",
+      "author": "Alex Yang",
+      "subject": "feat: list all owned GitHub repositories by section",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/8f016e55fc740bcbfa4fb069c0910caf61546a5d"
+    },
     {
       "hash": "8c2322d80a98b5efff17429b55b01797ba941b07",
       "short": "8c2322d8",
@@ -302,14 +310,6 @@
       "author": "Alex Yang",
       "subject": "fix: remove ico icon from web manifest",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/17b033468446ff456f6812784ba3db7ab1b423ac"
-    },
-    {
-      "hash": "6798336c5660a49fb961e6c0033bcaadf448b10c",
-      "short": "6798336c",
-      "time": "2026-11-21T00:54:31+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: add Obsidian-like Markdown editor",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/6798336c5660a49fb961e6c0033bcaadf448b10c"
     }
   ]
 }

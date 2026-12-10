@@ -32,6 +32,9 @@ import { COLUMNS } from '../../data/columns';
 import { siteMeta } from '../../lib/meta';
 import { FluentIcon } from '../common/FluentIcon';
 
+const MC_TOOLS = TOOLS.filter((tool) => tool.tag === 'Minecraft' || tool.id.startsWith('mc-'));
+const OTHER_TOOLS = TOOLS.filter((tool) => !MC_TOOLS.includes(tool));
+
 const GROUPS = [
   { id: 'bilibili', label: '哔哩哔哩', icon: 'tv' },
   { id: 'projects', label: '项目', icon: 'rocket' },
@@ -254,16 +257,40 @@ export function Sidebar() {
                         </li>
                       )}
 
-                      {group.id === 'tools' &&
-                        TOOLS.map((tool) => (
-                          <li key={tool.id}>
-                            <Link to={tool.path} className="sidebar-group__link" onNavigate={close}>
-                              <FluentIcon name={tool.icon} size={18} aria-hidden />
-                              <span>{tool.title}</span>
-                              <FluentIcon name="right" size={13} className="sidebar-group__external" aria-hidden />
-                            </Link>
-                          </li>
-                        ))}
+                      {group.id === 'tools' && (
+                        <>
+                          {MC_TOOLS.length > 0 && (
+                            <li className="sidebar-group__subhead" role="presentation">
+                              <span>MC 工具</span>
+                              <small>{MC_TOOLS.length}</small>
+                            </li>
+                          )}
+                          {MC_TOOLS.map((tool) => (
+                            <li key={tool.id}>
+                              <Link to={tool.path} className="sidebar-group__link" onNavigate={close}>
+                                <FluentIcon name={tool.icon} size={18} aria-hidden />
+                                <span>{tool.title}</span>
+                                <FluentIcon name="right" size={13} className="sidebar-group__external" aria-hidden />
+                              </Link>
+                            </li>
+                          ))}
+                          {OTHER_TOOLS.length > 0 && (
+                            <li className="sidebar-group__subhead" role="presentation">
+                              <span>其他工具</span>
+                              <small>{OTHER_TOOLS.length}</small>
+                            </li>
+                          )}
+                          {OTHER_TOOLS.map((tool) => (
+                            <li key={tool.id}>
+                              <Link to={tool.path} className="sidebar-group__link" onNavigate={close}>
+                                <FluentIcon name={tool.icon} size={18} aria-hidden />
+                                <span>{tool.title}</span>
+                                <FluentIcon name="right" size={13} className="sidebar-group__external" aria-hidden />
+                              </Link>
+                            </li>
+                          ))}
+                        </>
+                      )}
 
                       {group.id === 'archive' &&
                         ARCHIVE_LINKS.map((link) => (
