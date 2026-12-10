@@ -78,6 +78,14 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.37.0',
+    date: '2026-12-11',
+    items: [
+      'GitHub 页面同步全部自有仓库，排除 fork，共 18 个。',
+      'GitHub 页面按数据包、子站、本站与工具重新分板块，所有仓库均有入口。',
+    ],
+  },
+  {
     version: '3.36.1',
     date: '2026-12-09',
     items: [

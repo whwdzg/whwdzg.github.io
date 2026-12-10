@@ -7,7 +7,7 @@
 export interface GithubRepoSnapshot {
   name: string;
   title: string;
-  role: 'site' | 'datapack' | 'subsite';
+  role: 'site' | 'datapack' | 'subsite' | 'other';
   url: string;
   description: string;
   stars: number;
@@ -47,7 +47,7 @@ export interface GithubProfileSnapshot {
   };
 }
 
-export const GITHUB_SYNCED_AT = "2026-12-10T08:17:30.070Z";
+export const GITHUB_SYNCED_AT = "2026-12-10T16:06:16.515Z";
 
 export const GITHUB_PROFILE: GithubProfileSnapshot = {
   "avatar": "https://avatars.githubusercontent.com/u/91038761?v=4",
@@ -62,8 +62,125 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
   "location": "Shanghai",
   "blog": "whwdzg.github.io",
   "contributions": {
-    "total": 431,
+    "total": 345,
     "weeks": [
+      {
+        "days": [
+          {
+            "date": "2025-11-16",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2025-11-17",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2025-11-18",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2025-11-19",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2025-11-20",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2025-11-21",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2025-11-22",
+            "count": 0,
+            "color": "#ebedf0"
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2025-11-23",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2025-11-24",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2025-11-25",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2025-11-26",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2025-11-27",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2025-11-28",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2025-11-29",
+            "count": 0,
+            "color": "#ebedf0"
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2025-11-30",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2025-12-01",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2025-12-02",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2025-12-03",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2025-12-04",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2025-12-05",
+            "count": 0,
+            "color": "#ebedf0"
+          },
+          {
+            "date": "2025-12-06",
+            "count": 0,
+            "color": "#ebedf0"
+          }
+        ]
+      },
       {
         "days": [
           {
@@ -2004,119 +2121,7 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
           },
           {
             "date": "2026-11-20",
-            "count": 31,
-            "color": "#216e39"
-          },
-          {
-            "date": "2026-11-21",
-            "count": 12,
-            "color": "#40c463"
-          }
-        ]
-      },
-      {
-        "days": [
-          {
-            "date": "2026-11-22",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2026-11-23",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2026-11-24",
-            "count": 8,
-            "color": "#9be9a8"
-          },
-          {
-            "date": "2026-11-25",
             "count": 6,
-            "color": "#9be9a8"
-          },
-          {
-            "date": "2026-11-26",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2026-11-27",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2026-11-28",
-            "count": 0,
-            "color": "#ebedf0"
-          }
-        ]
-      },
-      {
-        "days": [
-          {
-            "date": "2026-11-29",
-            "count": 2,
-            "color": "#9be9a8"
-          },
-          {
-            "date": "2026-11-30",
-            "count": 9,
-            "color": "#9be9a8"
-          },
-          {
-            "date": "2026-12-01",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2026-12-02",
-            "count": 4,
-            "color": "#9be9a8"
-          },
-          {
-            "date": "2026-12-03",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2026-12-04",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2026-12-05",
-            "count": 3,
-            "color": "#9be9a8"
-          }
-        ]
-      },
-      {
-        "days": [
-          {
-            "date": "2026-12-06",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2026-12-07",
-            "count": 3,
-            "color": "#9be9a8"
-          },
-          {
-            "date": "2026-12-08",
-            "count": 4,
-            "color": "#9be9a8"
-          },
-          {
-            "date": "2026-12-09",
-            "count": 9,
-            "color": "#9be9a8"
-          },
-          {
-            "date": "2026-12-10",
-            "count": 1,
             "color": "#9be9a8"
           }
         ]
@@ -2126,6 +2131,20 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
 };
 
 export const GITHUB_REPOS: GithubRepoSnapshot[] = [
+  {
+    "name": "Paligraph-Canvas",
+    "title": "Paligraph Canvas",
+    "role": "subsite",
+    "url": "https://github.com/whwdzg/Paligraph-Canvas",
+    "description": "A local-first Fluent Design notebook for ink, Markdown and Obsidian vaults.",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "TypeScript",
+    "updatedAt": "2026-11-19T15:58:37Z",
+    "pushedAt": "2026-12-02T13:58:54Z",
+    "archived": false
+  },
   {
     "name": "whwdzg.github.io",
     "title": "本站源码",
@@ -2137,63 +2156,7 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "openIssues": 1,
     "language": "TypeScript",
     "updatedAt": "2026-11-16T17:14:31Z",
-    "pushedAt": "2026-12-09T16:03:00Z",
-    "archived": false
-  },
-  {
-    "name": "better-crafting-recipes",
-    "title": "更好的合成配方",
-    "role": "datapack",
-    "url": "https://github.com/whwdzg/better-crafting-recipes",
-    "description": "Formerly named whwdzg's Recipe Add some recipes to Minecraft",
-    "stars": 2,
-    "forks": 0,
-    "openIssues": 1,
-    "language": "mcfunction",
-    "updatedAt": "2026-02-10T12:47:58Z",
-    "pushedAt": "2026-11-16T14:23:59Z",
-    "archived": false
-  },
-  {
-    "name": "better-enchantments",
-    "title": "更好附魔",
-    "role": "datapack",
-    "url": "https://github.com/whwdzg/better-enchantments",
-    "description": "provide better vanilla enchantment effects to minecraft  ",
-    "stars": 1,
-    "forks": 0,
-    "openIssues": 0,
-    "language": "mcfunction",
-    "updatedAt": "2025-10-15T11:26:08Z",
-    "pushedAt": "2026-11-16T13:58:41Z",
-    "archived": false
-  },
-  {
-    "name": "better-mob-drop",
-    "title": "更好的生物掉落",
-    "role": "datapack",
-    "url": "https://github.com/whwdzg/better-mob-drop",
-    "description": "A Minecraft mod/data pack which provide more reasonable mob drop",
-    "stars": 1,
-    "forks": 0,
-    "openIssues": 1,
-    "language": "mcfunction",
-    "updatedAt": "2025-10-06T12:10:08Z",
-    "pushedAt": "2026-11-16T14:47:13Z",
-    "archived": false
-  },
-  {
-    "name": "Magical_Dye",
-    "title": "魔法染料",
-    "role": "datapack",
-    "url": "https://github.com/whwdzg/Magical_Dye",
-    "description": "Magical dye for dusts and mineral blocks. April Fools special present",
-    "stars": 1,
-    "forks": 0,
-    "openIssues": 0,
-    "language": "mcfunction",
-    "updatedAt": "2025-03-02T09:04:37Z",
-    "pushedAt": "2025-03-02T09:04:06Z",
+    "pushedAt": "2026-12-10T08:27:32Z",
     "archived": false
   },
   {
@@ -2253,17 +2216,171 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "archived": false
   },
   {
-    "name": "Paligraph-Canvas",
-    "title": "Paligraph Canvas",
-    "role": "subsite",
-    "url": "https://github.com/whwdzg/Paligraph-Canvas",
-    "description": "A local-first Fluent Design notebook for ink, Markdown and Obsidian vaults.",
+    "name": "Shuiyu-blog-WinUI",
+    "title": "Shuiyu-blog-WinUI",
+    "role": "other",
+    "url": "https://github.com/whwdzg/Shuiyu-blog-WinUI",
+    "description": "This app demonstrates the controls available in WinUI and the Fluent Design System.",
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "language": "TypeScript",
-    "updatedAt": "2026-11-19T15:58:37Z",
-    "pushedAt": "2026-12-02T13:58:54Z",
+    "language": "C#",
+    "updatedAt": "2026-03-08T11:58:08Z",
+    "pushedAt": "2026-03-08T11:54:36Z",
+    "archived": false
+  },
+  {
+    "name": "better-crafting-recipes",
+    "title": "更好的合成配方",
+    "role": "datapack",
+    "url": "https://github.com/whwdzg/better-crafting-recipes",
+    "description": "Formerly named whwdzg's Recipe Add some recipes to Minecraft",
+    "stars": 2,
+    "forks": 0,
+    "openIssues": 1,
+    "language": "mcfunction",
+    "updatedAt": "2026-02-10T12:47:58Z",
+    "pushedAt": "2026-11-16T14:23:59Z",
+    "archived": false
+  },
+  {
+    "name": "better-enchantments",
+    "title": "更好附魔",
+    "role": "datapack",
+    "url": "https://github.com/whwdzg/better-enchantments",
+    "description": "provide better vanilla enchantment effects to minecraft  ",
+    "stars": 1,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "mcfunction",
+    "updatedAt": "2025-10-15T11:26:08Z",
+    "pushedAt": "2026-11-16T13:58:41Z",
+    "archived": false
+  },
+  {
+    "name": "better-enchantments-i18n",
+    "title": "better-enchantments-i18n",
+    "role": "other",
+    "url": "https://github.com/whwdzg/better-enchantments-i18n",
+    "description": "",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "",
+    "updatedAt": "2025-10-12T12:00:20Z",
+    "pushedAt": "2026-11-16T14:00:31Z",
+    "archived": false
+  },
+  {
+    "name": "better-mob-drop",
+    "title": "更好的生物掉落",
+    "role": "datapack",
+    "url": "https://github.com/whwdzg/better-mob-drop",
+    "description": "A Minecraft mod/data pack which provide more reasonable mob drop",
+    "stars": 1,
+    "forks": 0,
+    "openIssues": 1,
+    "language": "mcfunction",
+    "updatedAt": "2025-10-06T12:10:08Z",
+    "pushedAt": "2026-11-16T14:47:13Z",
+    "archived": false
+  },
+  {
+    "name": "better-mob-drop-i18n",
+    "title": "better-mob-drop-i18n",
+    "role": "other",
+    "url": "https://github.com/whwdzg/better-mob-drop-i18n",
+    "description": "",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "",
+    "updatedAt": "2025-10-04T13:05:14Z",
+    "pushedAt": "2026-11-16T14:47:58Z",
+    "archived": false
+  },
+  {
+    "name": "better-crafting-recipes-i18n",
+    "title": "better-crafting-recipes-i18n",
+    "role": "other",
+    "url": "https://github.com/whwdzg/better-crafting-recipes-i18n",
+    "description": "",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "",
+    "updatedAt": "2025-10-04T11:56:00Z",
+    "pushedAt": "2026-11-16T14:25:28Z",
+    "archived": false
+  },
+  {
+    "name": "better_collection-neoforge",
+    "title": "better_collection-neoforge",
+    "role": "other",
+    "url": "https://github.com/whwdzg/better_collection-neoforge",
+    "description": "",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "Java",
+    "updatedAt": "2025-06-28T10:05:35Z",
+    "pushedAt": "2025-06-28T10:05:31Z",
+    "archived": false
+  },
+  {
+    "name": "whwdzg",
+    "title": "whwdzg",
+    "role": "other",
+    "url": "https://github.com/whwdzg/whwdzg",
+    "description": "whwdzg's readme",
+    "stars": 2,
+    "forks": 0,
+    "openIssues": 1,
+    "language": "",
+    "updatedAt": "2025-03-23T07:43:16Z",
+    "pushedAt": "2026-12-10T12:23:07Z",
+    "archived": false
+  },
+  {
+    "name": "Magical_Dye",
+    "title": "魔法染料",
+    "role": "datapack",
+    "url": "https://github.com/whwdzg/Magical_Dye",
+    "description": "Magical dye for dusts and mineral blocks. April Fools special present",
+    "stars": 1,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "mcfunction",
+    "updatedAt": "2025-03-02T09:04:37Z",
+    "pushedAt": "2025-03-02T09:04:06Z",
+    "archived": false
+  },
+  {
+    "name": "Battle_Pioneer",
+    "title": "Battle_Pioneer",
+    "role": "other",
+    "url": "https://github.com/whwdzg/Battle_Pioneer",
+    "description": "",
+    "stars": 1,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "Java",
+    "updatedAt": "2025-02-20T11:27:20Z",
+    "pushedAt": "2025-02-20T11:27:16Z",
+    "archived": false
+  },
+  {
+    "name": "ShuiyuBlog-PWA",
+    "title": "ShuiyuBlog-PWA",
+    "role": "other",
+    "url": "https://github.com/whwdzg/ShuiyuBlog-PWA",
+    "description": "the pack of ShuiyuBlog, the PWA of whwdzg.github.io",
+    "stars": 1,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "PowerShell",
+    "updatedAt": "2024-05-10T10:26:37Z",
+    "pushedAt": "2024-02-10T03:21:01Z",
     "archived": false
   }
 ];

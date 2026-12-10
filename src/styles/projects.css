@@ -1941,3 +1941,157 @@
   .github-profile-head > .btn { margin-left: 0; }
   .github-profile-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* GitHub: data packs, subsites and owned repository index. */
+.github-datapack-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+  margin-top: 10px;
+}
+.github-datapack-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--stroke);
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+}
+.github-datapack-card__head {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.github-datapack-card__head > img {
+  width: 52px;
+  height: 52px;
+  flex: 0 0 auto;
+  border-radius: 10px;
+  object-fit: cover;
+  background: var(--surface-3);
+}
+.github-datapack-card__head > div { min-width: 0; flex: 1; }
+.github-datapack-card__head p {
+  overflow: hidden;
+  color: var(--text-3);
+  font-family: var(--font-mono);
+  font-size: 7px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.github-datapack-card__head h3 {
+  margin-top: 2px;
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.3;
+}
+.github-datapack-card__head .badge { flex: 0 0 auto; margin-left: 2px; }
+.github-datapack-card__desc {
+  display: -webkit-box;
+  overflow: hidden;
+  margin-top: 8px;
+  color: var(--text-2);
+  font-size: 9px;
+  line-height: 1.55;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+.github-datapack-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  margin-top: 8px;
+}
+.github-datapack-card__tags span {
+  padding: 2px 5px;
+  border: 1px solid var(--stroke-soft);
+  border-radius: 4px;
+  color: var(--text-3);
+  font-size: 7px;
+}
+.github-datapack-card__snapshot {
+  margin-top: 8px;
+  color: var(--text-3);
+  font-family: var(--font-mono);
+  font-size: 7px;
+  line-height: 1.5;
+}
+.github-datapack-card__snapshot em {
+  margin-left: 4px;
+  color: var(--accent);
+  font-style: normal;
+}
+.github-datapack-card__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 9px;
+  font-size: 8px;
+}
+.github-datapack-card__links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  color: var(--accent);
+  font-weight: 600;
+}
+.github-site-repo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  margin-top: 10px;
+  padding: 11px 12px;
+  border: 1px solid var(--stroke);
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+}
+.github-site-repo > svg:first-child { flex: 0 0 auto; color: var(--accent); }
+.github-site-repo > span:not(.badge) { display: grid; min-width: 0; flex: 1; gap: 2px; }
+.github-site-repo strong { overflow: hidden; color: var(--text); font-size: 11px; text-overflow: ellipsis; white-space: nowrap; }
+.github-site-repo small { overflow: hidden; color: var(--text-3); font-size: 8px; text-overflow: ellipsis; white-space: nowrap; }
+.github-site-repo > svg:last-child { flex: 0 0 auto; color: var(--text-3); }
+.github-repository-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+  margin-top: 8px;
+}
+.github-repository-card {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid var(--stroke);
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+  transition: border-color var(--dur-fast) var(--ease), background var(--dur-fast) var(--ease);
+}
+.github-repository-card:hover { border-color: color-mix(in srgb, var(--accent) 30%, var(--stroke)); background: var(--surface); }
+.github-repository-card__head { display: flex; align-items: center; gap: 5px; min-width: 0; }
+.github-repository-card__head > svg:first-child { flex: 0 0 auto; color: var(--text-3); }
+.github-repository-card__head strong { overflow: hidden; color: var(--text); font-family: var(--font-mono); font-size: 9px; text-overflow: ellipsis; white-space: nowrap; }
+.github-repository-card__head .badge { flex: 0 0 auto; margin-left: auto; }
+.github-repository-card__head > svg:last-child { flex: 0 0 auto; margin-left: auto; color: var(--text-3); }
+.github-repository-card__head .badge + svg:last-child { margin-left: 0; }
+.github-repository-card > p {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--text-2);
+  font-size: 8px;
+  line-height: 1.5;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.github-repository-card__meta { display: flex; flex-wrap: wrap; gap: 6px; color: var(--text-3); font-family: var(--font-mono); font-size: 7px; }
+.github-repository-card__meta span { display: inline-flex; align-items: center; gap: 2px; }
+
+@media (max-width: 900px) {
+  .github-datapack-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .github-datapack-grid, .github-repository-grid { grid-template-columns: minmax(0, 1fr); }
+  .github-site-repo small { white-space: normal; }
+}

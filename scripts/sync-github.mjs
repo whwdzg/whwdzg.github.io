@@ -51,6 +51,29 @@ async function fetchRepo(name) {
   };
 }
 
+async function fetchOwnedRepos() {
+  const all = [];
+  for (let page = 1; page <= 5; page += 1) {
+    const response = await fetch(`https://api.github.com/users/${LOGIN}/repos?per_page=100&type=owner&sort=updated&page=${page}`, { headers });
+    if (!response.ok) throw new Error(`repos: HTTP ${response.status}`);
+    const chunk = await response.json();
+    if (!Array.isArray(chunk) || !chunk.length) break;
+    all.push(...chunk);
+    if (chunk.length < 100) break;
+  }
+  return all.filter((repo) => !repo.fork && !repo.private);
+}
+
+function previousRepos() {
+  try {
+    const text = readFileSync(OUTPUT, 'utf8');
+    const match = text.match(/export const GITHUB_REPOS: GithubRepoSnapshot\[\] = (\[[\s\S]*?\]);/);
+    return match ? JSON.parse(match[1]) : [];
+  } catch {
+    return [];
+  }
+}
+
 async function fetchProfile() {
   const [userResponse, reposResponse] = await Promise.all([
     fetch(`https://api.github.com/users/${LOGIN}`, { headers }),
@@ -112,15 +135,31 @@ function previousProfile() {
   }
 }
 
-const repos = [];
-for (const entry of REPOS) {
-  try {
-    const repo = await fetchRepo(entry.name);
-    repos.push({ ...repo, title: entry.title, role: entry.role });
-    console.log(`✓ ${entry.name} ★${repo.stars} · ${repo.updatedAt}`);
-  } catch (error) {
-    console.warn(`! ${entry.name}: ${error.message}`);
-  }
+const curated = new Map(REPOS.map((entry) => [entry.name, entry]));
+let repos = [];
+try {
+  const owned = await fetchOwnedRepos();
+  repos = owned.map((repo) => {
+    const meta = curated.get(repo.name);
+    return {
+      name: repo.name,
+      title: meta?.title ?? repo.name,
+      role: meta?.role ?? 'other',
+      url: repo.html_url,
+      description: repo.description ?? '',
+      stars: repo.stargazers_count ?? 0,
+      forks: repo.forks_count ?? 0,
+      openIssues: repo.open_issues_count ?? 0,
+      language: repo.language ?? '',
+      updatedAt: repo.updated_at ?? '',
+      pushedAt: repo.pushed_at ?? '',
+      archived: Boolean(repo.archived),
+    };
+  });
+  console.log(`✓ owned repos ${repos.length} (forks excluded)`);
+} catch (error) {
+  console.warn(`! owned repos: ${error.message}`);
+  repos = previousRepos();
 }
 
 if (!repos.length) throw new Error('没有获取到任何 GitHub 仓库');
@@ -163,7 +202,7 @@ const output = `/**
 export interface GithubRepoSnapshot {
   name: string;
   title: string;
-  role: 'site' | 'datapack' | 'subsite';
+  role: 'site' | 'datapack' | 'subsite' | 'other';
   url: string;
   description: string;
   stars: number;
