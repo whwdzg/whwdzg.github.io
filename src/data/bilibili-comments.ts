@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-09T04:17:09.774Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-10T08:27:31.125Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 225,
-  "total": 379,
+  "covered": 240,
+  "total": 380,
   "cycle": 2,
-  "updatedAt": "2026-12-09T04:17:09.773Z"
+  "updatedAt": "2026-12-10T08:27:31.124Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -17003,7 +17003,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "243055852624",
           "author": "Dien0529",
-          "avatar": "https://i2.hdslb.com/bfs/face/a39fca98c0634efeba41a3cecc790b2b94fc1261.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/a4c0537ffad53230f3090d8bfa00db1d222cab1a.jpg",
           "text": "门是铁门的声音",
           "likes": 0,
           "date": "2024-09-24T15:49:30.000Z",
@@ -17152,7 +17152,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "242482217569",
       "author": "结霜寒螈Koolasuchus",
-      "avatar": "https://i0.hdslb.com/bfs/face/0b7b2eb8bd02674aa31df159b8ed2bcfe71a78c2.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/b1b14e258be53ef1aa4adebab3245bfee6921c87.jpg",
       "text": "1牛是羊叫\n2牲畜圈没有栅栏门\n3铁匠铺的岩浆没了，取而代之的是水\n4砂轮被切石机替换\n5铁匠铺的箱子物品错误\n6绿色地毯被苔藓替换\n7农民职业的村民不工作\n8村民发出了卫道士的声音\n9该房屋出现了本来不会出现的工作台\n10用铁，按照矿车的配方做出了船\n11船的声音错误",
       "likes": 101,
       "replyCount": 3,
@@ -17163,7 +17163,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "243055736368",
           "author": "Dien0529",
-          "avatar": "https://i2.hdslb.com/bfs/face/a39fca98c0634efeba41a3cecc790b2b94fc1261.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/a4c0537ffad53230f3090d8bfa00db1d222cab1a.jpg",
           "text": "木门声音错误",
           "likes": 1,
           "date": "2024-09-24T15:49:57.000Z",
@@ -17260,7 +17260,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "242205338368",
       "author": "SZS墨",
-      "avatar": "https://i2.hdslb.com/bfs/face/960820e67f67626857635f11af2dcbdb13dbe583.jpg",
+      "avatar": "https://i2.hdslb.com/bfs/face/bf6411bcdf4d3bf8039d489d5937ad40f7588299.jpg",
       "text": "《如何让队友和敌人都对你扣L》",
       "likes": 8,
       "replyCount": 0,
@@ -17371,7 +17371,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "author": "来点墨图",
       "avatar": "https://i2.hdslb.com/bfs/face/a72d686c8c8843d7980036b3bc9093b18851006e.jpg",
       "text": "笑点解析；从朋友家偷钻石 可问题是你没有朋友",
-      "likes": 33,
+      "likes": 34,
       "replyCount": 0,
       "date": "2024-09-08T17:54:58.000Z",
       "emojis": [],
@@ -17383,7 +17383,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "author": "dsb_aghhh",
       "avatar": "https://i0.hdslb.com/bfs/face/member/noface.jpg",
       "text": "学会了，朋友在哪领",
-      "likes": 5,
+      "likes": 6,
       "replyCount": 0,
       "date": "2024-09-14T09:18:18.000Z",
       "emojis": [],
@@ -17948,7 +17948,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "241488629025",
           "author": "QBJJIUI",
-          "avatar": "https://i1.hdslb.com/bfs/face/1e4e803270680ed2b82a5d9f99955a150563c3f6.jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/c71bd5139d08aa9e1ebebc600217c4135d403e7d.jpg",
           "text": "生存不怎么用，大多数只有pvp的时候用[doge]",
           "likes": 7,
           "date": "2024-09-06T09:56:33.000Z",
@@ -18648,7 +18648,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "239975685280",
           "author": "sasakureUK",
-          "avatar": "https://i2.hdslb.com/bfs/face/cf218c8a41df3f0568e450eb0288b52bed1cdd2d.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/9b8b1872c15ebcec40dbbd0af04a1d845fc37baf.jpg",
           "text": "回复 @summericedrink :目前最实用的方法是复制地图在在复制的地图上作弊开旁观者模式，损友教我的，后面改不掉了[笑哭]",
           "likes": 3,
           "date": "2024-08-25T01:07:00.000Z",
