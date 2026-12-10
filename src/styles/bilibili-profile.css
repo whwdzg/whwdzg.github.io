@@ -445,6 +445,7 @@ button.bili-comment-replies__more { border: 0; background: transparent; padding:
   left: -21%;
   width: 142%;
   height: 142%;
+  max-width: none;
   object-fit: contain;
   pointer-events: none;
   z-index: 2;

@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.41.3",
-  "description": "沧海水鱼内容站点 3.41.3 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.41.4",
+  "description": "沧海水鱼内容站点 3.41.4 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "0bd9a0e13efe80aa1686051e7ed5d3df5171900e",
-  "commitShort": "0bd9a0e",
-  "commitTime": "2026-12-11T02:39:07+08:00",
-  "buildTime": "2026-12-10T18:45:08.790Z",
+  "commit": "b5d88671e329242a24a5d71b648a948420b94c1b",
+  "commitShort": "b5d8867",
+  "commitTime": "2026-12-11T02:46:06+08:00",
+  "buildTime": "2026-12-10T18:51:31.259Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -71,6 +71,14 @@
     ]
   },
   "commits": [
+    {
+      "hash": "b5d88671e329242a24a5d71b648a948420b94c1b",
+      "short": "b5d88671",
+      "time": "2026-12-11T02:46:06+08:00",
+      "author": "Alex Yang",
+      "subject": "fix: reserve Windows PWA header space",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/b5d88671e329242a24a5d71b648a948420b94c1b"
+    },
     {
       "hash": "0bd9a0e13efe80aa1686051e7ed5d3df5171900e",
       "short": "0bd9a0e1",
@@ -302,14 +310,6 @@
       "author": "Alex Yang",
       "subject": "fix: auto-sync all Bilibili uploads and live replays",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/5d5597921fb12a63e342abb8e1683ff88d101294"
-    },
-    {
-      "hash": "a872052b654ed7ddb84d400fcb395b64cad6a1ca",
-      "short": "a872052b",
-      "time": "2026-12-07T01:11:54+08:00",
-      "author": "Alex Yang",
-      "subject": "fix: include latest Bilibili videos in archive",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/a872052b654ed7ddb84d400fcb395b64cad6a1ca"
     }
   ]
 }

@@ -78,6 +78,13 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.41.4',
+    date: '2026-12-11',
+    items: [
+      '修复 B 站头像框被全局图片最大宽度压扁、与头像错位的问题。',
+    ],
+  },
+  {
     version: '3.41.3',
     date: '2026-12-11',
     items: [
