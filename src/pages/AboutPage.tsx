@@ -78,6 +78,13 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.41.2',
+    date: '2026-12-11',
+    items: [
+      'B 站视频详情的合作 / 搬运标签改为关闭按钮左侧排列，手机端也不再重叠。',
+    ],
+  },
+  {
     version: '3.41.1',
     date: '2026-12-11',
     items: [
