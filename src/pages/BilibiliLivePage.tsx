@@ -107,9 +107,6 @@ export default function BilibiliLivePage() {
           )}
         </section>
 
-        <p className="bili-subpage-note">
-          <VideoRegular aria-hidden /> 直播状态来自 B 站公开接口；回放来自站内影像归档。数据每天同步。
-        </p>
       </div>
     </div>
   );

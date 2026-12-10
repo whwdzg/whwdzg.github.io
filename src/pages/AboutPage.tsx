@@ -78,6 +78,13 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.37.2',
+    date: '2026-12-11',
+    items: [
+      '清理各板块内重复、空泛的小字说明，保留数据来源与同步信息。',
+    ],
+  },
+  {
     version: '3.37.1',
     date: '2026-12-11',
     items: [

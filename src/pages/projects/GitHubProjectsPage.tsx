@@ -73,7 +73,6 @@ export default function GitHubProjectsPage() {
                 <span>子站</span>
               </div>
             </div>
-            <p>按用途分成数据包、子站、本站与工具四组；其余 i18n、实验项目与归档仓库统一列在「本站与工具」。</p>
             <a className="text-link" href={LINKS.github} target="_blank" rel="noopener noreferrer">
               打开 GitHub 主页 <OpenRegular aria-hidden />
             </a>
@@ -149,11 +148,7 @@ export default function GitHubProjectsPage() {
         </Reveal>
 
         <Reveal as="section" className="article-card" id="datapacks">
-          <SectionHeading
-            eyebrow="DATAPACKS"
-            title="Minecraft 数据包"
-            description={`${datapacks.length} 个数据包按用途整合，保留站内详情、GitHub 源码与 Modrinth 入口。`}
-          />
+          <SectionHeading eyebrow="DATAPACKS" title="Minecraft 数据包" />
           <div className="github-datapack-grid">
             {datapacks.map(({ project, repo }, index) => (
               <Reveal as="article" key={project.id} delay={Math.min(index, 6) * 45} className="github-datapack-card">
@@ -186,11 +181,7 @@ export default function GitHubProjectsPage() {
         </Reveal>
 
         <Reveal as="section" className="article-card" id="subsites">
-          <SectionHeading
-            eyebrow="SUB-SITES"
-            title="独立子站"
-            description="独立代码、独立构建与 GitHub Pages 部署；主站只保留导览和入口。"
-          />
+          <SectionHeading eyebrow="SUB-SITES" title="独立子站" />
           <div className="github-project-grid">
             {subsites.map(({ site, repo }, index) => (
               <Reveal as="article" className="github-project-card" key={site.id} delay={index * 60}>
@@ -223,11 +214,7 @@ export default function GitHubProjectsPage() {
         </Reveal>
 
         <Reveal as="section" className="article-card" id="other">
-          <SectionHeading
-            eyebrow="SITE & TOOLS"
-            title="本站与工具"
-            description="本站源码、i18n、实验项目与归档仓库；没有单独详情页的仓库也全部列在这里。"
-          />
+          <SectionHeading eyebrow="SITE & TOOLS" title="本站与工具" />
           {siteRepo && (
             <a className="github-site-repo" href={siteRepo.url} target="_blank" rel="noopener noreferrer">
               <FluentIcon name="github" size={22} aria-hidden />
@@ -257,9 +244,7 @@ export default function GitHubProjectsPage() {
               </a>
             ))}
           </div>
-          <p className="project-note">
-            GitHub 数据来自公开仓库 API，最近同步 {formatDate(GITHUB_SYNCED_AT)}；共 {repos.length} 个自有仓库，fork 已排除。
-          </p>
+          <p className="project-note">公开仓库 API · 同步 {formatDate(GITHUB_SYNCED_AT)} · {repos.length} 个自有仓库（不含 fork）</p>
         </Reveal>
       </div>
     </div>

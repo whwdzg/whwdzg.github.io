@@ -112,7 +112,6 @@ export function NowSection() {
           <SectionHeading
             eyebrow="DESIGN NOTES"
             title="这次，先把体验做好"
-            description="每个视觉决定都对应一个性能取舍。玻璃可以关，粒子可以停，动画可以减。"
           />
           <div className="highlight-grid">
             {HIGHLIGHTS.map((item) => (
@@ -196,7 +195,6 @@ export function SubsitesAndTools() {
         <SectionHeading
           eyebrow="SUB-SITES · TOOLS"
           title="子站与站内工具"
-          description={`播放器、Paligraph 笔记、Wiki 镜像、掩星世界观与 ${TOOLS.length} 个站内工具都做成了独立页面；主站只负责导览。`}
           actions={
             <Link className="text-link" to="/projects/github/">
               GitHub 项目页 <ArrowRightRegular aria-hidden />
@@ -256,7 +254,6 @@ export function LatestVideos() {
         <SectionHeading
           eyebrow="LATEST"
           title="最近影像"
-          description={`从哔哩哔哩归档里挑出的 ${HOME.latestVideos.length} 条。点击卡片可以直接打开归档详情。`}
           actions={
             <Link className="text-link" to="/bilibili/videos/">
               全部 {HOME.videos} 条 <ArrowRightRegular aria-hidden />

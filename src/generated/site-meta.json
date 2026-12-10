@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.37.1",
-  "description": "沧海水鱼内容站点 3.37.1 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.37.2",
+  "description": "沧海水鱼内容站点 3.37.2 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "8f016e55fc740bcbfa4fb069c0910caf61546a5d",
-  "commitShort": "8f016e5",
-  "commitTime": "2026-12-11T00:13:50+08:00",
-  "buildTime": "2026-12-10T16:24:03.333Z",
+  "commit": "57aae86fa9f6aa89f4f2abd0029638206fb3ac10",
+  "commitShort": "57aae86",
+  "commitTime": "2026-12-11T00:26:03+08:00",
+  "buildTime": "2026-12-10T16:33:44.045Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -71,6 +71,14 @@
     ]
   },
   "commits": [
+    {
+      "hash": "57aae86fa9f6aa89f4f2abd0029638206fb3ac10",
+      "short": "57aae86f",
+      "time": "2026-12-11T00:26:03+08:00",
+      "author": "Alex Yang",
+      "subject": "feat: add MC tools subsection to sidebar",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/57aae86fa9f6aa89f4f2abd0029638206fb3ac10"
+    },
     {
       "hash": "8f016e55fc740bcbfa4fb069c0910caf61546a5d",
       "short": "8f016e55",
@@ -302,14 +310,6 @@
       "author": "Alex Yang",
       "subject": "fix: use png-only manifest icons",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/cad3aafdbc117ed168b524fd30749a7213a5fe14"
-    },
-    {
-      "hash": "17b033468446ff456f6812784ba3db7ab1b423ac",
-      "short": "17b03346",
-      "time": "2026-11-24T22:51:14+08:00",
-      "author": "Alex Yang",
-      "subject": "fix: remove ico icon from web manifest",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/17b033468446ff456f6812784ba3db7ab1b423ac"
     }
   ]
 }

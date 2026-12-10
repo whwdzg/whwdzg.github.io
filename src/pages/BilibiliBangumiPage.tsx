@@ -1,6 +1,6 @@
 /** 哔哩哔哩追番 / Bilibili bangumi. */
 import { useMemo, useState } from 'react';
-import { ArrowRightRegular, OpenRegular, PlayRegular, StarRegular } from '@fluentui/react-icons';
+import { OpenRegular, PlayRegular, StarRegular } from '@fluentui/react-icons';
 import { BILIBILI_BANGUMI, BILIBILI_PROFILE_SYNCED_AT } from '../data/bilibili-profile';
 import { formatViews, relativeTime } from '../lib/format';
 import { PageIntro } from '../components/layout/PageIntro';
@@ -85,9 +85,6 @@ export default function BilibiliBangumiPage() {
           <p className="bili-dynamic-empty">当前类型下没有追番。</p>
         )}
 
-        <p className="bili-subpage-note">
-          <ArrowRightRegular aria-hidden /> 追番列表来自 B 站公开接口，共 {BILIBILI_BANGUMI.length} 部；点击卡片前往 B 站观看。
-        </p>
       </div>
     </div>
   );

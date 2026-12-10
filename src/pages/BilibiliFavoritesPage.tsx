@@ -68,9 +68,6 @@ export default function BilibiliFavoritesPage() {
           <p className="bili-dynamic-empty">暂时没有读取到公开收藏夹。</p>
         )}
 
-        <p className="bili-subpage-note">
-          <StarRegular aria-hidden /> 收藏夹封面与预览来自 B 站公开接口；页面只缓存前 20 条，完整内容请前往 B 站。
-        </p>
       </div>
     </div>
   );
