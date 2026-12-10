@@ -74,7 +74,7 @@ export const ROUTES: RouteMeta[] = [
   },
   {
     path: '/bilibili/bangumi/',
-    title: '哔哩哔哩订阅追番 · 水鱼 Blog',
+    title: '哔哩哔哩追番 · 水鱼 Blog',
     shortTitle: 'B 站追番',
     description: '沧海水鱼的追番列表：B 站番剧与 Bangumi 站外补充，含封面、类型、集数与评分。',
     prefetch: false,
