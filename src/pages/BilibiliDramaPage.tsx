@@ -3,6 +3,7 @@ import { useMemo, useState } from 'react';
 import { OpenRegular, PlayRegular, StarRegular } from '@fluentui/react-icons';
 import { BILIBILI_DRAMA, BILIBILI_PROFILE_SYNCED_AT } from '../data/bilibili-profile';
 import { formatViews, relativeTime } from '../lib/format';
+import { BILI_SORT_OPTIONS, compareBiliTitle, compareNullableScore, type BiliSortDirection, type BiliSortMode } from '../lib/bili-sort';
 import { PageIntro } from '../components/layout/PageIntro';
 import { BilibiliTabs } from '../components/bilibili/BilibiliTabs';
 import { Reveal } from '../components/common/Reveal';
@@ -12,6 +13,8 @@ import '../styles/bilibili-profile.css';
 export default function BilibiliDramaPage() {
   const stale = isSyncSourceStale('bilibili');
   const [activeType, setActiveType] = useState('全部');
+  const [sortMode, setSortMode] = useState<BiliSortMode>('pinyin');
+  const [sortDirection, setSortDirection] = useState<BiliSortDirection>('asc');
   const types = useMemo(() => ['全部', ...Array.from(new Set(BILIBILI_DRAMA.map((item) => item.type)))], []);
   const filtered = useMemo(
     () => (activeType === '全部' ? BILIBILI_DRAMA : BILIBILI_DRAMA.filter((item) => item.type === activeType)),
@@ -21,6 +24,25 @@ export default function BilibiliDramaPage() {
   const averageScore = scored.length
     ? scored.reduce((sum, item) => sum + (item.score ?? 0), 0) / scored.length
     : 0;
+  const sourceOrder = useMemo(() => new Map(BILIBILI_DRAMA.map((item, index) => [`${item.seasonId}-${item.mediaId}`, index])), []);
+  const visible = useMemo(() => {
+    const items = [...filtered];
+    items.sort((a, b) => {
+      if (sortMode === 'pinyin') return compareBiliTitle(a.title, b.title) * (sortDirection === 'asc' ? 1 : -1);
+      if (sortMode === 'source') {
+        const ai = sourceOrder.get(`${a.seasonId}-${a.mediaId}`) ?? 0;
+        const bi = sourceOrder.get(`${b.seasonId}-${b.mediaId}`) ?? 0;
+        return (ai - bi) * (sortDirection === 'asc' ? 1 : -1);
+      }
+      if (sortMode === 'bgmScore') return 0;
+      return compareNullableScore(a.score, b.score, sortDirection);
+    });
+    return items;
+  }, [filtered, sortMode, sortDirection, sourceOrder]);
+  const changeSort = (mode: BiliSortMode) => {
+    setSortMode(mode);
+    setSortDirection(mode === 'pinyin' || mode === 'source' ? 'asc' : 'desc');
+  };
 
   return (
     <div className="page page--bili-drama">
@@ -56,11 +78,20 @@ export default function BilibiliDramaPage() {
               <span>{type === '全部' ? BILIBILI_DRAMA.length : BILIBILI_DRAMA.filter((item) => item.type === type).length}</span>
             </button>
           ))}
+          <div className="bili-bangumi-sort">
+            <label htmlFor="drama-sort">排序</label>
+            <select id="drama-sort" value={sortMode} onChange={(event) => changeSort(event.target.value as BiliSortMode)}>
+              {BILI_SORT_OPTIONS.map((option) => <option key={option.id} value={option.id}>{option.label}</option>)}
+            </select>
+            <button type="button" onClick={() => setSortDirection((current) => (current === 'asc' ? 'desc' : 'asc'))} aria-label={sortDirection === 'asc' ? '切换为降序' : '切换为升序'}>
+              {sortDirection === 'asc' ? '升序 ↑' : '降序 ↓'}
+            </button>
+          </div>
         </div>
 
-        {filtered.length ? (
+        {visible.length ? (
           <div className="bili-bangumi-grid">
-            {filtered.map((item, index) => (
+            {visible.map((item, index) => (
               <Reveal as="article" key={`${item.seasonId}-${item.mediaId}`} delay={Math.min(index, 6) * 35} className="bili-bangumi-card">
                 <a className="bili-bangumi-card__cover" href={item.url} target="_blank" rel="noopener noreferrer">
                   <img src={item.cover} alt="" width={320} height={420} loading="lazy" decoding="async" referrerPolicy="no-referrer" />

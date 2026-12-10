@@ -78,6 +78,13 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.41.0',
+    date: '2026-12-11',
+    items: [
+      '追番与追剧默认按拼音排序，可选 B 站顺序、B 站评分、Bangumi 评分与正反序。',
+    ],
+  },
+  {
     version: '3.40.0',
     date: '2026-12-11',
     items: [

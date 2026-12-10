@@ -493,3 +493,32 @@ button.bili-comment-replies__more { border: 0; background: transparent; padding:
 @media (max-width: 760px) {
   .bili-profile-avatar-wrap { width: 76px; height: 76px; margin-top: -38px; }
 }
+
+/* Bangumi / drama sort controls */
+.bili-bangumi-sort {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+  color: var(--text-3);
+  font-size: 8px;
+}
+.bili-bangumi-sort label { letter-spacing: .06em; }
+.bili-bangumi-sort select,
+.bili-bangumi-sort button {
+  height: 25px;
+  padding: 0 7px;
+  border: 1px solid var(--stroke);
+  border-radius: var(--r-pill);
+  background: var(--surface-2);
+  color: var(--text-2);
+  font: inherit;
+  font-size: 8px;
+}
+.bili-bangumi-sort select { padding-right: 22px; }
+.bili-bangumi-sort button:hover,
+.bili-bangumi-sort select:hover { border-color: color-mix(in srgb, var(--accent) 35%, var(--stroke)); color: var(--text); }
+@media (max-width: 620px) {
+  .bili-bangumi-sort { width: 100%; margin-left: 0; margin-top: 3px; }
+  .bili-bangumi-sort select { flex: 1; min-width: 0; }
+}

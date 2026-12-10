@@ -4,6 +4,7 @@ import { OpenRegular, PlayRegular, StarRegular } from '@fluentui/react-icons';
 import { BILIBILI_BANGUMI, BILIBILI_PROFILE_SYNCED_AT } from '../data/bilibili-profile';
 import { BANGUMI_EXTERNAL } from '../data/bangumi-external';
 import { formatViews, relativeTime } from '../lib/format';
+import { BILI_SORT_OPTIONS, compareBiliTitle, compareNullableScore, type BiliSortDirection, type BiliSortMode } from '../lib/bili-sort';
 import { PageIntro } from '../components/layout/PageIntro';
 import { BilibiliTabs } from '../components/bilibili/BilibiliTabs';
 import { Reveal } from '../components/common/Reveal';
@@ -25,6 +26,9 @@ interface BangumiCard {
   isFinish: boolean;
   external: boolean;
   rank: number | null;
+  sourceIndex: number;
+  biliScore: number | null;
+  bgmScore: number | null;
 }
 
 const normalizedTitle = (value: string) => value.normalize('NFKC').toLowerCase().replace(/[\s\-_:：!！?？·・.,，。~～'"“”‘’()（）\[\]【】]/g, '');
@@ -32,8 +36,10 @@ const normalizedTitle = (value: string) => value.normalize('NFKC').toLowerCase()
 export default function BilibiliBangumiPage() {
   const stale = isSyncSourceStale('bilibili');
   const [activeType, setActiveType] = useState('全部');
+  const [sortMode, setSortMode] = useState<BiliSortMode>('pinyin');
+  const [sortDirection, setSortDirection] = useState<BiliSortDirection>('asc');
   const cards = useMemo<BangumiCard[]>(() => {
-    const bili = BILIBILI_BANGUMI.map((item) => ({
+    const bili = BILIBILI_BANGUMI.map((item, index) => ({
       key: `bili-${item.seasonId}-${item.mediaId}`,
       title: item.title,
       originalTitle: '',
@@ -48,9 +54,12 @@ export default function BilibiliBangumiPage() {
       isFinish: item.isFinish,
       external: false,
       rank: null,
+      sourceIndex: index,
+      biliScore: item.score,
+      bgmScore: null,
     }));
     const biliTitles = new Set(bili.map((item) => normalizedTitle(item.title)));
-    const external = BANGUMI_EXTERNAL.filter((item) => !biliTitles.has(normalizedTitle(item.title))).map((item) => ({
+    const external = BANGUMI_EXTERNAL.filter((item) => !biliTitles.has(normalizedTitle(item.title))).map((item, index) => ({
       key: `bgm-${item.id}`,
       title: item.title,
       originalTitle: item.originalTitle,
@@ -65,6 +74,9 @@ export default function BilibiliBangumiPage() {
       isFinish: true,
       external: true,
       rank: item.rank,
+      sourceIndex: bili.length + index,
+      biliScore: null,
+      bgmScore: item.score,
     }));
     return [...bili, ...external];
   }, []);
@@ -80,6 +92,20 @@ export default function BilibiliBangumiPage() {
   const averageScore = scored.length
     ? scored.reduce((sum, item) => sum + (item.score ?? 0), 0) / scored.length
     : 0;
+  const visible = useMemo(() => {
+    const items = [...filtered];
+    items.sort((a, b) => {
+      if (sortMode === 'pinyin') return compareBiliTitle(a.title, b.title) * (sortDirection === 'asc' ? 1 : -1);
+      if (sortMode === 'source') return (a.sourceIndex - b.sourceIndex) * (sortDirection === 'asc' ? 1 : -1);
+      if (sortMode === 'biliScore') return compareNullableScore(a.biliScore, b.biliScore, sortDirection);
+      return compareNullableScore(a.bgmScore, b.bgmScore, sortDirection);
+    });
+    return items;
+  }, [filtered, sortMode, sortDirection]);
+  const changeSort = (mode: BiliSortMode) => {
+    setSortMode(mode);
+    setSortDirection(mode === 'pinyin' || mode === 'source' ? 'asc' : 'desc');
+  };
 
   return (
     <div className="page page--bili-bangumi">
@@ -116,11 +142,20 @@ export default function BilibiliBangumiPage() {
             </button>
           ))}
           <span className="bili-bangumi-average">{averageScore ? `平均 ${averageScore.toFixed(1)} 分` : ''}</span>
+          <div className="bili-bangumi-sort">
+            <label htmlFor="bangumi-sort">排序</label>
+            <select id="bangumi-sort" value={sortMode} onChange={(event) => changeSort(event.target.value as BiliSortMode)}>
+              {BILI_SORT_OPTIONS.map((option) => <option key={option.id} value={option.id}>{option.label}</option>)}
+            </select>
+            <button type="button" onClick={() => setSortDirection((current) => (current === 'asc' ? 'desc' : 'asc'))} aria-label={sortDirection === 'asc' ? '切换为降序' : '切换为升序'}>
+              {sortDirection === 'asc' ? '升序 ↑' : '降序 ↓'}
+            </button>
+          </div>
         </div>
 
-        {filtered.length ? (
+        {visible.length ? (
           <div className="bili-bangumi-grid">
-            {filtered.map((item, index) => (
+            {visible.map((item, index) => (
               <Reveal as="article" key={item.key} delay={Math.min(index, 6) * 35} className="bili-bangumi-card">
                 <a className="bili-bangumi-card__cover" href={item.url} target="_blank" rel="noopener noreferrer">
                   {item.cover ? <img src={item.cover} alt="" width={320} height={420} loading="lazy" decoding="async" referrerPolicy="no-referrer" /> : <span className="bili-bangumi-card__placeholder">Bangumi</span>}
