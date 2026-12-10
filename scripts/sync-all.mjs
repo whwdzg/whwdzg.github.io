@@ -55,12 +55,14 @@ else markFailed('github', 'GitHub sync failed');
 
 // B 站接口偶发风控；失败时保留已有归档，不阻塞其他来源。
 const profileOk = run('B站个人主页', 'scripts/sync-bilibili-profile.mjs');
+const bangumiOk = run('Bangumi 站外番剧', 'scripts/sync-bangumi.mjs');
 const spaceOk = run('B站空间新视频', 'scripts/sync-bilibili-space.mjs');
 const coversOk = run('B站封面与元数据', 'scripts/fetch-covers.mjs');
 const seasonsOk = run('B站合集', 'scripts/sync-bilibili-seasons.mjs');
 const commentsOk = run('B站视频评论', 'scripts/sync-bilibili-comments.mjs');
 if (profileOk && spaceOk && coversOk && seasonsOk && commentsOk) mark('bilibili', countVideos());
 else markFailed('bilibili', '部分 B 站数据同步失败');
+if (!bangumiOk) console.warn('[sync] Bangumi 站外番剧未更新，保留上一份快照');
 
 console.log(`\n[sync] 完成${failures.length ? `，失败：${failures.join('、')}` : '，全部成功'}`);
 // 允许部分失败：工作流仍然提交成功更新的数据与状态。

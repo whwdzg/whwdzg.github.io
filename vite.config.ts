@@ -89,6 +89,7 @@ export default defineConfig({
         bilibiliLive: path.resolve('bilibili/live/index.html'),
         bilibiliFavorites: path.resolve('bilibili/favorites/index.html'),
         bilibiliBangumi: path.resolve('bilibili/bangumi/index.html'),
+        bilibiliDrama: path.resolve('bilibili/drama/index.html'),
         comments: path.resolve('comments/index.html'),
         commentsGithub: path.resolve('comments/github/index.html'),
         projects: path.resolve('projects/modrinth/index.html'),

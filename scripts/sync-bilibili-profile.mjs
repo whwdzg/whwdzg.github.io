@@ -371,11 +371,11 @@ async function fetchFavorites() {
   return result;
 }
 
-async function fetchBangumi() {
+async function fetchBangumi(type = 1) {
   const all = [];
   let total = 0;
   for (let pn = 1; pn <= 10; pn += 1) {
-    const data = await json('https://api.bilibili.com/x/space/bangumi/follow/list?type=1&follow_status=0&pn=' + pn + '&ps=30&vmid=' + MID);
+    const data = await json('https://api.bilibili.com/x/space/bangumi/follow/list?type=' + type + '&follow_status=0&pn=' + pn + '&ps=30&vmid=' + MID);
     const list = Array.isArray(data?.list) ? data.list : [];
     total = Number(data?.total ?? total);
     for (const item of list) {
@@ -431,8 +431,10 @@ const opus = await json('https://api.bilibili.com/x/polymer/web-dynamic/v1/opus/
 const article = await json('https://api.bilibili.com/x/space/article?mid=' + MID + '&pn=1&ps=10');
 let favorites = [];
 let bangumi = [];
+let drama = [];
 try { favorites = await fetchFavorites(); } catch (error) { console.warn('[bilibili-profile] favorites failed: ' + error.message); favorites = previousArray('BILIBILI_FAVORITES'); }
-try { bangumi = await fetchBangumi(); } catch (error) { console.warn('[bilibili-profile] bangumi failed: ' + error.message); bangumi = previousArray('BILIBILI_BANGUMI'); }
+try { bangumi = await fetchBangumi(1); } catch (error) { console.warn('[bilibili-profile] bangumi failed: ' + error.message); bangumi = previousArray('BILIBILI_BANGUMI'); }
+try { drama = await fetchBangumi(2); } catch (error) { console.warn('[bilibili-profile] drama failed: ' + error.message); drama = previousArray('BILIBILI_DRAMA'); }
 
 async function fetchDynamicFeed(mid) {
   const base = 'https://api.bilibili.com/x/polymer/web-dynamic/desktop/v1/feed/space';
@@ -940,6 +942,8 @@ export const BILIBILI_ARTICLES: BilibiliArticle[] = ${JSON.stringify(articles, n
 export const BILIBILI_FAVORITES: BilibiliFavoriteFolder[] = ${JSON.stringify(favorites, null, 2)};
 
 export const BILIBILI_BANGUMI: BilibiliBangumi[] = ${JSON.stringify(bangumi, null, 2)};
+
+export const BILIBILI_DRAMA: BilibiliBangumi[] = ${JSON.stringify(drama, null, 2)};
 `;
 writeFileSync(OUTPUT, content, 'utf8');
-console.log('[bilibili-profile] ' + dynamics.length + ' dynamics, ' + articles.length + ' articles, ' + favorites.length + ' favorite folders, ' + bangumi.length + ' bangumi');
+console.log('[bilibili-profile] ' + dynamics.length + ' dynamics, ' + articles.length + ' articles, ' + favorites.length + ' favorite folders, ' + bangumi.length + ' bangumi, ' + drama.length + ' drama');

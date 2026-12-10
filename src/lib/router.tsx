@@ -32,6 +32,7 @@ const KNOWN_PATHS = new Set([
   '/bilibili/live/',
   '/bilibili/favorites/',
   '/bilibili/bangumi/',
+  '/bilibili/drama/',
   '/comments/',
   '/comments/github/',
   '/projects/modrinth/',

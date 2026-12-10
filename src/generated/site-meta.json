@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.38.0",
-  "description": "沧海水鱼内容站点 3.38.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.39.0",
+  "description": "沧海水鱼内容站点 3.39.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "035df59a14a83139e7c19432a8b0e1c42e7dbb08",
-  "commitShort": "035df59",
-  "commitTime": "2026-12-11T00:36:38+08:00",
-  "buildTime": "2026-12-10T16:54:00.449Z",
+  "commit": "3541c18b2e545f11f82448bc6bad71a5f5eeae14",
+  "commitShort": "3541c18",
+  "commitTime": "2026-12-11T00:55:26+08:00",
+  "buildTime": "2026-12-10T17:29:25.561Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -71,6 +71,14 @@
     ]
   },
   "commits": [
+    {
+      "hash": "3541c18b2e545f11f82448bc6bad71a5f5eeae14",
+      "short": "3541c18b",
+      "time": "2026-12-11T00:55:26+08:00",
+      "author": "Alex Yang",
+      "subject": "feat: show Bilibili avatar frame and profile badges",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/3541c18b2e545f11f82448bc6bad71a5f5eeae14"
+    },
     {
       "hash": "035df59a14a83139e7c19432a8b0e1c42e7dbb08",
       "short": "035df59a",
@@ -302,14 +310,6 @@
       "author": "Alex Yang",
       "subject": "feat: complete manifest for PWABuilder",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/50162c6c5bf084fb9c055ac6628b0df7ab730722"
-    },
-    {
-      "hash": "1e613fd546e58fb5175a33e9c114cbf023eb13dd",
-      "short": "1e613fd5",
-      "time": "2026-11-24T23:40:45+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: add privacy policy for site and subsites",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/1e613fd546e58fb5175a33e9c114cbf023eb13dd"
     }
   ]
 }

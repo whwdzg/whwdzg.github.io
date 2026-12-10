@@ -78,6 +78,14 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.39.0',
+    date: '2026-12-11',
+    items: [
+      'B 站「订阅追番」改为「追番」，并新增「追剧」页面。',
+      '追番新增 39 部 Bangumi 站外条目，显示站外标记、Bangumi 评分与页面入口。',
+    ],
+  },
+  {
     version: '3.38.0',
     date: '2026-12-11',
     items: [

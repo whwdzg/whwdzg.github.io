@@ -10,7 +10,8 @@ const TABS = [
   { id: 'columns', label: '专栏', to: '/bilibili/columns/', icon: DocumentRegular },
   { id: 'live', label: '直播', to: '/bilibili/live/', icon: VideoRegular },
   { id: 'favorites', label: '收藏夹', to: '/bilibili/favorites/', icon: StarRegular },
-  { id: 'bangumi', label: '订阅追番', to: '/bilibili/bangumi/', icon: MoviesAndTvRegular },
+  { id: 'bangumi', label: '追番', to: '/bilibili/bangumi/', icon: MoviesAndTvRegular },
+  { id: 'drama', label: '追剧', to: '/bilibili/drama/', icon: PlayRegular },
 ] as const;
 
 export function BilibiliTabs({ active }: { active: (typeof TABS)[number]['id'] }) {

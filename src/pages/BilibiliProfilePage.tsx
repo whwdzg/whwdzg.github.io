@@ -1,7 +1,7 @@
 /** 哔哩哔哩个人主页 / Bilibili profile hub. */
 import { ArrowRightRegular, ArrowSyncRegular, CalendarLtrRegular, MoviesAndTvRegular, OpenRegular, PlayRegular, StarRegular, VideoRegular } from '@fluentui/react-icons';
 import { Link } from '../lib/router';
-import { BILIBILI_PROFILE, BILIBILI_PROFILE_SYNCED_AT, BILIBILI_DYNAMICS, BILIBILI_FAVORITES, BILIBILI_BANGUMI } from '../data/bilibili-profile';
+import { BILIBILI_PROFILE, BILIBILI_PROFILE_SYNCED_AT, BILIBILI_DYNAMICS, BILIBILI_FAVORITES, BILIBILI_BANGUMI, BILIBILI_DRAMA } from '../data/bilibili-profile';
 import { videos } from '../data/videos';
 import { formatDate, formatDateTime, formatViews, relativeTime } from '../lib/format';
 import { BilibiliTabs } from '../components/bilibili/BilibiliTabs';
@@ -183,7 +183,12 @@ export default function BilibiliProfilePage() {
               </Link>
               <Link to="/bilibili/bangumi/" className="bili-side-link">
                 <MoviesAndTvRegular aria-hidden />
-                <span><strong>订阅追番</strong><small>{BILIBILI_BANGUMI.length} 部追番</small></span>
+                <span><strong>追番</strong><small>{BILIBILI_BANGUMI.length} 部番剧</small></span>
+                <ArrowRightRegular aria-hidden />
+              </Link>
+              <Link to="/bilibili/drama/" className="bili-side-link">
+                <VideoRegular aria-hidden />
+                <span><strong>追剧</strong><small>{BILIBILI_DRAMA.length} 部影视</small></span>
                 <ArrowRightRegular aria-hidden />
               </Link>
             </div>

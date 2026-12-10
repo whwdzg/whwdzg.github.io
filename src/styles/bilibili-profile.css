@@ -402,6 +402,10 @@ button.bili-comment-replies__more { border: 0; background: transparent; padding:
 .bili-bangumi-card:hover .bili-bangumi-card__cover img { transform: scale(1.025); }
 .bili-bangumi-card__type, .bili-bangumi-card__score { position: absolute; padding: 3px 5px; border-radius: 4px; background: rgba(3, 7, 12, 0.72); color: #fff; font-size: 8px; }
 .bili-bangumi-card__type { top: 6px; left: 6px; }
+.bili-bangumi-card__placeholder { display: grid; width: 100%; height: 100%; place-items: center; color: var(--text-3); font-family: var(--font-mono); font-size: 9px; }
+.bili-bangumi-card__external { position: absolute; top: 6px; right: 6px; padding: 3px 5px; border-radius: 4px; background: rgba(255, 122, 69, .92); color: #fff; font-size: 8px; font-weight: 700; }
+.bili-bangumi-card__original { display: -webkit-box; overflow: hidden; margin: 3px 0 0; color: var(--text-3); font-size: 7px; line-height: 1.4; -webkit-line-clamp: 1; -webkit-box-orient: vertical; }
+.bili-bangumi-average { margin-left: auto; color: var(--text-3); font-family: var(--font-mono); font-size: 8px; }
 .bili-bangumi-card__score { right: 6px; bottom: 6px; display: inline-flex; align-items: center; gap: 2px; font-family: var(--font-mono); }
 .bili-bangumi-card__body { padding: 8px; }
 .bili-bangumi-card__body h2 { display: -webkit-box; overflow: hidden; font-size: 10px; line-height: 1.4; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
