@@ -16,6 +16,7 @@ import { useRouter } from '../../lib/router';
 import { ROUTES } from '../../lib/routes';
 import { searchItems, type SearchableItem } from '../../lib/search';
 import { COMMENTS } from '../../data/comments';
+import { COLUMNS } from '../../data/columns';
 import { LINKS, PROJECTS, SUBSITES } from '../../data/site';
 import { TOOLS } from '../../data/tools';
 import { FluentIcon } from '../common/FluentIcon';
@@ -93,7 +94,16 @@ const STATIC_ITEMS: SearchableItem[] = [
   { id: 'section:about-tech', title: '技术栈', subtitle: 'React、Vite、TypeScript、PWA', group: '章节', href: '/about/#tech', icon: 'code' },
   { id: 'section:about-performance', title: '性能策略', subtitle: '代码分割、WebP、懒加载与缓存', group: '章节', href: '/about/#performance', icon: 'rocket' },
   { id: 'column:index', title: '专栏', subtitle: '长文与记录', keywords: '专栏 columns 文章 长文', group: '专栏', href: '/columns/', icon: 'document', meta: '专栏' },
-  { id: 'column:update-2026-11', title: '关于更新&直播', subtitle: 'B 站动态 · 2026-11-08', keywords: '更新 直播 沧海水鱼 2026', group: '专栏', href: '/columns/update-2026-11/', icon: 'document', meta: '001' },
+  ...COLUMNS.map((column) => ({
+    id: `column:${column.slug}`,
+    title: column.title,
+    subtitle: column.subtitle,
+    keywords: `${column.excerpt} ${column.readTime}`,
+    group: '专栏',
+    href: `/columns/${column.slug}/`,
+    icon: 'document',
+    meta: column.number,
+  })),
   { id: 'user:hxhej', title: 'hxhej', subtitle: '用户页 · 留言板参与者', keywords: 'hxhej 用户 留言板', group: '用户', href: '/user/hxhej/', icon: 'person', meta: 'UID 2' },
   { id: 'user:canghaishuiyu', title: '沧海水鱼', subtitle: '用户页 · 站点作者', keywords: '沧海水鱼 用户 作者 数据包', group: '用户', href: '/user/canghaishuiyu/', icon: 'person', meta: 'UID 1' },
   {
@@ -152,7 +162,9 @@ const STATIC_ITEMS: SearchableItem[] = [
   { id: 'external:repo', title: '本站源码', subtitle: 'whwdzg.github.io 的 3.3 源码', group: '外链', href: LINKS.repo, external: true, icon: 'code' },
 ];
 
-const GROUP_ORDER = ['页面', '章节', '视频', '项目', '留言', '外链'];
+const GROUP_ORDER = ['页面', '章节', '专栏', '追番', '追剧', '收藏夹', '项目', '子站', '工具', '用户', '留言', '外链', '视频'];
+const SEARCH_LIMIT = 80;
+const GROUP_LIMIT = 10;
 
 export function SearchPalette() {
   const { searchOpen, closeSearch } = useUi();
@@ -160,6 +172,7 @@ export function SearchPalette() {
   const [query, setQuery] = useState('');
   const deferredQuery = useDeferredValue(query);
   const [videoItems, setVideoItems] = useState<SearchableItem[] | null>(null);
+  const [contentItems, setContentItems] = useState<SearchableItem[] | null>(null);
   const [active, setActive] = useState(0);
   const ref = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -185,16 +198,20 @@ export function SearchPalette() {
     void import('../../data/videos').then((module) => {
       if (cancelled) return;
       setVideoItems(
-        module.videos.map((video) => ({
-          id: `video:${video.id}`,
-          title: video.title,
-          subtitle: video.description || (video.date ? `${video.date} · 哔哩哔哩` : '哔哩哔哩'),
-          keywords: `${video.bvid} ${video.status} ${video.date ?? ''}`,
-          group: '视频',
-          href: `/bilibili/videos/?video=${video.id}`,
-          icon: 'play',
-          meta: video.date ?? '日期未记录',
-        })),
+        module.videos.map((video) => {
+          const repost = /搬运|转载|本视频转载|原视频[:：]|官方短视频/.test(`${video.title} ${video.description}`);
+          return {
+            id: `video:${video.id}`,
+            title: video.title,
+            subtitle: video.description || (video.date ? `${video.date} · 哔哩哔哩` : '哔哩哔哩'),
+            keywords: `${video.bvid} ${video.status} ${video.date ?? ''}`,
+            group: '视频',
+            href: `/bilibili/videos/?video=${video.id}`,
+            icon: 'play',
+            meta: repost ? '搬运' : video.date ?? '日期未记录',
+            order: repost ? 1 : 0,
+          };
+        }),
       );
     });
     return () => {
@@ -202,10 +219,81 @@ export function SearchPalette() {
     };
   }, [searchOpen, videoItems]);
 
-  const allItems = useMemo(() => [...STATIC_ITEMS, ...(videoItems ?? [])], [videoItems]);
+  // 追番、追剧、B 站专栏等数据量较大，与视频一样在搜索打开后才加载。
+  useEffect(() => {
+    if (!searchOpen || contentItems) return;
+    let cancelled = false;
+    void Promise.all([
+      import('../../data/bilibili-profile'),
+      import('../../data/bangumi-external'),
+    ]).then(([profile, external]) => {
+      if (cancelled) return;
+      const items: SearchableItem[] = [
+        ...profile.BILIBILI_BANGUMI.map((item) => ({
+          id: `bangumi:${item.seasonId}`,
+          title: item.title,
+          subtitle: `B 站追番 · ${item.type}`,
+          keywords: `${item.type} 追番 番剧 国创 评分`,
+          group: '追番',
+          href: item.url,
+          external: true,
+          icon: 'play',
+          meta: item.score != null ? `${item.score.toFixed(1)} 分` : '追番',
+        })),
+        ...external.BANGUMI_EXTERNAL.map((item) => ({
+          id: `bangumi-external:${item.id}`,
+          title: item.title,
+          subtitle: 'Bangumi · 站外追番',
+          keywords: `${item.originalTitle} Bangumi 站外 番剧 评分`,
+          group: '追番',
+          href: item.url,
+          external: true,
+          icon: 'star',
+          meta: item.score != null ? `Bangumi ${item.score.toFixed(1)}` : '站外',
+        })),
+        ...profile.BILIBILI_DRAMA.map((item) => ({
+          id: `drama:${item.seasonId}`,
+          title: item.title,
+          subtitle: `B 站追剧 · ${item.type}`,
+          keywords: `${item.type} 追剧 电影 电视剧 综艺 纪录片`,
+          group: '追剧',
+          href: item.url,
+          external: true,
+          icon: 'tv',
+          meta: item.score != null ? `${item.score.toFixed(1)} 分` : '追剧',
+        })),
+        ...profile.BILIBILI_ARTICLES.map((item) => ({
+          id: `bili-column:${item.id}`,
+          title: item.title,
+          subtitle: 'B 站专栏 · 沧海水鱼',
+          keywords: `${item.summary} 专栏 文章`,
+          group: '专栏',
+          href: item.url,
+          external: true,
+          icon: 'document',
+          meta: `${item.views} 阅读`,
+        })),
+        ...profile.BILIBILI_FAVORITES.map((item) => ({
+          id: `favorite:${item.id}`,
+          title: item.title,
+          subtitle: 'B 站收藏夹',
+          keywords: `${item.intro} 收藏夹 收藏`,
+          group: '收藏夹',
+          href: item.url,
+          external: true,
+          icon: 'star',
+          meta: `${item.count} 条`,
+        })),
+      ];
+      setContentItems(items);
+    });
+    return () => { cancelled = true; };
+  }, [searchOpen, contentItems]);
+
+  const allItems = useMemo(() => [...STATIC_ITEMS, ...(contentItems ?? []), ...(videoItems ?? [])], [contentItems, videoItems]);
 
   const results = useMemo(() => {
-    const found = searchItems(deferredQuery, allItems, 18);
+    const found = searchItems(deferredQuery, allItems, SEARCH_LIMIT);
     if (!deferredQuery.trim()) {
       return found.filter((item) => item.group === '页面' || item.group === '项目').slice(0, 8);
     }
@@ -219,7 +307,14 @@ export function SearchPalette() {
       list.push(item);
       map.set(item.group, list);
     }
-    return [...map.entries()].sort((a, b) => GROUP_ORDER.indexOf(a[0]) - GROUP_ORDER.indexOf(b[0]));
+    return [...map.entries()]
+      .sort((a, b) => GROUP_ORDER.indexOf(a[0]) - GROUP_ORDER.indexOf(b[0]))
+      .map(([group, items]) => {
+        if (group === '视频') {
+          items.sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
+        }
+        return [group, items.slice(0, GROUP_LIMIT)] as const;
+      });
   }, [results]);
 
   const flat = useMemo(() => grouped.flatMap(([, items]) => items), [grouped]);

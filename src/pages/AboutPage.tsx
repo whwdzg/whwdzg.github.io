@@ -78,6 +78,14 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.39.1',
+    date: '2026-12-11',
+    items: [
+      '搜索索引补全 B 站专栏、追番、追剧、收藏夹与站外 Bangumi 条目。',
+      'B 站视频统一排在搜索结果最后，搬运视频再排在 B 站视频末尾。',
+    ],
+  },
+  {
     version: '3.39.0',
     date: '2026-12-11',
     items: [

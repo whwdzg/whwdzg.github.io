@@ -63,6 +63,7 @@ export interface SearchableItem {
   external?: boolean;
   icon?: string;
   meta?: string;
+  order?: number;
 }
 
 export function searchItems(query: string, items: SearchableItem[], limit = 12): SearchableItem[] {
