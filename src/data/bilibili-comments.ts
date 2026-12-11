@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-10T17:42:59.182Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-11T09:54:48.716Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 255,
+  "covered": 270,
   "total": 380,
   "cycle": 2,
-  "updatedAt": "2026-12-10T17:42:59.181Z"
+  "updatedAt": "2026-12-11T09:54:48.716Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -19989,7 +19989,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "235824887904",
           "author": "锌部尚书",
-          "avatar": "https://i2.hdslb.com/bfs/face/3034db9752ef5392774101602c1d2e0cce5a55d5.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/ee5c6ab842ad353c649d3492bd23febede2f7e19.jpg",
           "text": "回复 @蛋小黑的粉丝 :展开",
           "likes": 1,
           "date": "2024-08-05T06:24:41.000Z",
@@ -20067,7 +20067,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "238271761952",
           "author": "chocolatoR",
-          "avatar": "https://i2.hdslb.com/bfs/face/8a33a3f5f7a386381199a32825b0d8cf6f11672b.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/0d8e7e3eb6dab27c52c237490bbeca05acd48973.jpg",
           "text": "回复 @折纸飞机设计局 :凋灵玫瑰是凋零炸死其他生物时获得",
           "likes": 1,
           "date": "2024-08-17T01:34:52.000Z",
@@ -21354,7 +21354,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "235576072432",
       "author": "探究者阿莫斯",
-      "avatar": "https://i0.hdslb.com/bfs/face/c0e87b0d1ec314803440f3ca88477683464bac3a.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/6496c0efd95f1298b947e4920e6ba12c292448ce.jpg",
       "text": "[doge]",
       "likes": 74,
       "replyCount": 6,
@@ -21594,5 +21594,87 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
   "297": [],
   "298": [],
   "299": [],
-  "300": []
+  "300": [],
+  "405": [],
+  "406": [],
+  "407": [
+    {
+      "id": "326063195216",
+      "author": "UO-016-斑斓狗",
+      "avatar": "https://i2.hdslb.com/bfs/face/7453e4d5586be04cad9dd9706b2ff52cd2eaba80.jpg",
+      "text": "不已经有了吗",
+      "likes": 1,
+      "replyCount": 1,
+      "date": "2026-12-05T01:13:38.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": [
+        {
+          "id": "322225708081",
+          "author": "勤劳的叉烧包与煎包",
+          "avatar": "https://i0.hdslb.com/bfs/face/3003c226b3185448d17a8b01a77a08d2fc7b59b2.jpg",
+          "text": "正式版[笑哭]",
+          "likes": 1,
+          "date": "2026-12-05T01:14:46.000Z",
+          "emojis": [
+            {
+              "token": "[笑哭]",
+              "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        }
+      ]
+    },
+    {
+      "id": "322227187169",
+      "author": "一罐山泉",
+      "avatar": "https://i1.hdslb.com/bfs/face/5bc90bf4c47583e327366bc5db4ab1048c97aae5.jpg",
+      "text": "8号来吗",
+      "likes": 1,
+      "replyCount": 0,
+      "date": "2026-12-05T01:37:17.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    },
+    {
+      "id": "326436032176",
+      "author": "我爱了解我的世界",
+      "avatar": "https://i0.hdslb.com/bfs/face/21920287437b3542162bc3fadfc87a12404434ad.jpg",
+      "text": "冻尸和流浪者的新亡灵坐骑：僵尸驯鹿\n僵尸驯鹿：雪原专属双人坐骑，有冻尸和流浪者骑乘僵尸驯鹿，僵尸驯鹿雪地速度和僵尸马、骆驼尸壳持平，其他地形减速；可装鞍、驯鹿铠",
+      "likes": 0,
+      "replyCount": 0,
+      "date": "2026-12-08T12:31:52.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    }
+  ],
+  "408": [],
+  "409": [],
+  "410": [
+    {
+      "id": "322648822897",
+      "author": "剑翔o_O",
+      "avatar": "https://i1.hdslb.com/bfs/face/6f8d463c86b48432fa008736b6cd2127d48e1eb5.jpg",
+      "text": "视频里面的花盆是悬浮着的，难道说快要同步JAVA的放置机制了[doge]",
+      "likes": 0,
+      "replyCount": 0,
+      "date": "2026-12-09T05:06:22.000Z",
+      "emojis": [
+        {
+          "token": "[doge]",
+          "url": "https://i0.hdslb.com/bfs/emote/3087d273a78ccaff4bb1e9972e2ba2a7583c9f11.png",
+          "animated": false
+        }
+      ],
+      "images": [],
+      "replies": []
+    }
+  ],
+  "411": [],
+  "412": [],
+  "416": []
 };
