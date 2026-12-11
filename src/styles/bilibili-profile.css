@@ -498,30 +498,30 @@ button.bili-comment-replies__more { border: 0; background: transparent; padding:
 /* Bangumi / drama sort controls */
 .bili-bangumi-sort {
   display: flex;
-  align-items: center;
-  gap: 4px;
+  align-items: flex-end;
+  gap: 6px;
   margin-left: auto;
   color: var(--text-3);
   font-size: 8px;
 }
-.bili-bangumi-sort label { letter-spacing: .06em; }
-.bili-bangumi-sort select,
+.bili-bangumi-sort .select-field { gap: 3px; }
+.bili-bangumi-sort .ui-select { min-width: 112px; }
 .bili-bangumi-sort button {
-  height: 25px;
-  padding: 0 7px;
+  height: 34px;
+  padding: 0 10px;
   border: 1px solid var(--stroke);
-  border-radius: var(--r-pill);
+  border-radius: var(--r-sm);
   background: var(--surface-2);
   color: var(--text-2);
   font: inherit;
-  font-size: 8px;
+  font-size: 12px;
+  white-space: nowrap;
 }
-.bili-bangumi-sort select { padding-right: 22px; }
-.bili-bangumi-sort button:hover,
-.bili-bangumi-sort select:hover { border-color: color-mix(in srgb, var(--accent) 35%, var(--stroke)); color: var(--text); }
+.bili-bangumi-sort button:hover { border-color: color-mix(in srgb, var(--accent) 35%, var(--stroke)); color: var(--text); }
 @media (max-width: 620px) {
   .bili-bangumi-sort { width: 100%; margin-left: 0; margin-top: 3px; }
-  .bili-bangumi-sort select { flex: 1; min-width: 0; }
+  .bili-bangumi-sort .select-field { flex: 1; min-width: 0; }
+  .bili-bangumi-sort .ui-select { width: 100%; min-width: 0; }
 }
 
 /* Archive-style type filter */

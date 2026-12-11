@@ -145,10 +145,15 @@ export default function BilibiliBangumiPage() {
           </div>
           <span className="bili-bangumi-average">{averageScore ? `平均 ${averageScore.toFixed(1)} 分` : ''}</span>
           <div className="bili-bangumi-sort">
-            <label htmlFor="bangumi-sort">排序</label>
-            <select id="bangumi-sort" value={sortMode} onChange={(event) => changeSort(event.target.value as BiliSortMode)}>
-              {BILI_SORT_OPTIONS.map((option) => <option key={option.id} value={option.id}>{option.label}</option>)}
-            </select>
+            <div className="select-field">
+              <span>排序</span>
+              <Select
+                value={sortMode}
+                options={BILI_SORT_OPTIONS.map((option) => ({ value: option.id, label: option.label }))}
+                onChange={(value) => changeSort(value as BiliSortMode)}
+                ariaLabel="排序追番"
+              />
+            </div>
             <button type="button" onClick={() => setSortDirection((current) => (current === 'asc' ? 'desc' : 'asc'))} aria-label={sortDirection === 'asc' ? '切换为降序' : '切换为升序'}>
               {sortDirection === 'asc' ? '升序 ↑' : '降序 ↓'}
             </button>

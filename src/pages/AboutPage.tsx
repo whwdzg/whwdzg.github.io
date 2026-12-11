@@ -78,6 +78,13 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.43.1',
+    date: '2026-12-12',
+    items: [
+      '追番、追剧排序下拉框统一为站内 Select 样式。',
+    ],
+  },
+  {
     version: '3.43.0',
     date: '2026-12-12',
     items: [

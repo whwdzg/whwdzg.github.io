@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.43.0",
-  "description": "沧海水鱼内容站点 3.43.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.43.1",
+  "description": "沧海水鱼内容站点 3.43.1 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "6d011b3de0161915cabcf78bcdd0c069c6db89fc",
-  "commitShort": "6d011b3",
-  "commitTime": "2026-12-12T00:51:25+08:00",
-  "buildTime": "2026-12-11T17:16:57.707Z",
+  "commit": "b44346dded98746e221d60e9481a5ba653886ae5",
+  "commitShort": "b44346d",
+  "commitTime": "2026-12-12T01:18:16+08:00",
+  "buildTime": "2026-12-11T18:00:26.660Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -71,6 +71,14 @@
     ]
   },
   "commits": [
+    {
+      "hash": "b44346dded98746e221d60e9481a5ba653886ae5",
+      "short": "b44346dd",
+      "time": "2026-12-12T01:18:16+08:00",
+      "author": "Alex Yang",
+      "subject": "feat: add new Bangumi anime and drama entries",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/b44346dded98746e221d60e9481a5ba653886ae5"
+    },
     {
       "hash": "6d011b3de0161915cabcf78bcdd0c069c6db89fc",
       "short": "6d011b3d",
@@ -302,14 +310,6 @@
       "author": "Alex Yang",
       "subject": "fix: prefer original target links for forwarded dynamics",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/17e25b3906ea8c62cf503e5afaa39f95cb0b6fc9"
-    },
-    {
-      "hash": "59b9bf8b7c38144080bd3371b4a5f22da015189b",
-      "short": "59b9bf8b",
-      "time": "2026-12-08T23:26:35+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: cache and display forwarded Bilibili dynamics",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/59b9bf8b7c38144080bd3371b4a5f22da015189b"
     }
   ]
 }
