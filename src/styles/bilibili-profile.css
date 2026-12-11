@@ -538,3 +538,9 @@ button.bili-comment-replies__more { border: 0; background: transparent; padding:
     min-width: 0;
   }
 }
+
+.bili-bangumi-search {
+  width: 100%;
+  max-width: none;
+  margin-top: 12px;
+}

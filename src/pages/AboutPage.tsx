@@ -78,6 +78,13 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.44.0',
+    date: '2026-12-12',
+    items: [
+      '追番、追剧页面新增标题搜索框，样式与 B 站影像存档一致。',
+    ],
+  },
+  {
     version: '3.43.1',
     date: '2026-12-12',
     items: [

@@ -1,6 +1,6 @@
 /** 哔哩哔哩追剧 / Bilibili drama and external Bangumi shows. */
-import { useMemo, useState } from 'react';
-import { OpenRegular, PlayRegular, StarRegular, TvRegular } from '@fluentui/react-icons';
+import { useDeferredValue, useMemo, useState } from 'react';
+import { DismissRegular, OpenRegular, PlayRegular, SearchRegular, StarRegular, TvRegular } from '@fluentui/react-icons';
 import { BILIBILI_DRAMA, BILIBILI_PROFILE_SYNCED_AT } from '../data/bilibili-profile';
 import { BANGUMI_DRAMA_EXTERNAL } from '../data/bangumi-external';
 import { formatViews, relativeTime } from '../lib/format';
@@ -34,6 +34,8 @@ interface DramaCard {
 
 export default function BilibiliDramaPage() {
   const stale = isSyncSourceStale('bilibili');
+  const [query, setQuery] = useState('');
+  const deferredQuery = useDeferredValue(query);
   const [activeType, setActiveType] = useState('全部');
   const [sortMode, setSortMode] = useState<BiliSortMode>('pinyin');
   const [sortDirection, setSortDirection] = useState<BiliSortDirection>('asc');
@@ -87,8 +89,13 @@ export default function BilibiliDramaPage() {
   const averageScore = scored.length
     ? scored.reduce((sum, item) => sum + (item.score ?? 0), 0) / scored.length
     : 0;
+  const searched = useMemo(() => {
+    const needle = deferredQuery.trim().toLowerCase();
+    if (!needle) return filtered;
+    return filtered.filter((item) => `${item.title} ${item.originalTitle} ${item.filterType} ${item.format}`.toLowerCase().includes(needle));
+  }, [deferredQuery, filtered]);
   const visible = useMemo(() => {
-    const items = [...filtered];
+    const items = [...searched];
     items.sort((a, b) => {
       if (sortMode === 'pinyin') return compareBiliTitle(a.title, b.title) * (sortDirection === 'asc' ? 1 : -1);
       if (sortMode === 'source') return (a.sourceIndex - b.sourceIndex) * (sortDirection === 'asc' ? 1 : -1);
@@ -96,7 +103,7 @@ export default function BilibiliDramaPage() {
       return compareNullableScore(a.bgmScore, b.bgmScore, sortDirection);
     });
     return items;
-  }, [filtered, sortMode, sortDirection]);
+  }, [searched, sortMode, sortDirection]);
   const changeSort = (mode: BiliSortMode) => {
     setSortMode(mode);
     setSortDirection(mode === 'pinyin' || mode === 'source' ? 'asc' : 'desc');
@@ -122,6 +129,22 @@ export default function BilibiliDramaPage() {
       <div className={`container bili-subpage${stale ? ' is-stale' : ''}`}>
         <BilibiliTabs active="drama" />
         <div className="bili-stale-row"><StaleBadge source="bilibili" label="追剧数据已过期" /></div>
+
+        <div className="archive-search bili-bangumi-search">
+          <SearchRegular aria-hidden />
+          <input
+            type="search"
+            value={query}
+            onChange={(event) => setQuery(event.target.value)}
+            placeholder="搜索剧集标题、原名、类型…"
+            aria-label="搜索追剧"
+          />
+          {query && (
+            <button type="button" className="archive-search__clear" aria-label="清空搜索" onClick={() => setQuery('')}>
+              <DismissRegular aria-hidden />
+            </button>
+          )}
+        </div>
 
         <div className="bili-bangumi-toolbar">
           <div className="bili-bangumi-filter select-field">
@@ -185,7 +208,7 @@ export default function BilibiliDramaPage() {
             ))}
           </div>
         ) : (
-          <p className="bili-dynamic-empty">当前类型下没有追剧。</p>
+          <p className="bili-dynamic-empty">{deferredQuery.trim() ? '没有找到匹配的追剧。' : '当前类型下没有追剧。'}</p>
         )}
       </div>
     </div>
