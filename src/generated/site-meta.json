@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.42.0",
-  "description": "沧海水鱼内容站点 3.42.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.43.0",
+  "description": "沧海水鱼内容站点 3.43.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "e37c796b7f0c0780bef1fa447bba0bab06eee5c1",
-  "commitShort": "e37c796",
-  "commitTime": "2026-12-11T02:52:29+08:00",
-  "buildTime": "2026-12-11T16:49:07.896Z",
+  "commit": "6d011b3de0161915cabcf78bcdd0c069c6db89fc",
+  "commitShort": "6d011b3",
+  "commitTime": "2026-12-12T00:51:25+08:00",
+  "buildTime": "2026-12-11T17:16:57.707Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -71,6 +71,14 @@
     ]
   },
   "commits": [
+    {
+      "hash": "6d011b3de0161915cabcf78bcdd0c069c6db89fc",
+      "short": "6d011b3d",
+      "time": "2026-12-12T00:51:25+08:00",
+      "author": "Alex Yang",
+      "subject": "feat: keep Western animation in drama and restyle filters",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/6d011b3de0161915cabcf78bcdd0c069c6db89fc"
+    },
     {
       "hash": "e37c796b7f0c0780bef1fa447bba0bab06eee5c1",
       "short": "e37c796b",
@@ -302,14 +310,6 @@
       "author": "Alex Yang",
       "subject": "feat: cache and display forwarded Bilibili dynamics",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/59b9bf8b7c38144080bd3371b4a5f22da015189b"
-    },
-    {
-      "hash": "1d60db71e71b935b1203d6e9eb7a67e76d7933fc",
-      "short": "1d60db71",
-      "time": "2026-12-07T01:55:01+08:00",
-      "author": "Alex Yang",
-      "subject": "fix: discover live replays from Bilibili series",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/1d60db71e71b935b1203d6e9eb7a67e76d7933fc"
     }
   ]
 }

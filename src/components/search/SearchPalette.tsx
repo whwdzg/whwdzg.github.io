@@ -263,6 +263,17 @@ export function SearchPalette() {
           icon: 'tv',
           meta: item.score != null ? `${item.score.toFixed(1)} 分` : '追剧',
         })),
+        ...external.BANGUMI_DRAMA_EXTERNAL.map((item) => ({
+          id: `drama-external:${item.id}`,
+          title: item.title,
+          subtitle: 'Bangumi · 站外追剧',
+          keywords: `${item.originalTitle} Bangumi 站外 追剧 美漫 剧集`,
+          group: '追剧',
+          href: item.url,
+          external: true,
+          icon: 'star',
+          meta: item.score != null ? `Bangumi ${item.score.toFixed(1)}` : '站外',
+        })),
         ...profile.BILIBILI_ARTICLES.map((item) => ({
           id: `bili-column:${item.id}`,
           title: item.title,

@@ -1,7 +1,8 @@
-/** 哔哩哔哩追剧 / Bilibili drama and film follows. */
+/** 哔哩哔哩追剧 / Bilibili drama and external Bangumi shows. */
 import { useMemo, useState } from 'react';
-import { OpenRegular, PlayRegular, TvRegular } from '@fluentui/react-icons';
+import { OpenRegular, PlayRegular, StarRegular, TvRegular } from '@fluentui/react-icons';
 import { BILIBILI_DRAMA, BILIBILI_PROFILE_SYNCED_AT } from '../data/bilibili-profile';
+import { BANGUMI_DRAMA_EXTERNAL } from '../data/bangumi-external';
 import { formatViews, relativeTime } from '../lib/format';
 import { BILI_SORT_OPTIONS, compareBiliTitle, compareNullableScore, type BiliSortDirection, type BiliSortMode } from '../lib/bili-sort';
 import { PageIntro } from '../components/layout/PageIntro';
@@ -11,35 +12,91 @@ import { Reveal } from '../components/common/Reveal';
 import { StaleBadge, isSyncSourceStale } from '../components/common/StaleBadge';
 import '../styles/bilibili-profile.css';
 
+interface DramaCard {
+  key: string;
+  title: string;
+  originalTitle: string;
+  cover: string;
+  url: string;
+  filterType: string;
+  format: string;
+  score: number | null;
+  total: number;
+  newEp: string;
+  follow: number;
+  isFinish: boolean;
+  external: boolean;
+  rank: number | null;
+  sourceIndex: number;
+  biliScore: number | null;
+  bgmScore: number | null;
+}
+
 export default function BilibiliDramaPage() {
   const stale = isSyncSourceStale('bilibili');
   const [activeType, setActiveType] = useState('全部');
   const [sortMode, setSortMode] = useState<BiliSortMode>('pinyin');
   const [sortDirection, setSortDirection] = useState<BiliSortDirection>('asc');
-  const types = useMemo(() => ['全部', ...Array.from(new Set(BILIBILI_DRAMA.map((item) => item.type)))], []);
+  const cards = useMemo<DramaCard[]>(() => {
+    const bili = BILIBILI_DRAMA.map((item, index) => ({
+      key: `bili-${item.seasonId}-${item.mediaId}`,
+      title: item.title,
+      originalTitle: '',
+      cover: item.cover,
+      url: item.url,
+      filterType: item.type,
+      format: item.type,
+      score: item.score,
+      total: item.total,
+      newEp: item.newEp,
+      follow: item.follow,
+      isFinish: item.isFinish,
+      external: false,
+      rank: null,
+      sourceIndex: index,
+      biliScore: item.score,
+      bgmScore: null,
+    }));
+    const external = BANGUMI_DRAMA_EXTERNAL.map((item, index) => ({
+      key: `bgm-${item.id}`,
+      title: item.title,
+      originalTitle: item.originalTitle,
+      cover: item.cover,
+      url: item.url,
+      filterType: '站外',
+      format: item.type,
+      score: item.score,
+      total: item.total ?? 1,
+      newEp: item.total ? `全 ${item.total} 话` : '',
+      follow: item.votes,
+      isFinish: true,
+      external: true,
+      rank: item.rank,
+      sourceIndex: bili.length + index,
+      biliScore: null,
+      bgmScore: item.score,
+    }));
+    return [...bili, ...external];
+  }, []);
+  const types = useMemo(() => ['全部', ...Array.from(new Set(cards.map((item) => item.filterType)))], [cards]);
   const filtered = useMemo(
-    () => (activeType === '全部' ? BILIBILI_DRAMA : BILIBILI_DRAMA.filter((item) => item.type === activeType)),
-    [activeType],
+    () => (activeType === '全部' ? cards : cards.filter((item) => item.filterType === activeType)),
+    [activeType, cards],
   );
-  const scored = BILIBILI_DRAMA.filter((item) => item.score != null);
+  const scored = cards.filter((item) => item.score != null);
   const averageScore = scored.length
     ? scored.reduce((sum, item) => sum + (item.score ?? 0), 0) / scored.length
     : 0;
-  const sourceOrder = useMemo(() => new Map(BILIBILI_DRAMA.map((item, index) => [`${item.seasonId}-${item.mediaId}`, index])), []);
   const visible = useMemo(() => {
     const items = [...filtered];
     items.sort((a, b) => {
       if (sortMode === 'pinyin') return compareBiliTitle(a.title, b.title) * (sortDirection === 'asc' ? 1 : -1);
-      if (sortMode === 'source') {
-        const ai = sourceOrder.get(`${a.seasonId}-${a.mediaId}`) ?? 0;
-        const bi = sourceOrder.get(`${b.seasonId}-${b.mediaId}`) ?? 0;
-        return (ai - bi) * (sortDirection === 'asc' ? 1 : -1);
-      }
-      if (sortMode === 'bgmScore') return 0;
-      return compareNullableScore(a.score, b.score, sortDirection);
+      if (sortMode === 'source') return (a.sourceIndex - b.sourceIndex) * (sortDirection === 'asc' ? 1 : -1);
+      if (sortMode === 'biliScore') return compareNullableScore(a.biliScore, b.biliScore, sortDirection);
+      return compareNullableScore(a.bgmScore, b.bgmScore, sortDirection);
     });
     return items;
-  }, [filtered, sortMode, sortDirection, sourceOrder]);
+  }, [filtered, sortMode, sortDirection]);
   const changeSort = (mode: BiliSortMode) => {
     setSortMode(mode);
     setSortDirection(mode === 'pinyin' || mode === 'source' ? 'asc' : 'desc');
@@ -50,10 +107,10 @@ export default function BilibiliDramaPage() {
       <PageIntro
         eyebrow="BILIBILI · DRAMA"
         title="追剧"
-        lead="B 站公开的电视剧、电影、综艺与纪录片追剧列表。封面、类型、集数与评分来自 B 站公开接口。"
+        lead="B 站公开的电视剧、电影、综艺与纪录片，加上 Bangumi 站外剧集。B 站条目使用站内评分，站外条目使用 Bangumi 评分。"
         meta={[
-          { icon: 'tv', label: `${BILIBILI_DRAMA.length} 部追剧` },
-          { icon: 'star', label: averageScore ? `平均 ${averageScore.toFixed(1)} 分` : '评分整理中' },
+          { icon: 'tv', label: `${BILIBILI_DRAMA.length} 部 B 站追剧` },
+          { icon: 'star', label: `${BANGUMI_DRAMA_EXTERNAL.length} 部站外` },
           { icon: 'refresh', label: `同步于 ${relativeTime(BILIBILI_PROFILE_SYNCED_AT)}` },
         ]}
         actions={
@@ -74,7 +131,7 @@ export default function BilibiliDramaPage() {
               options={types.map((type) => ({
                 value: type,
                 label: type === '全部' ? '全部' : type,
-                count: type === '全部' ? BILIBILI_DRAMA.length : BILIBILI_DRAMA.filter((item) => item.type === type).length,
+                count: type === '全部' ? cards.length : cards.filter((item) => item.filterType === type).length,
               }))}
               onChange={setActiveType}
               ariaLabel="按类型筛选追剧"
@@ -95,21 +152,28 @@ export default function BilibiliDramaPage() {
         {visible.length ? (
           <div className="bili-bangumi-grid">
             {visible.map((item, index) => (
-              <Reveal as="article" key={`${item.seasonId}-${item.mediaId}`} delay={Math.min(index, 6) * 35} className="bili-bangumi-card">
+              <Reveal as="article" key={item.key} delay={Math.min(index, 6) * 35} className="bili-bangumi-card">
                 <a className="bili-bangumi-card__cover" href={item.url} target="_blank" rel="noopener noreferrer">
-                  <img src={item.cover} alt="" width={320} height={420} loading="lazy" decoding="async" referrerPolicy="no-referrer" />
-                  <span className="bili-bangumi-card__type">{item.type}</span>
-                  {item.score != null && <span className="bili-bangumi-card__score"><TvRegular aria-hidden /> {item.score.toFixed(1)}</span>}
+                  {item.cover ? <img src={item.cover} alt="" width={320} height={420} loading="lazy" decoding="async" referrerPolicy="no-referrer" /> : <span className="bili-bangumi-card__placeholder">Bangumi</span>}
+                  <span className="bili-bangumi-card__type">{item.format}</span>
+                  {item.external && <span className="bili-bangumi-card__external">站外</span>}
+                  {item.score != null && (
+                    <span className="bili-bangumi-card__score" title={item.external ? 'Bangumi 评分' : 'B 站评分'}>
+                      {item.external ? <StarRegular aria-hidden /> : <TvRegular aria-hidden />} {item.score.toFixed(1)}
+                    </span>
+                  )}
                 </a>
                 <div className="bili-bangumi-card__body">
                   <h2>{item.title}</h2>
+                  {item.external && item.originalTitle && <p className="bili-bangumi-card__original">{item.originalTitle}</p>}
                   <p>{item.newEp || (item.total ? `全 ${item.total} 话` : '集数待更新')}</p>
                   <div className="bili-bangumi-card__meta">
-                    <span>{item.isFinish ? '已完结' : '连载中'}</span>
-                    <span>{formatViews(item.follow)} 追剧</span>
+                    <span>{item.external ? 'Bangumi' : item.isFinish ? '已完结' : '连载中'}</span>
+                    <span>{formatViews(item.follow)} {item.external ? '评分人数' : '追剧'}</span>
+                    {item.rank != null && <span>#{item.rank}</span>}
                   </div>
                   <a className="bili-bangumi-card__link" href={item.url} target="_blank" rel="noopener noreferrer">
-                    去 B 站观看 <PlayRegular aria-hidden />
+                    {item.external ? '去 Bangumi 查看' : '去 B 站观看'} {item.external ? <OpenRegular aria-hidden /> : <PlayRegular aria-hidden />}
                   </a>
                 </div>
               </Reveal>

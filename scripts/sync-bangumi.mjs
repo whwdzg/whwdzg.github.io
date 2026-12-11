@@ -54,6 +54,14 @@ const TARGETS = [
   { title: '新 · 乱马 1/2 第一季', id: 489820 },
   { title: '银河特急 银河地铁', id: 545328 },
   { title: '学生会也有洞', id: 554779 },
+  { title: '为美好的世界献上祝福！', id: 135275 },
+  { title: '玛丽与魔女之花', id: 202256 },
+  { title: '幽灵公主', id: 310 },
+  { title: '东方幻想万华镜', id: 21942 },
+  { title: '瑞克与莫蒂第七季', id: 441140, category: 'drama' },
+  { title: '瑞克与莫蒂第八季', id: 451756, category: 'drama' },
+  { title: '瑞克与莫蒂第九季', id: 451757, category: 'drama' },
+  { title: '总统柯蒂斯', id: 574041, category: 'drama' },
 ];
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -103,6 +111,7 @@ const results = new Map(TARGETS.map((target) => [target.id, previous.get(target.
   type: 'TV',
   total: null,
   date: '',
+  category: target.category ?? 'bangumi',
 }]));
 
 for (const target of TARGETS) {
@@ -132,6 +141,7 @@ for (const target of TARGETS) {
       type: String(data.platform || (data.eps === 1 ? '剧场版' : 'TV')),
       total: Number(data.eps ?? 0) || null,
       date: String(data.date ?? ''),
+      category: target.category ?? 'bangumi',
     });
     console.log('✓', target.title, data.rating?.score ?? '—');
   } catch (error) {
@@ -154,11 +164,14 @@ export interface BangumiExternalSubject {
   type: string;
   total: number | null;
   date: string;
+  category: 'bangumi' | 'drama';
 }
 
 export const BANGUMI_EXTERNAL_SYNCED_AT = "${new Date().toISOString()}";
 
-export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = ${JSON.stringify(subjects, null, 2)};
+export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = ${JSON.stringify(subjects.filter((item) => item.category !== 'drama'), null, 2)};
+
+export const BANGUMI_DRAMA_EXTERNAL: BangumiExternalSubject[] = ${JSON.stringify(subjects.filter((item) => item.category === 'drama'), null, 2)};
 `;
 writeFileSync(OUTPUT, output);
 console.log('[bangumi] ' + subjects.length + ' external subjects -> ' + path.relative(ROOT, OUTPUT));

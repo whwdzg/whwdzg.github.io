@@ -11,9 +11,10 @@ export interface BangumiExternalSubject {
   type: string;
   total: number | null;
   date: string;
+  category: 'bangumi' | 'drama';
 }
 
-export const BANGUMI_EXTERNAL_SYNCED_AT = "2026-12-11T09:49:17.078Z";
+export const BANGUMI_EXTERNAL_SYNCED_AT = "2026-12-11T17:13:12.430Z";
 
 export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
   {
@@ -27,7 +28,8 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "votes": 1305,
     "type": "剧场版",
     "total": 1,
-    "date": "2021-07-16"
+    "date": "2021-07-16",
+    "category": "bangumi"
   },
   {
     "id": 12544,
@@ -40,7 +42,8 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "votes": 10023,
     "type": "剧场版",
     "total": 1,
-    "date": "2011-09-17"
+    "date": "2011-09-17",
+    "category": "bangumi"
   },
   {
     "id": 350185,
@@ -50,10 +53,11 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "url": "https://bgm.tv/subject/350185",
     "score": 5.8,
     "rank": 8750,
-    "votes": 1893,
+    "votes": 1891,
     "type": "剧场版",
     "total": 1,
-    "date": "2022-11-25"
+    "date": "2022-11-25",
+    "category": "bangumi"
   },
   {
     "id": 90367,
@@ -62,11 +66,12 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "cover": "/media/bilibili/bangumi/bgm-90367.jpg",
     "url": "https://bgm.tv/subject/90367",
     "score": 7.2,
-    "rank": 1947,
+    "rank": 1945,
     "votes": 1041,
     "type": "剧场版",
     "total": 1,
-    "date": "2014-07-19"
+    "date": "2014-07-19",
+    "category": "bangumi"
   },
   {
     "id": 302,
@@ -76,10 +81,11 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "url": "https://bgm.tv/subject/302",
     "score": 8.2,
     "rank": 128,
-    "votes": 13330,
+    "votes": 13342,
     "type": "剧场版",
     "total": 1,
-    "date": "1988-04-16"
+    "date": "1988-04-16",
+    "category": "bangumi"
   },
   {
     "id": 305,
@@ -88,11 +94,12 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "cover": "/media/bilibili/bangumi/bgm-305.jpg",
     "url": "https://bgm.tv/subject/305",
     "score": 7.8,
-    "rank": 445,
-    "votes": 6846,
+    "rank": 446,
+    "votes": 6852,
     "type": "剧场版",
     "total": 1,
-    "date": "1989-07-29"
+    "date": "1989-07-29",
+    "category": "bangumi"
   },
   {
     "id": 298,
@@ -102,10 +109,11 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "url": "https://bgm.tv/subject/298",
     "score": 8.5,
     "rank": 48,
-    "votes": 15888,
+    "votes": 15899,
     "type": "剧场版",
     "total": 1,
-    "date": "1986-08-02"
+    "date": "1986-08-02",
+    "category": "bangumi"
   },
   {
     "id": 307,
@@ -115,10 +123,11 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "url": "https://bgm.tv/subject/307",
     "score": 8,
     "rank": 233,
-    "votes": 7043,
+    "votes": 7048,
     "type": "剧场版",
     "total": 1,
-    "date": "1992-07-18"
+    "date": "1992-07-18",
+    "category": "bangumi"
   },
   {
     "id": 312,
@@ -128,10 +137,11 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "url": "https://bgm.tv/subject/312",
     "score": 7.8,
     "rank": 364,
-    "votes": 12571,
+    "votes": 12576,
     "type": "剧场版",
     "total": 1,
-    "date": "2004-11-20"
+    "date": "2004-11-20",
+    "category": "bangumi"
   },
   {
     "id": 295,
@@ -140,11 +150,12 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "cover": "/media/bilibili/bangumi/bgm-295.jpg",
     "url": "https://bgm.tv/subject/295",
     "score": 8.3,
-    "rank": 81,
+    "rank": 82,
     "votes": 9182,
     "type": "剧场版",
     "total": 1,
-    "date": "1984-03-11"
+    "date": "1984-03-11",
+    "category": "bangumi"
   },
   {
     "id": 160209,
@@ -154,10 +165,11 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "url": "https://bgm.tv/subject/160209",
     "score": 8.1,
     "rank": 184,
-    "votes": 35847,
+    "votes": 35846,
     "type": "剧场版",
     "total": 1,
-    "date": "2016-08-26"
+    "date": "2016-08-26",
+    "category": "bangumi"
   },
   {
     "id": 186099,
@@ -166,11 +178,12 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "cover": "/media/bilibili/bangumi/bgm-186099.jpg",
     "url": "https://bgm.tv/subject/186099",
     "score": 6.7,
-    "rank": 4066,
+    "rank": 4065,
     "votes": 933,
     "type": "剧场版",
     "total": 1,
-    "date": "2016-11-19"
+    "date": "2016-11-19",
+    "category": "bangumi"
   },
   {
     "id": 464376,
@@ -179,11 +192,12 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "cover": "/media/bilibili/bangumi/bgm-464376.jpg",
     "url": "https://bgm.tv/subject/464376",
     "score": 8,
-    "rank": 264,
-    "votes": 29294,
+    "rank": 263,
+    "votes": 29291,
     "type": "TV",
     "total": 12,
-    "date": "2024-07-13"
+    "date": "2024-07-13",
+    "category": "bangumi"
   },
   {
     "id": 524707,
@@ -192,11 +206,12 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "cover": "/media/bilibili/bangumi/bgm-524707.jpg",
     "url": "https://bgm.tv/subject/524707",
     "score": 7.4,
-    "rank": 1067,
+    "rank": 1066,
     "votes": 12284,
     "type": "TV",
     "total": 12,
-    "date": "2025-07-07"
+    "date": "2025-07-07",
+    "category": "bangumi"
   },
   {
     "id": 302189,
@@ -205,11 +220,12 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "cover": "/media/bilibili/bangumi/bgm-302189.jpg",
     "url": "https://bgm.tv/subject/302189",
     "score": 7.6,
-    "rank": 709,
-    "votes": 17376,
+    "rank": 708,
+    "votes": 17375,
     "type": "TV",
     "total": 11,
-    "date": "2021-04-10"
+    "date": "2021-04-10",
+    "category": "bangumi"
   },
   {
     "id": 331887,
@@ -219,10 +235,11 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "url": "https://bgm.tv/subject/331887",
     "score": 8,
     "rank": 255,
-    "votes": 16124,
+    "votes": 16123,
     "type": "TV",
     "total": 12,
-    "date": "2021-10-02"
+    "date": "2021-10-02",
+    "category": "bangumi"
   },
   {
     "id": 106818,
@@ -232,10 +249,11 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "url": "https://bgm.tv/subject/106818",
     "score": 7.4,
     "rank": 1129,
-    "votes": 11683,
+    "votes": 11685,
     "type": "TV",
     "total": 22,
-    "date": "2015-01-09"
+    "date": "2015-01-09",
+    "category": "bangumi"
   },
   {
     "id": 294752,
@@ -244,11 +262,12 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "cover": "/media/bilibili/bangumi/bgm-294752.jpg",
     "url": "https://bgm.tv/subject/294752",
     "score": 5.2,
-    "rank": 9258,
+    "rank": 9257,
     "votes": 179,
     "type": "剧场版",
     "total": 1,
-    "date": "2022-02-25"
+    "date": "2022-02-25",
+    "category": "bangumi"
   },
   {
     "id": 526448,
@@ -258,10 +277,11 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "url": "https://bgm.tv/subject/526448",
     "score": 7.5,
     "rank": 1042,
-    "votes": 6104,
+    "votes": 6106,
     "type": "TV",
     "total": 21,
-    "date": "2025-10-11"
+    "date": "2025-10-11",
+    "category": "bangumi"
   },
   {
     "id": 515759,
@@ -270,11 +290,12 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "cover": "/media/bilibili/bangumi/bgm-515759.jpg",
     "url": "https://bgm.tv/subject/515759",
     "score": 7.5,
-    "rank": 1004,
-    "votes": 13240,
+    "rank": 1003,
+    "votes": 13239,
     "type": "TV",
     "total": 10,
-    "date": "2026-01-16"
+    "date": "2026-01-16",
+    "category": "bangumi"
   },
   {
     "id": 514353,
@@ -287,7 +308,8 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "votes": 3772,
     "type": "剧场版",
     "total": 1,
-    "date": "2025-06-27"
+    "date": "2025-06-27",
+    "category": "bangumi"
   },
   {
     "id": 9911,
@@ -296,11 +318,12 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "cover": "/media/bilibili/bangumi/bgm-9911.jpg",
     "url": "https://bgm.tv/subject/9911",
     "score": 6.3,
-    "rank": 6530,
+    "rank": 6531,
     "votes": 2986,
     "type": "剧场版",
     "total": 1,
-    "date": "2011-05-07"
+    "date": "2011-05-07",
+    "category": "bangumi"
   },
   {
     "id": 540449,
@@ -309,11 +332,12 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "cover": "/media/bilibili/bangumi/bgm-540449.jpg",
     "url": "https://bgm.tv/subject/540449",
     "score": 6.7,
-    "rank": 3948,
-    "votes": 1461,
+    "rank": 3945,
+    "votes": 1459,
     "type": "WEB",
     "total": 52,
-    "date": "2025-10-02"
+    "date": "2025-10-02",
+    "category": "bangumi"
   },
   {
     "id": 216371,
@@ -323,10 +347,11 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "url": "https://bgm.tv/subject/216371",
     "score": 8.6,
     "rank": 27,
-    "votes": 21088,
+    "votes": 21053,
     "type": "剧场版",
     "total": 1,
-    "date": "2018-04-21"
+    "date": "2018-04-21",
+    "category": "bangumi"
   },
   {
     "id": 186072,
@@ -339,7 +364,8 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "votes": 582,
     "type": "WEB",
     "total": 12,
-    "date": "2016-12-23"
+    "date": "2016-12-23",
+    "category": "bangumi"
   },
   {
     "id": 131891,
@@ -348,11 +374,12 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "cover": "/media/bilibili/bangumi/bgm-131891.jpg",
     "url": "https://bgm.tv/subject/131891",
     "score": 7.7,
-    "rank": 533,
-    "votes": 8430,
+    "rank": 531,
+    "votes": 8434,
     "type": "TV",
     "total": 25,
-    "date": "2016-01-07"
+    "date": "2016-01-07",
+    "category": "bangumi"
   },
   {
     "id": 425998,
@@ -361,11 +388,12 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "cover": "/media/bilibili/bangumi/bgm-425998.jpg",
     "url": "https://bgm.tv/subject/425998",
     "score": 7.1,
-    "rank": 2085,
-    "votes": 9701,
+    "rank": 2084,
+    "votes": 9721,
     "type": "TV",
     "total": 8,
-    "date": "2024-10-02"
+    "date": "2024-10-02",
+    "category": "bangumi"
   },
   {
     "id": 547888,
@@ -375,10 +403,11 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "url": "https://bgm.tv/subject/547888",
     "score": 7.7,
     "rank": 522,
-    "votes": 7406,
+    "votes": 7421,
     "type": "TV",
     "total": 11,
-    "date": "2026-04-08"
+    "date": "2026-04-08",
+    "category": "bangumi"
   },
   {
     "id": 510728,
@@ -388,10 +417,11 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "url": "https://bgm.tv/subject/510728",
     "score": 7,
     "rank": 2820,
-    "votes": 8205,
+    "votes": 8214,
     "type": "TV",
     "total": 8,
-    "date": "2025-02-05"
+    "date": "2025-02-05",
+    "category": "bangumi"
   },
   {
     "id": 425910,
@@ -400,11 +430,12 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "cover": "/media/bilibili/bangumi/bgm-425910.jpg",
     "url": "https://bgm.tv/subject/425910",
     "score": 5.6,
-    "rank": 9227,
+    "rank": 9226,
     "votes": 2549,
     "type": "TV",
     "total": 12,
-    "date": "2024-01-09"
+    "date": "2024-01-09",
+    "category": "bangumi"
   },
   {
     "id": 622206,
@@ -413,11 +444,12 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "cover": "/media/bilibili/bangumi/bgm-622206.jpg",
     "url": "https://bgm.tv/subject/622206",
     "score": 7.5,
-    "rank": 839,
-    "votes": 10279,
+    "rank": 840,
+    "votes": 10272,
     "type": "TV",
     "total": 12,
-    "date": "2026-07-02"
+    "date": "2026-07-02",
+    "category": "bangumi"
   },
   {
     "id": 622288,
@@ -426,11 +458,12 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "cover": "/media/bilibili/bangumi/bgm-622288.jpg",
     "url": "https://bgm.tv/subject/622288",
     "score": 6.7,
-    "rank": 3824,
-    "votes": 2915,
+    "rank": 3810,
+    "votes": 2902,
     "type": "TV",
     "total": 12,
-    "date": "2026-10-01"
+    "date": "2026-10-01",
+    "category": "bangumi"
   },
   {
     "id": 515594,
@@ -439,11 +472,12 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "cover": "/media/bilibili/bangumi/bgm-515594.jpg",
     "url": "https://bgm.tv/subject/515594",
     "score": 6.3,
-    "rank": 6521,
+    "rank": 6522,
     "votes": 2145,
     "type": "TV",
     "total": 24,
-    "date": "2026-04-03"
+    "date": "2026-04-03",
+    "category": "bangumi"
   },
   {
     "id": 311,
@@ -453,10 +487,11 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "url": "https://bgm.tv/subject/311",
     "score": 8.6,
     "rank": 28,
-    "votes": 28194,
+    "votes": 28217,
     "type": "剧场版",
     "total": 1,
-    "date": "2001-07-20"
+    "date": "2001-07-20",
+    "category": "bangumi"
   },
   {
     "id": 578262,
@@ -465,11 +500,12 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "cover": "/media/bilibili/bangumi/bgm-578262.jpg",
     "url": "https://bgm.tv/subject/578262",
     "score": 5.2,
-    "rank": 9655,
-    "votes": 601,
+    "rank": 9652,
+    "votes": 597,
     "type": "剧场版",
     "total": 1,
-    "date": "2026-10-16"
+    "date": "2026-10-16",
+    "category": "bangumi"
   },
   {
     "id": 583729,
@@ -478,11 +514,12 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "cover": "/media/bilibili/bangumi/bgm-583729.jpg",
     "url": "https://bgm.tv/subject/583729",
     "score": 4.7,
-    "rank": 10241,
-    "votes": 5937,
+    "rank": 10240,
+    "votes": 5932,
     "type": "TV",
     "total": 13,
-    "date": "2026-07-02"
+    "date": "2026-07-02",
+    "category": "bangumi"
   },
   {
     "id": 515595,
@@ -491,11 +528,12 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "cover": "/media/bilibili/bangumi/bgm-515595.jpg",
     "url": "https://bgm.tv/subject/515595",
     "score": 4.8,
-    "rank": 10037,
-    "votes": 496,
+    "rank": 10036,
+    "votes": 494,
     "type": "剧场版",
     "total": 1,
-    "date": "2026-02-27"
+    "date": "2026-02-27",
+    "category": "bangumi"
   },
   {
     "id": 489820,
@@ -505,10 +543,11 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "url": "https://bgm.tv/subject/489820",
     "score": 7.5,
     "rank": 999,
-    "votes": 6177,
+    "votes": 6176,
     "type": "TV",
     "total": 12,
-    "date": "2024-10-05"
+    "date": "2024-10-05",
+    "category": "bangumi"
   },
   {
     "id": 545328,
@@ -517,23 +556,140 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "cover": "/media/bilibili/bangumi/bgm-545328.jpg",
     "url": "https://bgm.tv/subject/545328",
     "score": 7.5,
-    "rank": 830,
+    "rank": 829,
     "votes": 4544,
     "type": "TV",
     "total": 12,
-    "date": "2025-07-03"
+    "date": "2025-07-03",
+    "category": "bangumi"
   },
   {
     "id": 554779,
     "title": "学生会也有洞",
     "originalTitle": "生徒会にも穴はある！",
-    "cover": "/media/bilibili/bangumi/bgm-554779.jpg",
+    "cover": "https://lain.bgm.tv/pic/cover/l/17/c7/554779_oPitO.jpg",
     "url": "https://bgm.tv/subject/554779",
     "score": 7.8,
-    "rank": 394,
-    "votes": 4179,
+    "rank": 399,
+    "votes": 4162,
     "type": "TV",
     "total": 12,
-    "date": "2026-10-03"
+    "date": "2026-10-03",
+    "category": "bangumi"
+  },
+  {
+    "id": 135275,
+    "title": "为美好的世界献上祝福！",
+    "originalTitle": "この素晴らしい世界に祝福を！",
+    "cover": "",
+    "url": "https://bgm.tv/subject/135275",
+    "score": null,
+    "rank": null,
+    "votes": 0,
+    "type": "TV",
+    "total": 10,
+    "date": "2016-01-13",
+    "category": "bangumi"
+  },
+  {
+    "id": 202256,
+    "title": "玛丽与魔女之花",
+    "originalTitle": "メアリと魔女の花",
+    "cover": "",
+    "url": "https://bgm.tv/subject/202256",
+    "score": null,
+    "rank": null,
+    "votes": 0,
+    "type": "剧场版",
+    "total": 1,
+    "date": "2017-07-08",
+    "category": "bangumi"
+  },
+  {
+    "id": 310,
+    "title": "幽灵公主",
+    "originalTitle": "もののけ姫",
+    "cover": "",
+    "url": "https://bgm.tv/subject/310",
+    "score": null,
+    "rank": null,
+    "votes": 0,
+    "type": "剧场版",
+    "total": 1,
+    "date": "1997-07-12",
+    "category": "bangumi"
+  },
+  {
+    "id": 21942,
+    "title": "东方幻想万华镜",
+    "originalTitle": "幻想万華鏡 春雪異変の章",
+    "cover": "",
+    "url": "https://bgm.tv/subject/21942",
+    "score": null,
+    "rank": null,
+    "votes": 0,
+    "type": "OVA",
+    "total": 1,
+    "date": "2011-08-13",
+    "category": "bangumi"
+  }
+];
+
+export const BANGUMI_DRAMA_EXTERNAL: BangumiExternalSubject[] = [
+  {
+    "id": 441140,
+    "title": "瑞克与莫蒂第七季",
+    "originalTitle": "Rick and Morty Season 7",
+    "cover": "",
+    "url": "https://bgm.tv/subject/441140",
+    "score": null,
+    "rank": null,
+    "votes": 0,
+    "type": "TV",
+    "total": 10,
+    "date": "2023-10-15",
+    "category": "drama"
+  },
+  {
+    "id": 451756,
+    "title": "瑞克与莫蒂第八季",
+    "originalTitle": "Rick and Morty Season 8",
+    "cover": "",
+    "url": "https://bgm.tv/subject/451756",
+    "score": null,
+    "rank": null,
+    "votes": 0,
+    "type": "TV",
+    "total": 10,
+    "date": "2025-05-25",
+    "category": "drama"
+  },
+  {
+    "id": 451757,
+    "title": "瑞克与莫蒂第九季",
+    "originalTitle": "Rick and Morty Season 9",
+    "cover": "",
+    "url": "https://bgm.tv/subject/451757",
+    "score": null,
+    "rank": null,
+    "votes": 0,
+    "type": "TV",
+    "total": 10,
+    "date": "2026-05-24",
+    "category": "drama"
+  },
+  {
+    "id": 574041,
+    "title": "总统柯蒂斯",
+    "originalTitle": "President Curtis",
+    "cover": "",
+    "url": "https://bgm.tv/subject/574041",
+    "score": null,
+    "rank": null,
+    "votes": 0,
+    "type": "TV",
+    "total": 10,
+    "date": "2026-07-26",
+    "category": "drama"
   }
 ];
