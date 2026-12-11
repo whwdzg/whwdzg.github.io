@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-11T09:54:48.716Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-11T17:29:55.951Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 270,
+  "covered": 285,
   "total": 380,
   "cycle": 2,
-  "updatedAt": "2026-12-11T09:54:48.716Z"
+  "updatedAt": "2026-12-11T17:29:55.951Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -21595,6 +21595,128 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
   "298": [],
   "299": [],
   "300": [],
+  "343": [],
+  "344": [],
+  "345": [],
+  "346": [],
+  "347": [],
+  "348": [],
+  "349": [],
+  "350": [],
+  "351": [],
+  "352": [],
+  "353": [],
+  "354": [],
+  "355": [
+    {
+      "id": "326011260912",
+      "author": "哈基多很皮",
+      "avatar": "https://i1.hdslb.com/bfs/face/6f316a4425b8529ac9a98d1403bac0463c75a57b.jpg",
+      "text": "少一个孙子兵法。",
+      "likes": 6,
+      "replyCount": 1,
+      "date": "2026-12-04T11:37:47.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": [
+        {
+          "id": "326647091344",
+          "author": "森木林林森林木",
+          "avatar": "https://i1.hdslb.com/bfs/face/68a42d90f0bf0997cb9609c62ecf170bb445681a.jpg",
+          "text": "我去！细啊[笑哭][支持]",
+          "likes": 0,
+          "date": "2026-12-10T16:39:21.000Z",
+          "emojis": [
+            {
+              "token": "[支持]",
+              "url": "https://i0.hdslb.com/bfs/emote/3c210366a5585706c09d4c686a9d942b39feeb50.png",
+              "animated": false
+            },
+            {
+              "token": "[笑哭]",
+              "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        }
+      ]
+    },
+    {
+      "id": "326006573088",
+      "author": "一只煤球唉",
+      "avatar": "https://i0.hdslb.com/bfs/face/1415c11dd6a3dfb4735f4fc8b7870aa547503b1b.jpg",
+      "text": "根本没有这种term",
+      "likes": 3,
+      "replyCount": 1,
+      "date": "2026-12-04T10:52:34.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": [
+        {
+          "id": "322177012401",
+          "author": "Frino_",
+          "avatar": "https://i1.hdslb.com/bfs/face/e1fa9caef8cad4458da4d2f094f8ef2208ff9698.jpg",
+          "text": "确实没有",
+          "likes": 0,
+          "date": "2026-12-04T11:48:40.000Z",
+          "emojis": [],
+          "images": []
+        }
+      ]
+    },
+    {
+      "id": "326002207920",
+      "author": "L47481",
+      "avatar": "https://i0.hdslb.com/bfs/face/89abab73e08c99bf6689bcdf737b2001029842d9.jpg",
+      "text": "666这么多终极附魔开外桂了",
+      "likes": 1,
+      "replyCount": 0,
+      "date": "2026-12-04T10:13:18.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    }
+  ],
+  "403": [
+    {
+      "id": "322253435297",
+      "author": "y8r246",
+      "avatar": "https://i2.hdslb.com/bfs/face/08dcfbdfc1a7c7a736cf6b840b224989a1169567.jpg",
+      "text": "解除我的外普",
+      "likes": 3,
+      "replyCount": 0,
+      "date": "2026-12-05T06:18:19.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    },
+    {
+      "id": "326196554112",
+      "author": "XiaoGT_",
+      "avatar": "https://i2.hdslb.com/bfs/face/5678545adb4394872298970dc38c9a8c7659a1b1.jpg",
+      "text": "满速1000的钓鱼岛",
+      "likes": 2,
+      "replyCount": 0,
+      "date": "2026-12-06T04:51:55.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    },
+    {
+      "id": "322229006129",
+      "author": "坦师傅",
+      "avatar": "https://i2.hdslb.com/bfs/face/e84820f43f9fdf2ee1f798a038cddf26a33e3879.jpg",
+      "text": "Mining v5",
+      "likes": 3,
+      "replyCount": 0,
+      "date": "2026-12-05T01:59:34.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    }
+  ],
+  "404": [],
   "405": [],
   "406": [],
   "407": [
