@@ -1,12 +1,13 @@
 /** 哔哩哔哩追番 / Bilibili bangumi and external Bangumi subjects. */
 import { useMemo, useState } from 'react';
-import { OpenRegular, PlayRegular, StarRegular } from '@fluentui/react-icons';
+import { OpenRegular, PlayRegular, StarRegular, TvRegular } from '@fluentui/react-icons';
 import { BILIBILI_BANGUMI, BILIBILI_PROFILE_SYNCED_AT } from '../data/bilibili-profile';
 import { BANGUMI_EXTERNAL } from '../data/bangumi-external';
 import { formatViews, relativeTime } from '../lib/format';
 import { BILI_SORT_OPTIONS, compareBiliTitle, compareNullableScore, type BiliSortDirection, type BiliSortMode } from '../lib/bili-sort';
 import { PageIntro } from '../components/layout/PageIntro';
 import { BilibiliTabs } from '../components/bilibili/BilibiliTabs';
+import { Select } from '../components/common/Select';
 import { Reveal } from '../components/common/Reveal';
 import { StaleBadge, isSyncSourceStale } from '../components/common/StaleBadge';
 import '../styles/bilibili-profile.css';
@@ -128,19 +129,20 @@ export default function BilibiliBangumiPage() {
         <BilibiliTabs active="bangumi" />
         <div className="bili-stale-row"><StaleBadge source="bilibili" label="追番数据已过期" /></div>
 
-        <div className="bili-bangumi-toolbar" role="group" aria-label="按类型筛选追番">
-          {types.map((type) => (
-            <button
-              key={type}
-              type="button"
-              className={`chip ${activeType === type ? 'is-active' : ''}`}
-              aria-pressed={activeType === type}
-              onClick={() => setActiveType(type)}
-            >
-              {type}
-              <span>{type === '全部' ? cards.length : cards.filter((item) => item.filterType === type).length}</span>
-            </button>
-          ))}
+        <div className="bili-bangumi-toolbar">
+          <div className="bili-bangumi-filter select-field">
+            <span>筛选</span>
+            <Select
+              value={activeType}
+              options={types.map((type) => ({
+                value: type,
+                label: type === '全部' ? '全部' : type,
+                count: type === '全部' ? cards.length : cards.filter((item) => item.filterType === type).length,
+              }))}
+              onChange={setActiveType}
+              ariaLabel="按类型筛选追番"
+            />
+          </div>
           <span className="bili-bangumi-average">{averageScore ? `平均 ${averageScore.toFixed(1)} 分` : ''}</span>
           <div className="bili-bangumi-sort">
             <label htmlFor="bangumi-sort">排序</label>
@@ -163,7 +165,7 @@ export default function BilibiliBangumiPage() {
                   {item.external && <span className="bili-bangumi-card__external">站外</span>}
                   {item.score != null && (
                     <span className="bili-bangumi-card__score" title={item.external ? 'Bangumi 评分' : 'B 站评分'}>
-                      <StarRegular aria-hidden /> {item.score.toFixed(1)}
+                      {item.external ? <StarRegular aria-hidden /> : <TvRegular aria-hidden />} {item.score.toFixed(1)}
                     </span>
                   )}
                 </a>

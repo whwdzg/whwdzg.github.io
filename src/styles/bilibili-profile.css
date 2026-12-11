@@ -523,3 +523,18 @@ button.bili-comment-replies__more { border: 0; background: transparent; padding:
   .bili-bangumi-sort { width: 100%; margin-left: 0; margin-top: 3px; }
   .bili-bangumi-sort select { flex: 1; min-width: 0; }
 }
+
+/* Archive-style type filter */
+.bili-bangumi-filter {
+  min-width: 132px;
+}
+.bili-bangumi-filter .ui-select {
+  min-width: 132px;
+}
+@media (max-width: 620px) {
+  .bili-bangumi-filter,
+  .bili-bangumi-filter .ui-select {
+    width: 100%;
+    min-width: 0;
+  }
+}
