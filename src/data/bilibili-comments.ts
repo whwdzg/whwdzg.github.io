@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-11T17:29:55.951Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-12T10:17:46.010Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 285,
+  "covered": 300,
   "total": 380,
   "cycle": 2,
-  "updatedAt": "2026-12-11T17:29:55.951Z"
+  "updatedAt": "2026-12-12T10:17:46.009Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -21595,6 +21595,21 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
   "298": [],
   "299": [],
   "300": [],
+  "328": [],
+  "329": [],
+  "330": [],
+  "331": [],
+  "332": [],
+  "333": [],
+  "334": [],
+  "335": [],
+  "336": [],
+  "337": [],
+  "338": [],
+  "339": [],
+  "340": [],
+  "341": [],
+  "342": [],
   "343": [],
   "344": [],
   "345": [],
