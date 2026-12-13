@@ -28,6 +28,7 @@ import { useInstallPrompt } from '../../hooks/useInstallPrompt';
 import { useToast } from '../../hooks/useToast';
 import { ARCHIVE_LINKS, LINKS, PRIMARY_NAV, PROJECTS, SITE, SUBSITES } from '../../data/site';
 import { TOOLS } from '../../data/tools';
+import { MICROSOFT_STORE_APPS } from '../../data/apps';
 import { COLUMNS } from '../../data/columns';
 import { siteMeta } from '../../lib/meta';
 import { FluentIcon } from '../common/FluentIcon';
@@ -40,6 +41,7 @@ const GROUPS = [
   { id: 'projects', label: '项目', icon: 'rocket' },
   { id: 'columns', label: '专栏', icon: 'document' },
   { id: 'subsites', label: '子站', icon: 'globe' },
+  { id: 'apps', label: '获取 App', icon: 'download' },
   { id: 'tools', label: '工具', icon: 'code' },
   { id: 'archive', label: '归档', icon: 'history' },
   { id: 'external', label: '外部链接', icon: 'globe' },
@@ -52,7 +54,7 @@ export function Sidebar() {
   const { toast } = useToast();
   const { canInstall, installed, promptInstall } = useInstallPrompt();
   const ref = useRef<HTMLElement>(null);
-  const [openGroups, setOpenGroups] = useState<Set<string>>(new Set(['bilibili', 'projects', 'columns', 'subsites', 'tools']));
+  const [openGroups, setOpenGroups] = useState<Set<string>>(new Set(['bilibili', 'projects', 'columns', 'subsites', 'apps', 'tools']));
 
   const close = () => setSidebarOpen(false);
   useFocusTrap(ref, sidebarOpen, close);
@@ -215,6 +217,26 @@ export function Sidebar() {
                             </Link>
                           </li>
                         ))}
+                      {group.id === 'apps' && (
+                        <>
+                          {MICROSOFT_STORE_APPS.map((app) => (
+                            <li key={app.id}>
+                              <a href={app.storeUrl} target="_blank" rel="noopener noreferrer" className="sidebar-group__link">
+                                <img src={app.icon} alt="" width={20} height={20} loading="lazy" />
+                                <span>{app.name}</span>
+                                <OpenRegular className="sidebar-group__external" aria-hidden />
+                              </a>
+                            </li>
+                          ))}
+                          <li>
+                            <Link to="/apps/" className="sidebar-group__link sidebar-group__link--more" onNavigate={close}>
+                              <FluentIcon name="download" size={16} aria-hidden />
+                              <span>应用页面</span>
+                              <FluentIcon name="right" size={13} className="sidebar-group__external" aria-hidden />
+                            </Link>
+                          </li>
+                        </>
+                      )}
                       {group.id === 'projects' && (
                         <li>
                           <Link to="/projects/occultation/" className="sidebar-group__link" onNavigate={close}>

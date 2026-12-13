@@ -6,6 +6,7 @@ import {
   LatestVideos,
   NowSection,
   ProjectGrid,
+  StoreAppsSection,
   SubsitesAndTools,
   TimelineSection,
 } from '../components/home/HomeSections';
@@ -20,6 +21,7 @@ export default function HomePage() {
       <NowSection />
       <ProjectGrid />
       <SubsitesAndTools />
+      <StoreAppsSection />
       <LatestVideos />
       <TimelineSection />
       <HomeCTA />

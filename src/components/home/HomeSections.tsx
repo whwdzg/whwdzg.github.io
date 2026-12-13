@@ -21,6 +21,8 @@ import { SectionHeading } from '../common/SectionHeading';
 import { SpotlightCard } from '../common/SpotlightCard';
 import { HIGHLIGHTS, PROJECTS, QUICK_LINKS, SUBSITES, TIMELINE, LINKS, SITE } from '../../data/site';
 import { TOOLS } from '../../data/tools';
+import { MICROSOFT_STORE_APPS } from '../../data/apps';
+import { StoreAppCard } from '../apps/StoreAppCard';
 import { siteMeta } from '../../lib/meta';
 import { formatDuration } from '../../lib/format';
 
@@ -239,6 +241,31 @@ export function SubsitesAndTools() {
                 </div>
                 <ArrowRightRegular aria-hidden />
               </Link>
+            </Reveal>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export function StoreAppsSection() {
+  return (
+    <section id="apps" className="section apps-section" aria-labelledby="apps-title">
+      <div className="container">
+        <SectionHeading
+          eyebrow="MICROSOFT STORE"
+          title="获取 Windows 应用"
+          actions={
+            <Link className="text-link" to="/apps/">
+              全部应用 <ArrowRightRegular aria-hidden />
+            </Link>
+          }
+        />
+        <div className="store-app-grid">
+          {MICROSOFT_STORE_APPS.map((app, index) => (
+            <Reveal key={app.id} delay={index * 60}>
+              <StoreAppCard app={app} compact />
             </Reveal>
           ))}
         </div>

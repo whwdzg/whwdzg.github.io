@@ -3,6 +3,7 @@ import { useMemo } from 'react';
 import { ArrowDownloadRegular, ArrowRightRegular, CheckmarkCircleRegular, DocumentRegular, OpenRegular } from '@fluentui/react-icons';
 import { Link } from '../../lib/router';
 import { subsiteById } from '../../data/site';
+import { storeAppById } from '../../data/apps';
 import { SubsiteShell } from '../../components/projects/SubsiteShell';
 import { Reveal } from '../../components/common/Reveal';
 import '../../styles/projects.css';
@@ -37,6 +38,7 @@ export default function PaligraphCanvasPage() {
       icon={project.icon}
       url={project.url}
       github={project.github}
+      storeUrl={storeAppById('paligraph-canvas')?.storeUrl}
       accent={project.accent}
       meta={[
         { icon: 'document', label: 'v1.1.0' },

@@ -3,6 +3,7 @@ import { useMemo } from 'react';
 import { ArrowRightRegular, CheckmarkCircleRegular, OpenRegular, PlayRegular } from '@fluentui/react-icons';
 import { Link } from '../../lib/router';
 import { subsiteById } from '../../data/site';
+import { storeAppById } from '../../data/apps';
 import { SubsiteShell } from '../../components/projects/SubsiteShell';
 import { Reveal } from '../../components/common/Reveal';
 import { InlineMusicPlayer, InlineVideoPlayer } from '../../components/common/InlineMedia';
@@ -39,6 +40,7 @@ export default function AsteriaPlayerPage() {
       icon={project.icon}
       url={project.url}
       github={project.github}
+      storeUrl={storeAppById('asteria-player')?.storeUrl}
       accent={project.accent}
       meta={[
         { icon: 'play', label: '音乐 / 视频' },

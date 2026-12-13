@@ -15,6 +15,7 @@ interface SubsiteShellProps {
   icon: string;
   url: string;
   github: string;
+  storeUrl?: string;
   accent: string;
   meta: { icon: string; label: string }[];
   toc: TocItem[];
@@ -29,6 +30,7 @@ export function SubsiteShell({
   icon,
   url,
   github,
+  storeUrl,
   accent,
   meta,
   toc,
@@ -47,7 +49,16 @@ export function SubsiteShell({
         meta={meta}
         actions={
           <>
-            <a className="btn btn--primary btn--md" href={url} target="_blank" rel="noopener noreferrer">
+            {storeUrl ? (
+              <a className="btn btn--primary btn--md" href={storeUrl} target="_blank" rel="noopener noreferrer">
+                <ArrowDownloadRegular aria-hidden /> 获取 App
+              </a>
+            ) : (
+              <a className="btn btn--primary btn--md" href={url} target="_blank" rel="noopener noreferrer">
+                <OpenRegular aria-hidden /> 打开子站
+              </a>
+            )}
+            <a className="btn btn--ghost btn--md" href={url} target="_blank" rel="noopener noreferrer">
               <OpenRegular aria-hidden /> 打开子站
             </a>
             <a className="btn btn--ghost btn--md" href={github} target="_blank" rel="noopener noreferrer">
@@ -80,7 +91,12 @@ export function SubsiteShell({
               </div>
             </div>
             <div className="project-summary__links">
-              <a className="btn btn--primary btn--sm" href={url} target="_blank" rel="noopener noreferrer">
+              {storeUrl && (
+                <a className="btn btn--primary btn--sm" href={storeUrl} target="_blank" rel="noopener noreferrer">
+                  <ArrowDownloadRegular aria-hidden /> 获取 App
+                </a>
+              )}
+              <a className={storeUrl ? 'btn btn--ghost btn--sm' : 'btn btn--primary btn--sm'} href={url} target="_blank" rel="noopener noreferrer">
                 <ArrowDownloadRegular aria-hidden /> 打开
               </a>
               <a className="btn btn--ghost btn--sm" href={github} target="_blank" rel="noopener noreferrer">

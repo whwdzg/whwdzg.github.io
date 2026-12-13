@@ -48,7 +48,7 @@ function serviceWorkerManifest(): Plugin {
         .filter((file) => {
           if (file === 'sw.js' || file === 'sw-assets.json' || file.endsWith('.map')) return false;
           if (file === 'index.html' || file === 'manifest.webmanifest' || file === 'offline.html') return true;
-          if (/^(bilibili|comments|comments\/github|projects\/[^/]+|user\/[^/]+|columns|columns\/[^/]+|tools|tools\/[^/]+|about|privacy)\/index\.html$/.test(file)) return true;
+          if (/^(apps|bilibili|comments|comments\/github|projects\/[^/]+|user\/[^/]+|columns|columns\/[^/]+|tools|tools\/[^/]+|about|privacy)\/index\.html$/.test(file)) return true;
           if (file.startsWith('assets/') && /\.(js|css)$/.test(file)) return true;
           if (file.startsWith('icons/')) return true;
           if (file.startsWith('media/avatars/') || file.startsWith('media/projects/')) return true;
@@ -90,6 +90,7 @@ export default defineConfig({
         bilibiliFavorites: path.resolve('bilibili/favorites/index.html'),
         bilibiliBangumi: path.resolve('bilibili/bangumi/index.html'),
         bilibiliDrama: path.resolve('bilibili/drama/index.html'),
+        apps: path.resolve('apps/index.html'),
         comments: path.resolve('comments/index.html'),
         commentsGithub: path.resolve('comments/github/index.html'),
         projects: path.resolve('projects/modrinth/index.html'),

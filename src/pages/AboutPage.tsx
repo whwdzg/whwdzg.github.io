@@ -78,6 +78,13 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.45.0',
+    date: '2026-12-13',
+    items: [
+      '本站与两个子站上架 Microsoft Store，新增「获取 App」页面、首页入口、侧栏入口与子站安装按钮。',
+    ],
+  },
+  {
     version: '3.44.0',
     date: '2026-12-12',
     items: [

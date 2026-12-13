@@ -89,6 +89,13 @@ export const ROUTES: RouteMeta[] = [
     load: () => import('../pages/BilibiliDramaPage'),
   },
   {
+    path: '/apps/',
+    title: '获取 App · 水鱼 Blog',
+    shortTitle: '获取 App',
+    description: '水鱼 Blog、Asteria Player 与 Paligraph Canvas 的 Microsoft Store 安装入口。',
+    load: () => import('../pages/AppsPage'),
+  },
+  {
     path: '/comments/',
     title: '留言板 · 水鱼 Blog',
     shortTitle: '留言板',

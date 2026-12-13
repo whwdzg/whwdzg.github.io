@@ -1,0 +1,122 @@
+/* Microsoft Store app cards */
+.store-app-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 14px;
+}
+.store-app-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid var(--stroke);
+  border-radius: var(--r-lg);
+  background: var(--surface-1);
+  box-shadow: var(--shadow-1);
+}
+.store-app-card__head {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+.store-app-card__head > img {
+  width: 56px;
+  height: 56px;
+  flex: 0 0 auto;
+  border-radius: 13px;
+  object-fit: cover;
+  background: var(--surface-2);
+}
+.store-app-card__head > div { min-width: 0; flex: 1; }
+.store-app-card__head p {
+  overflow: hidden;
+  color: var(--text-3);
+  font-family: var(--font-mono);
+  font-size: 8px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.store-app-card__head h3 {
+  margin-top: 2px;
+  color: var(--text);
+  font-size: 17px;
+  line-height: 1.25;
+}
+.store-app-card__head .badge { flex: 0 0 auto; }
+.store-app-card__desc {
+  margin-top: 12px;
+  color: var(--text-2);
+  font-size: 11px;
+  line-height: 1.65;
+}
+.store-app-card__features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 10px;
+}
+.store-app-card__features li {
+  padding: 3px 6px;
+  border: 1px solid color-mix(in srgb, var(--app-accent, var(--accent)) 22%, var(--stroke));
+  border-radius: var(--r-pill);
+  color: var(--text-2);
+  font-size: 8px;
+}
+.store-app-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 14px;
+}
+.store-app-card__web {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: var(--text-3);
+  font-size: 9px;
+}
+.store-app-card__web:hover { color: var(--accent); }
+.store-app-card--compact { padding: 13px; }
+.store-app-card--compact .store-app-card__desc { font-size: 10px; }
+.store-app-card--compact .store-app-card__head h3 { font-size: 15px; }
+.store-app-card--compact .store-app-card__head > img { width: 46px; height: 46px; border-radius: 11px; }
+.store-app-card--compact .store-app-card__features { display: none; }
+.store-app-card--compact .store-app-card__actions { padding-top: 10px; }
+
+/* Apps page */
+.store-page { padding-top: 18px; }
+.store-page-panel { padding: 18px; }
+.store-page-lead {
+  max-width: 62ch;
+  color: var(--text-2);
+  font-size: 12px;
+  line-height: 1.8;
+}
+.store-install-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+  margin-top: 12px;
+}
+.store-install-step {
+  padding: 12px;
+  border: 1px solid var(--stroke);
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+}
+.store-install-step strong {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 9px;
+}
+.store-install-step p { color: var(--text-2); font-size: 10px; line-height: 1.6; }
+.store-note { margin-top: 12px; color: var(--text-3); font-size: 9px; line-height: 1.7; }
+
+@media (max-width: 860px) {
+  .store-app-grid, .store-install-grid { grid-template-columns: minmax(0, 1fr); }
+}
