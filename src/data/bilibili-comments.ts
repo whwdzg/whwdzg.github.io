@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-12T10:17:46.010Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-13T08:09:56.862Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 300,
-  "total": 380,
+  "covered": 315,
+  "total": 383,
   "cycle": 2,
-  "updatedAt": "2026-12-12T10:17:46.009Z"
+  "updatedAt": "2026-12-13T08:09:56.861Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -21595,6 +21595,67 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
   "298": [],
   "299": [],
   "300": [],
+  "313": [],
+  "314": [],
+  "315": [],
+  "316": [],
+  "317": [],
+  "318": [],
+  "319": [],
+  "320": [],
+  "321": [],
+  "322": [
+    {
+      "id": "326062029376",
+      "author": "小台风2026",
+      "avatar": "https://i0.hdslb.com/bfs/face/36bb135dd96e0e38e9f54a292d650941750d14de.jpg",
+      "text": "有没有大佬解释一下这是什么意思[吃瓜]",
+      "likes": 0,
+      "replyCount": 2,
+      "date": "2026-12-05T00:55:10.000Z",
+      "emojis": [
+        {
+          "token": "[吃瓜]",
+          "url": "https://i0.hdslb.com/bfs/emote/4191ce3c44c2b3df8fd97c33f85d3ab15f4f3c84.png",
+          "animated": false
+        }
+      ],
+      "images": [],
+      "replies": [
+        {
+          "id": "322332816401",
+          "author": "DN_DarkNight",
+          "avatar": "https://i0.hdslb.com/bfs/face/67c94224fa122562f0c4695bf1107ff0313ff334.jpg",
+          "text": "很多岛屿加了天气系统，这个早就更新了",
+          "likes": 0,
+          "date": "2026-12-06T00:01:00.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "322892148257",
+          "author": "一只可爱的光泽吖",
+          "avatar": "https://i0.hdslb.com/bfs/face/bef3a83a52b1d106c64bf51331faa81103606f62.webp",
+          "text": "Aura那会一个部长提供的 前几个月实装了 已经很久了[星空列车与白的旅行表情包_吃糖]",
+          "likes": 0,
+          "date": "2026-12-11T15:15:42.000Z",
+          "emojis": [
+            {
+              "token": "[星空列车与白的旅行表情包_吃糖]",
+              "url": "https://i0.hdslb.com/bfs/garb/4cc736d10477db23919a3069f72a99fd26a1dbf8.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        }
+      ]
+    }
+  ],
+  "323": [],
+  "324": [],
+  "325": [],
+  "326": [],
+  "327": [],
   "328": [],
   "329": [],
   "330": [],

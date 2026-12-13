@@ -47,7 +47,7 @@ export interface GithubProfileSnapshot {
   };
 }
 
-export const GITHUB_SYNCED_AT = "2026-12-12T10:07:04.859Z";
+export const GITHUB_SYNCED_AT = "2026-12-13T07:58:59.220Z";
 
 export const GITHUB_PROFILE: GithubProfileSnapshot = {
   "avatar": "https://avatars.githubusercontent.com/u/91038761?v=4",
@@ -62,47 +62,8 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
   "location": "Shanghai",
   "blog": "whwdzg.github.io",
   "contributions": {
-    "total": 450,
+    "total": 452,
     "weeks": [
-      {
-        "days": [
-          {
-            "date": "2025-12-07",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-08",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-09",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-10",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-11",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-12",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-13",
-            "count": 0,
-            "color": "#ebedf0"
-          }
-        ]
-      },
       {
         "days": [
           {
@@ -2130,6 +2091,15 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
             "color": "#9be9a8"
           }
         ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-12-13",
+            "count": 2,
+            "color": "#9be9a8"
+          }
+        ]
       }
     ]
   }
@@ -2161,7 +2131,7 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "openIssues": 1,
     "language": "TypeScript",
     "updatedAt": "2026-11-16T17:14:31Z",
-    "pushedAt": "2026-12-11T19:01:27Z",
+    "pushedAt": "2026-12-13T04:14:11Z",
     "archived": false
   },
   {
@@ -2343,7 +2313,7 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "openIssues": 1,
     "language": "",
     "updatedAt": "2025-03-23T07:43:16Z",
-    "pushedAt": "2026-12-11T13:03:17Z",
+    "pushedAt": "2026-12-12T13:11:59Z",
     "archived": false
   },
   {
