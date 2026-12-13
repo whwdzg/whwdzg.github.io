@@ -104,10 +104,11 @@ const STATIC_ITEMS: SearchableItem[] = [
     group: '专栏',
     href: `/columns/${column.slug}/`,
     icon: 'document',
+    image: column.emoji?.src,
     meta: column.number,
   })),
-  { id: 'user:hxhej', title: 'hxhej', subtitle: '用户页 · 留言板参与者', keywords: 'hxhej 用户 留言板', group: '用户', href: '/user/hxhej/', icon: 'person', meta: 'UID 2' },
-  { id: 'user:canghaishuiyu', title: '沧海水鱼', subtitle: '用户页 · 站点作者', keywords: '沧海水鱼 用户 作者 数据包', group: '用户', href: '/user/canghaishuiyu/', icon: 'person', meta: 'UID 1' },
+  { id: 'user:hxhej', title: 'hxhej', subtitle: '用户页 · 留言板参与者', keywords: 'hxhej 用户 留言板', group: '用户', href: '/user/hxhej/', icon: 'person', image: '/media/avatars/hxhej.webp', meta: 'UID 2' },
+  { id: 'user:canghaishuiyu', title: '沧海水鱼', subtitle: '用户页 · 站点作者', keywords: '沧海水鱼 用户 作者 数据包', group: '用户', href: '/user/canghaishuiyu/', icon: 'person', image: '/media/avatars/shuiyu.webp', meta: 'UID 1' },
   {
     id: 'project:occultation',
     title: '掩星',
@@ -126,6 +127,7 @@ const STATIC_ITEMS: SearchableItem[] = [
     group: '子站',
     href: site.path,
     icon: 'globe',
+    image: site.icon,
     meta: '子站',
   })),
   ...TOOLS.map((tool) => ({
@@ -146,6 +148,7 @@ const STATIC_ITEMS: SearchableItem[] = [
     group: '项目',
     href: project.path,
     icon: 'rocket',
+    image: project.icon,
     meta: '项目详情',
   })),
   ...COMMENTS.map((comment) => ({
@@ -155,6 +158,7 @@ const STATIC_ITEMS: SearchableItem[] = [
     group: '留言',
     href: `/comments/#comment-${comment.id}`,
     icon: 'comment',
+    image: comment.avatar,
     meta: comment.date,
   })),
   { id: 'external:bilibili', title: '哔哩哔哩空间', subtitle: '@沧海水鱼 的 B 站主页', group: '外链', href: LINKS.bilibili, external: true, icon: 'tv' },
@@ -210,6 +214,7 @@ export function SearchPalette() {
             group: '视频',
             href: `/bilibili/videos/?video=${video.id}`,
             icon: 'play',
+            image: video.cover,
             meta: repost ? '搬运' : video.date ?? '日期未记录',
             order: repost ? 1 : 0,
           };
@@ -241,6 +246,7 @@ export function SearchPalette() {
           href: item.url,
           external: true,
           icon: 'play',
+          image: item.cover,
           meta: item.score != null ? `${item.score.toFixed(1)} 分` : '追番',
         })),
         ...external.BANGUMI_EXTERNAL.filter((item) => !biliTitles.has(item.title.trim().toLowerCase())).map((item) => ({
@@ -252,6 +258,7 @@ export function SearchPalette() {
           href: item.url,
           external: true,
           icon: 'star',
+          image: item.cover,
           meta: item.score != null ? `Bangumi ${item.score.toFixed(1)}` : '站外',
         })),
         ...profile.BILIBILI_DRAMA.map((item) => ({
@@ -263,6 +270,7 @@ export function SearchPalette() {
           href: item.url,
           external: true,
           icon: 'tv',
+          image: item.cover,
           meta: item.score != null ? `${item.score.toFixed(1)} 分` : '追剧',
         })),
         ...external.BANGUMI_DRAMA_EXTERNAL.map((item) => ({
@@ -274,6 +282,7 @@ export function SearchPalette() {
           href: item.url,
           external: true,
           icon: 'star',
+          image: item.cover,
           meta: item.score != null ? `Bangumi ${item.score.toFixed(1)}` : '站外',
         })),
         ...profile.BILIBILI_ARTICLES.map((item) => ({
@@ -285,6 +294,7 @@ export function SearchPalette() {
           href: item.url,
           external: true,
           icon: 'document',
+          image: item.cover,
           meta: `${item.views} 阅读`,
         })),
         ...profile.BILIBILI_FAVORITES.map((item) => ({
@@ -296,6 +306,7 @@ export function SearchPalette() {
           href: item.url,
           external: true,
           icon: 'star',
+          image: item.cover,
           meta: `${item.count} 条`,
         })),
       ];
@@ -419,8 +430,14 @@ export function SearchPalette() {
                     onMouseEnter={() => setActive(itemIndex)}
                     onClick={() => choose(item)}
                   >
-                    <span className="search-result__icon">
-                      {item.icon ? <FluentIcon name={item.icon} size={18} aria-hidden /> : <SearchRegular aria-hidden />}
+                    <span className={`search-result__icon${item.image ? ' has-image' : ''}`}>
+                      {item.image ? (
+                        <img className="search-result__thumb" src={item.image} alt="" loading="lazy" decoding="async" referrerPolicy="no-referrer" />
+                      ) : item.icon ? (
+                        <FluentIcon name={item.icon} size={18} aria-hidden />
+                      ) : (
+                        <SearchRegular aria-hidden />
+                      )}
                     </span>
                     <span className="search-result__text">
                       <span className="search-result__title">{item.title}</span>

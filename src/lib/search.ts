@@ -62,6 +62,7 @@ export interface SearchableItem {
   href: string;
   external?: boolean;
   icon?: string;
+  image?: string;
   meta?: string;
   order?: number;
 }

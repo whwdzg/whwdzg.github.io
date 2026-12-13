@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.45.0",
-  "description": "沧海水鱼内容站点 3.45.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.46.0",
+  "description": "沧海水鱼内容站点 3.46.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "d9c572b7ccf507d00de102863c4ac4b9e2cd39a5",
-  "commitShort": "d9c572b",
-  "commitTime": "2026-12-12T03:01:07+08:00",
-  "buildTime": "2026-12-13T04:02:24.955Z",
+  "commit": "89ac2b92a950490368b3c51aa9fd87eb32296ae1",
+  "commitShort": "89ac2b9",
+  "commitTime": "2026-12-13T12:03:28+08:00",
+  "buildTime": "2026-12-13T04:12:58.380Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -71,6 +71,14 @@
     ]
   },
   "commits": [
+    {
+      "hash": "89ac2b92a950490368b3c51aa9fd87eb32296ae1",
+      "short": "89ac2b92",
+      "time": "2026-12-13T12:03:28+08:00",
+      "author": "Alex Yang",
+      "subject": "feat: add Microsoft Store app downloads",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/89ac2b92a950490368b3c51aa9fd87eb32296ae1"
+    },
     {
       "hash": "d9c572b7ccf507d00de102863c4ac4b9e2cd39a5",
       "short": "d9c572b7",
@@ -302,14 +310,6 @@
       "author": "Alex Yang",
       "subject": "fix: align Bilibili archive tabs and add reveal animation",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/e281d1fdc4990834e85dcd31e94438c2d775ef06"
-    },
-    {
-      "hash": "6cf095e2da03399c14f162ad0b1cedef9beb0b41",
-      "short": "6cf095e2",
-      "time": "2026-12-08T23:50:22+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: streamline inline media and lightbox UI",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/6cf095e2da03399c14f162ad0b1cedef9beb0b41"
     }
   ]
 }

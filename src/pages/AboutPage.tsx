@@ -78,6 +78,13 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.46.0',
+    date: '2026-12-13',
+    items: [
+      '站内搜索结果新增对应封面、图标或头像小图。',
+    ],
+  },
+  {
     version: '3.45.0',
     date: '2026-12-13',
     items: [

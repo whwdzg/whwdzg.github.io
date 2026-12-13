@@ -884,6 +884,18 @@
   color: var(--text-2);
 }
 
+.search-result__icon.has-image {
+  overflow: hidden;
+  padding: 0;
+  background: var(--surface-3);
+}
+
+.search-result__thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .search-result__icon svg {
   width: 17px;
   height: 17px;
