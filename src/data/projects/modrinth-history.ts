@@ -141,6 +141,11 @@ export const MODRINTH_HISTORY: Record<string, ModrinthHistoryPoint[]> = {
       "date": "2026-12-14",
       "downloads": 12936,
       "followers": 5
+    },
+    {
+      "date": "2026-12-15",
+      "downloads": 12951,
+      "followers": 5
     }
   ],
   "better-enchantments": [
@@ -278,6 +283,11 @@ export const MODRINTH_HISTORY: Record<string, ModrinthHistoryPoint[]> = {
       "date": "2026-12-14",
       "downloads": 2567,
       "followers": 2
+    },
+    {
+      "date": "2026-12-15",
+      "downloads": 2582,
+      "followers": 3
     }
   ],
   "better-mob-drop": [
@@ -414,6 +424,11 @@ export const MODRINTH_HISTORY: Record<string, ModrinthHistoryPoint[]> = {
     {
       "date": "2026-12-14",
       "downloads": 94334,
+      "followers": 31
+    },
+    {
+      "date": "2026-12-15",
+      "downloads": 94479,
       "followers": 31
     }
   ],
@@ -552,6 +567,11 @@ export const MODRINTH_HISTORY: Record<string, ModrinthHistoryPoint[]> = {
       "date": "2026-12-14",
       "downloads": 1497,
       "followers": 3
+    },
+    {
+      "date": "2026-12-15",
+      "downloads": 1500,
+      "followers": 3
     }
   ],
   "glowing-players": [
@@ -689,6 +709,11 @@ export const MODRINTH_HISTORY: Record<string, ModrinthHistoryPoint[]> = {
       "date": "2026-12-14",
       "downloads": 74458,
       "followers": 69
+    },
+    {
+      "date": "2026-12-15",
+      "downloads": 74556,
+      "followers": 69
     }
   ],
   "magical-dye": [
@@ -824,6 +849,11 @@ export const MODRINTH_HISTORY: Record<string, ModrinthHistoryPoint[]> = {
     },
     {
       "date": "2026-12-14",
+      "downloads": 187,
+      "followers": 2
+    },
+    {
+      "date": "2026-12-15",
       "downloads": 187,
       "followers": 2
     }

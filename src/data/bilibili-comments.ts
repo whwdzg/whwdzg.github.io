@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-14T08:46:46.667Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-15T14:52:15.520Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 330,
+  "covered": 345,
   "total": 383,
   "cycle": 2,
-  "updatedAt": "2026-12-14T08:46:46.666Z"
+  "updatedAt": "2026-12-15T14:52:15.519Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -21761,6 +21761,129 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "replies": []
     }
   ],
+  "380": [],
+  "381": [],
+  "382": [],
+  "383": [],
+  "384": [],
+  "385": [],
+  "386": [],
+  "387": [],
+  "388": [],
+  "389": [],
+  "390": [],
+  "391": [
+    {
+      "id": "325920597184",
+      "author": "潘多拉魔九",
+      "avatar": "https://i2.hdslb.com/bfs/face/8a47b55bf462594db3635a659a1eab7d729644f9.jpg",
+      "text": "海像素的排名刚刚已确定。",
+      "likes": 16,
+      "replyCount": 3,
+      "date": "2026-12-03T13:20:29.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": [
+        {
+          "id": "325942429056",
+          "author": "贴吧蜡油",
+          "avatar": "https://i0.hdslb.com/bfs/face/585d0c6f49b008e4368efef88359a83a5c2858cf.jpg",
+          "text": "求你了[笑哭]",
+          "likes": 0,
+          "date": "2026-12-03T17:21:49.000Z",
+          "emojis": [
+            {
+              "token": "[笑哭]",
+              "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "325954005888",
+          "author": "犬升Dog41",
+          "avatar": "https://i1.hdslb.com/bfs/face/501572d978a18a99218f9fb8ead3711423b3ca8e.jpg",
+          "text": "乙炔锭",
+          "likes": 1,
+          "date": "2026-12-03T23:53:23.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "322340692033",
+          "author": "星羽st4rqu1ll",
+          "avatar": "https://i2.hdslb.com/bfs/face/af2091a6c1d06b0884bb3de8371feb8ae3bee0fa.jpg",
+          "text": "海像素的排名刚刚已确定。",
+          "likes": 0,
+          "date": "2026-12-06T02:05:34.000Z",
+          "emojis": [],
+          "images": []
+        }
+      ]
+    },
+    {
+      "id": "325927755408",
+      "author": "PumpkinXD",
+      "avatar": "https://i0.hdslb.com/bfs/face/member/noface.jpg",
+      "text": "直接出hypixel#得了",
+      "likes": 3,
+      "replyCount": 2,
+      "date": "2026-12-03T14:31:30.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": [
+        {
+          "id": "325951851072",
+          "author": "影魔official_",
+          "avatar": "https://i0.hdslb.com/bfs/face/467cb3bb11d7d21dcf61461b7ead894d1ea32ef4.jpg",
+          "text": "哦牛批还有井框",
+          "likes": 0,
+          "date": "2026-12-03T22:50:33.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "325959844736",
+          "author": "PumpkinXD",
+          "avatar": "https://i0.hdslb.com/bfs/face/member/noface.jpg",
+          "text": "回复 @影魔official_ :hypixel sharp",
+          "likes": 1,
+          "date": "2026-12-04T01:38:24.000Z",
+          "emojis": [],
+          "images": []
+        }
+      ]
+    },
+    {
+      "id": "322165190497",
+      "author": "沧海水鱼",
+      "avatar": "/media/avatars/shuiyu.webp",
+      "text": "（这是25年愚人节视频）",
+      "likes": 1,
+      "replyCount": 0,
+      "date": "2026-12-04T09:58:09.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    }
+  ],
+  "392": [],
+  "393": [
+    {
+      "id": "325932406368",
+      "author": "孟德尔自圆其说",
+      "avatar": "https://i1.hdslb.com/bfs/face/281ec05a6c14c6669b09a902fb18df94b6d5d620.jpg",
+      "text": "今夕是何年",
+      "likes": 0,
+      "replyCount": 0,
+      "date": "2026-12-03T15:17:05.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    }
+  ],
+  "394": [],
   "395": [],
   "396": [],
   "397": [],
