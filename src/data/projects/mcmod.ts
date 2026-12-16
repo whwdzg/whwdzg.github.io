@@ -25,7 +25,7 @@ export const MCMOD_PROJECTS: McmodEntry[] = [
     "edits": 10,
     "lastEdit": "9月前",
     "tags": "配方 合成辅助 合成 配方书",
-    "fetchedAt": "2026-12-15T14:40:28.875Z"
+    "fetchedAt": "2026-12-16T08:55:42.354Z"
   },
   {
     "slug": "better-enchantments",
@@ -33,12 +33,12 @@ export const MCMOD_PROJECTS: McmodEntry[] = [
     "title": "更好附魔",
     "subtitle": "Better Enchantments",
     "status": "半弃坑 · 开源",
-    "views": 8591,
-    "viewsLabel": "8591",
+    "views": 8597,
+    "viewsLabel": "8597",
     "edits": 6,
     "lastEdit": "6月前",
     "tags": "附魔",
-    "fetchedAt": "2026-12-15T14:40:29.526Z"
+    "fetchedAt": "2026-12-16T08:55:43.061Z"
   },
   {
     "slug": "better-mob-drop",
@@ -51,7 +51,7 @@ export const MCMOD_PROJECTS: McmodEntry[] = [
     "edits": 10,
     "lastEdit": "2月前",
     "tags": "掉落物 掉落",
-    "fetchedAt": "2026-12-15T14:40:30.152Z"
+    "fetchedAt": "2026-12-16T08:55:43.747Z"
   }
 ];
 

@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-15T14:52:15.520Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-16T09:07:04.170Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 345,
+  "covered": 360,
   "total": 383,
   "cycle": 2,
-  "updatedAt": "2026-12-15T14:52:15.519Z"
+  "updatedAt": "2026-12-16T09:07:04.170Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -21759,6 +21759,64 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "emojis": [],
       "images": [],
       "replies": []
+    }
+  ],
+  "365": [],
+  "366": [],
+  "367": [],
+  "368": [],
+  "369": [],
+  "370": [],
+  "371": [],
+  "372": [],
+  "373": [
+    {
+      "id": "325899165504",
+      "author": "孤梦丶落雨丶倾城",
+      "avatar": "https://i1.hdslb.com/bfs/face/7a9e2eab7e3be8171a7a56f9f5412fce0474477a.jpg",
+      "text": "今夕是何年？",
+      "likes": 0,
+      "replyCount": 0,
+      "date": "2026-12-03T09:42:46.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    }
+  ],
+  "374": [],
+  "375": [],
+  "376": [],
+  "377": [],
+  "378": [],
+  "379": [
+    {
+      "id": "322091606033",
+      "author": "F1auct",
+      "avatar": "https://i2.hdslb.com/bfs/face/e897d708dff681c1ed2afe51aa74d48f6eaf40d9.jpg",
+      "text": "怎么还是老hub",
+      "likes": 0,
+      "replyCount": 1,
+      "date": "2026-12-03T14:05:11.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": [
+        {
+          "id": "322091774721",
+          "author": "沧海水鱼",
+          "avatar": "/media/avatars/shuiyu.webp",
+          "text": "因为是老视频[脱单doge]",
+          "likes": 0,
+          "date": "2026-12-03T14:06:14.000Z",
+          "emojis": [
+            {
+              "token": "[脱单doge]",
+              "url": "https://i0.hdslb.com/bfs/emote/bf7e00ecab02171f8461ee8cf439c73db9797748.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        }
+      ]
     }
   ],
   "380": [],

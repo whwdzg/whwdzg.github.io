@@ -146,6 +146,11 @@ export const MODRINTH_HISTORY: Record<string, ModrinthHistoryPoint[]> = {
       "date": "2026-12-15",
       "downloads": 12951,
       "followers": 5
+    },
+    {
+      "date": "2026-12-16",
+      "downloads": 12956,
+      "followers": 5
     }
   ],
   "better-enchantments": [
@@ -287,6 +292,11 @@ export const MODRINTH_HISTORY: Record<string, ModrinthHistoryPoint[]> = {
     {
       "date": "2026-12-15",
       "downloads": 2582,
+      "followers": 3
+    },
+    {
+      "date": "2026-12-16",
+      "downloads": 2585,
       "followers": 3
     }
   ],
@@ -430,6 +440,11 @@ export const MODRINTH_HISTORY: Record<string, ModrinthHistoryPoint[]> = {
       "date": "2026-12-15",
       "downloads": 94479,
       "followers": 31
+    },
+    {
+      "date": "2026-12-16",
+      "downloads": 94516,
+      "followers": 31
     }
   ],
   "only-survival-mode": [
@@ -571,6 +586,11 @@ export const MODRINTH_HISTORY: Record<string, ModrinthHistoryPoint[]> = {
     {
       "date": "2026-12-15",
       "downloads": 1500,
+      "followers": 3
+    },
+    {
+      "date": "2026-12-16",
+      "downloads": 1503,
       "followers": 3
     }
   ],
@@ -714,6 +734,11 @@ export const MODRINTH_HISTORY: Record<string, ModrinthHistoryPoint[]> = {
       "date": "2026-12-15",
       "downloads": 74556,
       "followers": 69
+    },
+    {
+      "date": "2026-12-16",
+      "downloads": 74604,
+      "followers": 69
     }
   ],
   "magical-dye": [
@@ -854,6 +879,11 @@ export const MODRINTH_HISTORY: Record<string, ModrinthHistoryPoint[]> = {
     },
     {
       "date": "2026-12-15",
+      "downloads": 187,
+      "followers": 2
+    },
+    {
+      "date": "2026-12-16",
       "downloads": 187,
       "followers": 2
     }
