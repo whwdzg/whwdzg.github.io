@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-17T01:08:09.170Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-17T22:59:58.985Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 375,
+  "covered": 383,
   "total": 383,
   "cycle": 2,
-  "updatedAt": "2026-12-17T01:08:09.169Z"
+  "updatedAt": "2026-12-17T22:59:58.985Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -21641,6 +21641,8 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
   "298": [],
   "299": [],
   "300": [],
+  "301": [],
+  "302": [],
   "303": [],
   "304": [],
   "305": [
@@ -22202,5 +22204,280 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
   ],
   "411": [],
   "412": [],
-  "416": []
+  "413": [],
+  "414": [
+    {
+      "id": "311875196961",
+      "author": "爱吃东西的布布",
+      "avatar": "https://i1.hdslb.com/bfs/face/f5c54f9ee2e89b5654bfb92b21e8d7bd970feda6.jpg",
+      "text": "没有gtnh我也玩不下去了止步于iv",
+      "likes": 3,
+      "replyCount": 3,
+      "date": "2026-08-26T14:14:37.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": [
+        {
+          "id": "312079842401",
+          "author": "玄墨X_M",
+          "avatar": "https://i1.hdslb.com/bfs/face/c2290983d971d074f5af19fdc64e5df040507c5f.jpg",
+          "text": "请输入文本\n话说290的nh蛮好玩的，改了很多，很多多方块大变样.jpg[doge]",
+          "likes": 2,
+          "date": "2026-08-28T04:50:53.000Z",
+          "emojis": [
+            {
+              "token": "[doge]",
+              "url": "https://i0.hdslb.com/bfs/emote/3087d273a78ccaff4bb1e9972e2ba2a7583c9f11.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "312561998961",
+          "author": "不耻最后的最后",
+          "avatar": "https://i2.hdslb.com/bfs/face/b489e2e98472623612ce275724b762fdbf6ac037.jpg",
+          "text": "回复 @玄墨X_M :大便，懂了",
+          "likes": 2,
+          "date": "2026-09-01T00:38:25.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "323243540416",
+          "author": "泉此方爱学习",
+          "avatar": "https://i2.hdslb.com/bfs/face/b49cf5d25a083e37d6fa132e7798b3cacff4a53e.jpg",
+          "text": "回复 @玄墨X_M : 确实",
+          "likes": 1,
+          "date": "2026-11-07T12:14:24.000Z",
+          "emojis": [],
+          "images": []
+        }
+      ]
+    },
+    {
+      "id": "311791645361",
+      "author": "沧海水鱼",
+      "avatar": "/media/avatars/shuiyu.webp",
+      "text": "每天等着更新下饭",
+      "likes": 3,
+      "replyCount": 0,
+      "date": "2026-08-26T02:52:18.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    },
+    {
+      "id": "311791119233",
+      "author": "bili_23886227761",
+      "avatar": "https://i0.hdslb.com/bfs/face/member/noface.jpg",
+      "text": "纯该溜子来的",
+      "likes": 1,
+      "replyCount": 0,
+      "date": "2026-08-26T02:48:52.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    }
+  ],
+  "415": [
+    {
+      "id": "309815496321",
+      "author": "沧海水鱼",
+      "avatar": "/media/avatars/shuiyu.webp",
+      "text": "其实这都第五期了我才意识到有金苹果这种不扣血的方法[笑哭]",
+      "likes": 3,
+      "replyCount": 5,
+      "date": "2026-08-11T08:54:06.000Z",
+      "emojis": [
+        {
+          "token": "[笑哭]",
+          "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+          "animated": false
+        }
+      ],
+      "images": [],
+      "replies": [
+        {
+          "id": "309826032321",
+          "author": "不耻最后的最后",
+          "avatar": "https://i2.hdslb.com/bfs/face/b489e2e98472623612ce275724b762fdbf6ac037.jpg",
+          "text": "拉你联投了，在UP主小助手里同意一下",
+          "likes": 0,
+          "date": "2026-08-11T10:15:10.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "309826969329",
+          "author": "沧海水鱼",
+          "avatar": "/media/avatars/shuiyu.webp",
+          "text": "回复 @不耻最后的最后 :ok[喜欢]",
+          "likes": 1,
+          "date": "2026-08-11T10:21:33.000Z",
+          "emojis": [
+            {
+              "token": "[喜欢]",
+              "url": "https://i0.hdslb.com/bfs/emote/8a10a4d73a89f665feff3d46ca56e83dc68f9eb8.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "309830287457",
+          "author": "hxhej",
+          "avatar": "/media/avatars/hxhej.webp",
+          "text": "不是哥们，该不会是我提醒你你才想起来的吧",
+          "likes": 0,
+          "date": "2026-08-11T10:45:29.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "309830159889",
+          "author": "沧海水鱼",
+          "avatar": "/media/avatars/shuiyu.webp",
+          "text": "回复 @hxhej :不是",
+          "likes": 0,
+          "date": "2026-08-11T10:45:50.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "309830400017",
+          "author": "沧海水鱼",
+          "avatar": "/media/avatars/shuiyu.webp",
+          "text": "回复 @hxhej :我上周六想起来的",
+          "likes": 0,
+          "date": "2026-08-11T10:45:58.000Z",
+          "emojis": [],
+          "images": []
+        }
+      ]
+    },
+    {
+      "id": "313196428464",
+      "author": "AnIII_TND",
+      "avatar": "https://i0.hdslb.com/bfs/face/73d05cfcdb47a77a9fd82a1cb5ddcdeea48b3baa.jpg",
+      "text": "最远离纷争的一集",
+      "likes": 2,
+      "replyCount": 1,
+      "date": "2026-08-11T13:09:27.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": [
+        {
+          "id": "309851264465",
+          "author": "不耻最后的最后",
+          "avatar": "https://i2.hdslb.com/bfs/face/b489e2e98472623612ce275724b762fdbf6ac037.jpg",
+          "text": "采苹东篱下，悠然见岩浆",
+          "likes": 0,
+          "date": "2026-08-11T13:27:30.000Z",
+          "emojis": [],
+          "images": []
+        }
+      ]
+    },
+    {
+      "id": "313146341088",
+      "author": "西米绪",
+      "avatar": "https://i2.hdslb.com/bfs/face/a4c930a70c5fa50d023f939d11e4679e5cf04c3b.jpg",
+      "text": "怎么全在挖矿[大哭]",
+      "likes": 2,
+      "replyCount": 1,
+      "date": "2026-08-11T06:35:33.000Z",
+      "emojis": [
+        {
+          "token": "[大哭]",
+          "url": "https://i0.hdslb.com/bfs/emote/2caafee2e5db4db72104650d87810cc2c123fc86.png",
+          "animated": false
+        }
+      ],
+      "images": [],
+      "replies": [
+        {
+          "id": "309801217537",
+          "author": "不耻最后的最后",
+          "avatar": "https://i2.hdslb.com/bfs/face/b489e2e98472623612ce275724b762fdbf6ac037.jpg",
+          "text": "我是矿工",
+          "likes": 0,
+          "date": "2026-08-11T06:48:01.000Z",
+          "emojis": [],
+          "images": []
+        }
+      ]
+    }
+  ],
+  "416": [],
+  "417": [],
+  "418": [
+    {
+      "id": "323364430961",
+      "author": "biii80361283067",
+      "avatar": "https://i2.hdslb.com/bfs/face/d45855b9de9b0a89f4e6e43d4ea946204d7f434c.jpg",
+      "text": "UP主加油！",
+      "likes": 0,
+      "replyCount": 0,
+      "date": "2026-12-16T13:17:10.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    }
+  ],
+  "419": [
+    {
+      "id": "326846021696",
+      "author": "MC_橡树原木",
+      "avatar": "https://i0.hdslb.com/bfs/face/0c7f9d7e43e950148371b9ec2fac5bec757c8fb0.jpg",
+      "text": "怎么获得官方同款皮肤:[鸭科夫_干嘛鸭]",
+      "likes": 2,
+      "replyCount": 0,
+      "date": "2026-12-12T14:54:27.000Z",
+      "emojis": [
+        {
+          "token": "[鸭科夫_干嘛鸭]",
+          "url": "https://i0.hdslb.com/bfs/emote/2e67293d703e6501d7a639870477cbcc16277a23.png",
+          "animated": false
+        }
+      ],
+      "images": [],
+      "replies": []
+    },
+    {
+      "id": "327214774240",
+      "author": "菜狗匹诺曹",
+      "avatar": "https://i0.hdslb.com/bfs/face/46f7305fd688f1fe221a67afad04cf2587755680.jpg",
+      "text": "In this town",
+      "likes": 0,
+      "replyCount": 0,
+      "date": "2026-12-16T12:07:52.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    },
+    {
+      "id": "323077841633",
+      "author": "彩色动物在哪里",
+      "avatar": "https://i0.hdslb.com/bfs/face/4cac49a3edd3789007bee27cf5dcc5776b75cc45.jpg",
+      "text": "猪的眼睛会动！？",
+      "likes": 0,
+      "replyCount": 1,
+      "date": "2026-12-13T11:13:44.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": [
+        {
+          "id": "327150800144",
+          "author": "多厨萌小海",
+          "avatar": "https://i0.hdslb.com/bfs/face/05cddd915d15e41b156ca769885205bfc62a6851.jpg",
+          "text": "bbs模组制作动画",
+          "likes": 0,
+          "date": "2026-12-15T18:11:05.000Z",
+          "emojis": [],
+          "images": []
+        }
+      ]
+    }
+  ]
 };

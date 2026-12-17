@@ -26,7 +26,7 @@ export interface McmodComment {
 
 export type McmodComments = Record<string, McmodComment[]>;
 
-export const MCMOD_COMMENTS_SYNCED_AT = "2026-12-17T00:56:49.544Z";
+export const MCMOD_COMMENTS_SYNCED_AT = "2026-12-17T22:48:41.214Z";
 
 export const MCMOD_COMMENTS: McmodComments = {
   "better-crafting-recipes": [
@@ -83,7 +83,7 @@ export const MCMOD_COMMENTS: McmodComments = {
       "avatar": "https://i.mcmod.cn/user/avatar/80/802040/802040_1770797500_ArWV.png@60x60.jpg",
       "floor": "6楼",
       "date": "2026-03-22 09:31:49",
-      "relative": "8月前",
+      "relative": "9月前",
       "channel": 1,
       "replyCount": 0,
       "likes": 0,
@@ -172,7 +172,7 @@ export const MCMOD_COMMENTS: McmodComments = {
           "avatar": "https://i.mcmod.cn/user/avatar/21/216083/216083_1735461919_nOaW.png@60x60.jpg",
           "replyTo": "",
           "date": "2025-12-17 18:34:41",
-          "relative": "12月前",
+          "relative": "1年前",
           "likes": 2,
           "text": "收到！是bug，有空我会修复"
         },
@@ -182,7 +182,7 @@ export const MCMOD_COMMENTS: McmodComments = {
           "avatar": "https://www.mcmod.cn/static/public/images/identicons/68.jpg",
           "replyTo": "whwdzg",
           "date": "2025-12-17 19:07:25",
-          "relative": "12月前",
+          "relative": "1年前",
           "likes": 0,
           "text": "好勤奋的模组作者"
         },
@@ -430,7 +430,7 @@ export const MCMOD_COMMENTS: McmodComments = {
       "avatar": "https://i.mcmod.cn/user/avatar/21/216083/216083_1735461919_nOaW.png@60x60.jpg",
       "floor": "1楼",
       "date": "2026-12-06 14:32:12",
-      "relative": "10天前",
+      "relative": "11天前",
       "channel": 1,
       "replyCount": 0,
       "likes": 0,
@@ -457,7 +457,7 @@ export const MCMOD_COMMENTS: McmodComments = {
           "avatar": "https://i.mcmod.cn/user/avatar/21/216083/216083_1735461919_nOaW.png@60x60.jpg",
           "replyTo": "",
           "date": "2026-11-18 23:37:20",
-          "relative": "28天前",
+          "relative": "29天前",
           "likes": 0,
           "text": "已更新"
         }
@@ -504,7 +504,7 @@ export const MCMOD_COMMENTS: McmodComments = {
           "avatar": "https://i.mcmod.cn/user/avatar/17/174991/174991_1771249160_WULm.png@60x60.jpg",
           "replyTo": "whwdzg",
           "date": "2026-07-20 21:16:35",
-          "relative": "4月前",
+          "relative": "5月前",
           "likes": 0,
           "text": "也是"
         }
@@ -520,7 +520,7 @@ export const MCMOD_COMMENTS: McmodComments = {
       "channel": 1,
       "replyCount": 1,
       "likes": 1,
-      "text": "纠错纠错\n“最新版本的Minecraft中，Mojang为了所谓保护生物，很多生物都没有对应的凋落物，而这个数据包/模组就是为了解决这个问题的！”https://modrinth.com/datapack/better-mob-drop\n“掉落物”写成了“调落物”\n$(\"#link_EzzRorbwCCudydZP\").webuiPopover({title:\"这是一个站外链接\",content:\"此链接会跳转到:\nhttps://modrinth.com/datapack/better-mob-drop\n\n前往链接不要再提示我\n\",trigger:\"click\",closeable:true,delay:0});",
+      "text": "纠错纠错\n“最新版本的Minecraft中，Mojang为了所谓保护生物，很多生物都没有对应的凋落物，而这个数据包/模组就是为了解决这个问题的！”https://modrinth.com/datapack/better-mob-drop\n“掉落物”写成了“调落物”\n$(\"#link_SjaJJOiAMdgumNJv\").webuiPopover({title:\"这是一个站外链接\",content:\"此链接会跳转到:\nhttps://modrinth.com/datapack/better-mob-drop\n\n前往链接不要再提示我\n\",trigger:\"click\",closeable:true,delay:0});",
       "replies": [
         {
           "id": "1901857",
