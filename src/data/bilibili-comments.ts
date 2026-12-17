@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-16T09:07:04.170Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-17T01:08:09.170Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 360,
+  "covered": 375,
   "total": 383,
   "cycle": 2,
-  "updatedAt": "2026-12-16T09:07:04.170Z"
+  "updatedAt": "2026-12-17T01:08:09.169Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -21554,6 +21554,52 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "replies": []
     }
   ],
+  "257": [
+    {
+      "id": "321923705585",
+      "author": "闪光诺娃",
+      "avatar": "https://i0.hdslb.com/bfs/face/8c0549070edfa1398ade8457d31475ef724832fc.jpg",
+      "text": "什么时候 hyp 能让我自己选择加入哪一个版本的大厅就好了（",
+      "likes": 3,
+      "replyCount": 0,
+      "date": "2026-12-01T23:52:40.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    },
+    {
+      "id": "322048481601",
+      "author": "SilverCrowX",
+      "avatar": "https://i0.hdslb.com/bfs/face/ce7a957183b922b519a1d6dc662a4e11d4d7295b.jpg",
+      "text": "🦭",
+      "likes": 0,
+      "replyCount": 0,
+      "date": "2026-12-03T05:50:52.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    },
+    {
+      "id": "321972865377",
+      "author": "一只可爱的光泽吖",
+      "avatar": "https://i0.hdslb.com/bfs/face/bef3a83a52b1d106c64bf51331faa81103606f62.webp",
+      "text": "许愿穿越到过年\n不是这是穿越到哪年过年了[星空列车与白的旅行表情包_张口闭眼]",
+      "likes": 0,
+      "replyCount": 0,
+      "date": "2026-12-02T10:36:24.000Z",
+      "emojis": [
+        {
+          "token": "[星空列车与白的旅行表情包_张口闭眼]",
+          "url": "https://i0.hdslb.com/bfs/garb/3236b734de1c4f732adbc3b021469b12187ef312.png",
+          "animated": false
+        }
+      ],
+      "images": [],
+      "replies": []
+    }
+  ],
+  "258": [],
+  "259": [],
   "260": [],
   "261": [],
   "262": [],
@@ -21595,6 +21641,39 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
   "298": [],
   "299": [],
   "300": [],
+  "303": [],
+  "304": [],
+  "305": [
+    {
+      "id": "321905227009",
+      "author": "马戈尔莎",
+      "avatar": "https://i1.hdslb.com/bfs/face/9d55df41b6ca7d98a7a5dfbd76f6a06406a3de12.jpg",
+      "text": "今夕是何月",
+      "likes": 1,
+      "replyCount": 1,
+      "date": "2026-12-01T15:35:11.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": [
+        {
+          "id": "321910562401",
+          "author": "沧海水鱼",
+          "avatar": "/media/avatars/shuiyu.webp",
+          "text": "积压的视频全发了所以[笑哭]",
+          "likes": 0,
+          "date": "2026-12-01T16:36:04.000Z",
+          "emojis": [
+            {
+              "token": "[笑哭]",
+              "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        }
+      ]
+    }
+  ],
   "306": [],
   "307": [],
   "308": [],
@@ -21756,6 +21835,59 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "likes": 1,
       "replyCount": 0,
       "date": "2026-12-04T10:13:18.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    }
+  ],
+  "356": [],
+  "357": [],
+  "358": [],
+  "359": [],
+  "360": [],
+  "361": [],
+  "362": [],
+  "363": [
+    {
+      "id": "326214811152",
+      "author": "Jormungandrヽ",
+      "avatar": "https://i1.hdslb.com/bfs/face/3521250ed5dbc499a8d132624b54de1dad300a73.jpg",
+      "text": "我去我去，神剑给我打电话了",
+      "likes": 1,
+      "replyCount": 0,
+      "date": "2026-12-06T08:01:16.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    },
+    {
+      "id": "322109439089",
+      "author": "一只可爱的光泽吖",
+      "avatar": "https://i0.hdslb.com/bfs/face/bef3a83a52b1d106c64bf51331faa81103606f62.webp",
+      "text": "hello 海伯利安[星空列车与白的旅行表情包_偷笑]",
+      "likes": 0,
+      "replyCount": 0,
+      "date": "2026-12-03T17:41:09.000Z",
+      "emojis": [
+        {
+          "token": "[星空列车与白的旅行表情包_偷笑]",
+          "url": "https://i0.hdslb.com/bfs/garb/5399b471cee23549f294dc90827671f8626370e3.png",
+          "animated": false
+        }
+      ],
+      "images": [],
+      "replies": []
+    }
+  ],
+  "364": [
+    {
+      "id": "326860382560",
+      "author": "FlyModeZ",
+      "avatar": "https://i0.hdslb.com/bfs/face/7c97d283be39a1c33df21a1b4f893ffd6e15da27.jpg",
+      "text": "666现在是冬天。",
+      "likes": 0,
+      "replyCount": 0,
+      "date": "2026-12-12T17:48:19.000Z",
       "emojis": [],
       "images": [],
       "replies": []
