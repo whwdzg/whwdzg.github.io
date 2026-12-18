@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-17T22:59:58.985Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-18T22:56:52.419Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 383,
+  "covered": 15,
   "total": 383,
-  "cycle": 2,
-  "updatedAt": "2026-12-17T22:59:58.985Z"
+  "cycle": 3,
+  "updatedAt": "2026-12-18T22:56:52.419Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -21807,6 +21807,18 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       ]
     },
     {
+      "id": "326002207920",
+      "author": "L47481",
+      "avatar": "https://i0.hdslb.com/bfs/face/89abab73e08c99bf6689bcdf737b2001029842d9.jpg",
+      "text": "666这么多终极附魔开外桂了",
+      "likes": 1,
+      "replyCount": 0,
+      "date": "2026-12-04T10:13:18.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    },
+    {
       "id": "326006573088",
       "author": "一只煤球唉",
       "avatar": "https://i0.hdslb.com/bfs/face/1415c11dd6a3dfb4735f4fc8b7870aa547503b1b.jpg",
@@ -21820,7 +21832,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "322177012401",
           "author": "Frino_",
-          "avatar": "https://i1.hdslb.com/bfs/face/e1fa9caef8cad4458da4d2f094f8ef2208ff9698.jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/17dfe0c74a372badfdc07cad5e14e671bf3a1da1.webp",
           "text": "确实没有",
           "likes": 0,
           "date": "2026-12-04T11:48:40.000Z",
@@ -21828,18 +21840,6 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
           "images": []
         }
       ]
-    },
-    {
-      "id": "326002207920",
-      "author": "L47481",
-      "avatar": "https://i0.hdslb.com/bfs/face/89abab73e08c99bf6689bcdf737b2001029842d9.jpg",
-      "text": "666这么多终极附魔开外桂了",
-      "likes": 1,
-      "replyCount": 0,
-      "date": "2026-12-04T10:13:18.000Z",
-      "emojis": [],
-      "images": [],
-      "replies": []
     }
   ],
   "356": [],
@@ -22090,21 +22090,9 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "author": "y8r246",
       "avatar": "https://i2.hdslb.com/bfs/face/08dcfbdfc1a7c7a736cf6b840b224989a1169567.jpg",
       "text": "解除我的外普",
-      "likes": 3,
+      "likes": 4,
       "replyCount": 0,
       "date": "2026-12-05T06:18:19.000Z",
-      "emojis": [],
-      "images": [],
-      "replies": []
-    },
-    {
-      "id": "326196554112",
-      "author": "XiaoGT_",
-      "avatar": "https://i2.hdslb.com/bfs/face/5678545adb4394872298970dc38c9a8c7659a1b1.jpg",
-      "text": "满速1000的钓鱼岛",
-      "likes": 2,
-      "replyCount": 0,
-      "date": "2026-12-06T04:51:55.000Z",
       "emojis": [],
       "images": [],
       "replies": []
@@ -22117,6 +22105,18 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "likes": 3,
       "replyCount": 0,
       "date": "2026-12-05T01:59:34.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    },
+    {
+      "id": "326196554112",
+      "author": "XiaoGT_",
+      "avatar": "https://i2.hdslb.com/bfs/face/5678545adb4394872298970dc38c9a8c7659a1b1.jpg",
+      "text": "满速1000的钓鱼岛",
+      "likes": 2,
+      "replyCount": 0,
+      "date": "2026-12-06T04:51:55.000Z",
       "emojis": [],
       "images": [],
       "replies": []
@@ -22180,7 +22180,38 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "replies": []
     }
   ],
-  "408": [],
+  "408": [
+    {
+      "id": "326873028016",
+      "author": "龙息Aley",
+      "avatar": "https://i1.hdslb.com/bfs/face/018aa61f64480b76fde415aeb90c735081471b2b.jpg",
+      "text": "最真实的一集",
+      "likes": 1,
+      "replyCount": 0,
+      "date": "2026-12-13T00:46:42.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    },
+    {
+      "id": "323269955681",
+      "author": "直升几氵皮比",
+      "avatar": "https://i1.hdslb.com/bfs/face/fd721b8fdad31897e54fd6d67cf728758c1e2e0c.jpg",
+      "text": "官方也知道[笑哭]",
+      "likes": 0,
+      "replyCount": 0,
+      "date": "2026-12-15T12:50:03.000Z",
+      "emojis": [
+        {
+          "token": "[笑哭]",
+          "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+          "animated": false
+        }
+      ],
+      "images": [],
+      "replies": []
+    }
+  ],
   "409": [],
   "410": [
     {
