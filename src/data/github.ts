@@ -47,7 +47,7 @@ export interface GithubProfileSnapshot {
   };
 }
 
-export const GITHUB_SYNCED_AT = "2026-12-19T22:06:06.298Z";
+export const GITHUB_SYNCED_AT = "2026-12-20T22:21:08.978Z";
 
 export const GITHUB_PROFILE: GithubProfileSnapshot = {
   "avatar": "https://avatars.githubusercontent.com/u/91038761?v=4",
@@ -56,53 +56,14 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
   "bio": "Just nobody.",
   "followers": 4,
   "following": 13,
-  "publicRepos": 20,
-  "totalStars": 16,
+  "publicRepos": 17,
+  "totalStars": 15,
   "joined": "2021-09-20T01:30:29Z",
   "location": "Shanghai",
   "blog": "whwdzg.github.io",
   "contributions": {
     "total": 452,
     "weeks": [
-      {
-        "days": [
-          {
-            "date": "2025-12-14",
-            "count": 16,
-            "color": "#40c463"
-          },
-          {
-            "date": "2025-12-15",
-            "count": 13,
-            "color": "#40c463"
-          },
-          {
-            "date": "2025-12-16",
-            "count": 3,
-            "color": "#9be9a8"
-          },
-          {
-            "date": "2025-12-17",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-18",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-19",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-20",
-            "count": 4,
-            "color": "#9be9a8"
-          }
-        ]
-      },
       {
         "days": [
           {
@@ -1409,7 +1370,7 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
           },
           {
             "date": "2026-08-12",
-            "count": 14,
+            "count": 13,
             "color": "#40c463"
           },
           {
@@ -1911,7 +1872,7 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
           },
           {
             "date": "2026-11-10",
-            "count": 2,
+            "count": 1,
             "color": "#9be9a8"
           },
           {
@@ -1951,7 +1912,7 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
           {
             "date": "2026-11-17",
             "count": 10,
-            "color": "#9be9a8"
+            "color": "#40c463"
           },
           {
             "date": "2026-11-18",
@@ -1960,7 +1921,7 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
           },
           {
             "date": "2026-11-19",
-            "count": 40,
+            "count": 39,
             "color": "#216e39"
           },
           {
@@ -2130,26 +2091,21 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
             "color": "#ebedf0"
           }
         ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-12-20",
+            "count": 3,
+            "color": "#9be9a8"
+          }
+        ]
       }
     ]
   }
 };
 
 export const GITHUB_REPOS: GithubRepoSnapshot[] = [
-  {
-    "name": "Paligraph-Canvas",
-    "title": "Paligraph Canvas",
-    "role": "subsite",
-    "url": "https://github.com/whwdzg/Paligraph-Canvas",
-    "description": "A local-first Fluent Design notebook for ink, Markdown and Obsidian vaults.",
-    "stars": 0,
-    "forks": 0,
-    "openIssues": 0,
-    "language": "TypeScript",
-    "updatedAt": "2026-11-19T15:58:37Z",
-    "pushedAt": "2026-12-02T13:58:54Z",
-    "archived": false
-  },
   {
     "name": "whwdzg.github.io",
     "title": "本站源码",
@@ -2161,7 +2117,7 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "openIssues": 1,
     "language": "TypeScript",
     "updatedAt": "2026-11-16T17:14:31Z",
-    "pushedAt": "2026-12-18T22:56:53Z",
+    "pushedAt": "2026-12-20T18:01:12Z",
     "archived": false
   },
   {
@@ -2190,34 +2146,6 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "language": "mcfunction",
     "updatedAt": "2026-11-15T14:11:07Z",
     "pushedAt": "2026-11-15T14:24:18Z",
-    "archived": false
-  },
-  {
-    "name": "Asteria-Player",
-    "title": "Asteria Player",
-    "role": "subsite",
-    "url": "https://github.com/Asteria-Player/asteria-player.github.io",
-    "description": "A web base music & video player",
-    "stars": 1,
-    "forks": 0,
-    "openIssues": 0,
-    "language": "TypeScript",
-    "updatedAt": "2026-11-12T17:07:41Z",
-    "pushedAt": "2026-12-02T14:06:44Z",
-    "archived": false
-  },
-  {
-    "name": "Life-Simulation-Wiki",
-    "title": "来福 Simulation Wiki",
-    "role": "subsite",
-    "url": "https://github.com/whwdzg/Life-Simulation-Wiki",
-    "description": "",
-    "stars": 0,
-    "forks": 0,
-    "openIssues": 0,
-    "language": "JavaScript",
-    "updatedAt": "2026-08-15T16:11:57Z",
-    "pushedAt": "2026-11-29T16:03:49Z",
     "archived": false
   },
   {
@@ -2343,7 +2271,7 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "openIssues": 1,
     "language": "",
     "updatedAt": "2025-03-23T07:43:16Z",
-    "pushedAt": "2026-12-19T03:25:22Z",
+    "pushedAt": "2026-12-20T03:04:25Z",
     "archived": false
   },
   {
