@@ -2196,7 +2196,7 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "name": "Asteria-Player",
     "title": "Asteria Player",
     "role": "subsite",
-    "url": "https://github.com/whwdzg/Asteria-Player",
+    "url": "https://github.com/Asteria-Player/asteria-player.github.io",
     "description": "A web base music & video player",
     "stars": 1,
     "forks": 0,
