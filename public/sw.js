@@ -15,7 +15,7 @@ const CACHE = `whwdzg-${VERSION}`;
 // These legacy paths now host redirect stubs for the migrated subsites. The
 // main service worker must leave them to the network so the redirects work
 // and the old PWA caches cannot navigate-fallback into them.
-const SIBLING_PWA_PREFIXES = ['/Asteria-Player/', '/Paligraph-Canvas/', '/Life-Simulation-Wiki/'];
+const SIBLING_PWA_PREFIXES = ['/Paligraph-Canvas/', '/Life-Simulation-Wiki/'];
 const CORE = [
   '/',
   '/bilibili/',
