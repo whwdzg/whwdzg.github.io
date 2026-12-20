@@ -219,7 +219,7 @@
     --pwa-titlebar-height: max(44px, env(titlebar-area-height, 44px));
     --pwa-titlebar-x: env(titlebar-area-x, 0px);
     --pwa-titlebar-y: env(titlebar-area-y, 0px);
-    --pwa-titlebar-width: env(titlebar-area-width, calc(100vw - 140px));
+    --pwa-titlebar-width: calc(100vw - 140px);
     --header-h: var(--pwa-titlebar-height);
     --header-offset: calc(var(--pwa-titlebar-y) + var(--pwa-titlebar-height));
   }

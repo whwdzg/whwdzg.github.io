@@ -78,6 +78,13 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.47.3',
+    date: '2026-12-21',
+    items: [
+      '修复 Windows PWA 标题栏几何偶尔返回 0 宽导致页眉内容消失的问题，保留固定让位兜底。',
+    ],
+  },
+  {
     version: '3.47.2',
     date: '2026-12-21',
     items: [
