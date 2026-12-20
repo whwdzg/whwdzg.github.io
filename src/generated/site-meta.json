@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.47.0",
-  "description": "沧海水鱼内容站点 3.47.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.47.1",
+  "description": "沧海水鱼内容站点 3.47.1 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "671db1fee0aa4a15b20572c10427253ee490f8ce",
-  "commitShort": "671db1f",
-  "commitTime": "2026-12-13T12:13:56+08:00",
-  "buildTime": "2026-12-20T17:16:31.449Z",
+  "commit": "57db50103c7f10018c8b5548d60672f58b349c43",
+  "commitShort": "57db501",
+  "commitTime": "2026-12-21T01:22:10+08:00",
+  "buildTime": "2026-12-20T17:42:32.086Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -18,298 +18,298 @@
     "node": ">=20.19.0"
   },
   "home": {
-    "videos": 414,
-    "playable": 394,
-    "live": 9,
+    "videos": 426,
+    "playable": 406,
+    "live": 10,
     "collections": 4,
-    "dynamics": 216,
+    "dynamics": 228,
     "yearStart": "2021",
     "yearEnd": "2026",
     "latestVideos": [
       {
-        "id": 409,
-        "title": "【Hypixel官方短视频】斯科皮斯之后的生活可能是一场梦",
-        "date": "2026-12-07",
-        "durationSeconds": 21,
-        "cover": "/media/bilibili/v409.webp"
+        "id": 420,
+        "title": "【Hypixel官方短视频】那是拉文加德的前一天晚上……",
+        "date": "2026-12-19",
+        "durationSeconds": 50,
+        "cover": "/media/bilibili/v420.webp"
       },
       {
-        "id": 410,
-        "title": "【Minecraft官方短视频】我的房子，你的房子？",
-        "date": "2026-12-07",
-        "durationSeconds": 31,
-        "cover": "/media/bilibili/v410.webp"
+        "id": 421,
+        "title": "【Hypixel官方短视频】拉文加德禁止钓鱼",
+        "date": "2026-12-19",
+        "durationSeconds": 17,
+        "cover": "/media/bilibili/v421.webp"
       },
       {
-        "id": 408,
-        "title": "【Minecraft官方短视频】我还好吗？？？",
-        "date": "2026-12-06",
-        "durationSeconds": 25,
-        "cover": "/media/bilibili/v408.webp"
+        "id": 422,
+        "title": "【Hypixel官方短视频】拉文加德将留下来！",
+        "date": "2026-12-19",
+        "durationSeconds": 17,
+        "cover": "/media/bilibili/v422.webp"
       },
       {
-        "id": 411,
-        "title": "【直播回放】来福Bingo 2026年12月05日20点场",
-        "date": "2026-12-06",
-        "durationSeconds": 11566,
-        "cover": "/media/bilibili/v411.webp"
+        "id": 423,
+        "title": "【Hypixel官方短视频】《拉文加德》现已推出！！！！",
+        "date": "2026-12-19",
+        "durationSeconds": 7,
+        "cover": "/media/bilibili/v423.webp"
       },
       {
-        "id": 412,
-        "title": "【直播回放】来福Bingo 2026年12月05日23点场",
-        "date": "2026-12-06",
-        "durationSeconds": 1336,
-        "cover": "/media/bilibili/v412.webp"
+        "id": 424,
+        "title": "【Minecraft官方短视频】冰酒店：安全升级| EP 2",
+        "date": "2026-12-19",
+        "durationSeconds": 40,
+        "cover": "/media/bilibili/v424.webp"
       },
       {
-        "id": 403,
-        "title": "【Hypixel官方短视频】SkyBlock 的新时代即将来临",
-        "date": "2026-12-05",
-        "durationSeconds": 71,
-        "cover": "/media/bilibili/v403.webp"
+        "id": 425,
+        "title": "【Minecraft官方短视频】现实生活中的 Minecraft 声音",
+        "date": "2026-12-19",
+        "durationSeconds": 17,
+        "cover": "/media/bilibili/v425.webp"
       }
     ]
   },
   "commits": [
     {
-      "hash": "671db1fee0aa4a15b20572c10427253ee490f8ce",
-      "short": "671db1fe",
+      "hash": "57db50103c7f10018c8b5548d60672f58b349c43",
+      "short": "57db5010",
+      "time": "2026-12-21T01:22:10+08:00",
+      "author": "Alex Yang",
+      "subject": "chore: update Asteria Player repository links",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/57db50103c7f10018c8b5548d60672f58b349c43"
+    },
+    {
+      "hash": "8497f45f827bd84cd8996e301e7705de5d218e83",
+      "short": "8497f45f",
+      "time": "2026-12-21T01:22:08+08:00",
+      "author": "Alex Yang",
+      "subject": "chore: update Asteria Player repository links",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/8497f45f827bd84cd8996e301e7705de5d218e83"
+    },
+    {
+      "hash": "b6a5f0fe34e82d580711670870bd9fd760934249",
+      "short": "b6a5f0fe",
+      "time": "2026-12-21T01:22:06+08:00",
+      "author": "Alex Yang",
+      "subject": "chore: update Asteria Player repository links",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/b6a5f0fe34e82d580711670870bd9fd760934249"
+    },
+    {
+      "hash": "e8e11a5cd797b623faddb1fbd44ac2800abb4a0e",
+      "short": "e8e11a5c",
+      "time": "2026-12-21T01:20:57+08:00",
+      "author": "Alex Yang",
+      "subject": "feat: migrate subsites to independent domains",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/e8e11a5cd797b623faddb1fbd44ac2800abb4a0e"
+    },
+    {
+      "hash": "39392b7b3304f4759825385b02a93c163b4bcb2a",
+      "short": "39392b7b",
+      "time": "2026-12-19T22:18:03Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/39392b7b3304f4759825385b02a93c163b4bcb2a"
+    },
+    {
+      "hash": "dcd9d2c9c9ee77fef31f3881e5910d600a8dce85",
+      "short": "dcd9d2c9",
+      "time": "2026-12-18T22:56:52Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/dcd9d2c9c9ee77fef31f3881e5910d600a8dce85"
+    },
+    {
+      "hash": "dcc26579511fbcd60e64b52a6c50d81d01c263c9",
+      "short": "dcc26579",
+      "time": "2026-12-17T22:59:59Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/dcc26579511fbcd60e64b52a6c50d81d01c263c9"
+    },
+    {
+      "hash": "154095a387f313e9159405516fed02a2615595d7",
+      "short": "154095a3",
+      "time": "2026-12-17T01:08:09Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/154095a387f313e9159405516fed02a2615595d7"
+    },
+    {
+      "hash": "f439723ba1720ec45e0fc2d5356391e0cd82807b",
+      "short": "f439723b",
+      "time": "2026-12-16T09:07:04Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/f439723ba1720ec45e0fc2d5356391e0cd82807b"
+    },
+    {
+      "hash": "3304a11577896a8525b4628d8559c412e1ea7d99",
+      "short": "3304a115",
+      "time": "2026-12-15T14:52:15Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/3304a11577896a8525b4628d8559c412e1ea7d99"
+    },
+    {
+      "hash": "347850757b2cec5b156b11ef57551c7a06c90039",
+      "short": "34785075",
+      "time": "2026-12-14T19:20:33Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync Bilibili collections",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/347850757b2cec5b156b11ef57551c7a06c90039"
+    },
+    {
+      "hash": "ed34c81a299967d509f980b1a5c6a8b69480cf5d",
+      "short": "ed34c81a",
+      "time": "2026-12-14T08:46:47Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/ed34c81a299967d509f980b1a5c6a8b69480cf5d"
+    },
+    {
+      "hash": "fdf90112e77194c193f4204d821196c903ed7c55",
+      "short": "fdf90112",
+      "time": "2026-12-13T08:09:57Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/fdf90112e77194c193f4204d821196c903ed7c55"
+    },
+    {
+      "hash": "00da60c4a70c2b07c23b68a4e9c92a8d0542696f",
+      "short": "00da60c4",
       "time": "2026-12-13T12:13:56+08:00",
       "author": "Alex Yang",
       "subject": "feat: show thumbnails in search results",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/671db1fee0aa4a15b20572c10427253ee490f8ce"
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/00da60c4a70c2b07c23b68a4e9c92a8d0542696f"
     },
     {
-      "hash": "89ac2b92a950490368b3c51aa9fd87eb32296ae1",
-      "short": "89ac2b92",
+      "hash": "a3d2afdbad1974258559426af5647b9bc9e462b2",
+      "short": "a3d2afdb",
       "time": "2026-12-13T12:03:28+08:00",
       "author": "Alex Yang",
       "subject": "feat: add Microsoft Store app downloads",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/89ac2b92a950490368b3c51aa9fd87eb32296ae1"
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/a3d2afdbad1974258559426af5647b9bc9e462b2"
     },
     {
-      "hash": "d9c572b7ccf507d00de102863c4ac4b9e2cd39a5",
-      "short": "d9c572b7",
+      "hash": "3437511732195976a6fb5295f2763d0acbbc0351",
+      "short": "34375117",
+      "time": "2026-12-12T10:17:46Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/3437511732195976a6fb5295f2763d0acbbc0351"
+    },
+    {
+      "hash": "9b6f7f3a5c71bab0e09ab3de5b44c9d5f9824722",
+      "short": "9b6f7f3a",
       "time": "2026-12-12T03:01:07+08:00",
       "author": "Alex Yang",
       "subject": "feat: add search to bangumi and drama pages",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/d9c572b7ccf507d00de102863c4ac4b9e2cd39a5"
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/9b6f7f3a5c71bab0e09ab3de5b44c9d5f9824722"
     },
     {
-      "hash": "eaab4745b8728f297bb088096b971701bbdcf841",
-      "short": "eaab4745",
+      "hash": "b3797a9d44635fd6606329e0b974e65dee5f86cc",
+      "short": "b3797a9d",
       "time": "2026-12-12T02:02:08+08:00",
       "author": "Alex Yang",
       "subject": "style: unify bangumi and drama sort selects",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/eaab4745b8728f297bb088096b971701bbdcf841"
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/b3797a9d44635fd6606329e0b974e65dee5f86cc"
     },
     {
-      "hash": "b44346dded98746e221d60e9481a5ba653886ae5",
-      "short": "b44346dd",
+      "hash": "c3683e0dde12b89fe08487d6dfd4f9f4c494607c",
+      "short": "c3683e0d",
+      "time": "2026-12-11T17:29:56Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/c3683e0dde12b89fe08487d6dfd4f9f4c494607c"
+    },
+    {
+      "hash": "f252dd3a90cc9b5b23bc37800bdb6eef40a9c8ad",
+      "short": "f252dd3a",
       "time": "2026-12-12T01:18:16+08:00",
       "author": "Alex Yang",
       "subject": "feat: add new Bangumi anime and drama entries",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/b44346dded98746e221d60e9481a5ba653886ae5"
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/f252dd3a90cc9b5b23bc37800bdb6eef40a9c8ad"
     },
     {
-      "hash": "6d011b3de0161915cabcf78bcdd0c069c6db89fc",
-      "short": "6d011b3d",
+      "hash": "e61d5c7fa26e0ccfa051cba8b943495b5b9286b9",
+      "short": "e61d5c7f",
       "time": "2026-12-12T00:51:25+08:00",
       "author": "Alex Yang",
       "subject": "feat: keep Western animation in drama and restyle filters",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/6d011b3de0161915cabcf78bcdd0c069c6db89fc"
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/e61d5c7fa26e0ccfa051cba8b943495b5b9286b9"
     },
     {
-      "hash": "e37c796b7f0c0780bef1fa447bba0bab06eee5c1",
-      "short": "e37c796b",
+      "hash": "cfe114bc46edf7e57d2afb29126dc90cefb6be89",
+      "short": "cfe114bc",
+      "time": "2026-12-11T09:54:49Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/cfe114bc46edf7e57d2afb29126dc90cefb6be89"
+    },
+    {
+      "hash": "7755eaf2f94187397eb9645c156a7a1a322c1f80",
+      "short": "7755eaf2",
       "time": "2026-12-11T02:52:29+08:00",
       "author": "Alex Yang",
       "subject": "fix: align Bilibili avatar frame",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/e37c796b7f0c0780bef1fa447bba0bab06eee5c1"
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/7755eaf2f94187397eb9645c156a7a1a322c1f80"
     },
     {
-      "hash": "b5d88671e329242a24a5d71b648a948420b94c1b",
-      "short": "b5d88671",
+      "hash": "0fdce20996f92a6a71192de36694a382a57ea2cc",
+      "short": "0fdce209",
       "time": "2026-12-11T02:46:06+08:00",
       "author": "Alex Yang",
       "subject": "fix: reserve Windows PWA header space",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/b5d88671e329242a24a5d71b648a948420b94c1b"
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/0fdce20996f92a6a71192de36694a382a57ea2cc"
     },
     {
-      "hash": "0bd9a0e13efe80aa1686051e7ed5d3df5171900e",
-      "short": "0bd9a0e1",
+      "hash": "89a03a9e78c2bc454c18163b39f791003fff7c57",
+      "short": "89a03a9e",
       "time": "2026-12-11T02:39:07+08:00",
       "author": "Alex Yang",
       "subject": "fix: place video badges beside modal close",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/0bd9a0e13efe80aa1686051e7ed5d3df5171900e"
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/89a03a9e78c2bc454c18163b39f791003fff7c57"
     },
     {
-      "hash": "ed7946076a843dfd7fbb1d3a905869dcf7c32db4",
-      "short": "ed794607",
+      "hash": "f2d6325e5efd9ee7a90f7393aa9f7ad717eb1d5d",
+      "short": "f2d6325e",
       "time": "2026-12-11T02:32:05+08:00",
       "author": "Alex Yang",
       "subject": "fix: keep video badges clear of modal close",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/ed7946076a843dfd7fbb1d3a905869dcf7c32db4"
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/f2d6325e5efd9ee7a90f7393aa9f7ad717eb1d5d"
     },
     {
-      "hash": "d51ba380fbe5fd6f9bcedaccf9d595539d74c735",
-      "short": "d51ba380",
+      "hash": "d44454a3203e113c7512783c84b7e90e2c4ffbcd",
+      "short": "d44454a3",
       "time": "2026-12-11T02:26:15+08:00",
       "author": "Alex Yang",
       "subject": "feat: add bangumi and drama sorting",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/d51ba380fbe5fd6f9bcedaccf9d595539d74c735"
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/d44454a3203e113c7512783c84b7e90e2c4ffbcd"
     },
     {
-      "hash": "69f06fa498894608519214e689fd62ddf3a49886",
-      "short": "69f06fa4",
+      "hash": "89e2bebb7f06c8b46b55f74a9bac57b147c57ca3",
+      "short": "89e2bebb",
       "time": "2026-12-11T02:18:11+08:00",
       "author": "Alex Yang",
       "subject": "feat: move anime movies from drama to bangumi",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/69f06fa498894608519214e689fd62ddf3a49886"
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/89e2bebb7f06c8b46b55f74a9bac57b147c57ca3"
     },
     {
-      "hash": "2369ba39ce1600fd881ffe027797d82a852894bc",
-      "short": "2369ba39",
+      "hash": "7134b7d7a1412bf8c410f6df18be861481938cfd",
+      "short": "7134b7d7",
       "time": "2026-12-11T02:04:31+08:00",
       "author": "Alex Yang",
       "subject": "fix: index Bilibili content and order videos last",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/2369ba39ce1600fd881ffe027797d82a852894bc"
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/7134b7d7a1412bf8c410f6df18be861481938cfd"
     },
     {
-      "hash": "7f98ce82e4f7754d4edb8ef8f87184ab83b42c8c",
-      "short": "7f98ce82",
+      "hash": "cbb03486c1c4a6f5f5948efa354784bdb97228b0",
+      "short": "cbb03486",
       "time": "2026-12-11T01:57:11+08:00",
       "author": "Alex Yang",
       "subject": "docs: update external follow count",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/7f98ce82e4f7754d4edb8ef8f87184ab83b42c8c"
-    },
-    {
-      "hash": "2a1e8ae4f642a002b7636e24ad41da2f7cad69a9",
-      "short": "2a1e8ae4",
-      "time": "2026-12-11T01:52:50+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: add Seitokai no Ana external follow",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/2a1e8ae4f642a002b7636e24ad41da2f7cad69a9"
-    },
-    {
-      "hash": "48c98abdc495c8bda52bec9c24f5bd54c2632b66",
-      "short": "48c98abd",
-      "time": "2026-12-11T01:46:46+08:00",
-      "author": "Alex Yang",
-      "subject": "fix: rename Bilibili bangumi route title",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/48c98abdc495c8bda52bec9c24f5bd54c2632b66"
-    },
-    {
-      "hash": "59f8774f16ea5f6dcd3b8244c0985031951c199f",
-      "short": "59f8774f",
-      "time": "2026-12-11T01:31:03+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: add Bilibili drama page and external Bangumi follows",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/59f8774f16ea5f6dcd3b8244c0985031951c199f"
-    },
-    {
-      "hash": "3541c18b2e545f11f82448bc6bad71a5f5eeae14",
-      "short": "3541c18b",
-      "time": "2026-12-11T00:55:26+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: show Bilibili avatar frame and profile badges",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/3541c18b2e545f11f82448bc6bad71a5f5eeae14"
-    },
-    {
-      "hash": "035df59a14a83139e7c19432a8b0e1c42e7dbb08",
-      "short": "035df59a",
-      "time": "2026-12-11T00:36:38+08:00",
-      "author": "Alex Yang",
-      "subject": "chore: remove redundant section copy",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/035df59a14a83139e7c19432a8b0e1c42e7dbb08"
-    },
-    {
-      "hash": "57aae86fa9f6aa89f4f2abd0029638206fb3ac10",
-      "short": "57aae86f",
-      "time": "2026-12-11T00:26:03+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: add MC tools subsection to sidebar",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/57aae86fa9f6aa89f4f2abd0029638206fb3ac10"
-    },
-    {
-      "hash": "8f016e55fc740bcbfa4fb069c0910caf61546a5d",
-      "short": "8f016e55",
-      "time": "2026-12-11T00:13:50+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: list all owned GitHub repositories by section",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/8f016e55fc740bcbfa4fb069c0910caf61546a5d"
-    },
-    {
-      "hash": "8c2322d80a98b5efff17429b55b01797ba941b07",
-      "short": "8c2322d8",
-      "time": "2026-12-10T00:02:45+08:00",
-      "author": "Alex Yang",
-      "subject": "fix: prevent GitHub project page overflow on narrow screens",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/8c2322d80a98b5efff17429b55b01797ba941b07"
-    },
-    {
-      "hash": "1754189ce559b863edb54494b09640159fc1b3db",
-      "short": "1754189c",
-      "time": "2026-12-09T22:21:34+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: add Bilibili live favorites and bangumi pages",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/1754189ce559b863edb54494b09640159fc1b3db"
-    },
-    {
-      "hash": "572d9110f9f934e2facd4e1f989bd38816b3180f",
-      "short": "572d9110",
-      "time": "2026-12-09T21:57:31+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: mark pinned dynamics and add type filters",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/572d9110f9f934e2facd4e1f989bd38816b3180f"
-    },
-    {
-      "hash": "9b979582dabffb5e1d5f00e1aa921214232c2bac",
-      "short": "9b979582",
-      "time": "2026-12-09T01:45:23+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: refresh homepage from live site data",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/9b979582dabffb5e1d5f00e1aa921214232c2bac"
-    },
-    {
-      "hash": "f99b34835b9911132ccc4d2d9c1a319f170f728c",
-      "short": "f99b3483",
-      "time": "2026-12-09T01:16:13+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: sync full Bilibili dynamic feed and forwards",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/f99b34835b9911132ccc4d2d9c1a319f170f728c"
-    },
-    {
-      "hash": "3852fffe01ff40508329378446ed7ff825d6c093",
-      "short": "3852fffe",
-      "time": "2026-12-09T00:39:25+08:00",
-      "author": "Alex Yang",
-      "subject": "fix: correct 2023 archive dates and collaboration credit",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/3852fffe01ff40508329378446ed7ff825d6c093"
-    },
-    {
-      "hash": "5b9eea38f8733239948bea07536c67cefbb7e9b4",
-      "short": "5b9eea38",
-      "time": "2026-12-09T00:33:34+08:00",
-      "author": "Alex Yang",
-      "subject": "fix: give display headings room for CJK glyphs",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/5b9eea38f8733239948bea07536c67cefbb7e9b4"
-    },
-    {
-      "hash": "76a23b9262cfbc9416da22b3033b74757d0dfa4d",
-      "short": "76a23b92",
-      "time": "2026-12-09T00:23:33+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: open archived collection episodes in video detail",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/76a23b9262cfbc9416da22b3033b74757d0dfa4d"
-    },
-    {
-      "hash": "a26f1360ee1dd6c2114dd2e93e63265299de2aa2",
-      "short": "a26f1360",
-      "time": "2026-12-09T00:15:49+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: show Bilibili collaboration staff on videos",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/a26f1360ee1dd6c2114dd2e93e63265299de2aa2"
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/cbb03486c1c4a6f5f5948efa354784bdb97228b0"
     }
   ]
 }

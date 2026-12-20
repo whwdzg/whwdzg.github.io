@@ -78,6 +78,13 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.47.1',
+    date: '2026-12-21',
+    items: [
+      'Windows 安装版 PWA 改用标准标题栏，恢复最小化 / 最大化 / 关闭窗口控件。',
+    ],
+  },
+  {
     version: '3.47.0',
     date: '2026-12-21',
     items: [
@@ -1278,4 +1285,3 @@ npm run data:sync`}
     </div>
   );
 }
-
