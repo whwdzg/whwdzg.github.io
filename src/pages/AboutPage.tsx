@@ -78,10 +78,17 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.47.2',
+    date: '2026-12-21',
+    items: [
+      'Windows PWA 恢复窗口控件叠加标题栏：按标题栏实际几何动态让位，并保留标题栏拖动。',
+    ],
+  },
+  {
     version: '3.47.1',
     date: '2026-12-21',
     items: [
-      'Windows 安装版 PWA 改用标准标题栏，恢复最小化 / 最大化 / 关闭窗口控件。',
+      'Windows 安装版 PWA 标题栏兼容调整。',
     ],
   },
   {

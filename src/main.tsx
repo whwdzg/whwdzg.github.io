@@ -37,6 +37,28 @@ if (isPwaDisplay && /Windows/i.test(navigator.userAgent)) {
   document.documentElement.classList.add('pwa-windows');
 }
 
+// WCO 的布局几何以 API 为准，并随窗口尺寸 / 缩放更新。这样页眉既给窗口
+// 控件让位，又不会用硬编码宽度盖住它们；拖拽区域仍由 CSS 的 app-region 提供。
+interface WindowControlsOverlayLike {
+  getTitlebarAreaRect(): DOMRect;
+  addEventListener(type: 'geometrychange', listener: () => void): void;
+}
+const windowControlsOverlay = (navigator as Navigator & { windowControlsOverlay?: WindowControlsOverlayLike }).windowControlsOverlay;
+if (windowControlsOverlay) {
+  const syncTitlebarGeometry = () => {
+    const rect = windowControlsOverlay.getTitlebarAreaRect();
+    const root = document.documentElement;
+    if (rect.width > 0) {
+      root.style.setProperty('--pwa-titlebar-x', `${rect.x}px`);
+      root.style.setProperty('--pwa-titlebar-y', `${rect.y}px`);
+      root.style.setProperty('--pwa-titlebar-width', `${Math.floor(rect.width)}px`);
+      root.style.setProperty('--pwa-titlebar-height', `${Math.max(44, Math.round(rect.height))}px`);
+    }
+  };
+  windowControlsOverlay.addEventListener('geometrychange', syncTitlebarGeometry);
+  syncTitlebarGeometry();
+}
+
 // 多入口 HTML 已经确定了首屏路径；在 React 树挂载前就开始下载对应页面 chunk，
 // 避免 Suspense 先渲染骨架、再等待 chunk 的往返。Rollup 会与 React.lazy 去重。
 void ROUTE_MAP.get(normalizePath(window.location.pathname))?.load();

@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.47.1",
-  "description": "沧海水鱼内容站点 3.47.1 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.47.2",
+  "description": "沧海水鱼内容站点 3.47.2 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "57db50103c7f10018c8b5548d60672f58b349c43",
-  "commitShort": "57db501",
-  "commitTime": "2026-12-21T01:22:10+08:00",
-  "buildTime": "2026-12-20T17:42:32.086Z",
+  "commit": "1553a97df29ba53e7ad67eac4939ea5b2aeb21eb",
+  "commitShort": "1553a97",
+  "commitTime": "2026-12-21T01:42:35+08:00",
+  "buildTime": "2026-12-20T17:49:59.935Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -71,6 +71,14 @@
     ]
   },
   "commits": [
+    {
+      "hash": "1553a97df29ba53e7ad67eac4939ea5b2aeb21eb",
+      "short": "1553a97d",
+      "time": "2026-12-21T01:42:35+08:00",
+      "author": "Alex Yang",
+      "subject": "fix: restore Windows PWA window controls",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/1553a97df29ba53e7ad67eac4939ea5b2aeb21eb"
+    },
     {
       "hash": "57db50103c7f10018c8b5548d60672f58b349c43",
       "short": "57db5010",
@@ -302,14 +310,6 @@
       "author": "Alex Yang",
       "subject": "fix: index Bilibili content and order videos last",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/7134b7d7a1412bf8c410f6df18be861481938cfd"
-    },
-    {
-      "hash": "cbb03486c1c4a6f5f5948efa354784bdb97228b0",
-      "short": "cbb03486",
-      "time": "2026-12-11T01:57:11+08:00",
-      "author": "Alex Yang",
-      "subject": "docs: update external follow count",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/cbb03486c1c4a6f5f5948efa354784bdb97228b0"
     }
   ]
 }

@@ -199,18 +199,6 @@
 
 /* ---------------- Installed PWA title bar / WCO ---------------- */
 
-/* Windows 原生标题栏按钮占位：min / max / close 三个按钮。 */
-@media (display-mode: window-controls-overlay) {
-  html.pwa-windows {
-    --pwa-window-controls: 140px;
-  }
-
-  html.pwa-windows .site-header {
-    left: 0;
-    width: calc(100vw - var(--pwa-window-controls));
-  }
-}
-
 @media (display-mode: standalone), (display-mode: window-controls-overlay) {
   .site-header {
     -webkit-app-region: drag;
@@ -229,8 +217,11 @@
 @media (display-mode: window-controls-overlay) {
   :root {
     --pwa-titlebar-height: max(44px, env(titlebar-area-height, 44px));
+    --pwa-titlebar-x: env(titlebar-area-x, 0px);
+    --pwa-titlebar-y: env(titlebar-area-y, 0px);
+    --pwa-titlebar-width: env(titlebar-area-width, calc(100vw - 140px));
     --header-h: var(--pwa-titlebar-height);
-    --header-offset: calc(env(titlebar-area-y, 0px) + var(--pwa-titlebar-height));
+    --header-offset: calc(var(--pwa-titlebar-y) + var(--pwa-titlebar-height));
   }
 
   body::before {
@@ -250,17 +241,17 @@
   }
 
   .site-header {
-    top: env(titlebar-area-y, 0px);
+    top: var(--pwa-titlebar-y);
     right: auto;
     bottom: auto;
-    left: env(titlebar-area-x, 0px);
-    width: env(titlebar-area-width, 100vw);
+    left: var(--pwa-titlebar-x);
+    width: var(--pwa-titlebar-width);
     height: var(--pwa-titlebar-height);
     border-radius: 0;
   }
 
   .site-header__inner {
-    padding-inline: max(12px, env(titlebar-area-x, 0px));
+    padding-inline: max(12px, var(--pwa-titlebar-x));
   }
 
   .site-main {
