@@ -250,7 +250,7 @@ export const SUBSITES: Subsite[] = [
     icon: '/media/projects/asteria-player.webp',
     path: '/projects/asteria-player/',
     url: 'https://asteria-player.github.io/',
-    github: 'https://github.com/whwdzg/Asteria-Player',
+    github: 'https://github.com/Asteria-Player/asteria-player.github.io',
     accent: '#5b8cff',
   },
   {
