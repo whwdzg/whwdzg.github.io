@@ -10,7 +10,7 @@ import {
 } from '@fluentui/react-icons';
 import '../../styles/inline-media.css';
 
-const ASTERIA_BASE = 'https://whwdzg.github.io/Asteria-Player/';
+const ASTERIA_BASE = 'https://asteria-player.github.io/';
 
 function MediaRange({
   value,

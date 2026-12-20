@@ -168,7 +168,7 @@ export default function AsteriaPlayerPage() {
               <tr><td>状态 / 列表</td><td>Zustand + TanStack Virtual</td></tr>
               <tr><td>媒体</td><td>双媒体元素 + Web Audio 图；本地文件 / 直链 / B 站单视频</td></tr>
               <tr><td>歌词 / 字幕</td><td>LRC / SPL / 增强 LRC；SRT / VTT；XML / JSON / ASS 弹幕</td></tr>
-              <tr><td>部署</td><td>GitHub Pages 子路径 <code>/Asteria-Player/</code>，相对 base，PWA</td></tr>
+              <tr><td>部署</td><td>独立域名 <code>asteria-player.github.io</code>，PWA</td></tr>
             </tbody>
           </table>
         </div>

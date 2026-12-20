@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.46.0",
-  "description": "沧海水鱼内容站点 3.46.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.47.0",
+  "description": "沧海水鱼内容站点 3.47.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "89ac2b92a950490368b3c51aa9fd87eb32296ae1",
-  "commitShort": "89ac2b9",
-  "commitTime": "2026-12-13T12:03:28+08:00",
-  "buildTime": "2026-12-13T04:12:58.380Z",
+  "commit": "671db1fee0aa4a15b20572c10427253ee490f8ce",
+  "commitShort": "671db1f",
+  "commitTime": "2026-12-13T12:13:56+08:00",
+  "buildTime": "2026-12-20T17:16:31.449Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -71,6 +71,14 @@
     ]
   },
   "commits": [
+    {
+      "hash": "671db1fee0aa4a15b20572c10427253ee490f8ce",
+      "short": "671db1fe",
+      "time": "2026-12-13T12:13:56+08:00",
+      "author": "Alex Yang",
+      "subject": "feat: show thumbnails in search results",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/671db1fee0aa4a15b20572c10427253ee490f8ce"
+    },
     {
       "hash": "89ac2b92a950490368b3c51aa9fd87eb32296ae1",
       "short": "89ac2b92",
@@ -302,14 +310,6 @@
       "author": "Alex Yang",
       "subject": "feat: show Bilibili collaboration staff on videos",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/a26f1360ee1dd6c2114dd2e93e63265299de2aa2"
-    },
-    {
-      "hash": "e281d1fdc4990834e85dcd31e94438c2d775ef06",
-      "short": "e281d1fd",
-      "time": "2026-12-09T00:01:27+08:00",
-      "author": "Alex Yang",
-      "subject": "fix: align Bilibili archive tabs and add reveal animation",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/e281d1fdc4990834e85dcd31e94438c2d775ef06"
     }
   ]
 }

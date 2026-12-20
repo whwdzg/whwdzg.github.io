@@ -126,7 +126,7 @@ export default function PaligraphCanvasPage() {
               <tr><td>数据</td><td>IndexedDB 笔记库 + localStorage 设置；无服务端</td></tr>
               <tr><td>导入</td><td>Markdown / Obsidian vault、图片附件、语言包与设置 JSON</td></tr>
               <tr><td>导出</td><td>Markdown、A4 PDF（按需加载 jsPDF）</td></tr>
-              <tr><td>部署</td><td>GitHub Pages 子路径 <code>/Paligraph-Canvas/</code></td></tr>
+              <tr><td>部署</td><td>独立域名 <code>paligraph-canvas.github.io</code></td></tr>
             </tbody>
           </table>
         </div>

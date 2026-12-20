@@ -78,6 +78,14 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.47.0',
+    date: '2026-12-21',
+    items: [
+      '三个子站迁移至独立域名：asteria-player.github.io、paligraph-canvas.github.io、life-simulation-wiki.github.io。',
+      '站内链接、媒体跳转与部署说明切换新域名，旧子站路径保留自动重定向。',
+    ],
+  },
+  {
     version: '3.46.0',
     date: '2026-12-13',
     items: [
@@ -1270,5 +1278,4 @@ npm run data:sync`}
     </div>
   );
 }
-
 

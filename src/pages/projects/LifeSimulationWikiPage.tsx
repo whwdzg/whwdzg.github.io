@@ -145,7 +145,7 @@ export default function LifeSimulationWikiPage() {
               <tr><td>范围</td><td>9 个命名空间 · 451 个页面 · 195 个媒体文件</td></tr>
               <tr><td>数据</td><td><code>data/search.json</code> + 页面 HTML + <code>dist/media/</code></td></tr>
               <tr><td>运行</td><td>静态 HTML、本地搜索、PWA / Service Worker</td></tr>
-              <tr><td>部署</td><td>GitHub Actions → GitHub Pages 子路径 <code>/Life-Simulation-Wiki/</code></td></tr>
+              <tr><td>部署</td><td>GitHub Actions → GitHub Pages 独立域名 <code>life-simulation-wiki.github.io</code></td></tr>
             </tbody>
           </table>
         </div>

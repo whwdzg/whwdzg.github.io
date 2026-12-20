@@ -6,6 +6,26 @@
     <meta name="robots" content="noindex" />
     <meta name="theme-color" content="#0b0d12" />
     <title>404 · 水鱼 Blog</title>
+    <script>
+      // 旧子站深链接由 GitHub Pages 落到本站 404.html；按前缀转发到新域名。
+      (function () {
+        var routes = [
+          ['/Asteria-Player', 'https://asteria-player.github.io'],
+          ['/Paligraph-Canvas', 'https://paligraph-canvas.github.io'],
+          ['/Life-Simulation-Wiki', 'https://life-simulation-wiki.github.io'],
+        ];
+        var pathname = window.location.pathname;
+        for (var i = 0; i < routes.length; i += 1) {
+          var base = routes[i][0];
+          if (pathname === base || pathname.indexOf(base + '/') === 0) {
+            var rest = pathname.slice(base.length) || '/';
+            if (rest === '/index.html') rest = '/';
+            window.location.replace(routes[i][1] + rest + window.location.search + window.location.hash);
+            return;
+          }
+        }
+      })();
+    </script>
     <style>
       :root {
         color-scheme: dark;

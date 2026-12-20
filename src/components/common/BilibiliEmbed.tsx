@@ -12,7 +12,7 @@ interface BilibiliEmbedProps {
 }
 
 function asteriaLink(url: string): string {
-  const target = new URL('https://whwdzg.github.io/Asteria-Player/');
+  const target = new URL('https://asteria-player.github.io/');
   target.searchParams.set('url', new URL(url, window.location.href).toString());
   target.searchParams.set('kind', 'video');
   return target.toString();

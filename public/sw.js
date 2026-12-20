@@ -12,9 +12,9 @@
 const VERSION = new URL(self.location.href).searchParams.get('v') || 'dev';
 const CACHE = `whwdzg-${VERSION}`;
 
-// These paths are independently deployed PWAs on the same origin. The main
-// service worker must not cache or navigate-fallback into them; their own
-// service workers (more specific scopes) handle them.
+// These legacy paths now host redirect stubs for the migrated subsites. The
+// main service worker must leave them to the network so the redirects work
+// and the old PWA caches cannot navigate-fallback into them.
 const SIBLING_PWA_PREFIXES = ['/Asteria-Player/', '/Paligraph-Canvas/', '/Life-Simulation-Wiki/'];
 const CORE = [
   '/',
