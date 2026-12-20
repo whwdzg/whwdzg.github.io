@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.47.2",
-  "description": "沧海水鱼内容站点 3.47.2 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.47.3",
+  "description": "沧海水鱼内容站点 3.47.3 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "1553a97df29ba53e7ad67eac4939ea5b2aeb21eb",
-  "commitShort": "1553a97",
-  "commitTime": "2026-12-21T01:42:35+08:00",
-  "buildTime": "2026-12-20T17:49:59.935Z",
+  "commit": "7b9505f1222357db47ed5d4c662b7e7808786d20",
+  "commitShort": "7b9505f",
+  "commitTime": "2026-12-21T01:50:00+08:00",
+  "buildTime": "2026-12-20T18:00:55.614Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -71,6 +71,14 @@
     ]
   },
   "commits": [
+    {
+      "hash": "7b9505f1222357db47ed5d4c662b7e7808786d20",
+      "short": "7b9505f1",
+      "time": "2026-12-21T01:50:00+08:00",
+      "author": "Alex Yang",
+      "subject": "fix: use WCO geometry for draggable Windows title bar",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/7b9505f1222357db47ed5d4c662b7e7808786d20"
+    },
     {
       "hash": "1553a97df29ba53e7ad67eac4939ea5b2aeb21eb",
       "short": "1553a97d",
@@ -302,14 +310,6 @@
       "author": "Alex Yang",
       "subject": "feat: move anime movies from drama to bangumi",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/89e2bebb7f06c8b46b55f74a9bac57b147c57ca3"
-    },
-    {
-      "hash": "7134b7d7a1412bf8c410f6df18be861481938cfd",
-      "short": "7134b7d7",
-      "time": "2026-12-11T02:04:31+08:00",
-      "author": "Alex Yang",
-      "subject": "fix: index Bilibili content and order videos last",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/7134b7d7a1412bf8c410f6df18be861481938cfd"
     }
   ]
 }

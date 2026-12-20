@@ -48,12 +48,13 @@ if (windowControlsOverlay) {
   const syncTitlebarGeometry = () => {
     const rect = windowControlsOverlay.getTitlebarAreaRect();
     const root = document.documentElement;
-    if (rect.width > 0) {
-      root.style.setProperty('--pwa-titlebar-x', `${rect.x}px`);
-      root.style.setProperty('--pwa-titlebar-y', `${rect.y}px`);
-      root.style.setProperty('--pwa-titlebar-width', `${Math.floor(rect.width)}px`);
-      root.style.setProperty('--pwa-titlebar-height', `${Math.max(44, Math.round(rect.height))}px`);
-    }
+    // 部分 Windows 安装实例会让 titlebar rect 暂时返回 0；此时退回固定让位，
+    // 至少保证页眉内容能显示，不能用 0 宽把页眉整条藏掉。
+    const width = rect.width > 160 ? Math.floor(rect.width) : Math.max(0, window.innerWidth - 140);
+    root.style.setProperty('--pwa-titlebar-x', `${Math.max(0, rect.x)}px`);
+    root.style.setProperty('--pwa-titlebar-y', `${Math.max(0, rect.y)}px`);
+    root.style.setProperty('--pwa-titlebar-width', `${width}px`);
+    root.style.setProperty('--pwa-titlebar-height', `${Math.max(44, Math.round(rect.height || 44))}px`);
   };
   windowControlsOverlay.addEventListener('geometrychange', syncTitlebarGeometry);
   syncTitlebarGeometry();
