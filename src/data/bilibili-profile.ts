@@ -149,7 +149,7 @@ export interface BilibiliBangumi {
   isFinish: boolean;
 }
 
-export const BILIBILI_PROFILE_SYNCED_AT = "2026-12-19T22:11:47.322Z";
+export const BILIBILI_PROFILE_SYNCED_AT = "2026-12-22T01:27:30.254Z";
 
 export interface BilibiliDynamicCommentProgress {
   covered: number;
@@ -163,23 +163,23 @@ export const BILIBILI_DYNAMIC_COMMENT_PROGRESS: BilibiliDynamicCommentProgress =
   "covered": 15,
   "total": 228,
   "cycle": 3,
-  "updatedAt": "2026-12-19T22:11:45.011Z",
+  "updatedAt": "2026-12-22T01:27:28.025Z",
   "failed": [
-    "1277679614409310214",
-    "1277679537090461699",
-    "1277679361008336920",
-    "1277679352418402311",
-    "1277679322331611138",
-    "1277679124798767144",
-    "1277679086158741524",
-    "1277679026000887817",
-    "1277678927237611545",
-    "1277292509035233280",
-    "1277292178311217174",
-    "1277292096699498500",
-    "1277291937778368517",
-    "1277291933515907091",
-    "1277291890560991250"
+    "1277290889794813954",
+    "1277290855432978432",
+    "1277290735221080086",
+    "1277290730911432709",
+    "1277290713710592002",
+    "1277290653576855553",
+    "1277290563417145352",
+    "1277290430268964869",
+    "1277290279925186567",
+    "1277290254132314112",
+    "1277290232697323525",
+    "1277290202615775233",
+    "1277290078091083781",
+    "1277290047965495299",
+    "1277289987839098881"
   ]
 };
 
@@ -203,9 +203,9 @@ export const BILIBILI_PROFILE: BilibiliProfile = {
   "seniorMember": false,
   "sign": "自信去尝试\n不定期更新，一咕咕很久的那种",
   "level": 6,
-  "fans": 2175,
+  "fans": 2174,
   "following": 496,
-  "likes": 183953,
+  "likes": 184053,
   "videos": 394,
   "articles": 1,
   "opus": 49,
@@ -227,7 +227,7 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "pinned": true,
     "url": "https://www.bilibili.com/opus/1248714561144487970",
     "text": "关于更新&直播（26/11/8 更新版）\n\n首先给不太认识的朋友介绍一下，这里是沧海水鱼（原 滄海水魚），主要搬运Minecraft官方账号的短视频内容，同时制作一些实用向数据包，并且在剪辑新系列（来福simulation系列）\n\n鉴于一些现生问题，接下来一年内本账号和数据包会进入缓慢维持状态，不保证更新时间和频率、不保证视频翻译、不保证自制内容发布、不保证数据包更新\n\n预计周六晚上会直播（但看具体情况）\n\n一年内的话主要就是偶尔搬运短视频内容，但不会进行翻译工作，总之就是更新会缓慢，短期内我会尽量每周末搬运一波，但这也得看情况了。如果你关注我了，也许，我是说也许也没必要取关，毕竟不定期更新，关注能第一时间看到，而且等我复活也是第一时间\n[东方收藏集·浮生若梦_吃桃]",
-    "likes": 6,
+    "likes": 7,
     "cover": "",
     "date": "2026-09-16T16:50:15.000Z",
     "emojis": [
@@ -239,7 +239,7 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     ],
     "images": [],
     "stats": {
-      "like": 6,
+      "like": 7,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -278,13 +278,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1283582235243446279",
     "title": "【Hypixel官方短视频】那是拉文加德的前一天晚上……",
     "text": "https://www.youtube.com/shorts/bS3GtblBUjw\n本视频转载自YouTube，原始上传时间：20261213，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
-    "likes": 0,
+    "likes": 1,
     "cover": "https://i0.hdslb.com/bfs/archive/7ed298e97f676209d7712a680230d94f0bf151ac.png",
     "date": "2026-12-19T15:54:38.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 0,
+      "like": 1,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -299,13 +299,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1283582187947425811",
     "title": "【Hypixel官方短视频】拉文加德禁止钓鱼",
     "text": "https://www.youtube.com/shorts/7Wu3EeAJWCQ\n本视频转载自YouTube，原始上传时间：20261216，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
-    "likes": 0,
+    "likes": 1,
     "cover": "https://i2.hdslb.com/bfs/archive/285b408c7351f498288dd224bc6a9e96cde21c3f.png",
     "date": "2026-12-19T15:54:27.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 0,
+      "like": 1,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -341,13 +341,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1283582003265929240",
     "title": "【Hypixel官方短视频】《拉文加德》现已推出！！！！",
     "text": "https://www.youtube.com/shorts/bEMPv25McPM\n本视频转载自YouTube，原始上传时间：20261214，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
-    "likes": 1,
+    "likes": 2,
     "cover": "https://i2.hdslb.com/bfs/archive/25cd2876af8a66f0cf1a5d5d4bf7722487a9e1f3.png",
     "date": "2026-12-19T15:53:44.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 1,
+      "like": 2,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -362,13 +362,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1283581608171929623",
     "title": "【Minecraft官方短视频】冰酒店：安全升级| EP 2",
     "text": "https://www.youtube.com/shorts/Io8DrYrQ8H8\n本视频转载自YouTube，原始上传时间：20261215，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
-    "likes": 2,
+    "likes": 16,
     "cover": "https://i2.hdslb.com/bfs/archive/4219052cc758a7c7f24e0ed6528e23d9d34f053b.png",
     "date": "2026-12-19T15:52:12.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 2,
+      "like": 16,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -383,17 +383,17 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1283581599579897864",
     "title": "【Minecraft官方短视频】现实生活中的 Minecraft 声音",
     "text": "https://www.youtube.com/shorts/hcQmCCgswlc\n本视频转载自YouTube，原始上传时间：20261212，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/hcQmCCgswlc",
-    "likes": 2,
+    "likes": 39,
     "cover": "https://i0.hdslb.com/bfs/archive/499ccc30280dfb8221471c2565068f5072978ae1.png",
     "date": "2026-12-19T15:52:10.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 2,
+      "like": 39,
       "coin": 0,
       "favorite": 0,
       "share": 0,
-      "comment": 0
+      "comment": 3
     },
     "comments": []
   },
@@ -404,17 +404,17 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1283581423476801544",
     "title": "【Minecraft官方短视频】《我的世界》的困境",
     "text": "https://www.youtube.com/shorts/XQ6x5mf0e9I\n本视频转载自YouTube，原始上传时间：20261213，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/XQ6x5mf0e9I",
-    "likes": 1,
+    "likes": 6,
     "cover": "https://i0.hdslb.com/bfs/archive/e9b4ccc22cb49420c060b57e345c7bf3ea785785.png",
     "date": "2026-12-19T15:51:29.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 1,
+      "like": 6,
       "coin": 0,
       "favorite": 0,
       "share": 0,
-      "comment": 0
+      "comment": 1
     },
     "comments": []
   },
@@ -425,13 +425,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1283575981767917574",
     "title": "【直播回放】来福 S4 EP1 !!!! 2026年12月19日18点场",
     "text": "",
-    "likes": 0,
+    "likes": 1,
     "cover": "https://i1.hdslb.com/bfs/archive/5a619df5c3082edf73c1a784d3f902fb4589a0a0.jpg",
     "date": "2026-12-19T15:30:22.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 0,
+      "like": 1,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -467,13 +467,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1280939945580560407",
     "title": "【Minecraft官方短视频】冰酒店开业了！ | EP 1",
     "text": "https://www.youtube.com/shorts/uEaiEyzxfZ0\n本视频转载自YouTube，原始上传时间：20261211，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
-    "likes": 50,
+    "likes": 56,
     "cover": "https://i2.hdslb.com/bfs/archive/069b012fef1fe7ca09cade4d0bf3c97260d17f29.png",
     "date": "2026-12-12T13:01:12.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 50,
+      "like": 56,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -488,13 +488,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1280939876870520871",
     "title": "【Minecraft官方短视频】深度冻结已来到小镇！",
     "text": "https://www.youtube.com/shorts/kuE4-zyoUNY\n本视频转载自YouTube，原始上传时间：20261209，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
-    "likes": 23,
+    "likes": 24,
     "cover": "https://i1.hdslb.com/bfs/archive/cbae1b14a5d5740542568dd7fb07b3f42b24d8bb.png",
     "date": "2026-12-12T13:00:56.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 23,
+      "like": 24,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -632,13 +632,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1278393218922184712",
     "title": "【Minecraft官方短视频】我还好吗？？？",
     "text": "https://www.youtube.com/shorts/_hdr0o7qzQM\n本视频转载自YouTube，原始上传时间：20261205，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
-    "likes": 49,
+    "likes": 52,
     "cover": "https://i2.hdslb.com/bfs/archive/460d795a31fab36adb0541da9af37c0d67c98b22.png",
     "date": "2026-12-05T16:18:36.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 49,
+      "like": 52,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -700,13 +700,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1278055299531407367",
     "title": "【Hypixel官方短视频】SkyBlock 的新时代即将来临",
     "text": "https://www.youtube.com/shorts/tUnxJUAfoWM\n本视频转载自YouTube，原始上传时间：20261202，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
-    "likes": 33,
+    "likes": 34,
     "cover": "https://i0.hdslb.com/bfs/archive/301e60bfcb0f39ec084dc955dca7a598fc0dc9ed.png",
     "date": "2026-12-04T18:27:18.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 33,
+      "like": 34,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -721,13 +721,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1278055063280943126",
     "title": "【Hypixel官方短视频】小天狼星请求你帮助释放斯科皮斯",
     "text": "https://www.youtube.com/shorts/9SYH8mxaibs\n本视频转载自YouTube，原始上传时间：20261201，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
-    "likes": 3,
+    "likes": 4,
     "cover": "https://i1.hdslb.com/bfs/archive/3eec355b73a826de22f52e4955a54a40c6a708cd.png",
     "date": "2026-12-04T18:26:23.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 3,
+      "like": 4,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -1141,13 +1141,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1277681130547445800",
     "title": "【Hypixel官方短视频】即将推出 Hypixel SkyBlock...",
     "text": "https://www.youtube.com/shorts/sXtmFb530FQ\n本视频转载自YouTube，原始上传时间：20260923，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
-    "likes": 3,
+    "likes": 4,
     "cover": "https://i0.hdslb.com/bfs/archive/cb2dec9aaf7875c29012ba758ac7a78ac8ff7539.png",
     "date": "2026-12-03T18:15:20.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 3,
+      "like": 4,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -1183,13 +1183,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1277681096182464516",
     "title": "【Hypixel官方短视频】我们修复了金龙蛋！",
     "text": "https://www.youtube.com/shorts/0Alsf9sQ4eQ\n本视频转载自YouTube，原始上传时间：20260917，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
-    "likes": 7,
+    "likes": 8,
     "cover": "https://i1.hdslb.com/bfs/archive/3ebff79eff0854d28fd22787fe71916eba86651e.png",
     "date": "2026-12-03T18:15:12.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 7,
+      "like": 8,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -1834,13 +1834,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1277678927237611545",
     "title": "【Hypixel官方短视频】当你不小心说“精确终结者”而不是“完美”时😔💔#hypixel",
     "text": "https://www.youtube.com/shorts/w6e79JBKIu8\n本视频转载自YouTube，原始上传时间：20250827，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
-    "likes": 21,
+    "likes": 22,
     "cover": "https://i1.hdslb.com/bfs/archive/d76ab633a30ff1eff0f66b669d96875ed9266a6c.png",
     "date": "2026-12-03T18:06:47.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 21,
+      "like": 22,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -2401,13 +2401,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1277290653576855553",
     "title": "【Hypixel官方短视频】只是一个悠闲的杰瑞在种一棵树🥰🌳#minecraft",
     "text": "https://www.youtube.com/shorts/LIP38SQ3odw\n本视频转载自YouTube，原始上传时间：20250529，UP主：Hypixel Server for Minecraft\n\n本视频为搬运视频，原作者：Hypixel Server for Minecraft（YouTube @hypixel）\n原视频：https://youtu.be/LIP38SQ3odw",
-    "likes": 0,
+    "likes": 1,
     "cover": "https://i2.hdslb.com/bfs/archive/d7dd4fca92a6113d2ab04ce1f760a32ef9e1158e.png",
     "date": "2026-12-02T17:00:05.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 0,
+      "like": 1,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -2590,13 +2590,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1277289987839098881",
     "title": "【Hypixel官方短视频】隆重推出... Hypixel 的新排名！",
     "text": "https://www.youtube.com/shorts/N0GxA93-pPU\n本视频转载自YouTube，原始上传时间：20250401，UP主：Hypixel Server for Minecraft\n\nPlay today on the Hypixel Minecraft Server at play.hypixel.net\n\nKeep up to date with us!\nTikTok: https://www.tiktok.com/@hypixel\nInstagram: https://",
-    "likes": 32,
+    "likes": 33,
     "cover": "https://i2.hdslb.com/bfs/archive/c029e1b99872288c5cb4b1d51085d349bce7b49c.png",
     "date": "2026-12-02T16:57:30.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 32,
+      "like": 33,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -3115,13 +3115,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1276881377582645249",
     "title": "【Minecraft官方短视频】基岩中的副手！ ✅",
     "text": "https://www.youtube.com/shorts/6Uc11RCwXZI\n本视频转载自YouTube，原始上传时间：20261114，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/6Uc11RCwXZI",
-    "likes": 40,
+    "likes": 41,
     "cover": "https://i0.hdslb.com/bfs/archive/ad20a0296ec127680d1fea2315421221beddb667.png",
     "date": "2026-12-01T14:31:53.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 40,
+      "like": 41,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -3157,13 +3157,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1276881321710321685",
     "title": "【Minecraft官方短视频】最酷的游戏更新终于有名字了！",
     "text": "https://www.youtube.com/shorts/lOZdBywFfKc\n本视频转载自YouTube，原始上传时间：20261115，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/lOZdBywFfKc",
-    "likes": 7,
+    "likes": 8,
     "cover": "https://i2.hdslb.com/bfs/archive/aec519854ed16a53f0702c8279acb89817ed9a73.png",
     "date": "2026-12-01T14:31:40.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 7,
+      "like": 8,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -3178,13 +3178,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1276881313170718726",
     "title": "【Minecraft官方短视频】新的投掷武器警报！",
     "text": "https://www.youtube.com/shorts/ySaY4J72kEs\n本视频转载自YouTube，原始上传时间：20261114，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/ySaY4J72kEs",
-    "likes": 7,
+    "likes": 8,
     "cover": "https://i0.hdslb.com/bfs/archive/3486e127f98db1dcecbe421b7ec428e30b33de5a.png",
     "date": "2026-12-01T14:31:38.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 7,
+      "like": 8,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -3262,13 +3262,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1276881012511473698",
     "title": "【Minecraft官方短视频】《我的世界地下城 II》中有哪些精彩内容？",
     "text": "https://www.youtube.com/shorts/SWG_2mVIgjI\n本视频转载自YouTube，原始上传时间：20261106，UP主：Minecraft\n\nThe journey continues at TwitchCon on November 15 at 10:35 AM PT.\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/SWG_2mVIgjI",
-    "likes": 4,
+    "likes": 5,
     "cover": "https://i2.hdslb.com/bfs/archive/5c6a821c85fc21a24f5315356e6cd8bca26a0b55.png",
     "date": "2026-12-01T14:30:28.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 4,
+      "like": 5,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -3514,13 +3514,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1276880445536993285",
     "title": "【Minecraft官方短视频】动作模式开启还是关闭？",
     "text": "https://www.youtube.com/shorts/sFB-gRa4iSw\n本视频转载自YouTube，原始上传时间：20261018，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/sFB-gRa4iSw",
-    "likes": 73,
+    "likes": 78,
     "cover": "https://i0.hdslb.com/bfs/archive/d269b69f636416e51f2e575f01ece7b12a801b4b.png",
     "date": "2026-12-01T14:28:16.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 73,
+      "like": 78,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -3535,13 +3535,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1276880329620062216",
     "title": "【Minecraft官方短视频】完全没料到",
     "text": "https://www.youtube.com/shorts/NEVGds5swT8\n本视频转载自YouTube，原始上传时间：20261016，UP主：Minecraft\n\n#minecraft\n\n本视频为搬运视频，原作者：Minecraft（YouTube @Minecraft）\n原视频：https://youtu.be/NEVGds5swT8",
-    "likes": 17,
+    "likes": 18,
     "cover": "https://i2.hdslb.com/bfs/archive/842da979904d994e83ca9b500af1e0fdbbd3e303.png",
     "date": "2026-12-01T14:27:49.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 17,
+      "like": 18,
       "coin": 0,
       "favorite": 0,
       "share": 1,
@@ -3619,13 +3619,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1276880162112143368",
     "title": "【Minecraft官方短视频】SIFT 概念 ➔ 最终游戏",
     "text": "https://www.youtube.com/shorts/uy4ODVT6-fk\n本视频转载自YouTube，原始上传时间：20261002，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
-    "likes": 26,
+    "likes": 28,
     "cover": "https://i1.hdslb.com/bfs/archive/d4966529ad4e1ee6a45ac959d8cdefd42095ddfb.png",
     "date": "2026-12-01T14:27:10.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 26,
+      "like": 28,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -3745,13 +3745,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1276879096934039577",
     "title": "【Minecraft官方短视频】停止滚动！",
     "text": "https://www.youtube.com/shorts/OtJzJBZ8DVs\n本视频转载自YouTube，原始上传时间：20261011，UP主：Minecraft\n\n#minecraftdungeons #minecraftdungeonsii #minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstren",
-    "likes": 27,
+    "likes": 30,
     "cover": "https://i0.hdslb.com/bfs/archive/414c14ac8da5dba285b06a3ebad7c0ffba359831.png",
     "date": "2026-12-01T14:23:02.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 27,
+      "like": 30,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -3829,13 +3829,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1276878813450469384",
     "title": "【Minecraft官方短视频】你来吗？",
     "text": "https://www.youtube.com/shorts/wVqhXvYvsDQ\n本视频转载自YouTube，原始上传时间：20260928，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingvi",
-    "likes": 4,
+    "likes": 5,
     "cover": "https://i0.hdslb.com/bfs/archive/fd9d2459276972244557e57b3aec1c1bd64464db.png",
     "date": "2026-12-01T14:21:56.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 4,
+      "like": 5,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -4057,13 +4057,13 @@ export const BILIBILI_DYNAMICS: BilibiliDynamic[] = [
     "url": "https://www.bilibili.com/opus/1252052863104843785",
     "title": "【Minecraft官方短视频】你能找出10个错误吗？",
     "text": "https://www.youtube.com/watch?v=rNzz_U0NgSI\n本视频转载自YouTube，原始上传时间：20260920，UP主：Minecraft\n\n#minecraft #minecraftshorts #minecraftvideos #minecraftmemes #minecraftfyp #minecraftmemes #minecraftshort #minecraftshortstrending #minecraftshortsandgaming #gamingv",
-    "likes": 145,
+    "likes": 146,
     "cover": "https://i2.hdslb.com/bfs/archive/15dcf46ae21fd7cfc091a0e7f5695020873ae15a.png",
     "date": "2026-09-25T16:44:34.000Z",
     "emojis": [],
     "images": [],
     "stats": {
-      "like": 145,
+      "like": 146,
       "coin": 0,
       "favorite": 0,
       "share": 0,
@@ -6034,21 +6034,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 9,
     "newEp": "全9话",
     "score": 9.6,
-    "follow": 398397,
-    "isFinish": true
-  },
-  {
-    "seasonId": "36429",
-    "mediaId": "28232073",
-    "title": "Re：从零开始的异世界生活 第二季 后半",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/4f3edbede7fc0bdb52842075cf8faaa1c5953eaa.png",
-    "url": "https://www.bilibili.com/bangumi/play/ss36429",
-    "type": "番剧",
-    "badge": "大会员",
-    "total": 12,
-    "newEp": "全12话",
-    "score": 9.8,
-    "follow": 8840305,
+    "follow": 400064,
     "isFinish": true
   },
   {
@@ -6062,7 +6048,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.8,
-    "follow": 1850180,
+    "follow": 1850247,
     "isFinish": true
   },
   {
@@ -6076,7 +6062,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "全1话",
     "score": 9.8,
-    "follow": 251518,
+    "follow": 254254,
     "isFinish": true
   },
   {
@@ -6090,7 +6076,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 24,
     "newEp": "全24话",
     "score": 9.7,
-    "follow": 13540048,
+    "follow": 13542147,
     "isFinish": true
   },
   {
@@ -6104,7 +6090,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 10,
     "newEp": "全10话",
     "score": 8.7,
-    "follow": 73442,
+    "follow": 73451,
     "isFinish": true
   },
   {
@@ -6118,7 +6104,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.9,
-    "follow": 1076988,
+    "follow": 1077842,
     "isFinish": true
   },
   {
@@ -6132,7 +6118,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.8,
-    "follow": 4243378,
+    "follow": 4243563,
     "isFinish": true
   },
   {
@@ -6146,7 +6132,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.5,
-    "follow": 5467690,
+    "follow": 5468005,
     "isFinish": true
   },
   {
@@ -6160,7 +6146,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 26,
     "newEp": "全26话",
     "score": 9.7,
-    "follow": 4503789,
+    "follow": 4504378,
     "isFinish": true
   },
   {
@@ -6174,7 +6160,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 167,
     "newEp": "全167话",
     "score": 9.8,
-    "follow": 3545000,
+    "follow": 3545627,
     "isFinish": true
   },
   {
@@ -6188,7 +6174,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.8,
-    "follow": 344812,
+    "follow": 344993,
     "isFinish": true
   },
   {
@@ -6202,7 +6188,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 26,
     "newEp": "全26话",
     "score": 9.7,
-    "follow": 14646201,
+    "follow": 14646611,
     "isFinish": true
   },
   {
@@ -6216,7 +6202,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 14,
     "newEp": "全14话",
     "score": 9.7,
-    "follow": 8478123,
+    "follow": 8478239,
     "isFinish": true
   },
   {
@@ -6230,7 +6216,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.4,
-    "follow": 856856,
+    "follow": 856980,
     "isFinish": true
   },
   {
@@ -6244,7 +6230,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.6,
-    "follow": 91866,
+    "follow": 91890,
     "isFinish": true
   },
   {
@@ -6258,7 +6244,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.5,
-    "follow": 4680853,
+    "follow": 4680915,
     "isFinish": true
   },
   {
@@ -6272,7 +6258,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.8,
-    "follow": 6876157,
+    "follow": 6876810,
     "isFinish": true
   },
   {
@@ -6286,7 +6272,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 26,
     "newEp": "全26话",
     "score": 9.9,
-    "follow": 4486873,
+    "follow": 4487280,
     "isFinish": true
   },
   {
@@ -6300,7 +6286,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.7,
-    "follow": 4857357,
+    "follow": 4857188,
     "isFinish": true
   },
   {
@@ -6314,7 +6300,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.4,
-    "follow": 5639075,
+    "follow": 5640018,
     "isFinish": true
   },
   {
@@ -6328,7 +6314,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.6,
-    "follow": 1319131,
+    "follow": 1319289,
     "isFinish": true
   },
   {
@@ -6342,7 +6328,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "",
     "score": null,
-    "follow": 13627482,
+    "follow": 13627020,
     "isFinish": false
   },
   {
@@ -6356,7 +6342,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 26,
     "newEp": "全26话",
     "score": 9.7,
-    "follow": 5035272,
+    "follow": 5036234,
     "isFinish": true
   },
   {
@@ -6370,7 +6356,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 25,
     "newEp": "全25话",
     "score": 9.9,
-    "follow": 1975731,
+    "follow": 1976836,
     "isFinish": true
   },
   {
@@ -6384,7 +6370,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.7,
-    "follow": 1355958,
+    "follow": 1355967,
     "isFinish": true
   },
   {
@@ -6398,7 +6384,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.8,
-    "follow": 2371204,
+    "follow": 2371516,
     "isFinish": true
   },
   {
@@ -6412,7 +6398,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 24,
     "newEp": "全24话",
     "score": 9.8,
-    "follow": 2128701,
+    "follow": 2128999,
     "isFinish": true
   },
   {
@@ -6426,7 +6412,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 24,
     "newEp": "全24话",
     "score": 9.2,
-    "follow": 1255248,
+    "follow": 1255563,
     "isFinish": true
   },
   {
@@ -6440,7 +6426,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 22,
     "newEp": "更新至第8话",
     "score": 8.7,
-    "follow": 5171576,
+    "follow": 5171543,
     "isFinish": false
   },
   {
@@ -6454,7 +6440,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.6,
-    "follow": 333329,
+    "follow": 333431,
     "isFinish": true
   },
   {
@@ -6468,7 +6454,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 9,
     "newEp": "全9话",
     "score": 8.6,
-    "follow": 6049369,
+    "follow": 6049118,
     "isFinish": true
   },
   {
@@ -6482,7 +6468,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.7,
-    "follow": 978875,
+    "follow": 978949,
     "isFinish": true
   },
   {
@@ -6496,7 +6482,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.7,
-    "follow": 1413746,
+    "follow": 1413757,
     "isFinish": true
   },
   {
@@ -6510,7 +6496,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 25,
     "newEp": "全25话",
     "score": 9.6,
-    "follow": 308841,
+    "follow": 308894,
     "isFinish": true
   },
   {
@@ -6524,7 +6510,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.7,
-    "follow": 12597490,
+    "follow": 12597421,
     "isFinish": true
   },
   {
@@ -6538,7 +6524,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 25,
     "newEp": "全25话",
     "score": 9.7,
-    "follow": 12982497,
+    "follow": 12982744,
     "isFinish": true
   },
   {
@@ -6552,7 +6538,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 2,
     "newEp": "全2话",
     "score": 8.7,
-    "follow": 191835,
+    "follow": 191865,
     "isFinish": true
   },
   {
@@ -6566,7 +6552,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "全1话",
     "score": 9.9,
-    "follow": 806327,
+    "follow": 806436,
     "isFinish": true
   },
   {
@@ -6580,7 +6566,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 14,
     "newEp": "全14话",
     "score": 9.7,
-    "follow": 764857,
+    "follow": 765009,
     "isFinish": true
   },
   {
@@ -6594,7 +6580,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 28,
     "newEp": "全28话",
     "score": 9.3,
-    "follow": 1606087,
+    "follow": 1606412,
     "isFinish": true
   },
   {
@@ -6608,7 +6594,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": null,
-    "follow": 165137,
+    "follow": 165153,
     "isFinish": true
   },
   {
@@ -6622,7 +6608,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 10,
     "newEp": "全10话",
     "score": 8.7,
-    "follow": 364347,
+    "follow": 364414,
     "isFinish": true
   },
   {
@@ -6636,7 +6622,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.5,
-    "follow": 829468,
+    "follow": 829956,
     "isFinish": true
   },
   {
@@ -6650,7 +6636,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 23,
     "newEp": "全23话",
     "score": 9.5,
-    "follow": 435539,
+    "follow": 435583,
     "isFinish": true
   },
   {
@@ -6664,7 +6650,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.8,
-    "follow": 728585,
+    "follow": 728770,
     "isFinish": true
   },
   {
@@ -6678,7 +6664,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 24,
     "newEp": "全24话",
     "score": 8.9,
-    "follow": 1389184,
+    "follow": 1389372,
     "isFinish": true
   },
   {
@@ -6692,7 +6678,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 26,
     "newEp": "全26话",
     "score": 9.8,
-    "follow": 634739,
+    "follow": 635022,
     "isFinish": true
   },
   {
@@ -6706,7 +6692,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 200,
     "newEp": "全200话",
     "score": 9.9,
-    "follow": 5201010,
+    "follow": 5202690,
     "isFinish": true
   },
   {
@@ -6720,7 +6706,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.4,
-    "follow": 1111398,
+    "follow": 1111735,
     "isFinish": true
   },
   {
@@ -6734,7 +6720,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.9,
-    "follow": 624267,
+    "follow": 624447,
     "isFinish": true
   },
   {
@@ -6748,7 +6734,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 24,
     "newEp": "全24话",
     "score": 9.8,
-    "follow": 3344786,
+    "follow": 3345430,
     "isFinish": true
   },
   {
@@ -6762,7 +6748,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 7.2,
-    "follow": 1954896,
+    "follow": 1955431,
     "isFinish": true
   },
   {
@@ -6776,7 +6762,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.7,
-    "follow": 1848197,
+    "follow": 1848875,
     "isFinish": true
   },
   {
@@ -6790,7 +6776,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.3,
-    "follow": 314786,
+    "follow": 314871,
     "isFinish": true
   },
   {
@@ -6804,7 +6790,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.7,
-    "follow": 776180,
+    "follow": 776303,
     "isFinish": true
   },
   {
@@ -6818,7 +6804,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.8,
-    "follow": 8990255,
+    "follow": 8990997,
     "isFinish": true
   },
   {
@@ -6832,7 +6818,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.5,
-    "follow": 3168950,
+    "follow": 3168917,
     "isFinish": true
   },
   {
@@ -6846,7 +6832,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.7,
-    "follow": 4931411,
+    "follow": 4931882,
     "isFinish": true
   },
   {
@@ -6860,7 +6846,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 22,
     "newEp": "全22话",
     "score": 9.8,
-    "follow": 7249561,
+    "follow": 7249968,
     "isFinish": true
   },
   {
@@ -6874,7 +6860,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "全1话",
     "score": 9.8,
-    "follow": 575551,
+    "follow": 575554,
     "isFinish": true
   },
   {
@@ -6888,7 +6874,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 25,
     "newEp": "全25话",
     "score": 9.4,
-    "follow": 723458,
+    "follow": 723658,
     "isFinish": true
   },
   {
@@ -6902,7 +6888,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.2,
-    "follow": 2740769,
+    "follow": 2741043,
     "isFinish": true
   },
   {
@@ -6916,7 +6902,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 24,
     "newEp": "全24话",
     "score": 7.7,
-    "follow": 10471794,
+    "follow": 10471725,
     "isFinish": true
   },
   {
@@ -6930,7 +6916,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.7,
-    "follow": 8368758,
+    "follow": 8368712,
     "isFinish": true
   },
   {
@@ -6944,7 +6930,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 26,
     "newEp": "全26话",
     "score": 8.9,
-    "follow": 9219041,
+    "follow": 9219092,
     "isFinish": true
   },
   {
@@ -6958,7 +6944,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 28,
     "newEp": "全28话",
     "score": 9.4,
-    "follow": 8031756,
+    "follow": 8032016,
     "isFinish": true
   },
   {
@@ -6972,7 +6958,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9,
-    "follow": 6915113,
+    "follow": 6915167,
     "isFinish": true
   },
   {
@@ -6986,7 +6972,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.3,
-    "follow": 7037821,
+    "follow": 7037785,
     "isFinish": true
   },
   {
@@ -7000,7 +6986,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.8,
-    "follow": 2816982,
+    "follow": 2817436,
     "isFinish": true
   },
   {
@@ -7014,7 +7000,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 25,
     "newEp": "全25话",
     "score": 9.4,
-    "follow": 618785,
+    "follow": 618830,
     "isFinish": true
   },
   {
@@ -7028,7 +7014,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "全1话",
     "score": 9.5,
-    "follow": 4985648,
+    "follow": 4985675,
     "isFinish": true
   },
   {
@@ -7042,7 +7028,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.7,
-    "follow": 1070199,
+    "follow": 1070892,
     "isFinish": true
   },
   {
@@ -7056,7 +7042,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.6,
-    "follow": 8805487,
+    "follow": 8805514,
     "isFinish": true
   },
   {
@@ -7070,7 +7056,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.8,
-    "follow": 4340476,
+    "follow": 4340607,
     "isFinish": true
   },
   {
@@ -7084,7 +7070,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 14,
     "newEp": "全14话",
     "score": 9.7,
-    "follow": 8689383,
+    "follow": 8689551,
     "isFinish": true
   },
   {
@@ -7098,7 +7084,21 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "全1话",
     "score": 9.7,
-    "follow": 5031448,
+    "follow": 5031487,
+    "isFinish": true
+  },
+  {
+    "seasonId": "36429",
+    "mediaId": "28232073",
+    "title": "Re：从零开始的异世界生活 第二季 后半",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/4f3edbede7fc0bdb52842075cf8faaa1c5953eaa.png",
+    "url": "https://www.bilibili.com/bangumi/play/ss36429",
+    "type": "番剧",
+    "badge": "大会员",
+    "total": 12,
+    "newEp": "全12话",
+    "score": 9.8,
+    "follow": 8840441,
     "isFinish": true
   },
   {
@@ -7112,7 +7112,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.7,
-    "follow": 8101556,
+    "follow": 8101722,
     "isFinish": true
   },
   {
@@ -7126,7 +7126,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.6,
-    "follow": 7103596,
+    "follow": 7104070,
     "isFinish": true
   },
   {
@@ -7140,7 +7140,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.8,
-    "follow": 370451,
+    "follow": 370501,
     "isFinish": true
   },
   {
@@ -7154,7 +7154,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.8,
-    "follow": 407083,
+    "follow": 407153,
     "isFinish": true
   },
   {
@@ -7168,7 +7168,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 5,
     "newEp": "全5话",
     "score": 9.7,
-    "follow": 1288425,
+    "follow": 1288441,
     "isFinish": true
   },
   {
@@ -7182,7 +7182,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "全1话",
     "score": 9.8,
-    "follow": 288838,
+    "follow": 288853,
     "isFinish": true
   },
   {
@@ -7196,7 +7196,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "全1话",
     "score": 9.9,
-    "follow": 1219317,
+    "follow": 1219318,
     "isFinish": true
   },
   {
@@ -7210,7 +7210,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 11,
     "newEp": "全11话",
     "score": 9.3,
-    "follow": 1188978,
+    "follow": 1189030,
     "isFinish": true
   },
   {
@@ -7224,7 +7224,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 8.7,
-    "follow": 1885250,
+    "follow": 1885312,
     "isFinish": true
   },
   {
@@ -7238,7 +7238,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.5,
-    "follow": 6575465,
+    "follow": 6576034,
     "isFinish": true
   },
   {
@@ -7252,7 +7252,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 2,
     "newEp": "全2话",
     "score": 9.7,
-    "follow": 771498,
+    "follow": 771520,
     "isFinish": true
   },
   {
@@ -7266,7 +7266,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 8,
     "newEp": "全8话",
     "score": 9.8,
-    "follow": 424854,
+    "follow": 424921,
     "isFinish": true
   },
   {
@@ -7280,7 +7280,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.8,
-    "follow": 597748,
+    "follow": 597799,
     "isFinish": true
   },
   {
@@ -7294,7 +7294,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 26,
     "newEp": "全26话",
     "score": 9.7,
-    "follow": 1624538,
+    "follow": 1624650,
     "isFinish": true
   },
   {
@@ -7308,7 +7308,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 14,
     "newEp": "全14话",
     "score": 9.8,
-    "follow": 9856097,
+    "follow": 9856697,
     "isFinish": true
   },
   {
@@ -7322,7 +7322,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.8,
-    "follow": 4319831,
+    "follow": 4320072,
     "isFinish": true
   },
   {
@@ -7336,7 +7336,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 25,
     "newEp": "全25话",
     "score": 9.7,
-    "follow": 1277540,
+    "follow": 1277549,
     "isFinish": true
   },
   {
@@ -7350,7 +7350,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.8,
-    "follow": 4695454,
+    "follow": 4695659,
     "isFinish": true
   },
   {
@@ -7364,7 +7364,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "全1话",
     "score": 9.8,
-    "follow": 1247201,
+    "follow": 1247446,
     "isFinish": true
   },
   {
@@ -7378,7 +7378,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 23,
     "newEp": "全23话",
     "score": 9.8,
-    "follow": 8995768,
+    "follow": 8996134,
     "isFinish": true
   },
   {
@@ -7392,7 +7392,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 22,
     "newEp": "全22话",
     "score": 9.1,
-    "follow": 4207456,
+    "follow": 4207625,
     "isFinish": true
   },
   {
@@ -7406,7 +7406,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 14,
     "newEp": "全14话",
     "score": 9.5,
-    "follow": 2071608,
+    "follow": 2071797,
     "isFinish": true
   },
   {
@@ -7420,7 +7420,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.8,
-    "follow": 817385,
+    "follow": 817736,
     "isFinish": true
   },
   {
@@ -7434,7 +7434,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 28,
     "newEp": "全28话",
     "score": 9.9,
-    "follow": 5641654,
+    "follow": 5642636,
     "isFinish": true
   },
   {
@@ -7448,7 +7448,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.6,
-    "follow": 702972,
+    "follow": 703183,
     "isFinish": true
   },
   {
@@ -7462,7 +7462,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "全1话",
     "score": 9.7,
-    "follow": 2013331,
+    "follow": 2013565,
     "isFinish": true
   },
   {
@@ -7476,7 +7476,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 6,
     "newEp": "全6话",
     "score": 9.8,
-    "follow": 513239,
+    "follow": 513305,
     "isFinish": true
   },
   {
@@ -7490,7 +7490,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 9,
     "newEp": "全9话",
     "score": 9.6,
-    "follow": 2815923,
+    "follow": 2815841,
     "isFinish": true
   },
   {
@@ -7504,7 +7504,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 24,
     "newEp": "全24话",
     "score": 9.8,
-    "follow": 643905,
+    "follow": 644103,
     "isFinish": true
   },
   {
@@ -7518,7 +7518,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.8,
-    "follow": 3233395,
+    "follow": 3233742,
     "isFinish": true
   },
   {
@@ -7532,7 +7532,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.8,
-    "follow": 3201610,
+    "follow": 3201662,
     "isFinish": true
   },
   {
@@ -7546,7 +7546,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.5,
-    "follow": 3172751,
+    "follow": 3172794,
     "isFinish": true
   },
   {
@@ -7560,7 +7560,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "全1话",
     "score": 9.7,
-    "follow": 1240488,
+    "follow": 1240576,
     "isFinish": true
   },
   {
@@ -7574,7 +7574,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 11,
     "newEp": "全11话",
     "score": 9.6,
-    "follow": 5541706,
+    "follow": 5541967,
     "isFinish": true
   },
   {
@@ -7588,7 +7588,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.3,
-    "follow": 7716080,
+    "follow": 7716094,
     "isFinish": true
   },
   {
@@ -7602,7 +7602,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.8,
-    "follow": 1900244,
+    "follow": 1900674,
     "isFinish": true
   },
   {
@@ -7616,7 +7616,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 26,
     "newEp": "全26话",
     "score": 9.7,
-    "follow": 1361408,
+    "follow": 1361407,
     "isFinish": true
   },
   {
@@ -7630,7 +7630,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 7.1,
-    "follow": 2204935,
+    "follow": 2204899,
     "isFinish": true
   },
   {
@@ -7644,7 +7644,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "全1话",
     "score": 9.8,
-    "follow": 612771,
+    "follow": 612904,
     "isFinish": true
   },
   {
@@ -7658,7 +7658,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "全1话",
     "score": 9.8,
-    "follow": 639774,
+    "follow": 639913,
     "isFinish": true
   },
   {
@@ -7672,7 +7672,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 23,
     "newEp": "全23话",
     "score": 9.9,
-    "follow": 2146937,
+    "follow": 2147414,
     "isFinish": true
   },
   {
@@ -7686,7 +7686,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 23,
     "newEp": "全23话",
     "score": 9.9,
-    "follow": 4792345,
+    "follow": 4793209,
     "isFinish": true
   },
   {
@@ -7700,7 +7700,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 16,
     "newEp": "全16话",
     "score": 9.6,
-    "follow": 5758377,
+    "follow": 5758520,
     "isFinish": true
   },
   {
@@ -7714,7 +7714,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.5,
-    "follow": 6105625,
+    "follow": 6106098,
     "isFinish": true
   },
   {
@@ -7728,7 +7728,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.8,
-    "follow": 1835762,
+    "follow": 1836153,
     "isFinish": true
   },
   {
@@ -7742,7 +7742,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "全1话",
     "score": 9.8,
-    "follow": 2029108,
+    "follow": 2029061,
     "isFinish": true
   },
   {
@@ -7756,7 +7756,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "全1话",
     "score": 9.9,
-    "follow": 1019619,
+    "follow": 1019646,
     "isFinish": true
   },
   {
@@ -7770,7 +7770,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "全1话",
     "score": 9.8,
-    "follow": 735603,
+    "follow": 735600,
     "isFinish": true
   },
   {
@@ -7784,7 +7784,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "全1话",
     "score": 9.8,
-    "follow": 736657,
+    "follow": 736655,
     "isFinish": true
   },
   {
@@ -7798,7 +7798,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.9,
-    "follow": 1275751,
+    "follow": 1275804,
     "isFinish": true
   },
   {
@@ -7812,7 +7812,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 14,
     "newEp": "全14话",
     "score": 9.8,
-    "follow": 2129572,
+    "follow": 2129709,
     "isFinish": true
   },
   {
@@ -7826,7 +7826,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "全1话",
     "score": 9.9,
-    "follow": 1087956,
+    "follow": 1088152,
     "isFinish": true
   },
   {
@@ -7840,7 +7840,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 27,
     "newEp": "全27话",
     "score": 9.9,
-    "follow": 2181713,
+    "follow": 2182457,
     "isFinish": true
   },
   {
@@ -7854,7 +7854,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 14,
     "newEp": "全14话",
     "score": 9.9,
-    "follow": 4025002,
+    "follow": 4026067,
     "isFinish": true
   },
   {
@@ -7868,7 +7868,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 9.9,
-    "follow": 4975463,
+    "follow": 4976506,
     "isFinish": true
   },
   {
@@ -7882,7 +7882,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12话",
     "score": 6.7,
-    "follow": 3076437,
+    "follow": 3076446,
     "isFinish": true
   },
   {
@@ -7896,7 +7896,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "全1话",
     "score": 9.1,
-    "follow": 843331,
+    "follow": 843356,
     "isFinish": true
   },
   {
@@ -7910,7 +7910,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "全1话",
     "score": 9.2,
-    "follow": 259436,
+    "follow": 259442,
     "isFinish": true
   },
   {
@@ -7924,7 +7924,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 4,
     "newEp": "全4话",
     "score": 9.3,
-    "follow": 321122,
+    "follow": 321136,
     "isFinish": true
   },
   {
@@ -7938,7 +7938,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 26,
     "newEp": "全26话",
     "score": 8,
-    "follow": 3286222,
+    "follow": 3286236,
     "isFinish": true
   },
   {
@@ -7952,7 +7952,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 24,
     "newEp": "全24话",
     "score": 9.1,
-    "follow": 3925448,
+    "follow": 3925633,
     "isFinish": true
   },
   {
@@ -7966,7 +7966,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 24,
     "newEp": "全24话",
     "score": 9.2,
-    "follow": 2031862,
+    "follow": 2032027,
     "isFinish": true
   },
   {
@@ -7980,7 +7980,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 25,
     "newEp": "全25话",
     "score": 9.8,
-    "follow": 6836911,
+    "follow": 6837015,
     "isFinish": true
   },
   {
@@ -7994,7 +7994,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 24,
     "newEp": "全24话",
     "score": 9.7,
-    "follow": 3258668,
+    "follow": 3258846,
     "isFinish": true
   },
   {
@@ -8008,7 +8008,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 24,
     "newEp": "全24话",
     "score": 9.7,
-    "follow": 6758359,
+    "follow": 6758866,
     "isFinish": true
   },
   {
@@ -8022,7 +8022,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 7,
     "newEp": "全7话",
     "score": 9.9,
-    "follow": 9372848,
+    "follow": 9372837,
     "isFinish": true
   },
   {
@@ -8036,7 +8036,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": -1,
     "newEp": "",
     "score": 9.9,
-    "follow": 3846306,
+    "follow": 3846280,
     "isFinish": true
   },
   {
@@ -8050,7 +8050,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 20,
     "newEp": "全20话",
     "score": 9.5,
-    "follow": 5097048,
+    "follow": 5097289,
     "isFinish": true
   },
   {
@@ -8064,7 +8064,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 8,
     "newEp": "全8话",
     "score": 9.9,
-    "follow": 6060449,
+    "follow": 6060317,
     "isFinish": true
   },
   {
@@ -8078,7 +8078,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 20,
     "newEp": "全20话",
     "score": 9.4,
-    "follow": 4767615,
+    "follow": 4767590,
     "isFinish": true
   },
   {
@@ -8092,7 +8092,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 11,
     "newEp": "全11话",
     "score": 9.9,
-    "follow": 1059949,
+    "follow": 1059972,
     "isFinish": true
   },
   {
@@ -8106,7 +8106,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 9,
     "newEp": "全9话",
     "score": 9.9,
-    "follow": 1944397,
+    "follow": 1944414,
     "isFinish": true
   },
   {
@@ -8120,7 +8120,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "全1话",
     "score": 9.7,
-    "follow": 3444930,
+    "follow": 3445030,
     "isFinish": true
   },
   {
@@ -8134,7 +8134,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13话",
     "score": 9.8,
-    "follow": 258312,
+    "follow": 258306,
     "isFinish": true
   },
   {
@@ -8148,7 +8148,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2001-12-15上映",
     "score": 9.8,
-    "follow": 127324,
+    "follow": 127340,
     "isFinish": true
   },
   {
@@ -8162,7 +8162,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2024-04-30上映",
     "score": 9.7,
-    "follow": 436483,
+    "follow": 436674,
     "isFinish": true
   },
   {
@@ -8176,7 +8176,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2025-08-02上映",
     "score": 9.8,
-    "follow": 619959,
+    "follow": 620160,
     "isFinish": true
   },
   {
@@ -8190,7 +8190,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "敬请期待",
     "score": 9.8,
-    "follow": 36121,
+    "follow": 36208,
     "isFinish": false
   },
   {
@@ -8204,7 +8204,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 0,
     "newEp": "2017-09-08上映",
     "score": 9.5,
-    "follow": 3039344,
+    "follow": 3039408,
     "isFinish": true
   },
   {
@@ -8218,7 +8218,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2025-04-25上映",
     "score": null,
-    "follow": 99594,
+    "follow": 99768,
     "isFinish": true
   },
   {
@@ -8232,7 +8232,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2024-10-26上映",
     "score": 9.8,
-    "follow": 378045,
+    "follow": 378298,
     "isFinish": true
   },
   {
@@ -8246,7 +8246,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2020-01-10上映",
     "score": 9.9,
-    "follow": 6372421,
+    "follow": 6372428,
     "isFinish": true
   },
   {
@@ -8260,7 +8260,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2021-12-25上映",
     "score": 9.9,
-    "follow": 8374609,
+    "follow": 8374594,
     "isFinish": true
   },
   {
@@ -8274,7 +8274,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2024-04-30上映",
     "score": 9.8,
-    "follow": 411917,
+    "follow": 412177,
     "isFinish": true
   },
   {
@@ -8288,7 +8288,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2023-03-24上映",
     "score": 9.8,
-    "follow": 882572,
+    "follow": 882891,
     "isFinish": true
   },
   {
@@ -8302,7 +8302,7 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 0,
     "newEp": "2023-12-16上映",
     "score": 9.6,
-    "follow": 416357,
+    "follow": 416414,
     "isFinish": true
   },
   {
@@ -8316,122 +8316,24 @@ export const BILIBILI_BANGUMI: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2019-11-01上映",
     "score": 9.6,
-    "follow": 4129610,
+    "follow": 4130040,
     "isFinish": true
   }
 ];
 
 export const BILIBILI_DRAMA: BilibiliBangumi[] = [
   {
-    "seasonId": "32353",
-    "mediaId": "28227576",
-    "title": "查理和巧克力工厂",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/6ef45695b8b5926754cb40a013ee95d3e98e4c69.jpg",
-    "url": "https://www.bilibili.com/bangumi/play/ss32353?theme=movie",
+    "seasonId": "47307",
+    "mediaId": "21202639",
+    "title": "神偷奶爸4",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/e8b7d038264fe8a12db8de8a89155f2cd4d9ae6a.png",
+    "url": "https://www.bilibili.com/bangumi/play/ss47307?theme=movie",
     "type": "电影",
-    "badge": "大会员",
-    "total": -1,
-    "newEp": "2005-07-15上映",
-    "score": 9.7,
-    "follow": 646306,
-    "isFinish": true
-  },
-  {
-    "seasonId": "38512",
-    "mediaId": "28234199",
-    "title": "愤怒的小鸟",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/ec819d8fe4b66b385fca0690ea616ab6ee3e9806.png",
-    "url": "https://www.bilibili.com/bangumi/play/ss38512?theme=movie",
-    "type": "电影",
-    "badge": "大会员",
-    "total": -1,
-    "newEp": "2016-05-20上映",
-    "score": 9.6,
-    "follow": 155692,
-    "isFinish": true
-  },
-  {
-    "seasonId": "42656",
-    "mediaId": "28339209",
-    "title": "小黄人大眼萌",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/0f2538b54d9570c21cce14915677db58e749a930.png",
-    "url": "https://www.bilibili.com/bangumi/play/ss42656?theme=movie",
-    "type": "电影",
-    "badge": "大会员",
+    "badge": "会员特价",
     "total": 1,
-    "newEp": "2015-09-13上映",
-    "score": 9.7,
-    "follow": 228324,
-    "isFinish": true
-  },
-  {
-    "seasonId": "370678",
-    "mediaId": "535367229",
-    "title": "单挑荒野：火之章",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/5d98497fde9919af3acaaac78d606ae76ad7a818.png",
-    "url": "https://www.bilibili.com/bangumi/play/ss370678",
-    "type": "纪录片",
-    "badge": "出品",
-    "total": 12,
-    "newEp": "更新至第4集",
-    "score": 9.9,
-    "follow": 3576222,
-    "isFinish": false
-  },
-  {
-    "seasonId": "287467",
-    "mediaId": "451936239",
-    "title": "守护解放西·传承季",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/a066b1900d076245dfec4edc390598b63af2517c.jpg",
-    "url": "https://www.bilibili.com/bangumi/play/ss287467",
-    "type": "纪录片",
-    "badge": "出品",
-    "total": 10,
-    "newEp": "更新至第5集",
-    "score": null,
-    "follow": 6613566,
-    "isFinish": false
-  },
-  {
-    "seasonId": "38042",
-    "mediaId": "28233722",
-    "title": "雪国列车",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/2acee3311d45796533327fbf5bc71110a98f18be.jpg",
-    "url": "https://www.bilibili.com/bangumi/play/ss38042?theme=movie",
-    "type": "电影",
-    "badge": "大会员",
-    "total": 0,
-    "newEp": "2014-03-17上映",
-    "score": 7.9,
-    "follow": 187182,
-    "isFinish": true
-  },
-  {
-    "seasonId": "33626",
-    "mediaId": "28229055",
-    "title": "三国演义",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/1d2eb8d863e3d0aa9d6557ae5b32764159953d8b.jpg",
-    "url": "https://www.bilibili.com/bangumi/play/ss33626",
-    "type": "电视剧",
-    "badge": "大会员",
-    "total": 84,
-    "newEp": "全84集",
-    "score": 9.9,
-    "follow": 2972096,
-    "isFinish": true
-  },
-  {
-    "seasonId": "46294",
-    "mediaId": "28337916",
-    "title": "无敌破坏王",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/75aa0b0d03b26c14c565612056add357ed874f7a.png",
-    "url": "https://www.bilibili.com/bangumi/play/ss46294?theme=movie",
-    "type": "电影",
-    "badge": "大会员",
-    "total": 1,
-    "newEp": "2012-11-02上映",
-    "score": 9.7,
-    "follow": 110011,
+    "newEp": "2024-07-03上映",
+    "score": 9,
+    "follow": 99605,
     "isFinish": true
   },
   {
@@ -8445,329 +8347,21 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2019-08-16上映",
     "score": 9.7,
-    "follow": 121303,
+    "follow": 121367,
     "isFinish": true
   },
   {
-    "seasonId": "46063",
-    "mediaId": "28359641",
-    "title": "寻梦环游记",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/6530a1ffa5ccf27c9c655bdbe8a210a7acffef54.png",
-    "url": "https://www.bilibili.com/bangumi/play/ss46063?theme=movie",
-    "type": "电影",
-    "badge": "会员特价",
-    "total": 1,
-    "newEp": "2017-11-22上映",
-    "score": 9.9,
-    "follow": 268714,
-    "isFinish": true
-  },
-  {
-    "seasonId": "33615",
-    "mediaId": "28229044",
-    "title": "绿皮书",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/99e62fe75cda9d99450df0460307a73d65cf1578.jpg",
-    "url": "https://www.bilibili.com/bangumi/play/ss33615?theme=movie",
-    "type": "电影",
-    "badge": "大会员",
-    "total": 1,
-    "newEp": "2019-03-01上映",
-    "score": 9.8,
-    "follow": 1314551,
-    "isFinish": true
-  },
-  {
-    "seasonId": "42100",
-    "mediaId": "28338482",
-    "title": "自杀专卖店",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/6b93d58e9d5dc436123b130acf911653757f4fc7.png",
-    "url": "https://www.bilibili.com/bangumi/play/ss42100?theme=movie",
-    "type": "电影",
-    "badge": "独家",
-    "total": 1,
-    "newEp": "2012-05-24上映",
-    "score": 8.9,
-    "follow": 418294,
-    "isFinish": true
-  },
-  {
-    "seasonId": "31857",
-    "mediaId": "28226999",
-    "title": "马达加斯加",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/6ad941e71ca979464d78fffdf3c470c368505205.jpg",
-    "url": "https://www.bilibili.com/bangumi/play/ss31857?theme=movie",
-    "type": "电影",
-    "badge": "大会员",
-    "total": 1,
-    "newEp": "2005-07-15上映",
-    "score": 9.6,
-    "follow": 372542,
-    "isFinish": true
-  },
-  {
-    "seasonId": "403386",
-    "mediaId": "568330694",
-    "title": "守护大三巴",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/92b93a847169053ccc98dd9f1e77d649b205c508.jpg",
-    "url": "https://www.bilibili.com/bangumi/play/ss403386",
-    "type": "纪录片",
-    "badge": "出品",
-    "total": 10,
-    "newEp": "即将开播",
-    "score": null,
-    "follow": 6770070,
-    "isFinish": false
-  },
-  {
-    "seasonId": "12417",
-    "mediaId": "42532",
-    "title": "斗牛",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/e2f8c0996159aeeb7de7b96efca58a35b7b3c99d.jpg",
-    "url": "https://www.bilibili.com/bangumi/play/ss12417?theme=movie",
-    "type": "电影",
-    "badge": "大会员",
-    "total": 0,
-    "newEp": "2009-09-11上映",
-    "score": 9.7,
-    "follow": 111646,
-    "isFinish": true
-  },
-  {
-    "seasonId": "89933",
-    "mediaId": "25389491",
-    "title": "长安的荔枝",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/86b3e3786899da2f81aaad96af3cfb74c3532e0b.png",
-    "url": "https://www.bilibili.com/bangumi/play/ss89933?theme=movie",
-    "type": "电影",
-    "badge": "大会员",
-    "total": 1,
-    "newEp": "2025-07-18上映",
-    "score": 9.4,
-    "follow": 231235,
-    "isFinish": true
-  },
-  {
-    "seasonId": "41555",
-    "mediaId": "28237264",
-    "title": "精灵旅社",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/00ea45b5969d46e9b1f8bdc283552bbe07ba09ef.png",
-    "url": "https://www.bilibili.com/bangumi/play/ss41555?theme=movie",
-    "type": "电影",
-    "badge": "会员特价",
-    "total": -1,
-    "newEp": "2013-11-01上映",
-    "score": 9.6,
-    "follow": 175574,
-    "isFinish": true
-  },
-  {
-    "seasonId": "25966",
-    "mediaId": "2089605",
-    "title": "夏洛特的网",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/a0a8af24ea092187df34cafa251c91316715dd63.jpg",
-    "url": "https://www.bilibili.com/bangumi/play/ss25966?theme=movie",
-    "type": "电影",
-    "badge": "大会员",
-    "total": 0,
-    "newEp": "2006-12-15上映",
-    "score": 9.8,
-    "follow": 248715,
-    "isFinish": true
-  },
-  {
-    "seasonId": "317366",
-    "mediaId": "481809738",
-    "title": "欢迎来龙餐馆",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/3208f441ea7b023e8ff3be4d1431cfd3ddfd26fa.png",
-    "url": "https://www.bilibili.com/bangumi/play/ss317366?theme=movie",
-    "type": "电影",
-    "badge": "大会员",
-    "total": 1,
-    "newEp": "2026-08-11上映",
-    "score": 9.8,
-    "follow": 200170,
-    "isFinish": true
-  },
-  {
-    "seasonId": "12579",
-    "mediaId": "69172",
-    "title": "超脱",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/f2c133ea9c3e58c72bfb363db3a68cfcd3f5a41f.jpg",
-    "url": "https://www.bilibili.com/bangumi/play/ss12579?theme=movie",
-    "type": "电影",
-    "badge": "大会员",
-    "total": 0,
-    "newEp": "2011-04-25上映",
-    "score": 9.8,
-    "follow": 820972,
-    "isFinish": true
-  },
-  {
-    "seasonId": "33039",
-    "mediaId": "28228427",
-    "title": "极限挑战 第1季",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/4818cb0854bab948631d0a23673fb0d973b80c54.jpg",
-    "url": "https://www.bilibili.com/bangumi/play/ss33039",
-    "type": "综艺",
-    "badge": "大会员",
-    "total": 12,
-    "newEp": "全12集",
-    "score": 9.8,
-    "follow": 728328,
-    "isFinish": true
-  },
-  {
-    "seasonId": "39557",
-    "mediaId": "28235250",
-    "title": "触不可及",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/8fe21e1756bda452675d928fc78b824f2b0cbb3a.png",
-    "url": "https://www.bilibili.com/bangumi/play/ss39557?theme=movie",
-    "type": "电影",
-    "badge": "大会员",
-    "total": 0,
-    "newEp": "2011-11-02上映",
-    "score": 9.9,
-    "follow": 704149,
-    "isFinish": true
-  },
-  {
-    "seasonId": "26976",
-    "mediaId": "26554126",
-    "title": "海蒂和爷爷",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/a38bc15f947f7d0c8981cff23d7633e0bc75569d.jpg",
-    "url": "https://www.bilibili.com/bangumi/play/ss26976?theme=movie",
+    "seasonId": "38512",
+    "mediaId": "28234199",
+    "title": "愤怒的小鸟",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/ec819d8fe4b66b385fca0690ea616ab6ee3e9806.png",
+    "url": "https://www.bilibili.com/bangumi/play/ss38512?theme=movie",
     "type": "电影",
     "badge": "大会员",
     "total": -1,
-    "newEp": "2015-12-10上映",
-    "score": 9.9,
-    "follow": 936059,
-    "isFinish": true
-  },
-  {
-    "seasonId": "46248",
-    "mediaId": "28338042",
-    "title": "心灵奇旅",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/99fd4d489b766c7fde6e7fe9bb80f7624cc7d9ab.jpg",
-    "url": "https://www.bilibili.com/bangumi/play/ss46248?theme=movie",
-    "type": "电影",
-    "badge": "大会员",
-    "total": 0,
-    "newEp": "2020-12-25上映",
-    "score": 9.9,
-    "follow": 351812,
-    "isFinish": true
-  },
-  {
-    "seasonId": "44516",
-    "mediaId": "28337970",
-    "title": "垫底辣妹",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/6ce3feaa79692758c6c617d99ed7b3e7b35f547a.png",
-    "url": "https://www.bilibili.com/bangumi/play/ss44516?theme=movie",
-    "type": "电影",
-    "badge": "独家",
-    "total": 1,
-    "newEp": "2015-05-01上映",
-    "score": 9.8,
-    "follow": 375402,
-    "isFinish": true
-  },
-  {
-    "seasonId": "46068",
-    "mediaId": "28337996",
-    "title": "阿凡达",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/c6ca165621568e59c77069cd52670eae5ce547a8.png",
-    "url": "https://www.bilibili.com/bangumi/play/ss46068?theme=movie",
-    "type": "电影",
-    "badge": "会员特价",
-    "total": 1,
-    "newEp": "2009-12-18上映",
-    "score": 9,
-    "follow": 83460,
-    "isFinish": true
-  },
-  {
-    "seasonId": "22366",
-    "mediaId": "29912",
-    "title": "民工",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/d259dc5852f50ff24a40eddff0d1769f198bdaff.jpg",
-    "url": "https://www.bilibili.com/bangumi/play/ss22366",
-    "type": "电视剧",
-    "badge": "",
-    "total": 20,
-    "newEp": "全20集",
+    "newEp": "2016-05-20上映",
     "score": 9.6,
-    "follow": 93464,
-    "isFinish": true
-  },
-  {
-    "seasonId": "28274",
-    "mediaId": "28221956",
-    "title": "肖申克的救赎",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/1a8e6a7405d631b399098e46c267d028e618bc75.jpg",
-    "url": "https://www.bilibili.com/bangumi/play/ss28274?theme=movie",
-    "type": "电影",
-    "badge": "大会员",
-    "total": 1,
-    "newEp": "1994-09-23上映",
-    "score": 9.9,
-    "follow": 1750621,
-    "isFinish": true
-  },
-  {
-    "seasonId": "213048",
-    "mediaId": "376979062",
-    "title": "超级马力欧银河大电影 ",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/206bf0d7d21d0725ffd4c7e386ef6cc30159379a.png",
-    "url": "https://www.bilibili.com/bangumi/play/ss213048?theme=movie",
-    "type": "电影",
-    "badge": "会员特价",
-    "total": 1,
-    "newEp": "2026-04-01上映",
-    "score": 9,
-    "follow": 42457,
-    "isFinish": true
-  },
-  {
-    "seasonId": "231879",
-    "mediaId": "396019839",
-    "title": "给阿嬷的情书",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/5c3d651d7f80346436fe5adec53b1901a7304e7b.png",
-    "url": "https://www.bilibili.com/bangumi/play/ss231879?theme=movie",
-    "type": "电影",
-    "badge": "大会员",
-    "total": 1,
-    "newEp": "2026-04-30上映",
-    "score": 9.8,
-    "follow": 186272,
-    "isFinish": true
-  },
-  {
-    "seasonId": "47918",
-    "mediaId": "21894584",
-    "title": "加菲猫家族",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/f4dbf78f0819771d12422bb61fd8874ec2b68b22.png",
-    "url": "https://www.bilibili.com/bangumi/play/ss47918?theme=movie",
-    "type": "电影",
-    "badge": "大会员",
-    "total": 1,
-    "newEp": "2024-06-01上映",
-    "score": 8.9,
-    "follow": 128997,
-    "isFinish": true
-  },
-  {
-    "seasonId": "33036",
-    "mediaId": "28228424",
-    "title": "霍比特人1：意外之旅",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/78bc01119566d78967a714f9ceed95d6808d3381.jpg",
-    "url": "https://www.bilibili.com/bangumi/play/ss33036?theme=movie",
-    "type": "电影",
-    "badge": "大会员",
-    "total": 1,
-    "newEp": "2012-11-28上映",
-    "score": 9.8,
-    "follow": 489478,
+    "follow": 155866,
     "isFinish": true
   },
   {
@@ -8781,7 +8375,413 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2017-05-05上映",
     "score": 9.8,
-    "follow": 315733,
+    "follow": 315793,
+    "isFinish": true
+  },
+  {
+    "seasonId": "32353",
+    "mediaId": "28227576",
+    "title": "查理和巧克力工厂",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/6ef45695b8b5926754cb40a013ee95d3e98e4c69.jpg",
+    "url": "https://www.bilibili.com/bangumi/play/ss32353?theme=movie",
+    "type": "电影",
+    "badge": "大会员",
+    "total": -1,
+    "newEp": "2005-07-15上映",
+    "score": 9.7,
+    "follow": 646445,
+    "isFinish": true
+  },
+  {
+    "seasonId": "42656",
+    "mediaId": "28339209",
+    "title": "小黄人大眼萌",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/0f2538b54d9570c21cce14915677db58e749a930.png",
+    "url": "https://www.bilibili.com/bangumi/play/ss42656?theme=movie",
+    "type": "电影",
+    "badge": "大会员",
+    "total": 1,
+    "newEp": "2015-09-13上映",
+    "score": 9.7,
+    "follow": 228401,
+    "isFinish": true
+  },
+  {
+    "seasonId": "370678",
+    "mediaId": "535367229",
+    "title": "单挑荒野：火之章",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/5d98497fde9919af3acaaac78d606ae76ad7a818.png",
+    "url": "https://www.bilibili.com/bangumi/play/ss370678",
+    "type": "纪录片",
+    "badge": "出品",
+    "total": 12,
+    "newEp": "更新至第4集",
+    "score": 9.9,
+    "follow": 3574275,
+    "isFinish": false
+  },
+  {
+    "seasonId": "287467",
+    "mediaId": "451936239",
+    "title": "守护解放西·传承季",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/a066b1900d076245dfec4edc390598b63af2517c.jpg",
+    "url": "https://www.bilibili.com/bangumi/play/ss287467",
+    "type": "纪录片",
+    "badge": "出品",
+    "total": 10,
+    "newEp": "更新至第5集",
+    "score": null,
+    "follow": 6612840,
+    "isFinish": false
+  },
+  {
+    "seasonId": "38042",
+    "mediaId": "28233722",
+    "title": "雪国列车",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/2acee3311d45796533327fbf5bc71110a98f18be.jpg",
+    "url": "https://www.bilibili.com/bangumi/play/ss38042?theme=movie",
+    "type": "电影",
+    "badge": "大会员",
+    "total": 0,
+    "newEp": "2014-03-17上映",
+    "score": 7.9,
+    "follow": 187246,
+    "isFinish": true
+  },
+  {
+    "seasonId": "33626",
+    "mediaId": "28229055",
+    "title": "三国演义",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/1d2eb8d863e3d0aa9d6557ae5b32764159953d8b.jpg",
+    "url": "https://www.bilibili.com/bangumi/play/ss33626",
+    "type": "电视剧",
+    "badge": "大会员",
+    "total": 84,
+    "newEp": "全84集",
+    "score": 9.9,
+    "follow": 2973072,
+    "isFinish": true
+  },
+  {
+    "seasonId": "46294",
+    "mediaId": "28337916",
+    "title": "无敌破坏王",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/75aa0b0d03b26c14c565612056add357ed874f7a.png",
+    "url": "https://www.bilibili.com/bangumi/play/ss46294?theme=movie",
+    "type": "电影",
+    "badge": "大会员",
+    "total": 1,
+    "newEp": "2012-11-02上映",
+    "score": 9.7,
+    "follow": 110065,
+    "isFinish": true
+  },
+  {
+    "seasonId": "46063",
+    "mediaId": "28359641",
+    "title": "寻梦环游记",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/6530a1ffa5ccf27c9c655bdbe8a210a7acffef54.png",
+    "url": "https://www.bilibili.com/bangumi/play/ss46063?theme=movie",
+    "type": "电影",
+    "badge": "会员特价",
+    "total": 1,
+    "newEp": "2017-11-22上映",
+    "score": 9.9,
+    "follow": 268947,
+    "isFinish": true
+  },
+  {
+    "seasonId": "33615",
+    "mediaId": "28229044",
+    "title": "绿皮书",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/99e62fe75cda9d99450df0460307a73d65cf1578.jpg",
+    "url": "https://www.bilibili.com/bangumi/play/ss33615?theme=movie",
+    "type": "电影",
+    "badge": "大会员",
+    "total": 1,
+    "newEp": "2019-03-01上映",
+    "score": 9.8,
+    "follow": 1314843,
+    "isFinish": true
+  },
+  {
+    "seasonId": "42100",
+    "mediaId": "28338482",
+    "title": "自杀专卖店",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/6b93d58e9d5dc436123b130acf911653757f4fc7.png",
+    "url": "https://www.bilibili.com/bangumi/play/ss42100?theme=movie",
+    "type": "电影",
+    "badge": "独家",
+    "total": 1,
+    "newEp": "2012-05-24上映",
+    "score": 8.9,
+    "follow": 418343,
+    "isFinish": true
+  },
+  {
+    "seasonId": "31857",
+    "mediaId": "28226999",
+    "title": "马达加斯加",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/6ad941e71ca979464d78fffdf3c470c368505205.jpg",
+    "url": "https://www.bilibili.com/bangumi/play/ss31857?theme=movie",
+    "type": "电影",
+    "badge": "大会员",
+    "total": 1,
+    "newEp": "2005-07-15上映",
+    "score": 9.6,
+    "follow": 372583,
+    "isFinish": true
+  },
+  {
+    "seasonId": "403386",
+    "mediaId": "568330694",
+    "title": "守护大三巴",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/92b93a847169053ccc98dd9f1e77d649b205c508.jpg",
+    "url": "https://www.bilibili.com/bangumi/play/ss403386",
+    "type": "纪录片",
+    "badge": "出品",
+    "total": 10,
+    "newEp": "即将开播",
+    "score": null,
+    "follow": 6755538,
+    "isFinish": false
+  },
+  {
+    "seasonId": "12417",
+    "mediaId": "42532",
+    "title": "斗牛",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/e2f8c0996159aeeb7de7b96efca58a35b7b3c99d.jpg",
+    "url": "https://www.bilibili.com/bangumi/play/ss12417?theme=movie",
+    "type": "电影",
+    "badge": "大会员",
+    "total": 0,
+    "newEp": "2009-09-11上映",
+    "score": 9.7,
+    "follow": 111660,
+    "isFinish": true
+  },
+  {
+    "seasonId": "89933",
+    "mediaId": "25389491",
+    "title": "长安的荔枝",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/86b3e3786899da2f81aaad96af3cfb74c3532e0b.png",
+    "url": "https://www.bilibili.com/bangumi/play/ss89933?theme=movie",
+    "type": "电影",
+    "badge": "大会员",
+    "total": 1,
+    "newEp": "2025-07-18上映",
+    "score": 9.4,
+    "follow": 231463,
+    "isFinish": true
+  },
+  {
+    "seasonId": "41555",
+    "mediaId": "28237264",
+    "title": "精灵旅社",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/00ea45b5969d46e9b1f8bdc283552bbe07ba09ef.png",
+    "url": "https://www.bilibili.com/bangumi/play/ss41555?theme=movie",
+    "type": "电影",
+    "badge": "会员特价",
+    "total": -1,
+    "newEp": "2013-11-01上映",
+    "score": 9.6,
+    "follow": 175719,
+    "isFinish": true
+  },
+  {
+    "seasonId": "25966",
+    "mediaId": "2089605",
+    "title": "夏洛特的网",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/a0a8af24ea092187df34cafa251c91316715dd63.jpg",
+    "url": "https://www.bilibili.com/bangumi/play/ss25966?theme=movie",
+    "type": "电影",
+    "badge": "大会员",
+    "total": 0,
+    "newEp": "2006-12-15上映",
+    "score": 9.8,
+    "follow": 248737,
+    "isFinish": true
+  },
+  {
+    "seasonId": "317366",
+    "mediaId": "481809738",
+    "title": "欢迎来龙餐馆",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/3208f441ea7b023e8ff3be4d1431cfd3ddfd26fa.png",
+    "url": "https://www.bilibili.com/bangumi/play/ss317366?theme=movie",
+    "type": "电影",
+    "badge": "大会员",
+    "total": 1,
+    "newEp": "2026-08-11上映",
+    "score": 9.8,
+    "follow": 206340,
+    "isFinish": true
+  },
+  {
+    "seasonId": "12579",
+    "mediaId": "69172",
+    "title": "超脱",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/f2c133ea9c3e58c72bfb363db3a68cfcd3f5a41f.jpg",
+    "url": "https://www.bilibili.com/bangumi/play/ss12579?theme=movie",
+    "type": "电影",
+    "badge": "大会员",
+    "total": 0,
+    "newEp": "2011-04-25上映",
+    "score": 9.8,
+    "follow": 821130,
+    "isFinish": true
+  },
+  {
+    "seasonId": "39557",
+    "mediaId": "28235250",
+    "title": "触不可及",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/8fe21e1756bda452675d928fc78b824f2b0cbb3a.png",
+    "url": "https://www.bilibili.com/bangumi/play/ss39557?theme=movie",
+    "type": "电影",
+    "badge": "大会员",
+    "total": 0,
+    "newEp": "2011-11-02上映",
+    "score": 9.9,
+    "follow": 704413,
+    "isFinish": true
+  },
+  {
+    "seasonId": "26976",
+    "mediaId": "26554126",
+    "title": "海蒂和爷爷",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/a38bc15f947f7d0c8981cff23d7633e0bc75569d.jpg",
+    "url": "https://www.bilibili.com/bangumi/play/ss26976?theme=movie",
+    "type": "电影",
+    "badge": "大会员",
+    "total": -1,
+    "newEp": "2015-12-10上映",
+    "score": 9.9,
+    "follow": 936268,
+    "isFinish": true
+  },
+  {
+    "seasonId": "46248",
+    "mediaId": "28338042",
+    "title": "心灵奇旅",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/99fd4d489b766c7fde6e7fe9bb80f7624cc7d9ab.jpg",
+    "url": "https://www.bilibili.com/bangumi/play/ss46248?theme=movie",
+    "type": "电影",
+    "badge": "大会员",
+    "total": 0,
+    "newEp": "2020-12-25上映",
+    "score": 9.9,
+    "follow": 352066,
+    "isFinish": true
+  },
+  {
+    "seasonId": "44516",
+    "mediaId": "28337970",
+    "title": "垫底辣妹",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/6ce3feaa79692758c6c617d99ed7b3e7b35f547a.png",
+    "url": "https://www.bilibili.com/bangumi/play/ss44516?theme=movie",
+    "type": "电影",
+    "badge": "独家",
+    "total": 1,
+    "newEp": "2015-05-01上映",
+    "score": 9.8,
+    "follow": 375619,
+    "isFinish": true
+  },
+  {
+    "seasonId": "46068",
+    "mediaId": "28337996",
+    "title": "阿凡达",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/c6ca165621568e59c77069cd52670eae5ce547a8.png",
+    "url": "https://www.bilibili.com/bangumi/play/ss46068?theme=movie",
+    "type": "电影",
+    "badge": "会员特价",
+    "total": 1,
+    "newEp": "2009-12-18上映",
+    "score": 9,
+    "follow": 83488,
+    "isFinish": true
+  },
+  {
+    "seasonId": "22366",
+    "mediaId": "29912",
+    "title": "民工",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/d259dc5852f50ff24a40eddff0d1769f198bdaff.jpg",
+    "url": "https://www.bilibili.com/bangumi/play/ss22366",
+    "type": "电视剧",
+    "badge": "",
+    "total": 20,
+    "newEp": "全20集",
+    "score": 9.6,
+    "follow": 93568,
+    "isFinish": true
+  },
+  {
+    "seasonId": "28274",
+    "mediaId": "28221956",
+    "title": "肖申克的救赎",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/1a8e6a7405d631b399098e46c267d028e618bc75.jpg",
+    "url": "https://www.bilibili.com/bangumi/play/ss28274?theme=movie",
+    "type": "电影",
+    "badge": "大会员",
+    "total": 1,
+    "newEp": "1994-09-23上映",
+    "score": 9.9,
+    "follow": 1750931,
+    "isFinish": true
+  },
+  {
+    "seasonId": "213048",
+    "mediaId": "376979062",
+    "title": "超级马力欧银河大电影 ",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/206bf0d7d21d0725ffd4c7e386ef6cc30159379a.png",
+    "url": "https://www.bilibili.com/bangumi/play/ss213048?theme=movie",
+    "type": "电影",
+    "badge": "会员特价",
+    "total": 1,
+    "newEp": "2026-04-01上映",
+    "score": 9,
+    "follow": 42539,
+    "isFinish": true
+  },
+  {
+    "seasonId": "231879",
+    "mediaId": "396019839",
+    "title": "给阿嬷的情书",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/5c3d651d7f80346436fe5adec53b1901a7304e7b.png",
+    "url": "https://www.bilibili.com/bangumi/play/ss231879?theme=movie",
+    "type": "电影",
+    "badge": "大会员",
+    "total": 1,
+    "newEp": "2026-04-30上映",
+    "score": 9.8,
+    "follow": 187264,
+    "isFinish": true
+  },
+  {
+    "seasonId": "47918",
+    "mediaId": "21894584",
+    "title": "加菲猫家族",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/f4dbf78f0819771d12422bb61fd8874ec2b68b22.png",
+    "url": "https://www.bilibili.com/bangumi/play/ss47918?theme=movie",
+    "type": "电影",
+    "badge": "大会员",
+    "total": 1,
+    "newEp": "2024-06-01上映",
+    "score": 8.9,
+    "follow": 129082,
+    "isFinish": true
+  },
+  {
+    "seasonId": "33036",
+    "mediaId": "28228424",
+    "title": "霍比特人1：意外之旅",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/78bc01119566d78967a714f9ceed95d6808d3381.jpg",
+    "url": "https://www.bilibili.com/bangumi/play/ss33036?theme=movie",
+    "type": "电影",
+    "badge": "大会员",
+    "total": 1,
+    "newEp": "2012-11-28上映",
+    "score": 9.8,
+    "follow": 489602,
     "isFinish": true
   },
   {
@@ -8795,7 +8795,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2019-02-05上映",
     "score": 9.4,
-    "follow": 492329,
+    "follow": 492385,
     "isFinish": true
   },
   {
@@ -8809,7 +8809,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2026-02-17上映",
     "score": 9.5,
-    "follow": 298654,
+    "follow": 299115,
     "isFinish": true
   },
   {
@@ -8823,7 +8823,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2024-07-16上映",
     "score": 9.2,
-    "follow": 318547,
+    "follow": 318658,
     "isFinish": true
   },
   {
@@ -8837,7 +8837,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2023-10-06上映",
     "score": 9.7,
-    "follow": 502781,
+    "follow": 502907,
     "isFinish": true
   },
   {
@@ -8851,7 +8851,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2007-09-21上映",
     "score": 9.7,
-    "follow": 463416,
+    "follow": 463428,
     "isFinish": true
   },
   {
@@ -8865,7 +8865,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2008-12-12上映",
     "score": 9.7,
-    "follow": 283245,
+    "follow": 283271,
     "isFinish": true
   },
   {
@@ -8879,7 +8879,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2004-09-08上映",
     "score": 9.9,
-    "follow": 751999,
+    "follow": 752121,
     "isFinish": true
   },
   {
@@ -8893,7 +8893,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 10,
     "newEp": "全10集",
     "score": null,
-    "follow": 6334293,
+    "follow": 6333819,
     "isFinish": true
   },
   {
@@ -8907,7 +8907,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": -1,
     "newEp": "2003-09-12上映",
     "score": 9.7,
-    "follow": 486566,
+    "follow": 486587,
     "isFinish": true
   },
   {
@@ -8921,7 +8921,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12集",
     "score": null,
-    "follow": 3388487,
+    "follow": 3388315,
     "isFinish": true
   },
   {
@@ -8935,7 +8935,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2017-07-27上映",
     "score": null,
-    "follow": 242062,
+    "follow": 242099,
     "isFinish": true
   },
   {
@@ -8949,7 +8949,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": -1,
     "newEp": "2009-09-16上映",
     "score": null,
-    "follow": 333258,
+    "follow": 333269,
     "isFinish": true
   },
   {
@@ -8963,7 +8963,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "全1集",
     "score": 9.7,
-    "follow": 181908,
+    "follow": 181909,
     "isFinish": true
   },
   {
@@ -8977,7 +8977,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": -1,
     "newEp": "2012-02-15上映",
     "score": 8.6,
-    "follow": 143098,
+    "follow": 143118,
     "isFinish": true
   },
   {
@@ -8991,7 +8991,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2023-07-21上映",
     "score": 9.6,
-    "follow": 412075,
+    "follow": 412334,
     "isFinish": true
   },
   {
@@ -9005,7 +9005,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 10,
     "newEp": "全10集",
     "score": null,
-    "follow": 5979996,
+    "follow": 5979653,
     "isFinish": true
   },
   {
@@ -9019,7 +9019,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 4,
     "newEp": "全4集",
     "score": 9.8,
-    "follow": 787423,
+    "follow": 787434,
     "isFinish": true
   },
   {
@@ -9033,7 +9033,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2020-02-07上映",
     "score": 6,
-    "follow": 58927,
+    "follow": 58947,
     "isFinish": true
   },
   {
@@ -9047,7 +9047,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 0,
     "newEp": "全1集",
     "score": null,
-    "follow": 8392369,
+    "follow": 8391617,
     "isFinish": true
   },
   {
@@ -9061,7 +9061,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2025-07-25上映",
     "score": 9.7,
-    "follow": 360168,
+    "follow": 360327,
     "isFinish": true
   },
   {
@@ -9075,7 +9075,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": -1,
     "newEp": "2004-09-16上映",
     "score": 9.7,
-    "follow": 74987,
+    "follow": 75012,
     "isFinish": true
   },
   {
@@ -9089,7 +9089,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2021-03-19上映",
     "score": 9.6,
-    "follow": 364592,
+    "follow": 364625,
     "isFinish": true
   },
   {
@@ -9107,20 +9107,6 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "isFinish": true
   },
   {
-    "seasonId": "47307",
-    "mediaId": "21202639",
-    "title": "神偷奶爸4",
-    "cover": "https://i0.hdslb.com/bfs/bangumi/image/e8b7d038264fe8a12db8de8a89155f2cd4d9ae6a.png",
-    "url": "https://www.bilibili.com/bangumi/play/ss47307?theme=movie",
-    "type": "电影",
-    "badge": "会员特价",
-    "total": 1,
-    "newEp": "2024-07-03上映",
-    "score": 9,
-    "follow": 99551,
-    "isFinish": true
-  },
-  {
     "seasonId": "46039",
     "mediaId": "28341146",
     "title": "神偷奶爸3",
@@ -9131,7 +9117,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2017-06-14上映",
     "score": 9.2,
-    "follow": 137048,
+    "follow": 137075,
     "isFinish": true
   },
   {
@@ -9145,7 +9131,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2010-07-09上映",
     "score": 9.8,
-    "follow": 202710,
+    "follow": 202771,
     "isFinish": true
   },
   {
@@ -9159,7 +9145,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2013-07-03上映",
     "score": 9.7,
-    "follow": 136545,
+    "follow": 136569,
     "isFinish": true
   },
   {
@@ -9173,7 +9159,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": -1,
     "newEp": "1992-02-01上映",
     "score": 9.8,
-    "follow": 34544,
+    "follow": 34553,
     "isFinish": true
   },
   {
@@ -9187,7 +9173,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 11,
     "newEp": "全11集",
     "score": 9.7,
-    "follow": 269351,
+    "follow": 269545,
     "isFinish": true
   },
   {
@@ -9201,7 +9187,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 25,
     "newEp": "全25集",
     "score": 9.9,
-    "follow": 1850261,
+    "follow": 1850658,
     "isFinish": true
   },
   {
@@ -9215,7 +9201,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 36,
     "newEp": "全36集",
     "score": 9.9,
-    "follow": 2512595,
+    "follow": 2512986,
     "isFinish": true
   },
   {
@@ -9229,7 +9215,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2003-05-23上映",
     "score": 9.5,
-    "follow": 77193,
+    "follow": 77224,
     "isFinish": true
   },
   {
@@ -9243,7 +9229,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 10,
     "newEp": "全10集",
     "score": null,
-    "follow": 5466079,
+    "follow": 5465791,
     "isFinish": true
   },
   {
@@ -9257,7 +9243,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2014-06-06上映",
     "score": 9.7,
-    "follow": 473817,
+    "follow": 473860,
     "isFinish": true
   },
   {
@@ -9271,7 +9257,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 11,
     "newEp": "全11集",
     "score": 9.6,
-    "follow": 1469703,
+    "follow": 1469694,
     "isFinish": true
   },
   {
@@ -9285,7 +9271,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2024-08-09上映",
     "score": null,
-    "follow": 93045,
+    "follow": 93057,
     "isFinish": true
   },
   {
@@ -9299,7 +9285,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2024-02-10上映",
     "score": 7.5,
-    "follow": 132614,
+    "follow": 132740,
     "isFinish": true
   },
   {
@@ -9313,7 +9299,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2024-06-21上映",
     "score": 9.8,
-    "follow": 213075,
+    "follow": 213222,
     "isFinish": true
   },
   {
@@ -9327,7 +9313,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 0,
     "newEp": "2015-06-19上映",
     "score": 9.8,
-    "follow": 239164,
+    "follow": 239297,
     "isFinish": true
   },
   {
@@ -9341,7 +9327,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2014-11-26上映",
     "score": 9.8,
-    "follow": 200752,
+    "follow": 200827,
     "isFinish": true
   },
   {
@@ -9369,7 +9355,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2020-12-31上映",
     "score": 8,
-    "follow": 460587,
+    "follow": 460597,
     "isFinish": true
   },
   {
@@ -9383,7 +9369,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2003-12-17上映",
     "score": 9.9,
-    "follow": 458412,
+    "follow": 458522,
     "isFinish": true
   },
   {
@@ -9397,7 +9383,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2002-12-18上映",
     "score": 9.9,
-    "follow": 442975,
+    "follow": 443109,
     "isFinish": true
   },
   {
@@ -9411,7 +9397,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2001-12-19上映",
     "score": 9.8,
-    "follow": 967175,
+    "follow": 967453,
     "isFinish": true
   },
   {
@@ -9425,7 +9411,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2004-12-23上映",
     "score": 9.9,
-    "follow": 913645,
+    "follow": 913784,
     "isFinish": true
   },
   {
@@ -9439,7 +9425,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": -1,
     "newEp": "2013-07-31上映",
     "score": 9.7,
-    "follow": 915771,
+    "follow": 915987,
     "isFinish": true
   },
   {
@@ -9453,7 +9439,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2013-08-30上映",
     "score": 9.7,
-    "follow": 758233,
+    "follow": 758382,
     "isFinish": true
   },
   {
@@ -9467,7 +9453,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2012-06-08上映",
     "score": 9.8,
-    "follow": 223494,
+    "follow": 223533,
     "isFinish": true
   },
   {
@@ -9481,7 +9467,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2009-01-01上映",
     "score": 9.6,
-    "follow": 205097,
+    "follow": 205126,
     "isFinish": true
   },
   {
@@ -9495,7 +9481,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": -1,
     "newEp": "2015-08-23上映",
     "score": 9.3,
-    "follow": 159738,
+    "follow": 159742,
     "isFinish": true
   },
   {
@@ -9509,7 +9495,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "1991-07-03上映",
     "score": 9.9,
-    "follow": 54809,
+    "follow": 54920,
     "isFinish": true
   },
   {
@@ -9523,7 +9509,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2008-06-06上映",
     "score": 9.9,
-    "follow": 102808,
+    "follow": 102930,
     "isFinish": true
   },
   {
@@ -9537,7 +9523,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2011-05-26上映",
     "score": 9.8,
-    "follow": 105316,
+    "follow": 105371,
     "isFinish": true
   },
   {
@@ -9551,7 +9537,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2016-01-29上映",
     "score": 9.6,
-    "follow": 144634,
+    "follow": 144685,
     "isFinish": true
   },
   {
@@ -9565,7 +9551,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 0,
     "newEp": "1994-07-06上映",
     "score": 9.8,
-    "follow": 1355075,
+    "follow": 1355235,
     "isFinish": true
   },
   {
@@ -9579,7 +9565,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2023-01-22上映",
     "score": 9.8,
-    "follow": 1593823,
+    "follow": 1594203,
     "isFinish": true
   },
   {
@@ -9593,7 +9579,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 0,
     "newEp": "1998-06-05上映",
     "score": 9.9,
-    "follow": 1268363,
+    "follow": 1268632,
     "isFinish": true
   },
   {
@@ -9607,7 +9593,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2010-09-01上映",
     "score": 9.9,
-    "follow": 1339811,
+    "follow": 1340080,
     "isFinish": true
   },
   {
@@ -9621,7 +9607,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2013-12-25上映",
     "score": 9.8,
-    "follow": 372326,
+    "follow": 372597,
     "isFinish": true
   },
   {
@@ -9635,7 +9621,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2007-02-14上映",
     "score": 9.6,
-    "follow": 111585,
+    "follow": 111621,
     "isFinish": true
   },
   {
@@ -9649,7 +9635,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 46,
     "newEp": "全46集",
     "score": 8.6,
-    "follow": 788138,
+    "follow": 788264,
     "isFinish": true
   },
   {
@@ -9663,7 +9649,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 11,
     "newEp": "全11集",
     "score": 9.8,
-    "follow": 500803,
+    "follow": 500992,
     "isFinish": true
   },
   {
@@ -9677,7 +9663,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "1999-01-07上映",
     "score": 9.8,
-    "follow": 81201,
+    "follow": 81213,
     "isFinish": true
   },
   {
@@ -9691,7 +9677,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12集",
     "score": 9.5,
-    "follow": 131710,
+    "follow": 131724,
     "isFinish": true
   },
   {
@@ -9705,7 +9691,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": -1,
     "newEp": "1984-10-26上映",
     "score": 9.6,
-    "follow": 379408,
+    "follow": 379468,
     "isFinish": true
   },
   {
@@ -9719,7 +9705,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2015-09-30上映",
     "score": 9.5,
-    "follow": 485483,
+    "follow": 485563,
     "isFinish": true
   },
   {
@@ -9733,7 +9719,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": -1,
     "newEp": "2011-03-11上映",
     "score": 9.8,
-    "follow": 351946,
+    "follow": 352009,
     "isFinish": true
   },
   {
@@ -9747,7 +9733,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2014-11-07上映",
     "score": 9.9,
-    "follow": 1748239,
+    "follow": 1748653,
     "isFinish": true
   },
   {
@@ -9761,7 +9747,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2024-02-10上映",
     "score": 9.5,
-    "follow": 601836,
+    "follow": 601895,
     "isFinish": true
   },
   {
@@ -9775,7 +9761,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2011-06-15上映",
     "score": null,
-    "follow": 257892,
+    "follow": 257909,
     "isFinish": true
   },
   {
@@ -9789,7 +9775,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12集",
     "score": 9.7,
-    "follow": 282364,
+    "follow": 282396,
     "isFinish": true
   },
   {
@@ -9803,7 +9789,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 12,
     "newEp": "全12集",
     "score": 9.8,
-    "follow": 361616,
+    "follow": 361659,
     "isFinish": true
   },
   {
@@ -9817,7 +9803,21 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 13,
     "newEp": "全13集",
     "score": 9.9,
-    "follow": 462667,
+    "follow": 462730,
+    "isFinish": true
+  },
+  {
+    "seasonId": "33039",
+    "mediaId": "28228427",
+    "title": "极限挑战 第1季",
+    "cover": "https://i0.hdslb.com/bfs/bangumi/image/4818cb0854bab948631d0a23673fb0d973b80c54.jpg",
+    "url": "https://www.bilibili.com/bangumi/play/ss33039",
+    "type": "综艺",
+    "badge": "大会员",
+    "total": 12,
+    "newEp": "全12集",
+    "score": 9.8,
+    "follow": 728434,
     "isFinish": true
   },
   {
@@ -9831,7 +9831,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 7,
     "newEp": "全7集",
     "score": 9.5,
-    "follow": 468154,
+    "follow": 468136,
     "isFinish": true
   },
   {
@@ -9845,7 +9845,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 7,
     "newEp": "全7集",
     "score": 9.5,
-    "follow": 875905,
+    "follow": 875938,
     "isFinish": true
   },
   {
@@ -9859,7 +9859,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 6,
     "newEp": "全6集",
     "score": 9.8,
-    "follow": 1476886,
+    "follow": 1477062,
     "isFinish": true
   },
   {
@@ -9873,7 +9873,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 24,
     "newEp": "全24集",
     "score": 9.7,
-    "follow": 250718,
+    "follow": 250785,
     "isFinish": true
   },
   {
@@ -9887,7 +9887,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 10,
     "newEp": "全10集",
     "score": 9.7,
-    "follow": 1118551,
+    "follow": 1118555,
     "isFinish": true
   },
   {
@@ -9901,7 +9901,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 10,
     "newEp": "全10集",
     "score": 9.9,
-    "follow": 822015,
+    "follow": 822525,
     "isFinish": true
   },
   {
@@ -9915,7 +9915,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": -1,
     "newEp": "2013-09-25上映",
     "score": 9.8,
-    "follow": 199153,
+    "follow": 199167,
     "isFinish": true
   },
   {
@@ -9929,7 +9929,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2010-12-16上映",
     "score": 9.9,
-    "follow": 2080212,
+    "follow": 2080243,
     "isFinish": true
   },
   {
@@ -9943,7 +9943,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "全1集",
     "score": 9.2,
-    "follow": 179491,
+    "follow": 179489,
     "isFinish": true
   },
   {
@@ -9957,7 +9957,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 10,
     "newEp": "全10集",
     "score": 9.2,
-    "follow": 1387476,
+    "follow": 1387520,
     "isFinish": true
   },
   {
@@ -9971,7 +9971,7 @@ export const BILIBILI_DRAMA: BilibiliBangumi[] = [
     "total": 1,
     "newEp": "2018-03-29上映",
     "score": 9.7,
-    "follow": 665933,
+    "follow": 666043,
     "isFinish": true
   }
 ];
