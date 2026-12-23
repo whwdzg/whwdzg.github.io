@@ -94,7 +94,7 @@
     "message": "62012",
     "lastError": {
       "message": "Bilibili 62012: 62012",
-      "at": "2026-12-22T01:28:49.372Z"
+      "at": "2026-12-22T23:56:03.173Z"
     }
   },
   "BV1euZqYyETM": {
@@ -105,11 +105,11 @@
     "pubdate": 1743324000,
     "duration": 2292,
     "aid": 114249988838609,
-    "view": 1087,
+    "view": 1089,
     "danmaku": 0,
     "stat": {
       "aid": 114249988838609,
-      "view": 1087,
+      "view": 1089,
       "danmaku": 0,
       "reply": 6,
       "favorite": 6,
@@ -145,7 +145,7 @@
     "message": "62012",
     "lastError": {
       "message": "Bilibili 62012: 62012",
-      "at": "2026-12-22T01:28:49.917Z"
+      "at": "2026-12-22T23:56:03.946Z"
     }
   },
   "BV1Y7qpYnEe9": {
@@ -153,7 +153,7 @@
     "message": "62012",
     "lastError": {
       "message": "Bilibili 62012: 62012",
-      "at": "2026-12-22T01:28:58.165Z"
+      "at": "2026-12-22T23:56:11.763Z"
     }
   },
   "BV1SD4ZeMEjM": {
@@ -191,7 +191,7 @@
     "message": "62012",
     "lastError": {
       "message": "Bilibili 62012: 62012",
-      "at": "2026-12-22T01:28:58.513Z"
+      "at": "2026-12-22T23:56:12.748Z"
     }
   },
   "BV1kv1LYPEgZ": {
@@ -199,7 +199,7 @@
     "message": "62012",
     "lastError": {
       "message": "Bilibili 62012: 62012",
-      "at": "2026-12-22T01:29:07.110Z"
+      "at": "2026-12-22T23:56:21.008Z"
     }
   },
   "BV1gJDqYpEHS": {
@@ -210,11 +210,11 @@
     "pubdate": 1731132274,
     "duration": 29,
     "aid": 113451477242465,
-    "view": 1061,
+    "view": 1063,
     "danmaku": 0,
     "stat": {
       "aid": 113451477242465,
-      "view": 1061,
+      "view": 1063,
       "danmaku": 0,
       "reply": 8,
       "favorite": 13,
@@ -240,19 +240,19 @@
     "pubdate": 1729416236,
     "duration": 20,
     "aid": 113339002786037,
-    "view": 243312,
+    "view": 243315,
     "danmaku": 54,
     "stat": {
       "aid": 113339002786037,
-      "view": 243312,
+      "view": 243315,
       "danmaku": 54,
       "reply": 688,
-      "favorite": 9580,
+      "favorite": 9581,
       "coin": 228,
       "share": 1660,
       "now_rank": 0,
       "his_rank": 0,
-      "like": 17601,
+      "like": 17602,
       "dislike": 0,
       "evaluation": "",
       "vt": 0
@@ -327,7 +327,7 @@
     "message": "稿件不可见",
     "lastError": {
       "message": "Bilibili 62002: 稿件不可见",
-      "at": "2026-12-22T01:29:10.179Z"
+      "at": "2026-12-22T23:56:24.049Z"
     }
   },
   "BV1dN4y1z76f": {
@@ -335,7 +335,7 @@
     "message": "稿件不可见",
     "lastError": {
       "message": "Bilibili 62002: 稿件不可见",
-      "at": "2026-12-22T01:29:15.712Z"
+      "at": "2026-12-22T23:56:29.583Z"
     }
   },
   "BV1bG4UeVErg": {
@@ -373,7 +373,7 @@
     "message": "稿件不可见",
     "lastError": {
       "message": "Bilibili 62002: 稿件不可见",
-      "at": "2026-12-22T01:29:18.786Z"
+      "at": "2026-12-22T23:56:32.629Z"
     }
   },
   "BV1ej411p7Tf": {
@@ -381,7 +381,7 @@
     "message": "稿件不可见",
     "lastError": {
       "message": "Bilibili 62002: 稿件不可见",
-      "at": "2026-12-22T01:29:24.326Z"
+      "at": "2026-12-22T23:56:38.181Z"
     }
   },
   "BV1XN411g7zw": {
@@ -389,7 +389,7 @@
     "message": "62012",
     "lastError": {
       "message": "Bilibili 62012: 62012",
-      "at": "2026-12-22T01:29:27.406Z"
+      "at": "2026-12-22T23:56:41.217Z"
     }
   },
   "BV1ph411M7rb": {
@@ -397,7 +397,7 @@
     "message": "稿件不可见",
     "lastError": {
       "message": "Bilibili 62002: 稿件不可见",
-      "at": "2026-12-22T01:29:34.285Z"
+      "at": "2026-12-22T23:56:48.103Z"
     }
   },
   "BV1DG41117FM": {
@@ -435,7 +435,7 @@
     "message": "稿件不可见",
     "lastError": {
       "message": "Bilibili 62002: 稿件不可见",
-      "at": "2026-12-22T01:29:36.580Z"
+      "at": "2026-12-22T23:56:50.333Z"
     }
   },
   "BV19u4y197xT": {
@@ -473,7 +473,7 @@
     "message": "稿件不可见",
     "lastError": {
       "message": "Bilibili 62002: 稿件不可见",
-      "at": "2026-12-22T01:29:42.900Z"
+      "at": "2026-12-22T23:56:56.678Z"
     }
   },
   "BV1tv4y1S7aH": {
@@ -481,7 +481,7 @@
     "message": "稿件不可见",
     "lastError": {
       "message": "Bilibili 62002: 稿件不可见",
-      "at": "2026-12-22T01:29:45.342Z"
+      "at": "2026-12-22T23:56:59.114Z"
     }
   },
   "BV1TG4y1o7MT": {
@@ -489,7 +489,7 @@
     "message": "稿件不可见",
     "lastError": {
       "message": "Bilibili 62002: 稿件不可见",
-      "at": "2026-12-22T01:29:51.491Z"
+      "at": "2026-12-22T23:57:05.271Z"
     }
   },
   "BV1Be411V7W2": {
@@ -497,7 +497,7 @@
     "message": "稿件不可见",
     "lastError": {
       "message": "Bilibili 62002: 稿件不可见",
-      "at": "2026-12-22T01:29:53.945Z"
+      "at": "2026-12-22T23:57:07.705Z"
     }
   },
   "BV1ZS4y1p7Gi": {
@@ -505,7 +505,7 @@
     "message": "稿件不可见",
     "lastError": {
       "message": "Bilibili 62002: 稿件不可见",
-      "at": "2026-12-22T01:30:00.278Z"
+      "at": "2026-12-22T23:57:14.063Z"
     }
   },
   "BV1TB4y1L77q": {
@@ -513,7 +513,7 @@
     "message": "62012",
     "lastError": {
       "message": "Bilibili 62012: 62012",
-      "at": "2026-12-22T01:30:02.667Z"
+      "at": "2026-12-22T23:57:16.513Z"
     }
   },
   "BV1LB4y1h7LV": {
@@ -521,7 +521,7 @@
     "message": "稿件不可见",
     "lastError": {
       "message": "Bilibili 62002: 稿件不可见",
-      "at": "2026-12-22T01:30:08.894Z"
+      "at": "2026-12-22T23:57:22.670Z"
     }
   },
   "BV1wY4y1q7N1": {
@@ -529,7 +529,7 @@
     "message": "62012",
     "lastError": {
       "message": "Bilibili 62012: 62012",
-      "at": "2026-12-22T01:30:11.288Z"
+      "at": "2026-12-22T23:57:25.097Z"
     }
   },
   "BV1K94y1f7nF": {
@@ -537,7 +537,7 @@
     "message": "62012",
     "lastError": {
       "message": "Bilibili 62012: 62012",
-      "at": "2026-12-22T01:30:17.499Z"
+      "at": "2026-12-22T23:57:31.358Z"
     }
   },
   "BV1SF411s7x3": {
@@ -545,7 +545,7 @@
     "message": "稿件不可见",
     "lastError": {
       "message": "Bilibili 62002: 稿件不可见",
-      "at": "2026-12-22T01:30:19.895Z"
+      "at": "2026-12-22T23:57:33.743Z"
     }
   },
   "BV1tY411G73J": {
@@ -553,7 +553,7 @@
     "message": "62012",
     "lastError": {
       "message": "Bilibili 62012: 62012",
-      "at": "2026-12-22T01:30:26.110Z"
+      "at": "2026-12-22T23:57:39.928Z"
     }
   },
   "BV17R4y1L7z7": {
@@ -561,7 +561,7 @@
     "message": "稿件不可见",
     "lastError": {
       "message": "Bilibili 62002: 稿件不可见",
-      "at": "2026-12-22T01:30:28.503Z"
+      "at": "2026-12-22T23:57:42.321Z"
     }
   },
   "BV1i3411i7fS": {
@@ -569,7 +569,7 @@
     "message": "稿件不可见",
     "lastError": {
       "message": "Bilibili 62002: 稿件不可见",
-      "at": "2026-12-22T01:30:34.716Z"
+      "at": "2026-12-22T23:57:48.507Z"
     }
   },
   "BV17w411R7m2": {
@@ -577,7 +577,7 @@
     "message": "稿件不可见",
     "lastError": {
       "message": "Bilibili 62002: 稿件不可见",
-      "at": "2026-12-22T01:30:37.122Z"
+      "at": "2026-12-22T23:57:50.914Z"
     }
   },
   "BV1Co4y1X7vc": {
@@ -585,7 +585,7 @@
     "message": "稿件不可见",
     "lastError": {
       "message": "Bilibili 62002: 稿件不可见",
-      "at": "2026-12-22T01:30:43.454Z"
+      "at": "2026-12-22T23:57:57.099Z"
     }
   },
   "BV16K4y1g7hZ": {
@@ -593,7 +593,7 @@
     "message": "稿件不可见",
     "lastError": {
       "message": "Bilibili 62002: 稿件不可见",
-      "at": "2026-12-22T01:30:45.891Z"
+      "at": "2026-12-22T23:57:59.480Z"
     }
   },
   "BV1f64y197cz": {
@@ -601,7 +601,7 @@
     "message": "稿件不可见",
     "lastError": {
       "message": "Bilibili 62002: 稿件不可见",
-      "at": "2026-12-22T01:30:52.057Z"
+      "at": "2026-12-22T23:58:05.794Z"
     }
   },
   "BV1gYsR6iEGe": {
@@ -612,11 +612,11 @@
     "pubdate": 1793215394,
     "duration": 17566,
     "aid": 117519985744770,
-    "view": 276,
+    "view": 279,
     "danmaku": 0,
     "stat": {
       "aid": 117519985744770,
-      "view": 276,
+      "view": 279,
       "danmaku": 0,
       "reply": 1,
       "favorite": 6,
@@ -691,11 +691,11 @@
     "pubdate": 1790354673,
     "duration": 25,
     "aid": 117332668062237,
-    "view": 4501,
+    "view": 4502,
     "danmaku": 27,
     "stat": {
       "aid": 117332668062237,
-      "view": 4501,
+      "view": 4502,
       "danmaku": 27,
       "reply": 10,
       "favorite": 46,
@@ -811,11 +811,11 @@
     "pubdate": 1789824633,
     "duration": 19,
     "aid": 117297939291718,
-    "view": 1766,
+    "view": 1768,
     "danmaku": 2,
     "stat": {
       "aid": 117297939291718,
-      "view": 1766,
+      "view": 1768,
       "danmaku": 2,
       "reply": 2,
       "favorite": 10,
@@ -823,7 +823,7 @@
       "share": 0,
       "now_rank": 0,
       "his_rank": 0,
-      "like": 63,
+      "like": 64,
       "dislike": 0,
       "evaluation": "",
       "vt": 0
@@ -871,11 +871,11 @@
     "pubdate": 1789824476,
     "duration": 24,
     "aid": 117297922512035,
-    "view": 333,
+    "view": 334,
     "danmaku": 0,
     "stat": {
       "aid": 117297922512035,
-      "view": 333,
+      "view": 334,
       "danmaku": 0,
       "reply": 0,
       "favorite": 4,
@@ -901,11 +901,11 @@
     "pubdate": 1789139448,
     "duration": 19,
     "aid": 117253026749802,
-    "view": 2298,
+    "view": 2299,
     "danmaku": 2,
     "stat": {
       "aid": 117253026749802,
-      "view": 2298,
+      "view": 2299,
       "danmaku": 2,
       "reply": 5,
       "favorite": 48,
@@ -1231,11 +1231,11 @@
     "pubdate": 1788625713,
     "duration": 14,
     "aid": 117219371520259,
-    "view": 952,
+    "view": 953,
     "danmaku": 0,
     "stat": {
       "aid": 117219371520259,
-      "view": 952,
+      "view": 953,
       "danmaku": 0,
       "reply": 3,
       "favorite": 6,
@@ -1351,11 +1351,11 @@
     "pubdate": 1767013026,
     "duration": 16,
     "aid": 115802955258001,
-    "view": 2868,
+    "view": 2869,
     "danmaku": 3,
     "stat": {
       "aid": 115802955258001,
-      "view": 2868,
+      "view": 2869,
       "danmaku": 3,
       "reply": 7,
       "favorite": 25,
@@ -2461,11 +2461,11 @@
     "pubdate": 1746947904,
     "duration": 29,
     "aid": 114487956869884,
-    "view": 5802,
+    "view": 5803,
     "danmaku": 11,
     "stat": {
       "aid": 114487956869884,
-      "view": 5802,
+      "view": 5803,
       "danmaku": 11,
       "reply": 8,
       "favorite": 38,
@@ -2491,11 +2491,11 @@
     "pubdate": 1746947288,
     "duration": 30,
     "aid": 114487923314794,
-    "view": 29024,
+    "view": 29025,
     "danmaku": 22,
     "stat": {
       "aid": 114487923314794,
-      "view": 29024,
+      "view": 29025,
       "danmaku": 22,
       "reply": 25,
       "favorite": 548,
@@ -2798,7 +2798,7 @@
       "view": 372930,
       "danmaku": 83,
       "reply": 326,
-      "favorite": 709,
+      "favorite": 708,
       "coin": 32,
       "share": 53,
       "now_rank": 0,
@@ -3031,11 +3031,11 @@
     "pubdate": 1740790120,
     "duration": 19,
     "aid": 114084414496039,
-    "view": 70858,
+    "view": 70860,
     "danmaku": 29,
     "stat": {
       "aid": 114084414496039,
-      "view": 70858,
+      "view": 70860,
       "danmaku": 29,
       "reply": 83,
       "favorite": 821,
@@ -3061,11 +3061,11 @@
     "pubdate": 1740789794,
     "duration": 33,
     "aid": 114084380942027,
-    "view": 16361,
+    "view": 16362,
     "danmaku": 14,
     "stat": {
       "aid": 114084380942027,
-      "view": 16361,
+      "view": 16362,
       "danmaku": 14,
       "reply": 64,
       "favorite": 221,
@@ -3121,11 +3121,11 @@
     "pubdate": 1740789341,
     "duration": 34,
     "aid": 114084347386855,
-    "view": 22516,
+    "view": 22520,
     "danmaku": 9,
     "stat": {
       "aid": 114084347386855,
-      "view": 22516,
+      "view": 22520,
       "danmaku": 9,
       "reply": 32,
       "favorite": 482,
@@ -4291,11 +4291,11 @@
     "pubdate": 1734247036,
     "duration": 25,
     "aid": 113655605629257,
-    "view": 9443,
+    "view": 9444,
     "danmaku": 7,
     "stat": {
       "aid": 113655605629257,
-      "view": 9443,
+      "view": 9444,
       "danmaku": 7,
       "reply": 35,
       "favorite": 91,
@@ -4321,11 +4321,11 @@
     "pubdate": 1734246399,
     "duration": 44,
     "aid": 113655555297938,
-    "view": 39523,
+    "view": 39526,
     "danmaku": 41,
     "stat": {
       "aid": 113655555297938,
-      "view": 39523,
+      "view": 39526,
       "danmaku": 41,
       "reply": 59,
       "favorite": 737,
@@ -4831,11 +4831,11 @@
     "pubdate": 1732274619,
     "duration": 13,
     "aid": 113526337182609,
-    "view": 99986,
+    "view": 99987,
     "danmaku": 11,
     "stat": {
       "aid": 113526337182609,
-      "view": 99986,
+      "view": 99987,
       "danmaku": 11,
       "reply": 53,
       "favorite": 55,
@@ -5281,11 +5281,11 @@
     "pubdate": 1729245409,
     "duration": 16,
     "aid": 113327812386737,
-    "view": 80762,
+    "view": 80763,
     "danmaku": 156,
     "stat": {
       "aid": 113327812386737,
-      "view": 80762,
+      "view": 80763,
       "danmaku": 156,
       "reply": 106,
       "favorite": 216,
@@ -5731,11 +5731,11 @@
     "pubdate": 1727442613,
     "duration": 38,
     "aid": 113209667228745,
-    "view": 473,
+    "view": 474,
     "danmaku": 0,
     "stat": {
       "aid": 113209667228745,
-      "view": 473,
+      "view": 474,
       "danmaku": 0,
       "reply": 3,
       "favorite": 1,
@@ -6991,11 +6991,11 @@
     "pubdate": 1796143745,
     "duration": 27,
     "aid": 117712068091425,
-    "view": 774,
+    "view": 779,
     "danmaku": 0,
     "stat": {
       "aid": 117712068091425,
-      "view": 774,
+      "view": 779,
       "danmaku": 0,
       "reply": 5,
       "favorite": 5,
@@ -7081,11 +7081,11 @@
     "pubdate": 1796135644,
     "duration": 17,
     "aid": 117711531218325,
-    "view": 183,
+    "view": 191,
     "danmaku": 0,
     "stat": {
       "aid": 117711531218325,
-      "view": 183,
+      "view": 191,
       "danmaku": 0,
       "reply": 0,
       "favorite": 5,
@@ -7093,7 +7093,7 @@
       "share": 1,
       "now_rank": 0,
       "his_rank": 0,
-      "like": 17,
+      "like": 18,
       "dislike": 0,
       "evaluation": "",
       "vt": 0
@@ -7231,11 +7231,11 @@
     "pubdate": 1796135550,
     "duration": 11,
     "aid": 117711531151704,
-    "view": 79,
+    "view": 80,
     "danmaku": 0,
     "stat": {
       "aid": 117711531151704,
-      "view": 79,
+      "view": 80,
       "danmaku": 0,
       "reply": 0,
       "favorite": 1,
@@ -7261,14 +7261,14 @@
     "pubdate": 1796135540,
     "duration": 22,
     "aid": 117711531220788,
-    "view": 147,
+    "view": 154,
     "danmaku": 0,
     "stat": {
       "aid": 117711531220788,
-      "view": 147,
+      "view": 154,
       "danmaku": 0,
       "reply": 0,
-      "favorite": 1,
+      "favorite": 2,
       "coin": 0,
       "share": 0,
       "now_rank": 0,
@@ -7291,11 +7291,11 @@
     "pubdate": 1796135548,
     "duration": 14,
     "aid": 117711531154787,
-    "view": 118,
+    "view": 119,
     "danmaku": 0,
     "stat": {
       "aid": 117711531154787,
-      "view": 118,
+      "view": 119,
       "danmaku": 0,
       "reply": 0,
       "favorite": 2,
@@ -7321,11 +7321,11 @@
     "pubdate": 1796135523,
     "duration": 13,
     "aid": 117711531153728,
-    "view": 95,
+    "view": 96,
     "danmaku": 0,
     "stat": {
       "aid": 117711531153728,
-      "view": 95,
+      "view": 96,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -7381,11 +7381,11 @@
     "pubdate": 1796135512,
     "duration": 20,
     "aid": 117711531284505,
-    "view": 687,
+    "view": 712,
     "danmaku": 1,
     "stat": {
       "aid": 117711531284505,
-      "view": 687,
+      "view": 712,
       "danmaku": 1,
       "reply": 1,
       "favorite": 7,
@@ -7441,11 +7441,11 @@
     "pubdate": 1796135499,
     "duration": 14,
     "aid": 117711531220517,
-    "view": 160,
+    "view": 186,
     "danmaku": 0,
     "stat": {
       "aid": 117711531220517,
-      "view": 160,
+      "view": 186,
       "danmaku": 0,
       "reply": 0,
       "favorite": 1,
@@ -7471,19 +7471,19 @@
     "pubdate": 1796135497,
     "duration": 22,
     "aid": 117711531348236,
-    "view": 115,
+    "view": 123,
     "danmaku": 0,
     "stat": {
       "aid": 117711531348236,
-      "view": 115,
+      "view": 123,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
       "coin": 0,
-      "share": 0,
+      "share": 1,
       "now_rank": 0,
       "his_rank": 0,
-      "like": 8,
+      "like": 9,
       "dislike": 0,
       "evaluation": "",
       "vt": 0
@@ -7531,11 +7531,11 @@
     "pubdate": 1796135439,
     "duration": 18,
     "aid": 117711514376923,
-    "view": 284,
+    "view": 288,
     "danmaku": 0,
     "stat": {
       "aid": 117711514376923,
-      "view": 284,
+      "view": 288,
       "danmaku": 0,
       "reply": 0,
       "favorite": 3,
@@ -7561,11 +7561,11 @@
     "pubdate": 1796135442,
     "duration": 28,
     "aid": 117711514377667,
-    "view": 78,
+    "view": 79,
     "danmaku": 0,
     "stat": {
       "aid": 117711514377667,
-      "view": 78,
+      "view": 79,
       "danmaku": 0,
       "reply": 0,
       "favorite": 1,
@@ -7591,11 +7591,11 @@
     "pubdate": 1796135428,
     "duration": 6,
     "aid": 117711514377702,
-    "view": 129,
+    "view": 132,
     "danmaku": 0,
     "stat": {
       "aid": 117711514377702,
-      "view": 129,
+      "view": 132,
       "danmaku": 0,
       "reply": 0,
       "favorite": 1,
@@ -7621,11 +7621,11 @@
     "pubdate": 1796135423,
     "duration": 27,
     "aid": 117711514443677,
-    "view": 116,
+    "view": 120,
     "danmaku": 0,
     "stat": {
       "aid": 117711514443677,
-      "view": 116,
+      "view": 120,
       "danmaku": 0,
       "reply": 0,
       "favorite": 3,
@@ -7651,11 +7651,11 @@
     "pubdate": 1796135412,
     "duration": 24,
     "aid": 117711514376886,
-    "view": 110,
+    "view": 111,
     "danmaku": 0,
     "stat": {
       "aid": 117711514376886,
-      "view": 110,
+      "view": 111,
       "danmaku": 0,
       "reply": 0,
       "favorite": 1,
@@ -7681,11 +7681,11 @@
     "pubdate": 1796135413,
     "duration": 9,
     "aid": 117711514441167,
-    "view": 257,
+    "view": 269,
     "danmaku": 0,
     "stat": {
       "aid": 117711514441167,
-      "view": 257,
+      "view": 269,
       "danmaku": 0,
       "reply": 0,
       "favorite": 5,
@@ -7711,11 +7711,11 @@
     "pubdate": 1796135382,
     "duration": 11,
     "aid": 117711514376360,
-    "view": 145,
+    "view": 147,
     "danmaku": 0,
     "stat": {
       "aid": 117711514376360,
-      "view": 145,
+      "view": 147,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -7741,11 +7741,11 @@
     "pubdate": 1796135366,
     "duration": 27,
     "aid": 117711514378127,
-    "view": 220,
+    "view": 231,
     "danmaku": 0,
     "stat": {
       "aid": 117711514378127,
-      "view": 220,
+      "view": 231,
       "danmaku": 0,
       "reply": 0,
       "favorite": 2,
@@ -7771,11 +7771,11 @@
     "pubdate": 1796135363,
     "duration": 22,
     "aid": 117711514376323,
-    "view": 72,
+    "view": 74,
     "danmaku": 0,
     "stat": {
       "aid": 117711514376323,
-      "view": 72,
+      "view": 74,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -7801,11 +7801,11 @@
     "pubdate": 1796135351,
     "duration": 25,
     "aid": 117711514376309,
-    "view": 160,
+    "view": 169,
     "danmaku": 0,
     "stat": {
       "aid": 117711514376309,
-      "view": 160,
+      "view": 169,
       "danmaku": 0,
       "reply": 0,
       "favorite": 5,
@@ -7831,11 +7831,11 @@
     "pubdate": 1796135338,
     "duration": 34,
     "aid": 117711514374492,
-    "view": 111,
+    "view": 112,
     "danmaku": 0,
     "stat": {
       "aid": 117711514374492,
-      "view": 111,
+      "view": 112,
       "danmaku": 0,
       "reply": 0,
       "favorite": 2,
@@ -7861,11 +7861,11 @@
     "pubdate": 1796135327,
     "duration": 82,
     "aid": 117711497599195,
-    "view": 197,
+    "view": 198,
     "danmaku": 0,
     "stat": {
       "aid": 117711497599195,
-      "view": 197,
+      "view": 198,
       "danmaku": 0,
       "reply": 0,
       "favorite": 2,
@@ -7891,11 +7891,11 @@
     "pubdate": 1796135313,
     "duration": 32,
     "aid": 117711514377792,
-    "view": 249,
+    "view": 260,
     "danmaku": 0,
     "stat": {
       "aid": 117711514377792,
-      "view": 249,
+      "view": 260,
       "danmaku": 0,
       "reply": 0,
       "favorite": 5,
@@ -7921,11 +7921,11 @@
     "pubdate": 1796135318,
     "duration": 5,
     "aid": 117711514441831,
-    "view": 163,
+    "view": 165,
     "danmaku": 0,
     "stat": {
       "aid": 117711514441831,
-      "view": 163,
+      "view": 165,
       "danmaku": 0,
       "reply": 1,
       "favorite": 6,
@@ -7933,7 +7933,7 @@
       "share": 1,
       "now_rank": 0,
       "his_rank": 0,
-      "like": 4,
+      "like": 3,
       "dislike": 0,
       "evaluation": "",
       "vt": 0
@@ -7951,11 +7951,11 @@
     "pubdate": 1796135268,
     "duration": 15,
     "aid": 117711514376756,
-    "view": 531,
+    "view": 553,
     "danmaku": 1,
     "stat": {
       "aid": 117711514376756,
-      "view": 531,
+      "view": 553,
       "danmaku": 1,
       "reply": 0,
       "favorite": 12,
@@ -7981,16 +7981,16 @@
     "pubdate": 1796135295,
     "duration": 17,
     "aid": 117711514374477,
-    "view": 2132,
+    "view": 2168,
     "danmaku": 0,
     "stat": {
       "aid": 117711514374477,
-      "view": 2132,
+      "view": 2168,
       "danmaku": 0,
       "reply": 1,
       "favorite": 18,
       "coin": 0,
-      "share": 1,
+      "share": 2,
       "now_rank": 0,
       "his_rank": 0,
       "like": 78,
@@ -8011,11 +8011,11 @@
     "pubdate": 1796135265,
     "duration": 20,
     "aid": 117711514374440,
-    "view": 92,
+    "view": 94,
     "danmaku": 0,
     "stat": {
       "aid": 117711514374440,
-      "view": 92,
+      "view": 94,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -8041,11 +8041,11 @@
     "pubdate": 1796135241,
     "duration": 18,
     "aid": 117711514443289,
-    "view": 264,
+    "view": 267,
     "danmaku": 0,
     "stat": {
       "aid": 117711514443289,
-      "view": 264,
+      "view": 267,
       "danmaku": 0,
       "reply": 0,
       "favorite": 2,
@@ -8071,11 +8071,11 @@
     "pubdate": 1796135236,
     "duration": 22,
     "aid": 117711514376205,
-    "view": 61,
+    "view": 64,
     "danmaku": 0,
     "stat": {
       "aid": 117711514376205,
-      "view": 61,
+      "view": 64,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -8101,19 +8101,19 @@
     "pubdate": 1796135229,
     "duration": 13,
     "aid": 117711497597427,
-    "view": 739,
+    "view": 745,
     "danmaku": 0,
     "stat": {
       "aid": 117711497597427,
-      "view": 739,
+      "view": 745,
       "danmaku": 0,
       "reply": 0,
-      "favorite": 10,
+      "favorite": 11,
       "coin": 0,
       "share": 0,
       "now_rank": 0,
       "his_rank": 0,
-      "like": 28,
+      "like": 29,
       "dislike": 0,
       "evaluation": "",
       "vt": 0
@@ -8131,11 +8131,11 @@
     "pubdate": 1796135228,
     "duration": 36,
     "aid": 117711497663976,
-    "view": 205,
+    "view": 213,
     "danmaku": 0,
     "stat": {
       "aid": 117711497663976,
-      "view": 205,
+      "view": 213,
       "danmaku": 0,
       "reply": 0,
       "favorite": 4,
@@ -8161,11 +8161,11 @@
     "pubdate": 1796135227,
     "duration": 27,
     "aid": 117711514377473,
-    "view": 74,
+    "view": 76,
     "danmaku": 0,
     "stat": {
       "aid": 117711514377473,
-      "view": 74,
+      "view": 76,
       "danmaku": 0,
       "reply": 0,
       "favorite": 2,
@@ -8191,11 +8191,11 @@
     "pubdate": 1796135203,
     "duration": 80,
     "aid": 117711497597220,
-    "view": 140,
+    "view": 141,
     "danmaku": 0,
     "stat": {
       "aid": 117711497597220,
-      "view": 140,
+      "view": 141,
       "danmaku": 0,
       "reply": 0,
       "favorite": 1,
@@ -8221,11 +8221,11 @@
     "pubdate": 1796135005,
     "duration": 21,
     "aid": 117711497663768,
-    "view": 119,
+    "view": 123,
     "danmaku": 0,
     "stat": {
       "aid": 117711497663768,
-      "view": 119,
+      "view": 123,
       "danmaku": 0,
       "reply": 0,
       "favorite": 1,
@@ -8251,11 +8251,11 @@
     "pubdate": 1796135005,
     "duration": 27,
     "aid": 117711497600287,
-    "view": 129,
+    "view": 137,
     "danmaku": 0,
     "stat": {
       "aid": 117711497600287,
-      "view": 129,
+      "view": 137,
       "danmaku": 0,
       "reply": 0,
       "favorite": 4,
@@ -8263,7 +8263,7 @@
       "share": 0,
       "now_rank": 0,
       "his_rank": 0,
-      "like": 7,
+      "like": 8,
       "dislike": 0,
       "evaluation": "",
       "vt": 0
@@ -8281,11 +8281,11 @@
     "pubdate": 1796134981,
     "duration": 11,
     "aid": 117711497599266,
-    "view": 856,
+    "view": 885,
     "danmaku": 0,
     "stat": {
       "aid": 117711497599266,
-      "view": 856,
+      "view": 885,
       "danmaku": 0,
       "reply": 0,
       "favorite": 10,
@@ -8311,11 +8311,11 @@
     "pubdate": 1796134957,
     "duration": 23,
     "aid": 117711480823762,
-    "view": 837,
+    "view": 840,
     "danmaku": 0,
     "stat": {
       "aid": 117711480823762,
-      "view": 837,
+      "view": 840,
       "danmaku": 0,
       "reply": 0,
       "favorite": 3,
@@ -8371,11 +8371,11 @@
     "pubdate": 1796134916,
     "duration": 26,
     "aid": 117711480823247,
-    "view": 1078,
+    "view": 1080,
     "danmaku": 0,
     "stat": {
       "aid": 117711480823247,
-      "view": 1078,
+      "view": 1080,
       "danmaku": 0,
       "reply": 0,
       "favorite": 7,
@@ -8401,11 +8401,11 @@
     "pubdate": 1796134915,
     "duration": 5,
     "aid": 117711480820192,
-    "view": 72,
+    "view": 78,
     "danmaku": 0,
     "stat": {
       "aid": 117711480820192,
-      "view": 72,
+      "view": 78,
       "danmaku": 0,
       "reply": 0,
       "favorite": 2,
@@ -8431,11 +8431,11 @@
     "pubdate": 1796134914,
     "duration": 18,
     "aid": 117711480821191,
-    "view": 739,
+    "view": 755,
     "danmaku": 0,
     "stat": {
       "aid": 117711480821191,
-      "view": 739,
+      "view": 755,
       "danmaku": 0,
       "reply": 2,
       "favorite": 2,
@@ -8461,11 +8461,11 @@
     "pubdate": 1796321965,
     "duration": 30,
     "aid": 117723744965996,
-    "view": 288,
+    "view": 293,
     "danmaku": 0,
     "stat": {
       "aid": 117723744965996,
-      "view": 288,
+      "view": 293,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -8491,11 +8491,11 @@
     "pubdate": 1796321952,
     "duration": 26,
     "aid": 117723744968540,
-    "view": 64,
+    "view": 66,
     "danmaku": 0,
     "stat": {
       "aid": 117723744968540,
-      "view": 64,
+      "view": 66,
       "danmaku": 0,
       "reply": 0,
       "favorite": 1,
@@ -8503,7 +8503,7 @@
       "share": 0,
       "now_rank": 0,
       "his_rank": 0,
-      "like": 2,
+      "like": 3,
       "dislike": 0,
       "evaluation": "",
       "vt": 0
@@ -8551,11 +8551,11 @@
     "pubdate": 1796321937,
     "duration": 31,
     "aid": 117723744966695,
-    "view": 49,
+    "view": 50,
     "danmaku": 0,
     "stat": {
       "aid": 117723744966695,
-      "view": 49,
+      "view": 50,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -8581,11 +8581,11 @@
     "pubdate": 1796321918,
     "duration": 15,
     "aid": 117723744965954,
-    "view": 47,
+    "view": 49,
     "danmaku": 0,
     "stat": {
       "aid": 117723744965954,
-      "view": 47,
+      "view": 49,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -8611,11 +8611,11 @@
     "pubdate": 1796321916,
     "duration": 54,
     "aid": 117723744966658,
-    "view": 107,
+    "view": 110,
     "danmaku": 0,
     "stat": {
       "aid": 117723744966658,
-      "view": 107,
+      "view": 110,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -8641,11 +8641,11 @@
     "pubdate": 1796321915,
     "duration": 76,
     "aid": 117723728191460,
-    "view": 68,
+    "view": 70,
     "danmaku": 0,
     "stat": {
       "aid": 117723728191460,
-      "view": 68,
+      "view": 70,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -8671,11 +8671,11 @@
     "pubdate": 1796321900,
     "duration": 20,
     "aid": 117723744967221,
-    "view": 22,
+    "view": 23,
     "danmaku": 0,
     "stat": {
       "aid": 117723744967221,
-      "view": 22,
+      "view": 23,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -8731,16 +8731,16 @@
     "pubdate": 1796321847,
     "duration": 43,
     "aid": 117723728253395,
-    "view": 94,
+    "view": 96,
     "danmaku": 0,
     "stat": {
       "aid": 117723728253395,
-      "view": 94,
+      "view": 96,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
       "coin": 0,
-      "share": 0,
+      "share": 1,
       "now_rank": 0,
       "his_rank": 0,
       "like": 1,
@@ -8761,11 +8761,11 @@
     "pubdate": 1796321837,
     "duration": 42,
     "aid": 117723728255173,
-    "view": 336,
+    "view": 350,
     "danmaku": 0,
     "stat": {
       "aid": 117723728255173,
-      "view": 336,
+      "view": 350,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -8911,11 +8911,11 @@
     "pubdate": 1796321760,
     "duration": 35,
     "aid": 117723728256612,
-    "view": 78,
+    "view": 81,
     "danmaku": 0,
     "stat": {
       "aid": 117723728256612,
-      "view": 78,
+      "view": 81,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -8941,11 +8941,11 @@
     "pubdate": 1796321719,
     "duration": 13,
     "aid": 117723728190064,
-    "view": 432,
+    "view": 455,
     "danmaku": 0,
     "stat": {
       "aid": 117723728190064,
-      "view": 432,
+      "view": 455,
       "danmaku": 0,
       "reply": 3,
       "favorite": 0,
@@ -8971,11 +8971,11 @@
     "pubdate": 1796321712,
     "duration": 43,
     "aid": 117723728320590,
-    "view": 411,
+    "view": 423,
     "danmaku": 0,
     "stat": {
       "aid": 117723728320590,
-      "view": 411,
+      "view": 423,
       "danmaku": 0,
       "reply": 0,
       "favorite": 3,
@@ -9001,11 +9001,11 @@
     "pubdate": 1796321712,
     "duration": 60,
     "aid": 117723728191270,
-    "view": 100,
+    "view": 101,
     "danmaku": 0,
     "stat": {
       "aid": 117723728191270,
-      "view": 100,
+      "view": 101,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -9031,11 +9031,11 @@
     "pubdate": 1796321684,
     "duration": 29,
     "aid": 117723728187711,
-    "view": 179,
+    "view": 180,
     "danmaku": 0,
     "stat": {
       "aid": 117723728187711,
-      "view": 179,
+      "view": 180,
       "danmaku": 0,
       "reply": 0,
       "favorite": 1,
@@ -9091,11 +9091,11 @@
     "pubdate": 1796321596,
     "duration": 20,
     "aid": 117723711479545,
-    "view": 46,
+    "view": 51,
     "danmaku": 0,
     "stat": {
       "aid": 117723711479545,
-      "view": 46,
+      "view": 51,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -9121,11 +9121,11 @@
     "pubdate": 1796321585,
     "duration": 18,
     "aid": 117723711413993,
-    "view": 37,
+    "view": 38,
     "danmaku": 0,
     "stat": {
       "aid": 117723711413993,
-      "view": 37,
+      "view": 38,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -9211,11 +9211,11 @@
     "pubdate": 1796321561,
     "duration": 17,
     "aid": 117723711412700,
-    "view": 20,
+    "view": 21,
     "danmaku": 0,
     "stat": {
       "aid": 117723711412700,
-      "view": 20,
+      "view": 21,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -9241,11 +9241,11 @@
     "pubdate": 1796321513,
     "duration": 17,
     "aid": 117723711411646,
-    "view": 22,
+    "view": 23,
     "danmaku": 0,
     "stat": {
       "aid": 117723711411646,
-      "view": 22,
+      "view": 23,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -9271,11 +9271,11 @@
     "pubdate": 1796321488,
     "duration": 18,
     "aid": 117723711479719,
-    "view": 33,
+    "view": 34,
     "danmaku": 0,
     "stat": {
       "aid": 117723711479719,
-      "view": 33,
+      "view": 34,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -9331,11 +9331,11 @@
     "pubdate": 1796321479,
     "duration": 56,
     "aid": 117723711414097,
-    "view": 81,
+    "view": 82,
     "danmaku": 0,
     "stat": {
       "aid": 117723711414097,
-      "view": 81,
+      "view": 82,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -9421,11 +9421,11 @@
     "pubdate": 1796321438,
     "duration": 45,
     "aid": 117723711411522,
-    "view": 124,
+    "view": 126,
     "danmaku": 0,
     "stat": {
       "aid": 117723711411522,
-      "view": 124,
+      "view": 126,
       "danmaku": 0,
       "reply": 0,
       "favorite": 1,
@@ -9451,11 +9451,11 @@
     "pubdate": 1796321440,
     "duration": 26,
     "aid": 117723711479134,
-    "view": 41,
+    "view": 42,
     "danmaku": 0,
     "stat": {
       "aid": 117723711479134,
-      "view": 41,
+      "view": 42,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -9481,11 +9481,11 @@
     "pubdate": 1796321434,
     "duration": 14,
     "aid": 117723711411571,
-    "view": 23,
+    "view": 24,
     "danmaku": 0,
     "stat": {
       "aid": 117723711411571,
-      "view": 23,
+      "view": 24,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -9541,11 +9541,11 @@
     "pubdate": 1796321388,
     "duration": 20,
     "aid": 117723711410485,
-    "view": 101,
+    "view": 104,
     "danmaku": 0,
     "stat": {
       "aid": 117723711410485,
-      "view": 101,
+      "view": 104,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -9571,11 +9571,11 @@
     "pubdate": 1796321386,
     "duration": 34,
     "aid": 117723711411486,
-    "view": 279,
+    "view": 281,
     "danmaku": 0,
     "stat": {
       "aid": 117723711411486,
-      "view": 279,
+      "view": 281,
       "danmaku": 0,
       "reply": 0,
       "favorite": 1,
@@ -9631,11 +9631,11 @@
     "pubdate": 1796321367,
     "duration": 14,
     "aid": 117723711412520,
-    "view": 26,
+    "view": 27,
     "danmaku": 0,
     "stat": {
       "aid": 117723711412520,
-      "view": 26,
+      "view": 27,
       "danmaku": 0,
       "reply": 0,
       "favorite": 1,
@@ -9721,11 +9721,11 @@
     "pubdate": 1796321348,
     "duration": 46,
     "aid": 117723694636992,
-    "view": 286,
+    "view": 292,
     "danmaku": 0,
     "stat": {
       "aid": 117723694636992,
-      "view": 286,
+      "view": 292,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -9871,11 +9871,11 @@
     "pubdate": 1796321243,
     "duration": 27,
     "aid": 117723694636689,
-    "view": 22,
+    "view": 23,
     "danmaku": 0,
     "stat": {
       "aid": 117723694636689,
-      "view": 22,
+      "view": 23,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -9901,11 +9901,11 @@
     "pubdate": 1796321230,
     "duration": 14,
     "aid": 117723694635685,
-    "view": 38,
+    "view": 39,
     "danmaku": 0,
     "stat": {
       "aid": 117723694635685,
-      "view": 38,
+      "view": 39,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -9931,11 +9931,11 @@
     "pubdate": 1796321207,
     "duration": 9,
     "aid": 117723694635163,
-    "view": 1165,
+    "view": 1193,
     "danmaku": 0,
     "stat": {
       "aid": 117723694635163,
-      "view": 1165,
+      "view": 1193,
       "danmaku": 0,
       "reply": 10,
       "favorite": 2,
@@ -10051,11 +10051,11 @@
     "pubdate": 1796231103,
     "duration": 13,
     "aid": 117717789120918,
-    "view": 22,
+    "view": 23,
     "danmaku": 0,
     "stat": {
       "aid": 117717789120918,
-      "view": 22,
+      "view": 23,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -10171,11 +10171,11 @@
     "pubdate": 1796231069,
     "duration": 6,
     "aid": 117717789055106,
-    "view": 249,
+    "view": 252,
     "danmaku": 0,
     "stat": {
       "aid": 117717789055106,
-      "view": 249,
+      "view": 252,
       "danmaku": 0,
       "reply": 2,
       "favorite": 3,
@@ -10261,11 +10261,11 @@
     "pubdate": 1796231047,
     "duration": 60,
     "aid": 117717772278225,
-    "view": 130,
+    "view": 131,
     "danmaku": 0,
     "stat": {
       "aid": 117717772278225,
-      "view": 130,
+      "view": 131,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -10441,11 +10441,11 @@
     "pubdate": 1796230947,
     "duration": 23,
     "aid": 117717772343487,
-    "view": 58,
+    "view": 59,
     "danmaku": 0,
     "stat": {
       "aid": 117717772343487,
-      "view": 58,
+      "view": 59,
       "danmaku": 0,
       "reply": 1,
       "favorite": 0,
@@ -10531,11 +10531,11 @@
     "pubdate": 1796230889,
     "duration": 19,
     "aid": 117717772276135,
-    "view": 16,
+    "view": 17,
     "danmaku": 0,
     "stat": {
       "aid": 117717772276135,
-      "view": 16,
+      "view": 17,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -10621,11 +10621,11 @@
     "pubdate": 1796230852,
     "duration": 27,
     "aid": 117717772345156,
-    "view": 25,
+    "view": 27,
     "danmaku": 0,
     "stat": {
       "aid": 117717772345156,
-      "view": 25,
+      "view": 27,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -10651,11 +10651,11 @@
     "pubdate": 1796230823,
     "duration": 24,
     "aid": 117717772277862,
-    "view": 687,
+    "view": 701,
     "danmaku": 0,
     "stat": {
       "aid": 117717772277862,
-      "view": 687,
+      "view": 701,
       "danmaku": 0,
       "reply": 3,
       "favorite": 1,
@@ -10663,7 +10663,7 @@
       "share": 1,
       "now_rank": 0,
       "his_rank": 0,
-      "like": 3,
+      "like": 4,
       "dislike": 0,
       "evaluation": "",
       "vt": 0
@@ -10681,11 +10681,11 @@
     "pubdate": 1796230818,
     "duration": 24,
     "aid": 117717772275995,
-    "view": 52,
+    "view": 53,
     "danmaku": 0,
     "stat": {
       "aid": 117717772275995,
-      "view": 52,
+      "view": 53,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -10741,11 +10741,11 @@
     "pubdate": 1796230804,
     "duration": 9,
     "aid": 117717772278131,
-    "view": 25,
+    "view": 26,
     "danmaku": 0,
     "stat": {
       "aid": 117717772278131,
-      "view": 25,
+      "view": 26,
       "danmaku": 0,
       "reply": 0,
       "favorite": 1,
@@ -10831,14 +10831,14 @@
     "pubdate": 1796230717,
     "duration": 158,
     "aid": 117717755567728,
-    "view": 557,
+    "view": 568,
     "danmaku": 0,
     "stat": {
       "aid": 117717755567728,
-      "view": 557,
+      "view": 568,
       "danmaku": 0,
       "reply": 0,
-      "favorite": 11,
+      "favorite": 12,
       "coin": 0,
       "share": 1,
       "now_rank": 0,
@@ -10861,11 +10861,11 @@
     "pubdate": 1796230712,
     "duration": 35,
     "aid": 117717755502307,
-    "view": 19,
+    "view": 20,
     "danmaku": 0,
     "stat": {
       "aid": 117717755502307,
-      "view": 19,
+      "view": 20,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -10891,11 +10891,11 @@
     "pubdate": 1796230706,
     "duration": 45,
     "aid": 117717755498905,
-    "view": 22,
+    "view": 23,
     "danmaku": 0,
     "stat": {
       "aid": 117717755498905,
-      "view": 22,
+      "view": 23,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -10981,19 +10981,19 @@
     "pubdate": 1796230650,
     "duration": 39,
     "aid": 117717755501195,
-    "view": 2566,
+    "view": 2627,
     "danmaku": 1,
     "stat": {
       "aid": 117717755501195,
-      "view": 2566,
+      "view": 2627,
       "danmaku": 1,
       "reply": 13,
-      "favorite": 10,
+      "favorite": 11,
       "coin": 1,
       "share": 24,
       "now_rank": 0,
       "his_rank": 0,
-      "like": 33,
+      "like": 34,
       "dislike": 0,
       "evaluation": "",
       "vt": 0
@@ -11011,11 +11011,11 @@
     "pubdate": 1796230664,
     "duration": 14,
     "aid": 117717755566294,
-    "view": 80,
+    "view": 81,
     "danmaku": 0,
     "stat": {
       "aid": 117717755566294,
-      "view": 80,
+      "view": 81,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -11371,16 +11371,16 @@
     "pubdate": 1796408837,
     "duration": 71,
     "aid": 117729432441185,
-    "view": 2212,
+    "view": 2275,
     "danmaku": 0,
     "stat": {
       "aid": 117729432441185,
-      "view": 2212,
+      "view": 2275,
       "danmaku": 0,
       "reply": 14,
       "favorite": 9,
       "coin": 1,
-      "share": 16,
+      "share": 17,
       "now_rank": 0,
       "his_rank": 0,
       "like": 34,
@@ -11401,11 +11401,11 @@
     "pubdate": 1796408782,
     "duration": 36,
     "aid": 117729432444217,
-    "view": 140,
+    "view": 142,
     "danmaku": 0,
     "stat": {
       "aid": 117729432444217,
-      "view": 140,
+      "view": 142,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -11431,11 +11431,11 @@
     "pubdate": 1796408730,
     "duration": 34,
     "aid": 117729432508971,
-    "view": 149,
+    "view": 151,
     "danmaku": 0,
     "stat": {
       "aid": 117729432508971,
-      "view": 149,
+      "view": 151,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -11491,11 +11491,11 @@
     "pubdate": 1796408578,
     "duration": 19,
     "aid": 117729415666128,
-    "view": 1123,
+    "view": 1129,
     "danmaku": 0,
     "stat": {
       "aid": 117729415666128,
-      "view": 1123,
+      "view": 1129,
       "danmaku": 0,
       "reply": 7,
       "favorite": 15,
@@ -11521,11 +11521,11 @@
     "pubdate": 1796487516,
     "duration": 25,
     "aid": 117734599889180,
-    "view": 1885,
+    "view": 1939,
     "danmaku": 0,
     "stat": {
       "aid": 117734599889180,
-      "view": 1885,
+      "view": 1939,
       "danmaku": 0,
       "reply": 2,
       "favorite": 12,
@@ -11551,11 +11551,11 @@
     "pubdate": 1796576547,
     "duration": 21,
     "aid": 117740421517781,
-    "view": 141,
+    "view": 146,
     "danmaku": 0,
     "stat": {
       "aid": 117740421517781,
-      "view": 141,
+      "view": 146,
       "danmaku": 0,
       "reply": 0,
       "favorite": 1,
@@ -11581,11 +11581,11 @@
     "pubdate": 1796576487,
     "duration": 31,
     "aid": 117740421520801,
-    "view": 408,
+    "view": 423,
     "danmaku": 0,
     "stat": {
       "aid": 117740421520801,
-      "view": 408,
+      "view": 423,
       "danmaku": 0,
       "reply": 1,
       "favorite": 4,
@@ -11611,11 +11611,11 @@
     "pubdate": 1796487581,
     "duration": 11566,
     "aid": 117734532777537,
-    "view": 22,
+    "view": 23,
     "danmaku": 0,
     "stat": {
       "aid": 117734532777537,
-      "view": 22,
+      "view": 23,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -11641,11 +11641,11 @@
     "pubdate": 1796486736,
     "duration": 1336,
     "aid": 117734516064732,
-    "view": 11,
+    "view": 12,
     "danmaku": 0,
     "stat": {
       "aid": 117734516064732,
-      "view": 11,
+      "view": 12,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -11865,11 +11865,11 @@
     "pubdate": 1797080747,
     "duration": 7,
     "aid": 117773455924896,
-    "view": 87,
+    "view": 89,
     "danmaku": 0,
     "stat": {
       "aid": 117773455924896,
-      "view": 87,
+      "view": 89,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -11895,19 +11895,19 @@
     "pubdate": 1797080472,
     "duration": 29,
     "aid": 117773455923793,
-    "view": 1240,
+    "view": 1277,
     "danmaku": 0,
     "stat": {
       "aid": 117773455923793,
-      "view": 1240,
+      "view": 1277,
       "danmaku": 0,
       "reply": 1,
-      "favorite": 29,
+      "favorite": 31,
       "coin": 0,
       "share": 5,
       "now_rank": 0,
       "his_rank": 0,
-      "like": 56,
+      "like": 58,
       "dislike": 0,
       "evaluation": "",
       "vt": 0
@@ -11925,19 +11925,19 @@
     "pubdate": 1797080455,
     "duration": 19,
     "aid": 117773455988804,
-    "view": 640,
+    "view": 665,
     "danmaku": 0,
     "stat": {
       "aid": 117773455988804,
-      "view": 640,
+      "view": 665,
       "danmaku": 0,
-      "reply": 4,
-      "favorite": 8,
+      "reply": 5,
+      "favorite": 9,
       "coin": 1,
       "share": 2,
       "now_rank": 0,
       "his_rank": 0,
-      "like": 24,
+      "like": 25,
       "dislike": 0,
       "evaluation": "",
       "vt": 0
@@ -11955,11 +11955,11 @@
     "pubdate": 1797695677,
     "duration": 50,
     "aid": 117813771573325,
-    "view": 39,
+    "view": 42,
     "danmaku": 0,
     "stat": {
       "aid": 117813771573325,
-      "view": 39,
+      "view": 42,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -12015,11 +12015,11 @@
     "pubdate": 1797695642,
     "duration": 17,
     "aid": 117813771507509,
-    "view": 9,
+    "view": 10,
     "danmaku": 0,
     "stat": {
       "aid": 117813771507509,
-      "view": 9,
+      "view": 10,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -12045,11 +12045,11 @@
     "pubdate": 1797695623,
     "duration": 7,
     "aid": 117813771505752,
-    "view": 15,
+    "view": 16,
     "danmaku": 0,
     "stat": {
       "aid": 117813771505752,
-      "view": 15,
+      "view": 16,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,
@@ -12075,19 +12075,19 @@
     "pubdate": 1797695529,
     "duration": 17,
     "aid": 117813754859708,
-    "view": 961,
+    "view": 1045,
     "danmaku": 0,
     "stat": {
       "aid": 117813754859708,
-      "view": 961,
+      "view": 1045,
       "danmaku": 0,
       "reply": 3,
-      "favorite": 10,
+      "favorite": 12,
       "coin": 0,
       "share": 1,
       "now_rank": 0,
       "his_rank": 0,
-      "like": 39,
+      "like": 45,
       "dislike": 0,
       "evaluation": "",
       "vt": 0
@@ -12105,11 +12105,11 @@
     "pubdate": 1797695531,
     "duration": 40,
     "aid": 117813754732507,
-    "view": 249,
+    "view": 284,
     "danmaku": 0,
     "stat": {
       "aid": 117813754732507,
-      "view": 249,
+      "view": 284,
       "danmaku": 0,
       "reply": 0,
       "favorite": 3,
@@ -12117,7 +12117,7 @@
       "share": 1,
       "now_rank": 0,
       "his_rank": 0,
-      "like": 16,
+      "like": 17,
       "dislike": 0,
       "evaluation": "",
       "vt": 0
@@ -12135,19 +12135,19 @@
     "pubdate": 1797695488,
     "duration": 16,
     "aid": 117813754732232,
-    "view": 112,
+    "view": 132,
     "danmaku": 0,
     "stat": {
       "aid": 117813754732232,
-      "view": 112,
+      "view": 132,
       "danmaku": 0,
       "reply": 1,
-      "favorite": 0,
+      "favorite": 1,
       "coin": 0,
       "share": 0,
       "now_rank": 0,
       "his_rank": 0,
-      "like": 6,
+      "like": 7,
       "dislike": 0,
       "evaluation": "",
       "vt": 0
@@ -12165,11 +12165,11 @@
     "pubdate": 1797694221,
     "duration": 14478,
     "aid": 117813603729417,
-    "view": 32,
+    "view": 33,
     "danmaku": 0,
     "stat": {
       "aid": 117813603729417,
-      "view": 32,
+      "view": 33,
       "danmaku": 0,
       "reply": 0,
       "favorite": 0,

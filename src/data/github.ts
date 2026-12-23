@@ -47,7 +47,7 @@ export interface GithubProfileSnapshot {
   };
 }
 
-export const GITHUB_SYNCED_AT = "2026-12-22T01:23:05.477Z";
+export const GITHUB_SYNCED_AT = "2026-12-22T23:49:20.824Z";
 
 export const GITHUB_PROFILE: GithubProfileSnapshot = {
   "avatar": "https://avatars.githubusercontent.com/u/91038761?v=4",
@@ -56,13 +56,13 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
   "bio": "Just nobody.",
   "followers": 4,
   "following": 13,
-  "publicRepos": 17,
+  "publicRepos": 16,
   "totalStars": 15,
   "joined": "2021-09-20T01:30:29Z",
   "location": "Shanghai",
   "blog": "whwdzg.github.io",
   "contributions": {
-    "total": 431,
+    "total": 439,
     "weeks": [
       {
         "days": [
@@ -380,8 +380,8 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
         "days": [
           {
             "date": "2026-02-15",
-            "count": 2,
-            "color": "#9be9a8"
+            "count": 0,
+            "color": "#ebedf0"
           },
           {
             "date": "2026-02-16",
@@ -497,8 +497,8 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
         "days": [
           {
             "date": "2026-03-08",
-            "count": 3,
-            "color": "#9be9a8"
+            "count": 0,
+            "color": "#ebedf0"
           },
           {
             "date": "2026-03-09",
@@ -1375,7 +1375,7 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
           },
           {
             "date": "2026-08-13",
-            "count": 33,
+            "count": 31,
             "color": "#216e39"
           },
           {
@@ -2101,13 +2101,13 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
           },
           {
             "date": "2026-12-21",
-            "count": 15,
+            "count": 16,
             "color": "#40c463"
           },
           {
             "date": "2026-12-22",
-            "count": 0,
-            "color": "#ebedf0"
+            "count": 14,
+            "color": "#40c463"
           }
         ]
       }
@@ -2116,6 +2116,20 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
 };
 
 export const GITHUB_REPOS: GithubRepoSnapshot[] = [
+  {
+    "name": "TideLume-UI",
+    "title": "TideLume-UI",
+    "role": "other",
+    "url": "https://github.com/whwdzg/TideLume-UI",
+    "description": "",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "language": "",
+    "updatedAt": "2026-12-22T14:31:55Z",
+    "pushedAt": "2026-12-22T14:31:55Z",
+    "archived": false
+  },
   {
     "name": "whwdzg.github.io",
     "title": "本站源码",
@@ -2127,7 +2141,7 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "openIssues": 1,
     "language": "TypeScript",
     "updatedAt": "2026-11-16T17:14:31Z",
-    "pushedAt": "2026-12-21T10:39:02Z",
+    "pushedAt": "2026-12-22T15:17:20Z",
     "archived": false
   },
   {
@@ -2156,20 +2170,6 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "language": "mcfunction",
     "updatedAt": "2026-11-15T14:11:07Z",
     "pushedAt": "2026-11-15T14:24:18Z",
-    "archived": false
-  },
-  {
-    "name": "Shuiyu-blog-WinUI",
-    "title": "Shuiyu-blog-WinUI",
-    "role": "other",
-    "url": "https://github.com/whwdzg/Shuiyu-blog-WinUI",
-    "description": "This app demonstrates the controls available in WinUI and the Fluent Design System.",
-    "stars": 0,
-    "forks": 0,
-    "openIssues": 0,
-    "language": "C#",
-    "updatedAt": "2026-03-08T11:58:08Z",
-    "pushedAt": "2026-03-08T11:54:36Z",
     "archived": false
   },
   {
@@ -2281,7 +2281,7 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "openIssues": 1,
     "language": "",
     "updatedAt": "2025-03-23T07:43:16Z",
-    "pushedAt": "2026-12-21T03:27:29Z",
+    "pushedAt": "2026-12-22T05:01:31Z",
     "archived": false
   },
   {
