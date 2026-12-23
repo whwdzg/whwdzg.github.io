@@ -13,41 +13,41 @@ export interface SyncSource {
 }
 
 export const SYNC_STATUS = {
-  "updatedAt": "2026-12-23T00:00:58.752Z",
+  "updatedAt": "2026-12-23T23:55:10.655Z",
   "sources": {
     "github": {
       "label": "GitHub",
-      "at": "2026-12-22T23:49:20.853Z",
+      "at": "2026-12-23T23:44:06.456Z",
       "count": 9,
       "status": "ok",
-      "lastAttempt": "2026-12-22T23:49:20.853Z",
+      "lastAttempt": "2026-12-23T23:44:06.456Z",
       "stale": false,
       "error": ""
     },
     "modrinth": {
       "label": "Modrinth",
-      "at": "2026-12-22T23:49:01.018Z",
+      "at": "2026-12-23T23:43:50.770Z",
       "count": 6,
       "status": "ok",
-      "lastAttempt": "2026-12-22T23:49:01.018Z",
+      "lastAttempt": "2026-12-23T23:43:50.770Z",
       "stale": false,
       "error": ""
     },
     "mcmod": {
       "label": "MC百科",
-      "at": "2026-12-22T23:49:19.792Z",
+      "at": "2026-12-23T23:44:05.229Z",
       "count": 3,
       "status": "ok",
-      "lastAttempt": "2026-12-22T23:49:19.792Z",
+      "lastAttempt": "2026-12-23T23:44:05.229Z",
       "stale": false,
       "error": ""
     },
     "bilibili": {
       "label": "哔哩哔哩",
-      "at": "2026-12-23T00:00:58.752Z",
-      "count": 426,
+      "at": "2026-12-23T23:55:10.655Z",
+      "count": 430,
       "status": "ok",
-      "lastAttempt": "2026-12-23T00:00:58.752Z",
+      "lastAttempt": "2026-12-23T23:55:10.655Z",
       "stale": false,
       "error": ""
     }
