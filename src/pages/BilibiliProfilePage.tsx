@@ -8,6 +8,7 @@ import { BilibiliTabs } from '../components/bilibili/BilibiliTabs';
 import { Reveal } from '../components/common/Reveal';
 import { StaleBadge, isSyncSourceStale } from '../components/common/StaleBadge';
 import { BilibiliDynamicText } from '../components/bilibili/BilibiliDynamicText';
+import { BilibiliHistorySection } from '../components/bilibili/BilibiliHistorySection';
 import '../styles/bilibili-profile.css';
 
 export default function BilibiliProfilePage() {
@@ -204,6 +205,7 @@ export default function BilibiliProfilePage() {
             <p className="bili-profile-note">数据来自 B 站公开接口，由 GitHub Actions 每天自动同步；播放量为公开影像按 BVID 去重后的归档合计。</p>
           </aside>
         </div>
+        <BilibiliHistorySection />
       </div>
     </div>
   );

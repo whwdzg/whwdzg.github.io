@@ -60,7 +60,8 @@ const spaceOk = run('B站空间新视频', 'scripts/sync-bilibili-space.mjs');
 const coversOk = run('B站封面与元数据', 'scripts/fetch-covers.mjs');
 const seasonsOk = run('B站合集', 'scripts/sync-bilibili-seasons.mjs');
 const commentsOk = run('B站视频评论', 'scripts/sync-bilibili-comments.mjs');
-if (profileOk && spaceOk && coversOk && seasonsOk && commentsOk) mark('bilibili', countVideos());
+const historyOk = run('B站历史趋势', 'scripts/build-bilibili-history.mjs');
+if (profileOk && spaceOk && coversOk && seasonsOk && commentsOk && historyOk) mark('bilibili', countVideos());
 else markFailed('bilibili', '部分 B 站数据同步失败');
 if (!bangumiOk) console.warn('[sync] Bangumi 站外番剧未更新，保留上一份快照');
 

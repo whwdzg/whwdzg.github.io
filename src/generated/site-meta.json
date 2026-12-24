@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.48.0",
-  "description": "沧海水鱼内容站点 3.48.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.49.0",
+  "description": "沧海水鱼内容站点 3.49.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "f5af08f6ea2451ed9c3ba85ee7fd22085682a6b7",
-  "commitShort": "f5af08f",
-  "commitTime": "2026-12-22T23:17:06+08:00",
-  "buildTime": "2026-12-24T15:14:27.371Z",
+  "commit": "c867f0792a2e1506bf02db5c13fd773d8990d7e0",
+  "commitShort": "c867f07",
+  "commitTime": "2026-12-24T16:30:05Z",
+  "buildTime": "2026-12-24T16:36:56.078Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -18,14 +18,42 @@
     "node": ">=20.19.0"
   },
   "home": {
-    "videos": 426,
-    "playable": 406,
+    "videos": 430,
+    "playable": 410,
     "live": 10,
     "collections": 4,
     "dynamics": 228,
     "yearStart": "2021",
     "yearEnd": "2026",
     "latestVideos": [
+      {
+        "id": 428,
+        "title": "【Minecraft官方短视频】雪球对决正在加载……❄️",
+        "date": "2026-12-24",
+        "durationSeconds": 30,
+        "cover": "/media/bilibili/v428.webp"
+      },
+      {
+        "id": 429,
+        "title": "【Minecraft官方短视频】我的世界冬季进化❄️",
+        "date": "2026-12-24",
+        "durationSeconds": 12,
+        "cover": "/media/bilibili/v429.webp"
+      },
+      {
+        "id": 430,
+        "title": "【Minecraft官方短视频】冰旅馆：雪球大战！ | EP 3",
+        "date": "2026-12-24",
+        "durationSeconds": 37,
+        "cover": "/media/bilibili/v430.webp"
+      },
+      {
+        "id": 431,
+        "title": "【Minecraft官方短视频】猪灵的故事",
+        "date": "2026-12-24",
+        "durationSeconds": 19,
+        "cover": "/media/bilibili/v431.webp"
+      },
       {
         "id": 420,
         "title": "【Hypixel官方短视频】那是拉文加德的前一天晚上……",
@@ -39,38 +67,106 @@
         "date": "2026-12-19",
         "durationSeconds": 17,
         "cover": "/media/bilibili/v421.webp"
-      },
-      {
-        "id": 422,
-        "title": "【Hypixel官方短视频】拉文加德将留下来！",
-        "date": "2026-12-19",
-        "durationSeconds": 17,
-        "cover": "/media/bilibili/v422.webp"
-      },
-      {
-        "id": 423,
-        "title": "【Hypixel官方短视频】《拉文加德》现已推出！！！！",
-        "date": "2026-12-19",
-        "durationSeconds": 7,
-        "cover": "/media/bilibili/v423.webp"
-      },
-      {
-        "id": 424,
-        "title": "【Minecraft官方短视频】冰酒店：安全升级| EP 2",
-        "date": "2026-12-19",
-        "durationSeconds": 40,
-        "cover": "/media/bilibili/v424.webp"
-      },
-      {
-        "id": 425,
-        "title": "【Minecraft官方短视频】现实生活中的 Minecraft 声音",
-        "date": "2026-12-19",
-        "durationSeconds": 17,
-        "cover": "/media/bilibili/v425.webp"
       }
     ]
   },
   "commits": [
+    {
+      "hash": "c867f0792a2e1506bf02db5c13fd773d8990d7e0",
+      "short": "c867f079",
+      "time": "2026-12-24T16:30:05Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/c867f0792a2e1506bf02db5c13fd773d8990d7e0"
+    },
+    {
+      "hash": "6078d9c7a82e4d9e6c0a7870cb47c4da34d2e8cf",
+      "short": "6078d9c7",
+      "time": "2026-12-25T00:21:52+08:00",
+      "author": "Alex Yang",
+      "subject": "fix: select dynamics with missing snapshots after restoring prior comments",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/6078d9c7a82e4d9e6c0a7870cb47c4da34d2e8cf"
+    },
+    {
+      "hash": "f5b1e47c35f01e2c5e2a0c680e5dd4661f83b657",
+      "short": "f5b1e47c",
+      "time": "2026-12-24T16:16:18Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/f5b1e47c35f01e2c5e2a0c680e5dd4661f83b657"
+    },
+    {
+      "hash": "32c5ffa31912330afbb69376882338ff5f6742cb",
+      "short": "32c5ffa3",
+      "time": "2026-12-25T00:07:50+08:00",
+      "author": "Alex Yang",
+      "subject": "fix: derive comment routing for forwarded and text dynamics",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/32c5ffa31912330afbb69376882338ff5f6742cb"
+    },
+    {
+      "hash": "110dadec28d7ee4c559e80a68dee328efd4fb9e9",
+      "short": "110dadec",
+      "time": "2026-12-24T16:04:12Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/110dadec28d7ee4c559e80a68dee328efd4fb9e9"
+    },
+    {
+      "hash": "145267b06025b247e806c353f6b647ed985619a4",
+      "short": "145267b0",
+      "time": "2026-12-24T23:55:56+08:00",
+      "author": "Alex Yang",
+      "subject": "fix: derive AV dynamic comment route from archive id",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/145267b06025b247e806c353f6b647ed985619a4"
+    },
+    {
+      "hash": "eef790fe8965093520bc91e9c0f42f210b7f7424",
+      "short": "eef790fe",
+      "time": "2026-12-24T15:52:29Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/eef790fe8965093520bc91e9c0f42f210b7f7424"
+    },
+    {
+      "hash": "0408fed1dc155a7752d3174a84d2605a405311e1",
+      "short": "0408fed1",
+      "time": "2026-12-24T23:44:37+08:00",
+      "author": "Alex Yang",
+      "subject": "fix: fall back to feed stats and basic comment route for AV dynamics",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/0408fed1dc155a7752d3174a84d2605a405311e1"
+    },
+    {
+      "hash": "b48fc8042828357036fd5e637200e4881c9dbc4c",
+      "short": "b48fc804",
+      "time": "2026-12-24T15:36:04Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/b48fc8042828357036fd5e637200e4881c9dbc4c"
+    },
+    {
+      "hash": "ccf5ce0bf9fca314f17708457db085722df8a3bd",
+      "short": "ccf5ce0b",
+      "time": "2026-12-24T23:18:22+08:00",
+      "author": "Alex Yang",
+      "subject": "feat: batch refresh 50 Bilibili videos and dynamics",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/ccf5ce0bf9fca314f17708457db085722df8a3bd"
+    },
+    {
+      "hash": "ca89cf4aa47a1102eea427fc2925acc148ad8fe6",
+      "short": "ca89cf4a",
+      "time": "2026-12-23T23:55:11Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/ca89cf4aa47a1102eea427fc2925acc148ad8fe6"
+    },
+    {
+      "hash": "e7de43cd70376268f7a9ee5397885252cbb59c9b",
+      "short": "e7de43cd",
+      "time": "2026-12-23T00:00:59Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/e7de43cd70376268f7a9ee5397885252cbb59c9b"
+    },
     {
       "hash": "f5af08f6ea2451ed9c3ba85ee7fd22085682a6b7",
       "short": "f5af08f6",
@@ -214,102 +310,6 @@
       "author": "github-actions[bot]",
       "subject": "chore: sync external data snapshots",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/154095a387f313e9159405516fed02a2615595d7"
-    },
-    {
-      "hash": "f439723ba1720ec45e0fc2d5356391e0cd82807b",
-      "short": "f439723b",
-      "time": "2026-12-16T09:07:04Z",
-      "author": "github-actions[bot]",
-      "subject": "chore: sync external data snapshots",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/f439723ba1720ec45e0fc2d5356391e0cd82807b"
-    },
-    {
-      "hash": "3304a11577896a8525b4628d8559c412e1ea7d99",
-      "short": "3304a115",
-      "time": "2026-12-15T14:52:15Z",
-      "author": "github-actions[bot]",
-      "subject": "chore: sync external data snapshots",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/3304a11577896a8525b4628d8559c412e1ea7d99"
-    },
-    {
-      "hash": "347850757b2cec5b156b11ef57551c7a06c90039",
-      "short": "34785075",
-      "time": "2026-12-14T19:20:33Z",
-      "author": "github-actions[bot]",
-      "subject": "chore: sync Bilibili collections",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/347850757b2cec5b156b11ef57551c7a06c90039"
-    },
-    {
-      "hash": "ed34c81a299967d509f980b1a5c6a8b69480cf5d",
-      "short": "ed34c81a",
-      "time": "2026-12-14T08:46:47Z",
-      "author": "github-actions[bot]",
-      "subject": "chore: sync external data snapshots",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/ed34c81a299967d509f980b1a5c6a8b69480cf5d"
-    },
-    {
-      "hash": "fdf90112e77194c193f4204d821196c903ed7c55",
-      "short": "fdf90112",
-      "time": "2026-12-13T08:09:57Z",
-      "author": "github-actions[bot]",
-      "subject": "chore: sync external data snapshots",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/fdf90112e77194c193f4204d821196c903ed7c55"
-    },
-    {
-      "hash": "00da60c4a70c2b07c23b68a4e9c92a8d0542696f",
-      "short": "00da60c4",
-      "time": "2026-12-13T12:13:56+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: show thumbnails in search results",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/00da60c4a70c2b07c23b68a4e9c92a8d0542696f"
-    },
-    {
-      "hash": "a3d2afdbad1974258559426af5647b9bc9e462b2",
-      "short": "a3d2afdb",
-      "time": "2026-12-13T12:03:28+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: add Microsoft Store app downloads",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/a3d2afdbad1974258559426af5647b9bc9e462b2"
-    },
-    {
-      "hash": "3437511732195976a6fb5295f2763d0acbbc0351",
-      "short": "34375117",
-      "time": "2026-12-12T10:17:46Z",
-      "author": "github-actions[bot]",
-      "subject": "chore: sync external data snapshots",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/3437511732195976a6fb5295f2763d0acbbc0351"
-    },
-    {
-      "hash": "9b6f7f3a5c71bab0e09ab3de5b44c9d5f9824722",
-      "short": "9b6f7f3a",
-      "time": "2026-12-12T03:01:07+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: add search to bangumi and drama pages",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/9b6f7f3a5c71bab0e09ab3de5b44c9d5f9824722"
-    },
-    {
-      "hash": "b3797a9d44635fd6606329e0b974e65dee5f86cc",
-      "short": "b3797a9d",
-      "time": "2026-12-12T02:02:08+08:00",
-      "author": "Alex Yang",
-      "subject": "style: unify bangumi and drama sort selects",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/b3797a9d44635fd6606329e0b974e65dee5f86cc"
-    },
-    {
-      "hash": "c3683e0dde12b89fe08487d6dfd4f9f4c494607c",
-      "short": "c3683e0d",
-      "time": "2026-12-11T17:29:56Z",
-      "author": "github-actions[bot]",
-      "subject": "chore: sync external data snapshots",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/c3683e0dde12b89fe08487d6dfd4f9f4c494607c"
-    },
-    {
-      "hash": "f252dd3a90cc9b5b23bc37800bdb6eef40a9c8ad",
-      "short": "f252dd3a",
-      "time": "2026-12-12T01:18:16+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: add new Bangumi anime and drama entries",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/f252dd3a90cc9b5b23bc37800bdb6eef40a9c8ad"
     }
   ]
 }
