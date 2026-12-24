@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-24T17:09:36.494Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-24T23:34:35.983Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 395,
+  "covered": 50,
   "total": 395,
-  "cycle": 3,
-  "updatedAt": "2026-12-24T17:09:36.453Z"
+  "cycle": 4,
+  "updatedAt": "2026-12-24T23:34:35.943Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -24186,18 +24186,6 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       ]
     },
     {
-      "id": "326002207920",
-      "author": "L47481",
-      "avatar": "https://i0.hdslb.com/bfs/face/89abab73e08c99bf6689bcdf737b2001029842d9.jpg",
-      "text": "666这么多终极附魔开外桂了",
-      "likes": 1,
-      "replyCount": 0,
-      "date": "2026-12-04T10:13:18.000Z",
-      "emojis": [],
-      "images": [],
-      "replies": []
-    },
-    {
       "id": "326006573088",
       "author": "一只煤球唉",
       "avatar": "https://i0.hdslb.com/bfs/face/1415c11dd6a3dfb4735f4fc8b7870aa547503b1b.jpg",
@@ -24219,6 +24207,18 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
           "images": []
         }
       ]
+    },
+    {
+      "id": "326002207920",
+      "author": "L47481",
+      "avatar": "https://i0.hdslb.com/bfs/face/89abab73e08c99bf6689bcdf737b2001029842d9.jpg",
+      "text": "666这么多终极附魔开外桂了",
+      "likes": 1,
+      "replyCount": 0,
+      "date": "2026-12-04T10:13:18.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
     }
   ],
   "356": [],
@@ -24477,6 +24477,30 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
   "402": [],
   "403": [
     {
+      "id": "323015844209",
+      "author": "Jacrowskiii",
+      "avatar": "https://i1.hdslb.com/bfs/face/01dcd29b9e692f1f5c057ad5769b658c06fd5264.jpg",
+      "text": "依旧重置旧内容 依旧小更新做半年 依旧没有自定义材质 依旧admin内部左右脑互搏",
+      "likes": 5,
+      "replyCount": 0,
+      "date": "2026-12-12T20:09:20.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    },
+    {
+      "id": "322572210097",
+      "author": "小逗逼STEVEN",
+      "avatar": "https://i0.hdslb.com/bfs/face/1a44916c388bfc1ed654a6e98017dd2a54cbd598.jpg",
+      "text": "泡沫和画饼闹麻了 不开挂都ban还怎么玩",
+      "likes": 4,
+      "replyCount": 0,
+      "date": "2026-12-08T08:56:53.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    },
+    {
       "id": "322253435297",
       "author": "y8r246",
       "avatar": "https://i2.hdslb.com/bfs/face/08dcfbdfc1a7c7a736cf6b840b224989a1169567.jpg",
@@ -24484,30 +24508,6 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "likes": 4,
       "replyCount": 0,
       "date": "2026-12-05T06:18:19.000Z",
-      "emojis": [],
-      "images": [],
-      "replies": []
-    },
-    {
-      "id": "322229006129",
-      "author": "坦师傅",
-      "avatar": "https://i2.hdslb.com/bfs/face/e84820f43f9fdf2ee1f798a038cddf26a33e3879.jpg",
-      "text": "Mining v5",
-      "likes": 3,
-      "replyCount": 0,
-      "date": "2026-12-05T01:59:34.000Z",
-      "emojis": [],
-      "images": [],
-      "replies": []
-    },
-    {
-      "id": "326196554112",
-      "author": "XiaoGT_",
-      "avatar": "https://i2.hdslb.com/bfs/face/5678545adb4394872298970dc38c9a8c7659a1b1.jpg",
-      "text": "满速1000的钓鱼岛",
-      "likes": 2,
-      "replyCount": 0,
-      "date": "2026-12-06T04:51:55.000Z",
       "emojis": [],
       "images": [],
       "replies": []
@@ -24831,12 +24831,25 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       ]
     }
   ],
-  "416": [],
+  "416": [
+    {
+      "id": "323620134801",
+      "author": "牢基教",
+      "avatar": "https://i1.hdslb.com/bfs/face/ac8559a5ab548fdca8cda7d434d00a8dcce4e307.jpg",
+      "text": "更新在哪儿？就那几个破 slayer 和钓鱼反复讲",
+      "likes": 1,
+      "replyCount": 0,
+      "date": "2026-12-19T06:17:26.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    }
+  ],
   "417": [],
   "418": [
     {
       "id": "323364430961",
-      "author": "biii80361283067",
+      "author": "陈文积",
       "avatar": "https://i2.hdslb.com/bfs/face/d45855b9de9b0a89f4e6e43d4ea946204d7f434c.jpg",
       "text": "UP主加油！",
       "likes": 0,
@@ -24854,7 +24867,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "avatar": "https://i0.hdslb.com/bfs/face/0c7f9d7e43e950148371b9ec2fac5bec757c8fb0.jpg",
       "text": "怎么获得官方同款皮肤:[鸭科夫_干嘛鸭]",
       "likes": 2,
-      "replyCount": 0,
+      "replyCount": 1,
       "date": "2026-12-12T14:54:27.000Z",
       "emojis": [
         {
@@ -24864,7 +24877,18 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         }
       ],
       "images": [],
-      "replies": []
+      "replies": [
+        {
+          "id": "327835558000",
+          "author": "Im-艾达-",
+          "avatar": "https://i0.hdslb.com/bfs/face/27f23753470690d92617241a3159ca0365d14ddf.jpg",
+          "text": "这是基岩版的可以自己做",
+          "likes": 0,
+          "date": "2026-12-22T17:21:41.000Z",
+          "emojis": [],
+          "images": []
+        }
+      ]
     },
     {
       "id": "327214774240",

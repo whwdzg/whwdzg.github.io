@@ -399,13 +399,13 @@ export const BILIBILI_HISTORY: BilibiliHistoryPoint[] = [
   },
   {
     "date": "2026-12-25",
-    "syncedAt": "2026-12-24T17:06:35.307Z",
+    "syncedAt": "2026-12-24T23:30:38.758Z",
     "fans": 2174,
     "following": 496,
-    "likes": 184157,
+    "likes": 184163,
     "videos": 398,
     "articles": 1,
     "opus": 49,
-    "views": 2816534
+    "views": 2816761
   }
 ];

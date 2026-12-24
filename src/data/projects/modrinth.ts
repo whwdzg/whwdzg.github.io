@@ -49,10 +49,10 @@ export interface ModrinthProjectSnapshot {
   modrinthUrl: string;
 }
 
-export const MODRINTH_SYNCED_AT = "2026-12-24T17:04:51.737Z";
+export const MODRINTH_SYNCED_AT = "2026-12-24T23:27:19.935Z";
 
 export const MODRINTH_TOTALS = {
-  "downloads": 188444,
+  "downloads": 188481,
   "followers": 113
 } as const;
 
@@ -64,7 +64,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
     "icon": "/media/projects/better-crafting-recipes.webp",
     "title": "Better Crafting Recipes ( whwdzg's Recipe)",
     "description": "Formerly named whwdzg's Recipe\nAdd some recipes to Minecraft",
-    "downloads": 13260,
+    "downloads": 13267,
     "followers": 5,
     "latestVersion": "1.9.3.6",
     "latestVersionName": "1.9.3.6",
@@ -351,7 +351,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 增加石质工具新增石矛合成\n- 增加各类铜块（铜块、切制铜块、錾制铜块）（4种氧化阶段）分解为铜锭\n- 鞍合成配方对齐原版\n- 适配 1.13 ~ 26.3",
-        "downloads": 57,
+        "downloads": 59,
         "files": [
           {
             "filename": "better-crafting-recipes-1.9.3.4.jar",
@@ -407,7 +407,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 增加石质工具新增石矛合成\n- 增加各类铜块（铜块、切制铜块、錾制铜块）（4种氧化阶段）分解为铜锭\n- 鞍合成配方对齐原版\n- 适配 1.13 ~ 26.3",
-        "downloads": 52,
+        "downloads": 54,
         "files": [
           {
             "filename": "better-crafting-recipes-1.9.3.3.jar",
@@ -462,7 +462,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 增加石质工具新增石矛合成\n- 增加各类铜块（铜块、切制铜块、錾制铜块）（4种氧化阶段）分解为铜锭\n- 鞍合成配方对齐原版\n- 适配 1.13 ~ 26.3",
-        "downloads": 44,
+        "downloads": 45,
         "files": [
           {
             "filename": "better-crafting-recipes-1.9.3.2.jar",
@@ -516,7 +516,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 增加石质工具新增石矛合成\n- 增加各类铜块（铜块、切制铜块、錾制铜块）（4种氧化阶段）分解为铜锭\n- 鞍合成配方对齐原版\n- 适配 1.13 ~ 26.3",
-        "downloads": 95,
+        "downloads": 96,
         "files": [
           {
             "filename": "better-crafting-recipes-1.9.3.1.jar",
@@ -659,7 +659,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**修复骷髅头颅可以烧制成骷髅头颅来刷经验的问题**",
-        "downloads": 1963,
+        "downloads": 1964,
         "files": [
           {
             "filename": "better-crafting-recipes-1.9.2.3.jar",
@@ -768,7 +768,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**修复骷髅头颅可以烧制成骷髅头颅来刷经验的问题**",
-        "downloads": 1290,
+        "downloads": 1291,
         "files": [
           {
             "filename": "better-crafting-recipes-1.9.2.1.jar",
@@ -4565,7 +4565,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
     "icon": "/media/projects/better-enchantments.webp",
     "title": "Better Enchantments",
     "description": "pack provide better vanilla enchantment effects to minecraft",
-    "downloads": 2664,
+    "downloads": 2665,
     "followers": 3,
     "latestVersion": "1.0.1.3",
     "latestVersionName": "1.0.1.3",
@@ -4646,7 +4646,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 马铠、狼铠适用修改\n- 适配 1.21.5 ~ 26.3",
-        "downloads": 197,
+        "downloads": 198,
         "files": [
           {
             "filename": "better-enchantment-1.0.1.3.jar",
@@ -5000,7 +5000,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
     "icon": "/media/projects/better-mob-drop.webp",
     "title": "Better Mob Drop",
     "description": "A Minecraft mod/data pack which provide more reasonable mob drop",
-    "downloads": 95403,
+    "downloads": 95415,
     "followers": 31,
     "latestVersion": "1.2.6.4",
     "latestVersionName": "1.2.6.4",
@@ -5162,7 +5162,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 适配 1.13 ~ 26.3",
-        "downloads": 568,
+        "downloads": 571,
         "files": [
           {
             "filename": "better-mob-drop-1.2.6.4.jar",
@@ -5277,7 +5277,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 适配 1.13 ~ 26.3",
-        "downloads": 199,
+        "downloads": 202,
         "files": [
           {
             "filename": "better-mob-drop-1.2.6.2.jar",
@@ -5477,7 +5477,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**修复进度 Fix Advancements**",
-        "downloads": 6379,
+        "downloads": 6381,
         "files": [
           {
             "filename": "better-mob-drop-1.2.5.2.jar",
@@ -5534,7 +5534,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**修复进度 Fix Advancements**",
-        "downloads": 68217,
+        "downloads": 68221,
         "files": [
           {
             "filename": "better-mob-drop-1.2.5.1.jar",
@@ -7181,7 +7181,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
     "icon": "/media/projects/glowing-players.webp",
     "title": "Glowing Players",
     "description": "A mod/data pack which will provide glowing effect to players.",
-    "downloads": 75393,
+    "downloads": 75410,
     "followers": 69,
     "latestVersion": "1.1.0",
     "latestVersionName": "Glowing Players 1.1.0",
@@ -7267,7 +7267,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "- 更新：\n1. 新增至26.3适配\n2. 命名空间改为`glowing-players`",
-        "downloads": 2923,
+        "downloads": 2937,
         "files": [
           {
             "filename": "glowing_players-1.1.0.jar",
@@ -7342,7 +7342,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "quilt"
         ],
         "changelog": "A Minecraft mod/data pack which will always give glowing effect to players.",
-        "downloads": 9107,
+        "downloads": 9110,
         "files": [
           {
             "filename": "glowing_players-1.0.0.jar",

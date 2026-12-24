@@ -184,7 +184,7 @@ export const MODRINTH_HISTORY: Record<string, ModrinthHistoryPoint[]> = {
     },
     {
       "date": "2026-12-24",
-      "downloads": 13260,
+      "downloads": 13267,
       "followers": 5
     },
     {
@@ -371,7 +371,7 @@ export const MODRINTH_HISTORY: Record<string, ModrinthHistoryPoint[]> = {
     },
     {
       "date": "2026-12-24",
-      "downloads": 2664,
+      "downloads": 2665,
       "followers": 3
     },
     {
@@ -558,7 +558,7 @@ export const MODRINTH_HISTORY: Record<string, ModrinthHistoryPoint[]> = {
     },
     {
       "date": "2026-12-24",
-      "downloads": 95403,
+      "downloads": 95415,
       "followers": 31
     },
     {
@@ -932,7 +932,7 @@ export const MODRINTH_HISTORY: Record<string, ModrinthHistoryPoint[]> = {
     },
     {
       "date": "2026-12-24",
-      "downloads": 75393,
+      "downloads": 75410,
       "followers": 69
     },
     {
