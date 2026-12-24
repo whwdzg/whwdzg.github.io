@@ -564,14 +564,17 @@ function fromDesktopItem(item) {
   const dynamic = desktopModule(item, 'MODULE_TYPE_DYNAMIC').module_dynamic ?? {};
   const archive = dynamic.dyn_archive ?? dynamic.major?.archive ?? {};
   const archiveAid = String(archive.aid ?? archive.av_id ?? archive.avid ?? '');
+  const itemType = String(item.type ?? '');
+  const fallbackCommentType = archiveAid ? '1' : itemType === 'DYNAMIC_TYPE_FORWARD' || itemType === 'DYNAMIC_TYPE_WORD' ? '17' : '';
+  const fallbackCommentId = archiveAid || (fallbackCommentType ? String(item.id_str ?? '') : '');
   const forwardItem = dynamic.dyn_forward?.item;
   const forward = forwardItem ? desktopContent(forwardItem) : undefined;
   const like = Number(stat.like?.count ?? 0);
   return {
     id: String(item.id_str ?? ''),
     type: String(item.type ?? ''),
-    commentType: String(basic.comment_type ?? (archiveAid ? '1' : '')),
-    commentId: String(basic.comment_id_str ?? archiveAid),
+    commentType: String(basic.comment_type ?? fallbackCommentType),
+    commentId: String(basic.comment_id_str ?? fallbackCommentId),
     pinned: Boolean(author.is_top),
     url: content.url,
     title: content.title,
