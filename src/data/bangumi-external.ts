@@ -14,7 +14,7 @@ export interface BangumiExternalSubject {
   category: 'bangumi' | 'drama';
 }
 
-export const BANGUMI_EXTERNAL_SYNCED_AT = "2026-12-24T16:25:54.637Z";
+export const BANGUMI_EXTERNAL_SYNCED_AT = "2026-12-24T16:42:49.474Z";
 
 export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
   {
@@ -221,7 +221,7 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "url": "https://bgm.tv/subject/302189",
     "score": 7.6,
     "rank": 709,
-    "votes": 17437,
+    "votes": 17438,
     "type": "TV",
     "total": 11,
     "date": "2021-04-10",
@@ -291,7 +291,7 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "url": "https://bgm.tv/subject/515759",
     "score": 7.5,
     "rank": 1003,
-    "votes": 13360,
+    "votes": 13361,
     "type": "TV",
     "total": 10,
     "date": "2026-01-16",
@@ -347,7 +347,7 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "url": "https://bgm.tv/subject/216371",
     "score": 8.6,
     "rank": 27,
-    "votes": 21173,
+    "votes": 21174,
     "type": "剧场版",
     "total": 1,
     "date": "2018-04-21",
@@ -375,7 +375,7 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "url": "https://bgm.tv/subject/131891",
     "score": 7.7,
     "rank": 531,
-    "votes": 8451,
+    "votes": 8452,
     "type": "TV",
     "total": 25,
     "date": "2016-01-07",
@@ -501,7 +501,7 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "url": "https://bgm.tv/subject/578262",
     "score": 5.3,
     "rank": 9659,
-    "votes": 742,
+    "votes": 743,
     "type": "剧场版",
     "total": 1,
     "date": "2026-10-16",
@@ -613,7 +613,7 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "url": "https://bgm.tv/subject/310",
     "score": 8.3,
     "rank": 76,
-    "votes": 12835,
+    "votes": 12836,
     "type": "剧场版",
     "total": 1,
     "date": "1997-07-12",

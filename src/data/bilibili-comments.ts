@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-24T16:30:04.732Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-24T16:46:18.167Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 340,
+  "covered": 390,
   "total": 395,
   "cycle": 3,
-  "updatedAt": "2026-12-24T16:30:04.675Z"
+  "updatedAt": "2026-12-24T16:46:18.121Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -18378,7 +18378,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "243547515296",
       "author": "佟苏乌",
-      "avatar": "https://i0.hdslb.com/bfs/face/21f6e0ce24c59674b152234d2efc74a91028fe9c.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/5369d1b1d61e04bb904140eb1ad254dcccc394a0.jpg",
       "text": "我:站着不动\n对面:布豪😨",
       "likes": 20,
       "replyCount": 3,
@@ -18813,8 +18813,8 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "replies": [
         {
           "id": "242929891472",
-          "author": "一只小火尾叻",
-          "avatar": "https://i2.hdslb.com/bfs/face/394bebc3ad5249cb518df10eab07c9d6431a6608.jpg",
+          "author": "龙星929hz",
+          "avatar": "https://i2.hdslb.com/bfs/face/74702c9a4e0d6b243b7a8cf036a58a4b08ee0d7f.jpg",
           "text": "天才",
           "likes": 0,
           "date": "2024-09-23T04:32:45.000Z",
@@ -19011,7 +19011,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "author": "濯卿觎",
       "avatar": "https://i1.hdslb.com/bfs/face/23bebec5e7d1da8835fef0c1ce211e5c45aa27a5.jpg",
       "text": "1，牛圈没有栅栏门\n2，牛是羊的叫声\n3，铁匠铺上面切石机错误\n4，铁匠铺箱子错误\n5，农民白天不工作，在家里\n6，村民家里的地毯应该是绿色地毯，而不是苔藓\n7，村民房子对面那个房子两个火把摆错了\n8，村民的叫声是灾厄村民\n9，矿车坐成船了\n10，没有摔落伤害\n11，船行驶是矿车行驶的声音\n12，行驶前面的河比行驶的水要低一格\n13，那个房子没有工作台",
-      "likes": 184,
+      "likes": 185,
       "replyCount": 14,
       "date": "2024-09-17T16:35:08.000Z",
       "emojis": [],
@@ -19052,7 +19052,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "242624313457",
           "author": "Default_AFu",
-          "avatar": "https://i2.hdslb.com/bfs/face/db1666f4b5320d9dd9b90f2fa782f1dac4783f5d.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/a88b97be2e5b2f8e279b1662efa81174a8368155.jpg",
           "text": "回复 @11岁会压03式 :村庄更新以后的确有混种，但是我在针叶林和雪地见得比较多[笑哭]",
           "likes": 0,
           "date": "2024-09-20T15:14:09.000Z",
@@ -19068,7 +19068,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "242631908561",
           "author": "Sterze87",
-          "avatar": "https://i0.hdslb.com/bfs/face/605edd17e71a5788af688c539c0251ce97a5ab4a.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/7093bfb3387a883eda8664588b28736d005629d6.jpg",
           "text": "最细节的一集",
           "likes": 0,
           "date": "2024-09-20T17:05:34.000Z",
@@ -19138,6 +19138,52 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
           "text": "很多都没有门",
           "likes": 0,
           "date": "2024-10-02T13:17:11.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "243644564225",
+          "author": "Just空空",
+          "avatar": "https://i2.hdslb.com/bfs/face/ff156e2e0144037dde8199efcaa4e548d8a19e57.jpg",
+          "text": "回复 @史莱克牧师3585 :能啊[笑哭]",
+          "likes": 0,
+          "date": "2024-10-04T10:47:33.000Z",
+          "emojis": [
+            {
+              "token": "[笑哭]",
+              "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "243829755072",
+          "author": "请把我创到异次元",
+          "avatar": "https://i2.hdslb.com/bfs/face/b55b829d5c1d1e8fd34846446f149b72ba79216d.webp",
+          "text": "铁匠铺右上角少了个半砖",
+          "likes": 0,
+          "date": "2024-10-04T16:22:37.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "243844346896",
+          "author": "NorthernLight748",
+          "avatar": "https://i1.hdslb.com/bfs/face/e3b7a66da8bb707b2761e8e9424a666ee18dc80c.jpg",
+          "text": "回复 @史莱克牧师3585 :那是BE",
+          "likes": 0,
+          "date": "2024-10-05T01:19:11.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "243881232672",
+          "author": "DontBeDork",
+          "avatar": "https://i0.hdslb.com/bfs/face/c16b295b898986988a426ae3b352779a25fef131.jpg",
+          "text": "船放下是倒的",
+          "likes": 0,
+          "date": "2024-10-05T10:15:31.000Z",
           "emojis": [],
           "images": []
         }
@@ -19547,7 +19593,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "241755027409",
           "author": "Default_AFu",
-          "avatar": "https://i2.hdslb.com/bfs/face/db1666f4b5320d9dd9b90f2fa782f1dac4783f5d.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/a88b97be2e5b2f8e279b1662efa81174a8368155.jpg",
           "text": "也可能是，也可能不是，外国人玩游戏都喜欢发展足够多的物资（就比如bed war）而我们基本都是喜欢直接铁甲打龙拿鞘翅（蹲搭走搭去中岛抢资源）\n我在答非所问[笑哭]",
           "likes": 10,
           "date": "2024-09-09T14:29:26.000Z",
@@ -19766,6 +19812,26 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
             }
           ],
           "images": []
+        },
+        {
+          "id": "241896741569",
+          "author": "26526552",
+          "avatar": "https://i1.hdslb.com/bfs/face/1ef023883958a5b37c31d94983d5f64a4941df41.jpg",
+          "text": "回复 @大号被盗的Allan :没弓用的顺，制作过程没弓简单",
+          "likes": 1,
+          "date": "2024-09-11T12:59:27.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "243163579488",
+          "author": "果果汁jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/643d665a45f3e34937a4361725d2c0cbe06b51d3.jpg",
+          "text": "回复 @一只小小盾山 :伤害太低，秒不掉怪。容易误伤自己。特效太挡视野。烟花必须左手拿着才能上膛占了不死图腾的位置。\n当然最重要的还是伤害太低。",
+          "likes": 2,
+          "date": "2024-09-26T05:27:01.000Z",
+          "emojis": [],
+          "images": []
         }
       ]
     },
@@ -19974,7 +20040,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "241511390785",
           "author": "Default_AFu",
-          "avatar": "https://i2.hdslb.com/bfs/face/db1666f4b5320d9dd9b90f2fa782f1dac4783f5d.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/a88b97be2e5b2f8e279b1662efa81174a8368155.jpg",
           "text": "我就知道有人发vcpvp[doge]",
           "likes": 2,
           "date": "2024-09-06T14:27:44.000Z",
@@ -20380,7 +20446,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "239704047616",
           "author": "Default_AFu",
-          "avatar": "https://i2.hdslb.com/bfs/face/db1666f4b5320d9dd9b90f2fa782f1dac4783f5d.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/a88b97be2e5b2f8e279b1662efa81174a8368155.jpg",
           "text": "回复 @SLELLO :carpet是作弊?\n6[笑哭]",
           "likes": 3,
           "date": "2024-08-23T14:32:58.000Z",
@@ -20989,7 +21055,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         },
         {
           "id": "237610238496",
-          "author": "探究者阿莫斯",
+          "author": "不跑路的莫斯",
           "avatar": "https://i0.hdslb.com/bfs/face/6496c0efd95f1298b947e4920e6ba12c292448ce.jpg",
           "text": "大的像树木多，尽管云山也多但是如果出生在平原或者森林找到云山又是一回事了，我平时比较喜欢砍大型像树[笑哭]",
           "likes": 1,
@@ -21026,6 +21092,112 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
           "text": "这种我一般把直的部分挖了剩下的点了",
           "likes": 0,
           "date": "2024-08-14T02:06:17.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "237627024464",
+          "author": "-沙海",
+          "avatar": "https://i2.hdslb.com/bfs/face/4a79a87b81276dde01d07bea33ba442beaad0d6f.jpg",
+          "text": "回复 @结纸作蝶 :会有的，有能长11格高的白桦",
+          "likes": 1,
+          "date": "2024-08-14T02:48:12.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "237635330736",
+          "author": "糍耙团子大巡航owO",
+          "avatar": "https://i1.hdslb.com/bfs/face/53d5ca74090590933974450f3c98e619fbc56d4e.jpg",
+          "text": "我最喜欢深色橡木[doge]四格一颗的那种粗树，螺旋挖上去，把树冠砍掉，再螺旋挖下来，一趟能做好几组深色橡木板，用来造房子搭配石头真的很漂亮",
+          "likes": 3,
+          "date": "2024-08-14T03:35:18.000Z",
+          "emojis": [
+            {
+              "token": "[doge]",
+              "url": "https://i0.hdslb.com/bfs/emote/3087d273a78ccaff4bb1e9972e2ba2a7583c9f11.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "237636193744",
+          "author": "不屈法兰喵QAQ",
+          "avatar": "https://i0.hdslb.com/bfs/face/284716159bcfd647436b5fc2c2ff085f68e71c67.jpg",
+          "text": "最气人的是，放一把火还烧不干净",
+          "likes": 0,
+          "date": "2024-08-14T03:40:05.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "237636367280",
+          "author": "不屈法兰喵QAQ",
+          "avatar": "https://i0.hdslb.com/bfs/face/284716159bcfd647436b5fc2c2ff085f68e71c67.jpg",
+          "text": "回复 @糍耙团子航owO :那是云杉木吧，巨高还特笔直，深色橡木长出来就跟个矬子似的，横着长……",
+          "likes": 4,
+          "date": "2024-08-14T03:41:07.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "237641200112",
+          "author": "tenzonee",
+          "avatar": "https://i1.hdslb.com/bfs/face/0f04744787e33ee15e663ca87a351b3d5bf0d94e.jpg",
+          "text": "没有连锁我都不会玩了",
+          "likes": 0,
+          "date": "2024-08-14T04:05:01.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "237647128064",
+          "author": "糍耙团子大巡航owO",
+          "avatar": "https://i1.hdslb.com/bfs/face/53d5ca74090590933974450f3c98e619fbc56d4e.jpg",
+          "text": "回复 @不屈法兰喵QAQ :不不，就是深色橡木，深褐色的，不高但是树干粗壮，树冠巨大，在黑森林生物群系，唯一不好的地方就是砍树的时候容易被怪物偷袭",
+          "likes": 1,
+          "date": "2024-08-14T04:33:31.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "237656401728",
+          "author": "无名的玖",
+          "avatar": "https://i1.hdslb.com/bfs/face/e2361878030551964a510718fed1b1d54e51c58e.jpg",
+          "text": "那也不至于就挖下面两块啊",
+          "likes": 0,
+          "date": "2024-08-14T05:19:18.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "237660717664",
+          "author": "hgfvvj",
+          "avatar": "https://i1.hdslb.com/bfs/face/fb79103e8b33547023e2010030b6889bba2b49bf.jpg",
+          "text": "而且烧也烧不干净",
+          "likes": 0,
+          "date": "2024-08-14T05:44:03.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "237696431776",
+          "author": "晒黑了T-T",
+          "avatar": "https://i2.hdslb.com/bfs/face/0a5ec231d20bd46029ba2be309dde5ba62b0f270.jpg",
+          "text": "我一般把砍不完的烧掉",
+          "likes": 0,
+          "date": "2024-08-14T09:13:14.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "237696687712",
+          "author": "晒黑了T-T",
+          "avatar": "https://i2.hdslb.com/bfs/face/0a5ec231d20bd46029ba2be309dde5ba62b0f270.jpg",
+          "text": "回复 @琴星新秀 :只有高白桦地形会生成且只会生成高白桦。",
+          "likes": 1,
+          "date": "2024-08-14T09:14:48.000Z",
           "emojis": [],
           "images": []
         }
@@ -21409,7 +21581,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "237902786656",
       "author": "prayingMUSE",
-      "avatar": "https://i0.hdslb.com/bfs/face/ef6ea2cbfe5e43ed406b5e0394bcb3eb9766fb1a.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/f46b7fa7780635ee4803c8836889887aa24e84b5.jpg",
       "text": "当菜的发慌的你国际基岩版试图完成锤子的某个成就时[笑哭]",
       "likes": 29,
       "replyCount": 1,
@@ -21502,7 +21674,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "235664642784",
           "author": "矿泉水3",
-          "avatar": "https://i2.hdslb.com/bfs/face/d9f047118791df5c81fe86a182974180a3bdf632.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/9c7541cb7f440a8fd553d5e790d705a35cac15e6.jpg",
           "text": "UP主是搬运的",
           "likes": 0,
           "date": "2024-08-04T10:46:39.000Z",
@@ -22061,7 +22233,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "238271761952",
           "author": "chocolatoR",
-          "avatar": "https://i2.hdslb.com/bfs/face/0d8e7e3eb6dab27c52c237490bbeca05acd48973.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/ad4af7115019b5c1b1a388194f2a334c38ed7eba.jpg",
           "text": "回复 @折纸飞机设计局 :凋灵玫瑰是凋零炸死其他生物时获得",
           "likes": 1,
           "date": "2024-08-17T01:34:52.000Z",
@@ -22434,7 +22606,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "239438673520",
           "author": "超大柸良秀",
-          "avatar": "https://i0.hdslb.com/bfs/face/749a2e88b4275ebfb3ce288ddf3ec720b4ab58fb.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/ac9fc20e5787813d30afffaba1bfa0af1034065f.jpg",
           "text": "兄弟你多久没吃饭了",
           "likes": 2,
           "date": "2024-08-22T10:34:14.000Z",
@@ -22527,7 +22699,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "236594964576",
           "author": "深夜廻-呼啸小遥",
-          "avatar": "https://i0.hdslb.com/bfs/face/fe1f049c22bae0de129228d6ffddbc1aa346df09.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/b633d89f91e09b7d5292cfe1b209ac1c0a10280c.jpg",
           "text": "末影人在1.18地狱没更新前是不会刷新，但更新后，可以刷新了，抱括骷髅",
           "likes": 0,
           "date": "2024-08-08T23:32:23.000Z",
@@ -22598,7 +22770,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     },
     {
       "id": "235273408512",
-      "author": "探究者阿莫斯",
+      "author": "不跑路的莫斯",
       "avatar": "https://i0.hdslb.com/bfs/face/6496c0efd95f1298b947e4920e6ba12c292448ce.jpg",
       "text": "没看对题目以为这些猜谜连在一起是一个生物还在想什么生活在三个维度之间的生物会掉落鞍和曲奇有什么关系[笑哭]",
       "likes": 38,
@@ -22756,7 +22928,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         },
         {
           "id": "235972634016",
-          "author": "探究者阿莫斯",
+          "author": "不跑路的莫斯",
           "avatar": "https://i0.hdslb.com/bfs/face/6496c0efd95f1298b947e4920e6ba12c292448ce.jpg",
           "text": "我的基地是在一座岛屿上距离出生点-400格几乎没有人来[doge]",
           "likes": 7,
@@ -22789,7 +22961,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "247019579857",
           "author": "_鹤川nef",
-          "avatar": "https://i1.hdslb.com/bfs/face/5984a47950a75021f326922e99600ef519ec1ffa.jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/02a1c134e0c2109a7995f00142c2dd9f4c9e7888.jpg",
           "text": "@wkfi3fe2560 哈哈哈哈哈",
           "likes": 0,
           "date": "2024-11-17T06:34:54.000Z",
@@ -22889,7 +23061,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         },
         {
           "id": "235972614560",
-          "author": "探究者阿莫斯",
+          "author": "不跑路的莫斯",
           "avatar": "https://i0.hdslb.com/bfs/face/6496c0efd95f1298b947e4920e6ba12c292448ce.jpg",
           "text": "几个月后才回归的服务器数千格已经被探索完，管理员们全在搞猪人塔和工会基地，其他人都发展成下界合金了到处都忙活着，想加入但完全没有人搭理我，身上也只剩下2组钻石了升级模板还是借别人的[笑哭]",
           "likes": 2,
@@ -22930,6 +23102,42 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
           "text": "不用两天，，只要够肝，一个晚上足矣",
           "likes": 0,
           "date": "2024-08-11T04:13:11.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "237043811008",
+          "author": "YiluG",
+          "avatar": "https://i0.hdslb.com/bfs/face/0bf0ec3188c625a2d93087d4de42441f9feb13de.jpg",
+          "text": "两小时就满附魔合金套了",
+          "likes": 0,
+          "date": "2024-08-11T04:42:15.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "248476312048",
+          "author": "Assassinful",
+          "avatar": "https://i1.hdslb.com/bfs/face/7c8d570bd84287125e8e622fce37deac10e1371e.jpg",
+          "text": "确定不是/give [doge]",
+          "likes": 0,
+          "date": "2024-11-30T12:29:23.000Z",
+          "emojis": [
+            {
+              "token": "[doge]",
+              "url": "https://i0.hdslb.com/bfs/emote/3087d273a78ccaff4bb1e9972e2ba2a7583c9f11.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "251603475009",
+          "author": "淘宝用户114513",
+          "avatar": "https://i2.hdslb.com/bfs/face/aaed9b4eb7ffba1514693dbf8ad8cdb081500f45.jpg",
+          "text": "回复 @゚月影Yancie :不是jvvv吗",
+          "likes": 0,
+          "date": "2025-01-12T03:46:59.000Z",
           "emojis": [],
           "images": []
         }
@@ -23149,7 +23357,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "236032948736",
           "author": "世界Sekai_",
-          "avatar": "https://i1.hdslb.com/bfs/face/ad9e2d92bdda2e5e6f5220d3656b4888c9334124.jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/f2f4b7811e510b8a6eafb5ff4fd223bae0e4be9b.jpg",
           "text": "虽然我也比较喜欢整理和规整，但是流浪栓绳是必杀的",
           "likes": 16,
           "date": "2024-08-06T06:15:44.000Z",
@@ -23187,7 +23395,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "235433955568",
       "author": "天堂之勇士",
-      "avatar": "https://i2.hdslb.com/bfs/face/2a7ba3e62232df9440956664e4aa9fbf823e1189.jpg",
+      "avatar": "https://i2.hdslb.com/bfs/face/79ab3473bd7b172b6f94e3aec37dbdb505a43e67.jpg",
       "text": "我是怎么玩Minecraft的呢（看一眼村民）\n村民：（看一眼繁殖机，刷铁机，交易骨折机）",
       "likes": 201,
       "replyCount": 19,
@@ -23230,7 +23438,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "235628862480",
           "author": "天堂之勇士",
-          "avatar": "https://i2.hdslb.com/bfs/face/2a7ba3e62232df9440956664e4aa9fbf823e1189.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/79ab3473bd7b172b6f94e3aec37dbdb505a43e67.jpg",
           "text": "回复 @buuuuu丸 :1.20.2，骨折无法叠加",
           "likes": 6,
           "date": "2024-08-04T07:25:22.000Z",
@@ -23240,7 +23448,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "235879365168",
           "author": "Sterze87",
-          "avatar": "https://i0.hdslb.com/bfs/face/605edd17e71a5788af688c539c0251ce97a5ab4a.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/7093bfb3387a883eda8664588b28736d005629d6.jpg",
           "text": "我是一二杂交种[笑哭]",
           "likes": 1,
           "date": "2024-08-05T11:19:57.000Z",
@@ -23342,12 +23550,144 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
             }
           ],
           "images": []
+        },
+        {
+          "id": "236204204896",
+          "author": "孤门云生",
+          "avatar": "https://i1.hdslb.com/bfs/face/ad5b5cb58f5e7b6b1bd6213e81177358ccccfa1e.jpg",
+          "text": "回复 @天堂の勇士Offical :呜呜呜[笑哭]",
+          "likes": 1,
+          "date": "2024-08-07T02:30:42.000Z",
+          "emojis": [
+            {
+              "token": "[笑哭]",
+              "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "236353000480",
+          "author": "废兎",
+          "avatar": "https://i2.hdslb.com/bfs/face/93b138d7ca9d5424c7d1a167133f5cc98c85630c.jpg",
+          "text": "回复 @buuuuu丸 :反正线是大风刮来的[doge]",
+          "likes": 0,
+          "date": "2024-08-07T15:24:17.000Z",
+          "emojis": [
+            {
+              "token": "[doge]",
+              "url": "https://i0.hdslb.com/bfs/emote/3087d273a78ccaff4bb1e9972e2ba2a7583c9f11.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "236360272272",
+          "author": "孤门云生",
+          "avatar": "https://i1.hdslb.com/bfs/face/ad5b5cb58f5e7b6b1bd6213e81177358ccccfa1e.jpg",
+          "text": "回复 @废兎 :仅限JAVA版",
+          "likes": 0,
+          "date": "2024-08-07T16:02:41.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "236826823920",
+          "author": "热爱科学的X",
+          "avatar": "https://i2.hdslb.com/bfs/face/a83e065ab0dcf2a69920b6ea057e8b8c468e9039.jpg",
+          "text": "回复 @buuuuu丸 :死人村民平衡性调整",
+          "likes": 1,
+          "date": "2024-08-10T03:16:47.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "236826789792",
+          "author": "热爱科学的X",
+          "avatar": "https://i2.hdslb.com/bfs/face/a83e065ab0dcf2a69920b6ea057e8b8c468e9039.jpg",
+          "text": "回复 @buuuuu丸 :这就是我不忘1.21的理由[doge]",
+          "likes": 1,
+          "date": "2024-08-10T03:17:12.000Z",
+          "emojis": [
+            {
+              "token": "[doge]",
+              "url": "https://i0.hdslb.com/bfs/emote/3087d273a78ccaff4bb1e9972e2ba2a7583c9f11.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "236853757328",
+          "author": "孤门云生",
+          "avatar": "https://i1.hdslb.com/bfs/face/ad5b5cb58f5e7b6b1bd6213e81177358ccccfa1e.jpg",
+          "text": "回复 @热爱科学的X :[笑哭]",
+          "likes": 1,
+          "date": "2024-08-10T05:43:14.000Z",
+          "emojis": [
+            {
+              "token": "[笑哭]",
+              "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "238280150352",
+          "author": "赤诚Cnj",
+          "avatar": "https://i1.hdslb.com/bfs/face/1efab754309ff341ce9de68c0813f64802268024.jpg",
+          "text": "回复 @天堂の勇士Offical :无所谓,AMS carpet自会解决[doge]",
+          "likes": 1,
+          "date": "2024-08-17T02:27:28.000Z",
+          "emojis": [
+            {
+              "token": "[doge]",
+              "url": "https://i0.hdslb.com/bfs/emote/3087d273a78ccaff4bb1e9972e2ba2a7583c9f11.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "246777296080",
+          "author": "Simple_hzA",
+          "avatar": "https://i0.hdslb.com/bfs/face/97271877ca175cf90c1192562b824da79172f690.jpg",
+          "text": "回复 @果冻Rua猫 :我的档是从1.18升来的，村民的折扣全都保留了[歪嘴]",
+          "likes": 0,
+          "date": "2024-11-10T10:32:10.000Z",
+          "emojis": [
+            {
+              "token": "[歪嘴]",
+              "url": "https://i0.hdslb.com/bfs/emote/4384050fbab0586259acdd170b510fe262f08a17.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "247436350913",
+          "author": "孤门云生",
+          "avatar": "https://i1.hdslb.com/bfs/face/ad5b5cb58f5e7b6b1bd6213e81177358ccccfa1e.jpg",
+          "text": "回复 @Simple_hzA :滚啊[笑哭]",
+          "likes": 0,
+          "date": "2024-11-22T10:33:40.000Z",
+          "emojis": [
+            {
+              "token": "[笑哭]",
+              "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+              "animated": false
+            }
+          ],
+          "images": []
         }
       ]
     },
     {
       "id": "235576072432",
-      "author": "探究者阿莫斯",
+      "author": "不跑路的莫斯",
       "avatar": "https://i0.hdslb.com/bfs/face/6496c0efd95f1298b947e4920e6ba12c292448ce.jpg",
       "text": "[doge]",
       "likes": 74,
@@ -24561,5 +24901,74 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         }
       ]
     }
-  ]
+  ],
+  "425": [
+    {
+      "id": "323720821393",
+      "author": "Toisip8qi5lo",
+      "avatar": "https://i2.hdslb.com/bfs/face/4843844fca9fe1d885ccde50603dc171e3d159da.jpg",
+      "text": "我说mojang有这功夫就不能给原版加个冰术师[嫌弃]",
+      "likes": 8,
+      "replyCount": 0,
+      "date": "2026-12-20T05:26:31.000Z",
+      "emojis": [
+        {
+          "token": "[嫌弃]",
+          "url": "https://i0.hdslb.com/bfs/emote/de4c0783aaa60ec03de0a2b90858927bfad7154b.png",
+          "animated": false
+        }
+      ],
+      "images": [],
+      "replies": []
+    },
+    {
+      "id": "323811846081",
+      "author": "Mr_L00nyN1on",
+      "avatar": "https://i1.hdslb.com/bfs/face/7f1dc642b68a39dc2f6433a6a09345b79bba9cc2.jpg",
+      "text": "感觉比之前那个玻璃音舒服多了也更像冰了，记得之前每次去挖浮冰都得调低音量要不然声音太炸了[辣眼睛]",
+      "likes": 4,
+      "replyCount": 0,
+      "date": "2026-12-21T04:52:20.000Z",
+      "emojis": [
+        {
+          "token": "[辣眼睛]",
+          "url": "https://i0.hdslb.com/bfs/emote/35d62c496d1e4ea9e091243fa812866f5fecc101.png",
+          "animated": false
+        }
+      ],
+      "images": [],
+      "replies": []
+    },
+    {
+      "id": "323717499313",
+      "author": "1d5r_",
+      "avatar": "https://i2.hdslb.com/bfs/face/bdeb6d7093a31773a198c0ab272fc0bd1cffa096.jpg",
+      "text": "省流：🧊🧊🧊",
+      "likes": 2,
+      "replyCount": 0,
+      "date": "2026-12-20T04:53:19.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    }
+  ],
+  "426": [
+    {
+      "id": "327581598000",
+      "author": "Dashuhanqiao",
+      "avatar": "https://i2.hdslb.com/bfs/face/d79bd4476a886b617116d776913ea092d352a501.jpg",
+      "text": "加油！",
+      "likes": 1,
+      "replyCount": 0,
+      "date": "2026-12-20T04:27:02.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    }
+  ],
+  "427": [],
+  "428": [],
+  "429": [],
+  "430": [],
+  "431": []
 };
