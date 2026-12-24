@@ -2217,3 +2217,68 @@
   .project-version__facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .project-version__brief > span { font-size: 7px; }
 }
+
+/* Modrinth 趋势交互：时间范围与变化明细 */
+.modrinth-trends__range-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  color: var(--text-3);
+  font-size: 9px;
+}
+.modrinth-trends__ranges {
+  display: inline-flex;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid var(--stroke);
+  border-radius: var(--r-pill);
+  background: var(--surface-2);
+}
+.modrinth-trends__ranges button {
+  padding: 4px 9px;
+  border: 0;
+  border-radius: var(--r-pill);
+  background: transparent;
+  color: var(--text-3);
+  font-size: 9px;
+}
+.modrinth-trends__ranges button:hover { color: var(--text); }
+.modrinth-trends__ranges button.is-active { background: var(--accent); color: var(--accent-ink); }
+.modrinth-trends__hint { margin-left: auto; font-family: var(--font-mono); font-size: 8px; }
+.modrinth-trend-card { display: flex; flex-direction: column; }
+.modrinth-trend-card__details-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 7px;
+  padding: 6px 7px;
+  border: 1px solid var(--stroke);
+  border-radius: 5px;
+  background: var(--surface);
+  color: var(--text-2);
+  font-size: 9px;
+  text-align: left;
+}
+.modrinth-trend-card__details-toggle:hover { border-color: var(--accent); color: var(--text); }
+.modrinth-trend-card__details-toggle small { margin-left: 5px; color: var(--text-3); font-size: 8px; }
+.modrinth-trend-card__details-toggle svg { width: 14px; height: 14px; color: var(--text-3); transition: transform var(--dur-fast) var(--ease); }
+.modrinth-trend-card__details-toggle[aria-expanded='true'] svg { transform: rotate(180deg); }
+.modrinth-trend-details { margin-top: 5px; overflow: hidden; border: 1px solid var(--stroke); border-radius: 5px; background: var(--surface); }
+.modrinth-trend-details__scroll { overflow-x: auto; }
+.modrinth-trend-details__table { width: 100%; border-collapse: collapse; font-family: var(--font-mono); font-size: 8px; white-space: nowrap; }
+.modrinth-trend-details__table th,
+.modrinth-trend-details__table td { padding: 5px 6px; border-top: 1px solid var(--stroke); text-align: right; }
+.modrinth-trend-details__table th { border-top: 0; color: var(--text-3); font-weight: 500; }
+.modrinth-trend-details__table th:first-child,
+.modrinth-trend-details__table td:first-child { text-align: left; }
+.modrinth-trend-details__table td { color: var(--text-2); }
+.modrinth-trend-details__table .is-up { color: #2e9b65; }
+.modrinth-trend-details__table .is-down { color: #c46755; }
+.modrinth-trend-details__table .is-flat { color: var(--text-3); }
+.modrinth-trend-details__table .modrinth-trend-details__empty { padding: 10px; color: var(--text-3); text-align: center; }
+@media (max-width: 620px) {
+  .modrinth-trends__hint { width: 100%; margin-left: 0; }
+}

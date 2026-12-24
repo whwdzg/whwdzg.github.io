@@ -78,6 +78,14 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.51.0',
+    date: '2026-12-25',
+    items: [
+      'Modrinth 项目页趋势支持 7 天 / 30 天 / 90 天 / 全部时间范围。',
+      '每个项目的趋势卡片可展开详细数据，只显示下载量或关注量发生变化的日期与变化量。',
+    ],
+  },
+  {
     version: '3.50.1',
     date: '2026-12-25',
     items: [

@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.50.1",
-  "description": "沧海水鱼内容站点 3.50.1 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.51.0",
+  "description": "沧海水鱼内容站点 3.51.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "d6b7394c3d70834592d76693daa9087accc3261c",
-  "commitShort": "d6b7394",
-  "commitTime": "2026-12-25T00:59:07+08:00",
-  "buildTime": "2026-12-24T17:15:13.075Z",
+  "commit": "7d3421ff6a6e3c85942552fc393dab2bffc8a9c1",
+  "commitShort": "7d3421f",
+  "commitTime": "2026-12-25T01:16:49+08:00",
+  "buildTime": "2026-12-24T17:23:19.128Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -71,6 +71,14 @@
     ]
   },
   "commits": [
+    {
+      "hash": "7d3421ff6a6e3c85942552fc393dab2bffc8a9c1",
+      "short": "7d3421ff",
+      "time": "2026-12-25T01:16:49+08:00",
+      "author": "Alex Yang",
+      "subject": "fix: link data pack versions to matching Modrinth pages",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/7d3421ff6a6e3c85942552fc393dab2bffc8a9c1"
+    },
     {
       "hash": "d6b7394c3d70834592d76693daa9087accc3261c",
       "short": "d6b7394c",
@@ -302,14 +310,6 @@
       "author": "github-actions[bot]",
       "subject": "chore: sync external data snapshots",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/39392b7b3304f4759825385b02a93c163b4bcb2a"
-    },
-    {
-      "hash": "dcd9d2c9c9ee77fef31f3881e5910d600a8dce85",
-      "short": "dcd9d2c9",
-      "time": "2026-12-18T22:56:52Z",
-      "author": "github-actions[bot]",
-      "subject": "chore: sync external data snapshots",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/dcd9d2c9c9ee77fef31f3881e5910d600a8dce85"
     }
   ]
 }
