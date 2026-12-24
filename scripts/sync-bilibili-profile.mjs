@@ -662,7 +662,7 @@ if (ALL_DYNAMIC_COMMENTS) {
   // covered by an earlier fallback and must be retried once routing is known.
   for (const item of dynamics) {
     if (selectedDynamicIds.size >= DYNAMIC_COMMENT_BATCH) break;
-    if (Number(item.stats?.comment ?? 0) > 0 && !(item.comments?.length ?? 0)) {
+    if (Number(item.stats?.comment ?? 0) > 0 && !(previousCommentsById.get(item.id)?.length ?? 0)) {
       selectedDynamicIds.add(item.id);
     }
   }
