@@ -406,6 +406,6 @@ export const BILIBILI_HISTORY: BilibiliHistoryPoint[] = [
     "videos": 398,
     "articles": 1,
     "opus": 49,
-    "views": 2815788
+    "views": 2816534
   }
 ];

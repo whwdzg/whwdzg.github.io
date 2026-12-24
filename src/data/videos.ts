@@ -6771,15 +6771,23 @@ export const videos: Video[] = [
     "date": "2025-04-26",
     "endDate": null,
     "count": null,
-    "status": "private",
-    "bvid": "",
-    "url": "https://search.bilibili.com/all?keyword=%E6%AF%94%E8%B5%B7%E6%B8%A9%E6%B0%B4%EF%BC%8C%E6%88%91%E6%9B%B4%E5%96%9C%E6%AC%A2%E2%80%A6%E2%80%A6.",
+    "status": "public",
+    "bvid": "BV1o6LRzBEWm",
+    "url": "https://www.bilibili.com/video/BV1o6LRzBEWm/",
     "label": "在哔哩哔哩观看",
     "disabled": false,
     "durationSeconds": null,
-    "views": null,
+    "views": 746,
     "aid": null,
-    "stats": null,
+    "stats": {
+      "view": 746,
+      "danmaku": 0,
+      "reply": 0,
+      "favorite": 5,
+      "coin": 3,
+      "share": 0,
+      "like": 29
+    },
     "staff": [
       {
         "mid": 588003657,
@@ -6793,8 +6801,7 @@ export const videos: Video[] = [
         "role": "参演",
         "avatar": "https://i0.hdslb.com/bfs/face/519c9d6d6e50eaa65030e90050637195264b9c8d.jpg"
       }
-    ],
-    "note": "原链接指向了另一条视频，这里改为在哔哩哔哩搜索标题。"
+    ]
   },
   {
     "id": 106,
@@ -11530,9 +11537,9 @@ export const videoStats = {
   "total": 430,
   "collection": 4,
   "live": 10,
-  "private": 11,
+  "private": 10,
   "offline": 20,
-  "public": 385,
+  "public": 386,
   "playable": 410,
   "years": [
     "2026",

@@ -59,36 +59,6 @@
     "pic": "https://i0.hdslb.com/bfs/archive/6fc25dd98589374208f4727ab7a3177f6f5e1f76.jpg@640w_360h.webp",
     "local": "v02.webp"
   },
-  "BV1Zz42187pF": {
-    "code": 0,
-    "bvid": "BV1Zz42187pF",
-    "file": "BV1Zz42187pF.webp",
-    "title": "方向盘第三章魔王IV难度原来可以卡进去？",
-    "pubdate": 1717160057,
-    "duration": 41,
-    "aid": 1355380415,
-    "view": 3018,
-    "danmaku": 1,
-    "stat": {
-      "aid": 1355380415,
-      "view": 3018,
-      "danmaku": 1,
-      "reply": 13,
-      "favorite": 9,
-      "coin": 0,
-      "share": 6,
-      "now_rank": 0,
-      "his_rank": 0,
-      "like": 50,
-      "dislike": 0,
-      "evaluation": "",
-      "vt": 0
-    },
-    "owner": "沧海水鱼",
-    "staff": [],
-    "pic": "https://i0.hdslb.com/bfs/archive/9bd90af84c0b9c96204fc083e02f4ad5bb32f441.jpg@640w_360h.webp",
-    "local": "v03.webp"
-  },
   "BV1nFrVY1EH6": {
     "code": 62012,
     "message": "62012",
@@ -12306,5 +12276,50 @@
     "staff": [],
     "pic": "https://i1.hdslb.com/bfs/archive/3028c2c7568cfab38be4b98209d1c8b51f021ea1.png@640w_360h.webp",
     "local": "v431.webp"
+  },
+  "BV1o6LRzBEWm": {
+    "code": 0,
+    "bvid": "BV1o6LRzBEWm",
+    "file": "BV1o6LRzBEWm.webp",
+    "title": "比起温水，我更喜欢…….",
+    "pubdate": 1745596800,
+    "duration": null,
+    "aid": null,
+    "view": 746,
+    "danmaku": 0,
+    "stat": {
+      "aid": null,
+      "view": 746,
+      "danmaku": 0,
+      "reply": 0,
+      "favorite": 5,
+      "coin": 3,
+      "share": 0,
+      "like": 29,
+      "now_rank": 0,
+      "his_rank": 0,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "owner": "沧海水鱼",
+    "staff": [
+      {
+        "mid": 588003657,
+        "name": "沧海水鱼",
+        "role": "UP主",
+        "avatar": "https://i0.hdslb.com/bfs/face/d4e2a7ff7dfaa7b4ef58267299888be69aeceb64.webp"
+      },
+      {
+        "mid": 484813176,
+        "name": "Jiwoniverse",
+        "role": "参演",
+        "avatar": "https://i0.hdslb.com/bfs/face/519c9d6d6e50eaa65030e90050637195264b9c8d.jpg"
+      }
+    ],
+    "pic": "",
+    "local": "v03.webp",
+    "manual": true,
+    "updatedAt": "2026-12-24T17:27:57.214Z"
   }
 }

@@ -78,6 +78,13 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.51.1',
+    date: '2026-12-25',
+    items: [
+      '修正《比起温水，我更喜欢…….》的 B 站链接为 BV1o6LRzBEWm，恢复公开状态并更新播放、点赞、投币、收藏数据。',
+    ],
+  },
+  {
     version: '3.51.0',
     date: '2026-12-25',
     items: [

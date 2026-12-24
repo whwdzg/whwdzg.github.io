@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.51.0",
-  "description": "沧海水鱼内容站点 3.51.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.51.1",
+  "description": "沧海水鱼内容站点 3.51.1 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "7d3421ff6a6e3c85942552fc393dab2bffc8a9c1",
-  "commitShort": "7d3421f",
-  "commitTime": "2026-12-25T01:16:49+08:00",
-  "buildTime": "2026-12-24T17:23:19.128Z",
+  "commit": "00341a07c1de9d2d4ce266f38c61846e3fdce77c",
+  "commitShort": "00341a0",
+  "commitTime": "2026-12-25T01:24:35+08:00",
+  "buildTime": "2026-12-24T17:28:23.867Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -72,28 +72,60 @@
   },
   "commits": [
     {
-      "hash": "7d3421ff6a6e3c85942552fc393dab2bffc8a9c1",
-      "short": "7d3421ff",
+      "hash": "00341a07c1de9d2d4ce266f38c61846e3fdce77c",
+      "short": "00341a07",
+      "time": "2026-12-25T01:24:35+08:00",
+      "author": "Alex Yang",
+      "subject": "feat: add range and change details to Modrinth project trends",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/00341a07c1de9d2d4ce266f38c61846e3fdce77c"
+    },
+    {
+      "hash": "3fae580c0fd25ad5c281754f31ca4850ae3298b2",
+      "short": "3fae580c",
       "time": "2026-12-25T01:16:49+08:00",
       "author": "Alex Yang",
       "subject": "fix: link data pack versions to matching Modrinth pages",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/7d3421ff6a6e3c85942552fc393dab2bffc8a9c1"
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/3fae580c0fd25ad5c281754f31ca4850ae3298b2"
     },
     {
-      "hash": "d6b7394c3d70834592d76693daa9087accc3261c",
-      "short": "d6b7394c",
+      "hash": "421298577020aa62b7600aae6eecc95adaae932b",
+      "short": "42129857",
+      "time": "2026-12-24T17:09:37Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/421298577020aa62b7600aae6eecc95adaae932b"
+    },
+    {
+      "hash": "a57ca455e96409a16b1f92652aa1c7a730639e41",
+      "short": "a57ca455",
       "time": "2026-12-25T00:59:07+08:00",
       "author": "Alex Yang",
       "subject": "feat: add Modrinth version histories and MCMod wiki bodies",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/d6b7394c3d70834592d76693daa9087accc3261c"
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/a57ca455e96409a16b1f92652aa1c7a730639e41"
     },
     {
-      "hash": "2c3a49a4a52c1ae7849d2589d1f47a88efc12d1d",
-      "short": "2c3a49a4",
+      "hash": "c5808d6239a0069b91abf9f98aa6121aae529faf",
+      "short": "c5808d62",
+      "time": "2026-12-25T00:59:07+08:00",
+      "author": "Alex Yang",
+      "subject": "feat: add Modrinth version histories and MCMod wiki bodies",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/c5808d6239a0069b91abf9f98aa6121aae529faf"
+    },
+    {
+      "hash": "775a35067c84447abfb4bec5a90279239699af14",
+      "short": "775a3506",
+      "time": "2026-12-24T16:46:19Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/775a35067c84447abfb4bec5a90279239699af14"
+    },
+    {
+      "hash": "f54ab9f28eca2032beb1bca292c5496776a4b967",
+      "short": "f54ab9f2",
       "time": "2026-12-25T00:38:08+08:00",
       "author": "Alex Yang",
       "subject": "feat: add Bilibili history trends with range and change details",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/2c3a49a4a52c1ae7849d2589d1f47a88efc12d1d"
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/f54ab9f28eca2032beb1bca292c5496776a4b967"
     },
     {
       "hash": "c867f0792a2e1506bf02db5c13fd773d8990d7e0",
@@ -278,38 +310,6 @@
       "author": "Alex Yang",
       "subject": "chore: update Asteria Player repository links",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/57db50103c7f10018c8b5548d60672f58b349c43"
-    },
-    {
-      "hash": "8497f45f827bd84cd8996e301e7705de5d218e83",
-      "short": "8497f45f",
-      "time": "2026-12-21T01:22:08+08:00",
-      "author": "Alex Yang",
-      "subject": "chore: update Asteria Player repository links",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/8497f45f827bd84cd8996e301e7705de5d218e83"
-    },
-    {
-      "hash": "b6a5f0fe34e82d580711670870bd9fd760934249",
-      "short": "b6a5f0fe",
-      "time": "2026-12-21T01:22:06+08:00",
-      "author": "Alex Yang",
-      "subject": "chore: update Asteria Player repository links",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/b6a5f0fe34e82d580711670870bd9fd760934249"
-    },
-    {
-      "hash": "e8e11a5cd797b623faddb1fbd44ac2800abb4a0e",
-      "short": "e8e11a5c",
-      "time": "2026-12-21T01:20:57+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: migrate subsites to independent domains",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/e8e11a5cd797b623faddb1fbd44ac2800abb4a0e"
-    },
-    {
-      "hash": "39392b7b3304f4759825385b02a93c163b4bcb2a",
-      "short": "39392b7b",
-      "time": "2026-12-19T22:18:03Z",
-      "author": "github-actions[bot]",
-      "subject": "chore: sync external data snapshots",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/39392b7b3304f4759825385b02a93c163b4bcb2a"
     }
   ]
 }

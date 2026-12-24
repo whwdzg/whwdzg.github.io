@@ -72,9 +72,8 @@ const videos = source.map((video) => {
           ? 'offline'
           : 'public';
 
-  // 合集封面/时长是单条视频的数据，不能直接套到合集卡片上；
-  // id 3 的旧链接指向了另一条视频，也不能使用它的接口数据。
-  const apiOk = Boolean(meta && meta.code === 0 && status !== 'collection' && video.id !== 3);
+  // 合集封面/时长是单条视频的数据，不能直接套到合集卡片上。
+  const apiOk = Boolean(meta && meta.code === 0 && status !== 'collection');
 
   const collection = status === 'collection' ? collectionByBvid.get(bvid) : null;
   const collectionInfo = collection ? collectionRange(collection) : {};
@@ -85,13 +84,7 @@ const videos = source.map((video) => {
   const disabled =
     status === 'offline' || /失效|丢失/.test(video.linkText || '') || !url;
 
-  // 旧站第 3 条视频的链接实际指向了另一条「方向盘」视频。
-  // 与其保留一个错误链接，不如跳到 B 站搜索，方便读者自行找到原片。
   let note;
-  if (video.id === 3) {
-    url = `https://search.bilibili.com/all?keyword=${encodeURIComponent(video.title)}`;
-    note = '原链接指向了另一条视频，这里改为在哔哩哔哩搜索标题。';
-  }
   if (video.id === 25) {
     note = '原链接已丢失，仅保留归档记录。';
   }
@@ -109,7 +102,7 @@ const videos = source.map((video) => {
     endDate,
     count,
     status,
-    bvid: video.id === 3 ? '' : bvid,
+    bvid,
     url,
     label: video.linkText || '',
     disabled,
