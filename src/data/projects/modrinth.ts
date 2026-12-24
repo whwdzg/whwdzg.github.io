@@ -27,10 +27,10 @@ export interface ModrinthProjectSnapshot {
   modrinthUrl: string;
 }
 
-export const MODRINTH_SYNCED_AT = "2026-12-24T15:19:18.605Z";
+export const MODRINTH_SYNCED_AT = "2026-12-24T15:45:16.795Z";
 
 export const MODRINTH_TOTALS = {
-  "downloads": 188427,
+  "downloads": 188432,
   "followers": 113
 } as const;
 
@@ -378,7 +378,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
     "icon": "/media/projects/better-mob-drop.webp",
     "title": "Better Mob Drop",
     "description": "A Minecraft mod/data pack which provide more reasonable mob drop",
-    "downloads": 95398,
+    "downloads": 95401,
     "followers": 31,
     "latestVersion": "1.2.6.4",
     "latestVersionName": "1.2.6.4",
@@ -728,7 +728,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
     "icon": "/media/projects/glowing-players.webp",
     "title": "Glowing Players",
     "description": "A mod/data pack which will provide glowing effect to players.",
-    "downloads": 75384,
+    "downloads": 75386,
     "followers": 69,
     "latestVersion": "1.1.0",
     "latestVersionName": "Glowing Players 1.1.0",

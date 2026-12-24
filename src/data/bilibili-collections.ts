@@ -45,7 +45,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
     "cover": "/media/bilibili/v01.webp",
     "coverAlt": "Minecraft 官方短视频",
     "count": 219,
-    "fetchedAt": "2026-12-24T15:35:21.042Z",
+    "fetchedAt": "2026-12-24T15:51:45.621Z",
     "sections": [
       {
         "title": "村民新闻联动",
@@ -2201,7 +2201,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】最酷的游戏更新终于有名字了！",
             "date": "2026-12-01",
             "durationSeconds": 14,
-            "views": 210,
+            "views": 211,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1xQ1izVEcZ/"
           },
@@ -2311,7 +2311,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】为什么总是这样？",
             "date": "2026-12-01",
             "durationSeconds": 11,
-            "views": 151,
+            "views": 152,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1NQ1izVEUx/"
           },
@@ -2410,7 +2410,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】现实生活中的 Minecraft 声音",
             "date": "2026-12-19",
             "durationSeconds": 17,
-            "views": 1196,
+            "views": 1198,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1DaUjzKExf/"
           },
@@ -2454,7 +2454,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】雪球对决正在加载……❄️",
             "date": "2026-12-24",
             "durationSeconds": 30,
-            "views": 69,
+            "views": 70,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1v1UQzVEdT/"
           },
@@ -2465,7 +2465,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Minecraft官方短视频】我的世界冬季进化❄️",
             "date": "2026-12-24",
             "durationSeconds": 12,
-            "views": 128,
+            "views": 131,
             "section": "官方短视频",
             "url": "https://www.bilibili.com/video/BV1L1UQz5ETz/"
           }
@@ -2482,7 +2482,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
     "cover": "/media/bilibili/v05.webp",
     "coverAlt": "Hypixel 官方短视频",
     "count": 157,
-    "fetchedAt": "2026-12-24T15:35:21.466Z",
+    "fetchedAt": "2026-12-24T15:51:46.069Z",
     "sections": [
       {
         "title": "正片",
@@ -3154,7 +3154,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Hypixel官方短视频】隆重推出... Hypixel 的新排名！",
             "date": "2026-12-03",
             "durationSeconds": 39,
-            "views": 2670,
+            "views": 2671,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV1f6kqzZEYb/"
           },
@@ -3220,7 +3220,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Hypixel官方短视频】观看这部 Minecraft 电影动画，庆祝 Hypixel 成立 12 周年！",
             "date": "2026-12-03",
             "durationSeconds": 158,
-            "views": 590,
+            "views": 591,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV1E6kqzfE1J/"
           },
@@ -3473,7 +3473,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Hypixel官方短视频】在镜头外做了一些工作...🪓",
             "date": "2026-12-03",
             "durationSeconds": 24,
-            "views": 26,
+            "views": 27,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV1oCkqzdERM/"
           },
@@ -4155,7 +4155,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
             "coverAlt": "【Hypixel官方短视频】今年最大的 SkyBlock 更新就在这里。",
             "date": "2026-12-09",
             "durationSeconds": 32,
-            "views": 242,
+            "views": 243,
             "section": "正片",
             "url": "https://www.bilibili.com/video/BV12dCqzrEcU/"
           },
@@ -4227,7 +4227,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
     "cover": "/media/bilibili/v255.webp",
     "coverAlt": "来福日常 - 全程录播",
     "count": 7,
-    "fetchedAt": "2026-12-24T15:35:21.725Z",
+    "fetchedAt": "2026-12-24T15:51:46.321Z",
     "sections": [
       {
         "title": "正片",
@@ -4327,7 +4327,7 @@ export const BILIBILI_COLLECTIONS: BilibiliCollection[] = [
     "cover": "/media/bilibili/v256.webp",
     "coverAlt": "Hypixel日常 - 全程录播",
     "count": 3,
-    "fetchedAt": "2026-12-24T15:35:21.936Z",
+    "fetchedAt": "2026-12-24T15:51:46.568Z",
     "sections": [
       {
         "title": "正片",

@@ -25,7 +25,7 @@ export const MCMOD_PROJECTS: McmodEntry[] = [
     "edits": 10,
     "lastEdit": "9月前",
     "tags": "配方 合成辅助 合成 配方书",
-    "fetchedAt": "2026-12-24T15:19:21.895Z"
+    "fetchedAt": "2026-12-24T15:45:23.980Z"
   },
   {
     "slug": "better-enchantments",

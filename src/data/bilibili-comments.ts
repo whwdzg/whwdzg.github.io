@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-24T15:36:03.603Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-24T15:52:29.362Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 140,
+  "covered": 190,
   "total": 395,
   "cycle": 3,
-  "updatedAt": "2026-12-24T15:36:03.553Z"
+  "updatedAt": "2026-12-24T15:52:29.314Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -1130,7 +1130,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "318652985600",
           "author": "小木兆SaMa",
-          "avatar": "https://i1.hdslb.com/bfs/face/6bef25cf8cfeb68896c0e54a190bcd69ebaf2442.jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/2e8184a49b07ac69728b713e2550c20df1d739e5.jpg",
           "text": "还有吃东西声音不对",
           "likes": 2,
           "date": "2026-09-26T05:50:04.000Z",
@@ -1140,7 +1140,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "318652985696",
           "author": "小木兆SaMa",
-          "avatar": "https://i1.hdslb.com/bfs/face/6bef25cf8cfeb68896c0e54a190bcd69ebaf2442.jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/2e8184a49b07ac69728b713e2550c20df1d739e5.jpg",
           "text": "还有吃东西声音不对",
           "likes": 0,
           "date": "2026-09-26T05:50:04.000Z",
@@ -21610,7 +21610,26 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
   "267": [],
   "268": [],
   "269": [],
-  "270": [],
+  "270": [
+    {
+      "id": "327309173392",
+      "author": "Fuck_6767Aaldi",
+      "avatar": "https://i0.hdslb.com/bfs/face/4fac047fa4431bc2f569d5adb6f1e1eb1d957156.jpg",
+      "text": "这对于基岩版玩家的确是史诗级的时候因为基岩版终于不用副手指头拿那六种东西了什么都可以拿了，同时同步了JAVA版的那种副手工作，并且还有右肩举动，但那个不太好，但那个副手是真的强[笑哭]",
+      "likes": 2,
+      "replyCount": 0,
+      "date": "2026-12-17T12:00:08.000Z",
+      "emojis": [
+        {
+          "token": "[笑哭]",
+          "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+          "animated": false
+        }
+      ],
+      "images": [],
+      "replies": []
+    }
+  ],
   "271": [],
   "272": [],
   "273": [],

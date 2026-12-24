@@ -26,7 +26,7 @@ export interface McmodComment {
 
 export type McmodComments = Record<string, McmodComment[]>;
 
-export const MCMOD_COMMENTS_SYNCED_AT = "2026-12-24T15:19:33.295Z";
+export const MCMOD_COMMENTS_SYNCED_AT = "2026-12-24T15:45:56.983Z";
 
 export const MCMOD_COMMENTS: McmodComments = {
   "better-crafting-recipes": [
@@ -450,18 +450,7 @@ export const MCMOD_COMMENTS: McmodComments = {
       "replyCount": 1,
       "likes": 0,
       "text": "作者大大会更新26的fabric版本的吗，",
-      "replies": [
-        {
-          "id": "2418976",
-          "author": "whwdzg",
-          "avatar": "https://i.mcmod.cn/user/avatar/21/216083/216083_1735461919_nOaW.png@60x60.jpg",
-          "replyTo": "",
-          "date": "2026-11-18 23:37:20",
-          "relative": "1月前",
-          "likes": 0,
-          "text": "已更新"
-        }
-      ]
+      "replies": []
     },
     {
       "id": "2216025",
@@ -520,7 +509,7 @@ export const MCMOD_COMMENTS: McmodComments = {
       "channel": 1,
       "replyCount": 1,
       "likes": 1,
-      "text": "纠错纠错\n“最新版本的Minecraft中，Mojang为了所谓保护生物，很多生物都没有对应的凋落物，而这个数据包/模组就是为了解决这个问题的！”https://modrinth.com/datapack/better-mob-drop\n“掉落物”写成了“调落物”\n$(\"#link_hcCIqgcbsiqiSOhy\").webuiPopover({title:\"这是一个站外链接\",content:\"此链接会跳转到:\nhttps://modrinth.com/datapack/better-mob-drop\n\n前往链接不要再提示我\n\",trigger:\"click\",closeable:true,delay:0});",
+      "text": "纠错纠错\n“最新版本的Minecraft中，Mojang为了所谓保护生物，很多生物都没有对应的凋落物，而这个数据包/模组就是为了解决这个问题的！”https://modrinth.com/datapack/better-mob-drop\n“掉落物”写成了“调落物”\n$(\"#link_NvIZRPrSOvhuyylY\").webuiPopover({title:\"这是一个站外链接\",content:\"此链接会跳转到:\nhttps://modrinth.com/datapack/better-mob-drop\n\n前往链接不要再提示我\n\",trigger:\"click\",closeable:true,delay:0});",
       "replies": [
         {
           "id": "1901857",
@@ -558,68 +547,7 @@ export const MCMOD_COMMENTS: McmodComments = {
       "replyCount": 6,
       "likes": 2,
       "text": "有没有办法删掉这个包加入的进度",
-      "replies": [
-        {
-          "id": "1531838",
-          "author": "whwdzg",
-          "avatar": "https://i.mcmod.cn/user/avatar/21/216083/216083_1735461919_nOaW.png@60x60.jpg",
-          "replyTo": "",
-          "date": "2025-03-11 16:51:49",
-          "relative": "1年前",
-          "likes": 0,
-          "text": "你有需要的话我可以额外删除后提供给你"
-        },
-        {
-          "id": "1531846",
-          "author": "俺是耕田滴",
-          "avatar": "https://i.mcmod.cn/user/avatar/47/479730/479730_1743224768_WqZe.png@60x60.jpg",
-          "replyTo": "whwdzg",
-          "date": "2025-03-11 16:54:55",
-          "relative": "1年前",
-          "likes": 0,
-          "text": "天哪，谢谢你，我确实需要一个数据包格式的"
-        },
-        {
-          "id": "1531915",
-          "author": "whwdzg",
-          "avatar": "https://i.mcmod.cn/user/avatar/21/216083/216083_1735461919_nOaW.png@60x60.jpg",
-          "replyTo": "俺是耕田滴",
-          "date": "2025-03-11 17:58:44",
-          "relative": "1年前",
-          "likes": 0,
-          "text": "你需要1.21以上的还是1.20及以下的"
-        },
-        {
-          "id": "1531933",
-          "author": "whwdzg",
-          "avatar": "https://i.mcmod.cn/user/avatar/21/216083/216083_1735461919_nOaW.png@60x60.jpg",
-          "replyTo": "",
-          "date": "2025-03-11 18:19:58",
-          "relative": "1年前",
-          "likes": 5,
-          "text": "Better_Mob_Drop无进度版：https://wwan.lanzn.com/b007tfxhdg\n密码:byk9"
-        },
-        {
-          "id": "1547800",
-          "author": "whwdzg",
-          "avatar": "https://i.mcmod.cn/user/avatar/21/216083/216083_1735461919_nOaW.png@60x60.jpg",
-          "replyTo": "",
-          "date": "2025-03-23 15:32:51",
-          "relative": "1年前",
-          "likes": 2,
-          "text": "Modrinth无进度版本下载链接（如果看不了说明还在审核，审核过了就可以下载了）：https://modrinth.com/datapack/better_mob_drop-nav"
-        },
-        {
-          "id": "1548089",
-          "author": "俺是耕田滴",
-          "avatar": "https://i.mcmod.cn/user/avatar/47/479730/479730_1743224768_WqZe.png@60x60.jpg",
-          "replyTo": "whwdzg",
-          "date": "2025-03-23 18:26:23",
-          "relative": "1年前",
-          "likes": 0,
-          "text": "我努力升级就是为了给你投一个红票"
-        }
-      ]
+      "replies": []
     },
     {
       "id": "1498417",
@@ -632,18 +560,7 @@ export const MCMOD_COMMENTS: McmodComments = {
       "replyCount": 1,
       "likes": 0,
       "text": "再也不用到处找远古残骸了！本模组默认使猪灵蛮兵掉落下界合金矿",
-      "replies": [
-        {
-          "id": "2069691",
-          "author": "QQ酱727233",
-          "avatar": "https://www.mcmod.cn/static/public/images/identicons/48.jpg",
-          "replyTo": "",
-          "date": "2026-04-03 11:39:59",
-          "relative": "8月前",
-          "likes": 0,
-          "text": "但是猪灵蛮兵是有限的，除非加mod让它可以原地刷新"
-        }
-      ]
+      "replies": []
     },
     {
       "id": "1493584",
