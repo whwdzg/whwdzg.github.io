@@ -20,6 +20,8 @@ describe('format helpers', () => {
     expect(formatViews(909)).toBe('909');
     expect(formatViews(12_345)).toBe('1.2 万');
     expect(formatViews(120_000)).toBe('12 万');
+    expect(formatViews(184_053)).toBe('18.4 万');
+    expect(formatViews(1_234_567)).toBe('123.5 万');
     expect(formatViews(null)).toBe('');
   });
 

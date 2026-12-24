@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.47.3",
-  "description": "沧海水鱼内容站点 3.47.3 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.48.0",
+  "description": "沧海水鱼内容站点 3.48.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "7b9505f1222357db47ed5d4c662b7e7808786d20",
-  "commitShort": "7b9505f",
-  "commitTime": "2026-12-21T01:50:00+08:00",
-  "buildTime": "2026-12-20T18:00:55.614Z",
+  "commit": "f5af08f6ea2451ed9c3ba85ee7fd22085682a6b7",
+  "commitShort": "f5af08f",
+  "commitTime": "2026-12-22T23:17:06+08:00",
+  "buildTime": "2026-12-24T15:14:27.371Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -71,6 +71,70 @@
     ]
   },
   "commits": [
+    {
+      "hash": "f5af08f6ea2451ed9c3ba85ee7fd22085682a6b7",
+      "short": "f5af08f6",
+      "time": "2026-12-22T23:17:06+08:00",
+      "author": "Alex Yang",
+      "subject": "Revert \"Create BingSiteAuth.xml\"",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/f5af08f6ea2451ed9c3ba85ee7fd22085682a6b7"
+    },
+    {
+      "hash": "7bfcc88d6660e8ecd9066403dd5ee71b8815c1e4",
+      "short": "7bfcc88d",
+      "time": "2026-12-22T23:12:06+08:00",
+      "author": "Alex Yang",
+      "subject": "Create BingSiteAuth.xml",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/7bfcc88d6660e8ecd9066403dd5ee71b8815c1e4"
+    },
+    {
+      "hash": "c551250c492e02db6bd805913ac2a9033f253602",
+      "short": "c551250c",
+      "time": "2026-12-22T22:35:53+08:00",
+      "author": "Alex Yang",
+      "subject": "Merge branch 'main' of https://github.com/whwdzg/whwdzg.github.io",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/c551250c492e02db6bd805913ac2a9033f253602"
+    },
+    {
+      "hash": "174d3020546a5e13789f02888b5afaa9c99d65a4",
+      "short": "174d3020",
+      "time": "2026-12-22T01:33:47Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/174d3020546a5e13789f02888b5afaa9c99d65a4"
+    },
+    {
+      "hash": "03724b7817f123407ff4aecc5ed61ea30461b1c0",
+      "short": "03724b78",
+      "time": "2026-12-21T10:39:01Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync Bilibili collections",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/03724b7817f123407ff4aecc5ed61ea30461b1c0"
+    },
+    {
+      "hash": "ab13940998a3726ef5c68b3cf25c635856b4eb54",
+      "short": "ab139409",
+      "time": "2026-12-20T22:32:04Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/ab13940998a3726ef5c68b3cf25c635856b4eb54"
+    },
+    {
+      "hash": "de514aecdc395a387bdf139f801f7db681da5ffc",
+      "short": "de514aec",
+      "time": "2026-12-21T02:00:56+08:00",
+      "author": "Alex Yang",
+      "subject": "fix: keep Windows PWA title bar visible when geometry is zero",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/de514aecdc395a387bdf139f801f7db681da5ffc"
+    },
+    {
+      "hash": "2824c45e8d7f04358fd831a36631e4ee0835aea3",
+      "short": "2824c45e",
+      "time": "2026-12-21T02:00:56+08:00",
+      "author": "Alex Yang",
+      "subject": "fix: keep Windows PWA title bar visible when geometry is zero",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/2824c45e8d7f04358fd831a36631e4ee0835aea3"
+    },
     {
       "hash": "7b9505f1222357db47ed5d4c662b7e7808786d20",
       "short": "7b9505f1",
@@ -246,70 +310,6 @@
       "author": "Alex Yang",
       "subject": "feat: add new Bangumi anime and drama entries",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/f252dd3a90cc9b5b23bc37800bdb6eef40a9c8ad"
-    },
-    {
-      "hash": "e61d5c7fa26e0ccfa051cba8b943495b5b9286b9",
-      "short": "e61d5c7f",
-      "time": "2026-12-12T00:51:25+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: keep Western animation in drama and restyle filters",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/e61d5c7fa26e0ccfa051cba8b943495b5b9286b9"
-    },
-    {
-      "hash": "cfe114bc46edf7e57d2afb29126dc90cefb6be89",
-      "short": "cfe114bc",
-      "time": "2026-12-11T09:54:49Z",
-      "author": "github-actions[bot]",
-      "subject": "chore: sync external data snapshots",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/cfe114bc46edf7e57d2afb29126dc90cefb6be89"
-    },
-    {
-      "hash": "7755eaf2f94187397eb9645c156a7a1a322c1f80",
-      "short": "7755eaf2",
-      "time": "2026-12-11T02:52:29+08:00",
-      "author": "Alex Yang",
-      "subject": "fix: align Bilibili avatar frame",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/7755eaf2f94187397eb9645c156a7a1a322c1f80"
-    },
-    {
-      "hash": "0fdce20996f92a6a71192de36694a382a57ea2cc",
-      "short": "0fdce209",
-      "time": "2026-12-11T02:46:06+08:00",
-      "author": "Alex Yang",
-      "subject": "fix: reserve Windows PWA header space",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/0fdce20996f92a6a71192de36694a382a57ea2cc"
-    },
-    {
-      "hash": "89a03a9e78c2bc454c18163b39f791003fff7c57",
-      "short": "89a03a9e",
-      "time": "2026-12-11T02:39:07+08:00",
-      "author": "Alex Yang",
-      "subject": "fix: place video badges beside modal close",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/89a03a9e78c2bc454c18163b39f791003fff7c57"
-    },
-    {
-      "hash": "f2d6325e5efd9ee7a90f7393aa9f7ad717eb1d5d",
-      "short": "f2d6325e",
-      "time": "2026-12-11T02:32:05+08:00",
-      "author": "Alex Yang",
-      "subject": "fix: keep video badges clear of modal close",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/f2d6325e5efd9ee7a90f7393aa9f7ad717eb1d5d"
-    },
-    {
-      "hash": "d44454a3203e113c7512783c84b7e90e2c4ffbcd",
-      "short": "d44454a3",
-      "time": "2026-12-11T02:26:15+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: add bangumi and drama sorting",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/d44454a3203e113c7512783c84b7e90e2c4ffbcd"
-    },
-    {
-      "hash": "89e2bebb7f06c8b46b55f74a9bac57b147c57ca3",
-      "short": "89e2bebb",
-      "time": "2026-12-11T02:18:11+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: move anime movies from drama to bangumi",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/89e2bebb7f06c8b46b55f74a9bac57b147c57ca3"
     }
   ]
 }

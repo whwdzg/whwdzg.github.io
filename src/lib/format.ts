@@ -56,7 +56,7 @@ export function formatDuration(seconds: number | null | undefined): string {
   return `${m}:${s.toString().padStart(2, '0')}`;
 }
 
-/** 播放量：1234 → 1,234；12345 → 1.2 万 */
+/** 播放量：1234 → 1,234；12345 → 1.2 万；184053 → 18.4 万 */
 export function formatViews(value: number | null | undefined): string {
   if (!value || value < 0) return '';
   if (value >= 100_000_000) return `${trimZero(value / 100_000_000)} 亿`;
@@ -65,8 +65,7 @@ export function formatViews(value: number | null | undefined): string {
 }
 
 function trimZero(value: number): string {
-  const fixed = value >= 10 ? Math.round(value).toString() : value.toFixed(1);
-  return fixed.replace(/\.0$/, '');
+  return value.toFixed(1).replace(/\.0$/, '');
 }
 
 export function formatBytes(bytes: number | null | undefined): string {

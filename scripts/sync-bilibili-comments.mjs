@@ -1,8 +1,8 @@
 /**
  * 分批抓取 B 站视频评论快照。
  *
- * - 每次更新最多抓取 15 条视频的评论区；
- * - 只抓一级评论；接口返回的回复预览会作为楼中楼保存，不额外抓取全部分页；
+ * - 每次更新轮换抓取 50 条视频的评论区与播放 / 三连数据；
+ * - 评论不分页上限，抓取全部一级评论与全部楼中楼回复；
  * - 表情从 content.emote 提取并渲染；
  * - 所有视频抓完后从最新视频重新开始；
  * - 失败视频不标记为已抓取，会在后续轮换中重试。
@@ -11,14 +11,15 @@
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const VIDEO_DATA = path.join(ROOT, 'src/data/videos.ts');
 const OUTPUT = path.join(ROOT, 'src/data/bilibili-comments.ts');
 const STATE = path.join(ROOT, 'scripts/bilibili-comments-state.json');
-const BATCH = 15;
-const TOP_LEVEL_LIMIT = 500;
-const TOTAL_COMMENTS_HARD_CAP = 500;
+const CACHE = path.join(ROOT, 'scripts/bilibili-cache.json');
+const BUILDER = path.join(ROOT, 'scripts/build-videos-data.mjs');
+const BATCH = 50;
 const ALL = process.argv.includes('--all');
 const RETRY_FAILED = process.argv.includes('--retry-failed');
 const HEADERS = {
@@ -105,12 +106,39 @@ async function refreshCookie() {
 await refreshCookie();
 
 async function fetchReplies(video, root) {
-  const url = 'https://api.bilibili.com/x/v2/reply/reply?type=1&oid=' + video.aid + '&root=' + root + '&pn=1&ps=10&sort=2';
-  const response = await fetch(url, { headers: { ...HEADERS, Referer: 'https://www.bilibili.com/video/' + video.bvid } });
-  if (!response.ok) throw new Error('HTTP ' + response.status);
-  const json = await response.json();
-  if (json.code !== 0) return [];
-  return (json.data?.replies ?? []).map(toReply).filter((reply) => reply.text);
+  const list = [];
+  const seen = new Set();
+  let total = 0;
+  for (let page = 1; page <= 10000; page += 1) {
+    const url = 'https://api.bilibili.com/x/v2/reply/reply?type=1&oid=' + video.aid + '&root=' + root + '&pn=' + page + '&ps=20&sort=2';
+    let json = null;
+    for (let attempt = 0; attempt < 3; attempt += 1) {
+      try {
+        const response = await fetch(url, { headers: { ...HEADERS, Referer: 'https://www.bilibili.com/video/' + video.bvid } });
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        json = await response.json();
+        if (json.code === 0) break;
+        throw new Error('Bilibili ' + json.code);
+      } catch (error) {
+        if (attempt === 2) return list;
+        await refreshCookie();
+        await new Promise((resolve) => setTimeout(resolve, 500 * (attempt + 1)));
+      }
+    }
+    if (!json || json.code !== 0) return list;
+    total = Number(json.data?.page?.count ?? total);
+    const replies = (json.data?.replies ?? []).map(toReply).filter((reply) => reply.text);
+    let added = 0;
+    for (const reply of replies) {
+      if (seen.has(reply.id)) continue;
+      seen.add(reply.id);
+      list.push(reply);
+      added += 1;
+    }
+    if (replies.length < 20 || (total && list.length >= total) || added === 0) break;
+    await new Promise((resolve) => setTimeout(resolve, 120));
+  }
+  return list;
 }
 
 async function fetchCommentPage(video, page) {
@@ -138,29 +166,76 @@ async function fetchComments(video) {
   const list = [];
   const seen = new Set();
   let total = 0;
-  for (let page = 1; page <= Math.ceil(TOP_LEVEL_LIMIT / 20); page += 1) {
+  for (let page = 1; page <= 10000; page += 1) {
     const data = await fetchCommentPage(video, page);
     total = data.total || total;
+    let added = 0;
     for (const comment of data.list) {
       if (seen.has(comment.id)) continue;
       seen.add(comment.id);
       list.push(comment);
-      if (list.length >= TOP_LEVEL_LIMIT) break;
+      added += 1;
     }
-    if (list.length >= TOTAL_COMMENTS_HARD_CAP || data.list.length < 20 || (total && list.length >= total)) break;
+    if (data.list.length < 20 || (total && list.length >= total) || added === 0) break;
     await new Promise((resolve) => setTimeout(resolve, 220));
   }
-  let replyBudget = 24;
   for (const comment of list) {
-    if (comment.replyCount > 0 && replyBudget > 0) {
-      replyBudget -= 1;
+    if (comment.replyCount > 0) {
       try {
         const replies = await fetchReplies(video, comment.id);
         if (replies.length) comment.replies = replies;
       } catch {}
+      await new Promise((resolve) => setTimeout(resolve, 80));
     }
   }
   return list;
+}
+
+async function fetchVideoDetail(video) {
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    try {
+      const response = await fetch('https://api.bilibili.com/x/web-interface/view?bvid=' + video.bvid, {
+        headers: { ...HEADERS, Referer: 'https://www.bilibili.com/video/' + video.bvid },
+      });
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      const json = await response.json();
+      if (json.code !== 0) throw new Error('Bilibili ' + json.code);
+      return json.data;
+    } catch (error) {
+      if (attempt === 2) throw error;
+      await refreshCookie();
+      await new Promise((resolve) => setTimeout(resolve, 700 * (attempt + 1)));
+    }
+  }
+  throw new Error('unreachable');
+}
+
+function updateVideoCache(cache, video, detail) {
+  const previous = cache[video.bvid] ?? {};
+  const staff = (detail.staff ?? []).map((member) => ({
+    mid: Number(member.mid ?? 0),
+    name: String(member.name ?? ''),
+    role: String(member.title ?? '').trim() || '合作者',
+    avatar: String(member.face ?? '').replace(/^http:/, 'https:'),
+  })).filter((member) => member.mid && member.name);
+  const meta = {
+    ...previous,
+    code: 0,
+    bvid: video.bvid,
+    file: previous.file ?? video.bvid + '.webp',
+    title: detail.title ?? previous.title,
+    pubdate: detail.pubdate ?? previous.pubdate,
+    duration: detail.duration ?? previous.duration,
+    aid: detail.aid ?? previous.aid,
+    view: detail.stat?.view,
+    danmaku: detail.stat?.danmaku,
+    stat: detail.stat ?? null,
+    owner: detail.owner?.name ?? previous.owner,
+    staff: staff.length ? staff : previous.staff ?? [],
+    pic: previous.pic ?? String(detail.pic ?? '').replace(/^http:/, 'https:'),
+  };
+  delete meta.lastError;
+  cache[video.bvid] = meta;
 }
 
 const text = readFileSync(VIDEO_DATA, 'utf8');
@@ -171,6 +246,7 @@ const ordered = JSON.parse(match[1])
   .sort((a, b) => String(b.date ?? '').localeCompare(String(a.date ?? '')) || b.id - a.id);
 
 const previous = previousComments();
+const videoCache = readJson(CACHE, {});
 const oldState = readJson(STATE, null);
 const covered = new Set(Array.isArray(oldState?.covered) ? oldState.covered.map(String) : Object.keys(previous));
 let cursor = Number(oldState?.cursor ?? 0);
@@ -222,10 +298,12 @@ for (const [id, value] of Object.entries(previous)) {
 
 for (const { video } of selected) {
   try {
+    const detail = await fetchVideoDetail(video);
+    updateVideoCache(videoCache, video, detail);
     const list = await fetchComments(video);
     comments[String(video.id)] = list;
     covered.add(String(video.id));
-    console.log('[bili-comments] ' + video.id + ': ' + list.length + ' comments' + (list.length >= 100 ? ' · paged top-level' : '') + (list.some((comment) => comment.replies.length) ? ' · nested replies' : ''));
+    console.log('[bili-comments] ' + video.id + ': ' + list.length + ' comments · views ' + (detail.stat?.view ?? '?') + ' · metadata + comments updated');
   } catch (error) {
     comments[String(video.id)] = (previous[String(video.id)] ?? []).map((comment) => ({
       ...comment,
@@ -249,6 +327,10 @@ const progress = {
   failed: selected.filter(({ video }) => !covered.has(String(video.id))).map(({ video }) => String(video.id)),
 };
 writeFileSync(STATE, JSON.stringify({ ...progress, covered: [...covered] }, null, 2) + '\n', 'utf8');
+if (selected.length) {
+  writeFileSync(CACHE, JSON.stringify(videoCache, null, 2) + '\n', 'utf8');
+  execFileSync(process.execPath, [BUILDER], { cwd: ROOT, stdio: 'inherit' });
+}
 
 const publicProgress = { covered: progress.covered, total: progress.total, cycle: progress.cycle, updatedAt: progress.updatedAt };
 const content = `/* 由 scripts/sync-bilibili-comments.mjs 生成，请勿手动编辑。 */

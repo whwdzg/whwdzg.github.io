@@ -13,7 +13,16 @@ import '../styles/bilibili-profile.css';
 export default function BilibiliProfilePage() {
   const stale = isSyncSourceStale('bilibili');
   const profile = BILIBILI_PROFILE;
-  const archiveViews = videos.reduce((sum, video) => sum + (video.views ?? 0), 0);
+  // 同一个 BVID 可能同时被直播回放与合集卡片引用；按 BVID 去重，只统计
+  // 确实有播放量且可公开访问的影像，避免把合集卡片重复计入。
+  const viewedVideos = new Map<string, (typeof videos)[number]>();
+  for (const video of videos) {
+    if (video.views == null || video.views < 0) continue;
+    if (video.status !== 'public' && video.status !== 'live') continue;
+    const key = video.bvid || `id:${video.id}`;
+    if (!viewedVideos.has(key)) viewedVideos.set(key, video);
+  }
+  const archiveViews = [...viewedVideos.values()].reduce((sum, video) => sum + (video.views ?? 0), 0);
   const stats = [
     { label: '粉丝', value: formatViews(profile.fans), note: 'B 站公开数据' },
     { label: '关注', value: formatViews(profile.following), note: 'B 站公开数据' },
@@ -21,7 +30,7 @@ export default function BilibiliProfilePage() {
     { label: '视频', value: formatViews(profile.videos), note: 'B 站投稿数' },
     { label: '动态', value: formatViews(profile.opus), note: '已发布动态' },
     { label: '专栏', value: formatViews(profile.articles), note: 'B 站专栏' },
-    { label: '归档播放', value: formatViews(archiveViews), note: `${videos.length} 条影像` },
+    { label: '归档播放', value: formatViews(archiveViews), note: `${viewedVideos.size} 条影像有播放数据` },
     { label: '等级', value: `Lv.${profile.level}`, note: 'B 站账号' },
   ];
   const recentVideos = videos.slice(0, 4);
@@ -145,7 +154,7 @@ export default function BilibiliProfilePage() {
                   <a key={dynamic.id} href={dynamic.url} target="_blank" rel="noopener noreferrer">
                     <BilibiliDynamicText dynamic={dynamic} />
                     {dynamic.images[0] && <img className="bili-recent-dynamics__image" src={dynamic.images[0].url} alt="" loading="lazy" data-lightbox="on" />}
-                    <small>{dynamic.date ? formatDate(dynamic.date) : '发布日期未记录'} · {dynamic.likes} 赞 <OpenRegular aria-hidden /></small>
+                    <small>{dynamic.date ? formatDate(dynamic.date) : '发布日期未记录'} · {formatViews(dynamic.likes)} 赞 <OpenRegular aria-hidden /></small>
                   </a>
                 ))}
               </div>
@@ -192,7 +201,7 @@ export default function BilibiliProfilePage() {
                 <ArrowRightRegular aria-hidden />
               </Link>
             </div>
-            <p className="bili-profile-note">数据来自 B 站公开接口，由 GitHub Actions 每天自动同步；播放量为站内影像归档合计。</p>
+            <p className="bili-profile-note">数据来自 B 站公开接口，由 GitHub Actions 每天自动同步；播放量为公开影像按 BVID 去重后的归档合计。</p>
           </aside>
         </div>
       </div>

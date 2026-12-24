@@ -11,8 +11,7 @@ const DYNAMIC_STATE = path.join(ROOT, 'scripts/bilibili-dynamics-comments-state.
 const ANIME_MOVIE_WHITELIST = new Set(JSON.parse(readFileSync(path.join(ROOT, 'scripts/bilibili-anime-movies.json'), 'utf8')).map((item) => Number(item.id)));
 const ALL_DYNAMIC_COMMENTS = process.argv.includes('--all-comments');
 const RETRY_DYNAMIC_FAILED = process.argv.includes('--retry-failed');
-const DYNAMIC_COMMENT_BATCH = 15;
-const TOP_LEVEL_COMMENT_LIMIT = 500;
+const DYNAMIC_COMMENT_BATCH = 50;
 const MEDIA_DIR = path.join(ROOT, 'public/media/bilibili');
 mkdirSync(MEDIA_DIR, { recursive: true });
 const MID = '588003657';
@@ -277,11 +276,39 @@ async function fetchOpusDetail(id) {
 }
 
 async function fetchDynamicReplies(commentType, commentOid, root) {
-  const response = await fetch('https://api.bilibili.com/x/v2/reply/reply?type=' + commentType + '&oid=' + commentOid + '&root=' + root + '&pn=1&ps=10&sort=2', { headers: HEADERS });
-  if (!response.ok) throw new Error('HTTP ' + response.status);
-  const json = await response.json();
-  if (json.code !== 0) return [];
-  return (json.data?.replies ?? []).map(toDynamicReply).filter((reply) => reply.text);
+  const list = [];
+  const seen = new Set();
+  let total = 0;
+  for (let page = 1; page <= 10000; page += 1) {
+    const url = 'https://api.bilibili.com/x/v2/reply/reply?type=' + commentType + '&oid=' + commentOid + '&root=' + root + '&pn=' + page + '&ps=20&sort=2';
+    let json = null;
+    for (let attempt = 0; attempt < 3; attempt += 1) {
+      try {
+        const response = await fetch(url, { headers: HEADERS });
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        json = await response.json();
+        if (json.code === 0) break;
+        throw new Error('Bilibili ' + json.code);
+      } catch (error) {
+        if (attempt === 2) return list;
+        await refreshCookie();
+        await sleep(500 * (attempt + 1));
+      }
+    }
+    if (!json || json.code !== 0) return list;
+    total = Number(json.data?.page?.count ?? total);
+    const replies = (json.data?.replies ?? []).map(toDynamicReply).filter((reply) => reply.text);
+    let added = 0;
+    for (const reply of replies) {
+      if (seen.has(reply.id)) continue;
+      seen.add(reply.id);
+      list.push(reply);
+      added += 1;
+    }
+    if (replies.length < 20 || (total && list.length >= total) || added === 0) break;
+    await sleep(120);
+  }
+  return list;
 }
 
 async function fetchDynamicCommentPage(commentType, commentOid, page) {
@@ -310,26 +337,26 @@ async function fetchDynamicComments(commentType, commentOid) {
   const list = [];
   const seen = new Set();
   let total = 0;
-  for (let page = 1; page <= Math.ceil(TOP_LEVEL_COMMENT_LIMIT / 20); page += 1) {
+  for (let page = 1; page <= 10000; page += 1) {
     const data = await fetchDynamicCommentPage(commentType, commentOid, page);
     total = data.total || total;
+    let added = 0;
     for (const comment of data.list) {
       if (seen.has(comment.id)) continue;
       seen.add(comment.id);
       list.push(comment);
-      if (list.length >= TOP_LEVEL_COMMENT_LIMIT) break;
+      added += 1;
     }
-    if (data.list.length < 20 || (total && list.length >= total)) break;
+    if (data.list.length < 20 || (total && list.length >= total) || added === 0) break;
     await sleep(220);
   }
-  let replyBudget = 24;
   for (const comment of list) {
-    if (comment.replyCount > 0 && replyBudget > 0) {
-      replyBudget -= 1;
+    if (comment.replyCount > 0) {
       try {
         const replies = await fetchDynamicReplies(commentType, commentOid, comment.id);
         if (replies.length) comment.replies = replies;
       } catch {}
+      await sleep(80);
     }
   }
   return list;

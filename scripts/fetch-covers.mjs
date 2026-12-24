@@ -4,6 +4,8 @@
  * 手动运行：npm run fetch:covers
  *
  * 说明：
+ * - 只抓取还没有成功元数据的新条目；已有视频的播放量 / 三连 / 评论由
+ *   sync-bilibili-comments.mjs 每次轮换更新 50 条；
  * - 只抓取仍然公开的视频；已私密 / 已失效会返回 62002 / 62012，脚本会保留旧封面；
  * - 封面直接请求 `@640w_360h.webp`，B 站 CDN 返回 WebP，无需本地转码；
  * - 抓取完成后自动运行 build-videos-data.mjs，重新生成 src/data/videos.ts。
@@ -97,7 +99,16 @@ async function fetchOne(video) {
   }
 }
 
-const queue = [...source];
+// New uploads (or entries that have never had a successful snapshot) are
+// fetched immediately. Existing videos are refreshed in a rotating 50-video
+// batch by sync-bilibili-comments.mjs so every sync stays bounded.
+const queue = source.filter((video) => {
+  const bvid = bvidOf(video.href || '');
+  if (!bvid) return false;
+  const meta = cache[bvid];
+  return !meta || meta.code !== 0 || !meta.stat;
+});
+const queueTotal = queue.length;
 let done = 0;
 const results = [];
 
@@ -107,7 +118,7 @@ async function worker() {
     const result = await fetchOne(video);
     done += 1;
     results.push(result);
-    console.log(`[${done}/${source.length}]`, JSON.stringify(result));
+    console.log(`[${done}/${queueTotal}]`, JSON.stringify(result));
     await sleep(420);
   }
 }
