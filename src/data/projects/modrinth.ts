@@ -27,7 +27,7 @@ export interface ModrinthProjectSnapshot {
   modrinthUrl: string;
 }
 
-export const MODRINTH_SYNCED_AT = "2026-12-24T16:08:30.349Z";
+export const MODRINTH_SYNCED_AT = "2026-12-24T16:22:24.617Z";
 
 export const MODRINTH_TOTALS = {
   "downloads": 188437,

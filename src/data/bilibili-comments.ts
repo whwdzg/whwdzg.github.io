@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-24T16:16:18.131Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-24T16:30:04.732Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 290,
+  "covered": 340,
   "total": 395,
   "cycle": 3,
-  "updatedAt": "2026-12-24T16:16:18.069Z"
+  "updatedAt": "2026-12-24T16:30:04.675Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -271,7 +271,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "author": "安东尤丁采夫-official",
       "avatar": "https://i2.hdslb.com/bfs/face/e8ff6c831b0c6ae123d70d03c4f0f6f69c5d6f75.jpg",
       "text": "⚠️无法识别的usb设备\n     可能是太小导致的:)",
-      "likes": 3481,
+      "likes": 3482,
       "replyCount": 35,
       "date": "2024-10-21T00:22:50.000Z",
       "emojis": [],
@@ -423,7 +423,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "245183123840",
           "author": "FeatherWtr",
-          "avatar": "https://i2.hdslb.com/bfs/face/634fe730965b986d47d9543230228330be2bdc56.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/44de499a933d95e983eac1c381b6c0e75296a279.jpg",
           "text": "回复 @月伴丛雨吾伴绫aya :萝莉都嫌你小了你就该好好反思了[Mygo表情包_让我看看]",
           "likes": 66,
           "date": "2024-10-22T00:55:23.000Z",
@@ -435,6 +435,136 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
             }
           ],
           "images": []
+        },
+        {
+          "id": "244967046625",
+          "author": "安东尤丁采夫-official",
+          "avatar": "https://i2.hdslb.com/bfs/face/e8ff6c831b0c6ae123d70d03c4f0f6f69c5d6f75.jpg",
+          "text": "回复 @怪異克服歴戰王小桃 :鞭毛（难视）",
+          "likes": 15,
+          "date": "2024-10-22T05:32:40.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "245210899008",
+          "author": "真沒树脂",
+          "avatar": "https://i1.hdslb.com/bfs/face/c2d7e758b7951bc0aee5ad71008c79c3b30f197a.jpg",
+          "text": "@-心做_ [笑哭][笑哭][笑哭][笑哭][笑哭][笑哭]",
+          "likes": 3,
+          "date": "2024-10-22T08:50:04.000Z",
+          "emojis": [
+            {
+              "token": "[笑哭]",
+              "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "245215459344",
+          "author": "卫鲤怜",
+          "avatar": "https://i2.hdslb.com/bfs/face/f0204891688dacc0ecb56529f2cad44a50d58197.webp",
+          "text": "回复 @真沒树脂 :[笑哭]",
+          "likes": 3,
+          "date": "2024-10-22T09:56:28.000Z",
+          "emojis": [
+            {
+              "token": "[笑哭]",
+              "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "245221739904",
+          "author": "樱穿烧零hcmmq",
+          "avatar": "https://i1.hdslb.com/bfs/face/56ebbc70a3b1c778b273163df30e143198581e4e.webp",
+          "text": "回复 @AngelCEMEMZ :软盘太软了",
+          "likes": 12,
+          "date": "2024-10-22T11:17:21.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "245270228976",
+          "author": "豐川真奈子",
+          "avatar": "https://i0.hdslb.com/bfs/face/214c2186e45187d3e1d5369d777c4e04d2ef66c3.jpg",
+          "text": "hina这孩子打小就聪明",
+          "likes": 4,
+          "date": "2024-10-23T04:22:34.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "245038107457",
+          "author": "安东尤丁采夫-official",
+          "avatar": "https://i2.hdslb.com/bfs/face/e8ff6c831b0c6ae123d70d03c4f0f6f69c5d6f75.jpg",
+          "text": "回复 @AngelCEMEMZ :win11 tan:才不要光驱老登",
+          "likes": 10,
+          "date": "2024-10-23T05:28:40.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "245053992129",
+          "author": "AngelRaindyGotou",
+          "avatar": "https://i2.hdslb.com/bfs/face/6a51946734b6fc41ec850d6f641c9bd4c66d6862.jpg",
+          "text": "回复 @Eisentam : 老当益壮[doge_金箍]",
+          "likes": 1,
+          "date": "2024-10-23T10:19:34.000Z",
+          "emojis": [
+            {
+              "token": "[doge_金箍]",
+              "url": "https://i0.hdslb.com/bfs/emote/aadaca1895e09c5596fc6365192ec93a23718cf0.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "245062704545",
+          "author": "别太荒缪缪",
+          "avatar": "https://i2.hdslb.com/bfs/face/b27e2fe11c0851987df1936852922bda17da541a.jpg",
+          "text": "@旧酒RH [笑哭]",
+          "likes": 0,
+          "date": "2024-10-23T12:20:43.000Z",
+          "emojis": [
+            {
+              "token": "[笑哭]",
+              "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "245073255809",
+          "author": "蓝色荧光原位杂交珠",
+          "avatar": "https://i0.hdslb.com/bfs/face/c26a8bb419bbc855afd4d60f5578adec6a6dff88.jpg",
+          "text": "“全进来都没有感觉（识别不到）”[doge]",
+          "likes": 6,
+          "date": "2024-10-23T14:48:20.000Z",
+          "emojis": [
+            {
+              "token": "[doge]",
+              "url": "https://i0.hdslb.com/bfs/emote/3087d273a78ccaff4bb1e9972e2ba2a7583c9f11.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "245320658160",
+          "author": "全泰拉最尊重薄绿之人",
+          "avatar": "https://i2.hdslb.com/bfs/face/eaa1e81fad3355987809f4da5e890284d2680635.jpg",
+          "text": "c头插a口上了",
+          "likes": 2,
+          "date": "2024-10-23T16:51:45.000Z",
+          "emojis": [],
+          "images": []
         }
       ]
     },
@@ -443,7 +573,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "author": "MicrosoftTeams",
       "avatar": "https://i1.hdslb.com/bfs/face/040ec4aa53b79878beb5a45a58653be161e77031.jpg",
       "text": "记得刚开始只是西藏的一位画师做的娘化罢，算是win11娘最知名的形象了，没想到现在官方也认可这个设定了？😲",
-      "likes": 1604,
+      "likes": 1605,
       "replyCount": 19,
       "date": "2024-10-20T14:30:37.000Z",
       "emojis": [],
@@ -572,6 +702,102 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
             }
           ],
           "images": []
+        },
+        {
+          "id": "245201273536",
+          "author": "haha傼妚",
+          "avatar": "https://i1.hdslb.com/bfs/face/64f52fb4400b7916bdc77baab489cfb36048ad22.jpg",
+          "text": "回复 @千雪加奈 :这个人咋把我拉黑了",
+          "likes": 0,
+          "date": "2024-10-22T05:56:20.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "245069510545",
+          "author": "A1aPha2z",
+          "avatar": "https://i1.hdslb.com/bfs/face/5c882de86ea50a9756b03f7b416e2efcb47685a5.jpg",
+          "text": "回复 @欣清秋 :你要不要看你在说什么",
+          "likes": 3,
+          "date": "2024-10-23T13:56:52.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "245225703201",
+          "author": "bili_213088751",
+          "avatar": "https://i0.hdslb.com/bfs/face/member/noface.jpg",
+          "text": "回复 @欣清秋 :大清亡辣",
+          "likes": 1,
+          "date": "2024-10-25T16:35:52.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "245317590449",
+          "author": "白依看雪",
+          "avatar": "https://i0.hdslb.com/bfs/face/26a46f1ddca068e6aec07d3f01bae17435612b59.jpg",
+          "text": "回复 @欣清秋 :那是西藏，不是朝鲜",
+          "likes": 7,
+          "date": "2024-10-26T23:25:14.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "245584422304",
+          "author": "玉灵心-影",
+          "avatar": "https://i2.hdslb.com/bfs/face/7b0f9b0e3f38b9008f0fe08faa33b3498fd4ed3d.jpg",
+          "text": "回复 @欣清秋 :（￣▽￣）",
+          "likes": 0,
+          "date": "2024-10-27T03:50:30.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "260807530177",
+          "author": "药果等作物的栽培技术",
+          "avatar": "https://i1.hdslb.com/bfs/face/ba25420bf48026167ca114bf15e00ddae91a575e.jpg",
+          "text": "回复 @艾米丽的华尔兹 :你现在的任务是好好学习[无语]",
+          "likes": 0,
+          "date": "2025-05-01T10:23:30.000Z",
+          "emojis": [
+            {
+              "token": "[无语]",
+              "url": "https://i0.hdslb.com/bfs/emote/44667b7d9349957e903b1b62cb91fb9b13720f04.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "292104752353",
+          "author": "九转黄花鱼",
+          "avatar": "https://i2.hdslb.com/bfs/face/eb5dcefe8dec2c6807e2715f839092b0806bb61f.jpg",
+          "text": "回复 @千雪加奈 :这位是注销了吗？",
+          "likes": 0,
+          "date": "2026-03-04T15:45:43.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "294482492560",
+          "author": "千雪加奈",
+          "avatar": "https://i1.hdslb.com/bfs/face/134718359af559ab4f1f4b216433c976c6dfc878.jpg",
+          "text": "回复 @九转黄花鱼 : 搜这个karv_Official",
+          "likes": 0,
+          "date": "2026-03-05T01:28:45.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "292170596577",
+          "author": "九转黄花鱼",
+          "avatar": "https://i2.hdslb.com/bfs/face/eb5dcefe8dec2c6807e2715f839092b0806bb61f.jpg",
+          "text": "回复 @千雪加奈 :谢谢🙏",
+          "likes": 0,
+          "date": "2026-03-05T11:02:30.000Z",
+          "emojis": [],
+          "images": []
         }
       ]
     },
@@ -580,7 +806,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "author": "小音的jio香香的",
       "avatar": "https://i2.hdslb.com/bfs/face/68a2ee3960f7b9b9b23984ba522b61aef9d54637.jpg",
       "text": "[蟑小螂_快来]",
-      "likes": 1485,
+      "likes": 1486,
       "replyCount": 32,
       "date": "2024-10-20T15:24:16.000Z",
       "emojis": [
@@ -622,7 +848,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "244877461969",
           "author": "黑康Hk",
-          "avatar": "https://i1.hdslb.com/bfs/face/818a6b1621ec71539bf52666212a40b5fa03cf1e.jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/eb1d71a0ab27994b9724c0abf19e4dc98b136038.jpg",
           "text": "好图[doge]拿了",
           "likes": 7,
           "date": "2024-10-20T23:58:18.000Z",
@@ -656,7 +882,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
           "author": "bili_36319782382",
           "avatar": "https://i0.hdslb.com/bfs/face/33b81c8b5b7db39137dcabb8c3e4ab30c8c2b33c.jpg",
           "text": "为什么一直摇？是任务管理器卡死了吗[微笑]",
-          "likes": 233,
+          "likes": 234,
           "date": "2024-10-21T01:18:51.000Z",
           "emojis": [
             {
@@ -722,11 +948,159 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "244885183505",
           "author": "黑康Hk",
-          "avatar": "https://i1.hdslb.com/bfs/face/818a6b1621ec71539bf52666212a40b5fa03cf1e.jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/eb1d71a0ab27994b9724c0abf19e4dc98b136038.jpg",
           "text": "回复 @天枝叶 :长按后就有保存图片的按钮",
           "likes": 0,
           "date": "2024-10-21T02:56:36.000Z",
           "emojis": [],
+          "images": []
+        },
+        {
+          "id": "244888407441",
+          "author": "账户已注肖",
+          "avatar": "https://i0.hdslb.com/bfs/face/966c328a1f3a64dae264529c947be445bbed75d4.webp",
+          "text": "回复 @天枝叶 :更新一下试试",
+          "likes": 1,
+          "date": "2024-10-21T03:47:51.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "245120716592",
+          "author": "初星未希_Miki",
+          "avatar": "https://i0.hdslb.com/bfs/face/878794f007f53273bd551a1f962bff0a7abf84ac.jpg",
+          "text": "我看这个win11也是风韵犹存[doge]",
+          "likes": 2,
+          "date": "2024-10-21T04:32:43.000Z",
+          "emojis": [
+            {
+              "token": "[doge]",
+              "url": "https://i0.hdslb.com/bfs/emote/3087d273a78ccaff4bb1e9972e2ba2a7583c9f11.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "244891621601",
+          "author": "辞欢的紫藤花",
+          "avatar": "https://i2.hdslb.com/bfs/face/52db5abc90e22bcabf87a9c79fdf15e30e2d1009.jpg",
+          "text": "回复 @昵称消耗六币 :原来是我版本太老了，谢谢[脱单doge]",
+          "likes": 3,
+          "date": "2024-10-21T04:32:47.000Z",
+          "emojis": [
+            {
+              "token": "[脱单doge]",
+              "url": "https://i0.hdslb.com/bfs/emote/bf7e00ecab02171f8461ee8cf439c73db9797748.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "244899829169",
+          "author": "摸不着_头脑",
+          "avatar": "https://i2.hdslb.com/bfs/face/a634c8be9c75202dfc9fa1a2a4de20a3b021512d.webp",
+          "text": "礼貌拿图[doge]",
+          "likes": 1,
+          "date": "2024-10-21T06:51:29.000Z",
+          "emojis": [
+            {
+              "token": "[doge]",
+              "url": "https://i0.hdslb.com/bfs/emote/3087d273a78ccaff4bb1e9972e2ba2a7583c9f11.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "244900668737",
+          "author": "华风洛水天依",
+          "avatar": "https://i2.hdslb.com/bfs/face/893b622238861093a5c6f30414da638c74ba781c.webp",
+          "text": "回复 @天枝叶 :我也一样一年多不更新了[doge][doge]",
+          "likes": 1,
+          "date": "2024-10-21T07:05:11.000Z",
+          "emojis": [
+            {
+              "token": "[doge]",
+              "url": "https://i0.hdslb.com/bfs/emote/3087d273a78ccaff4bb1e9972e2ba2a7583c9f11.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "245130333520",
+          "author": "四龙小笼包",
+          "avatar": "https://i1.hdslb.com/bfs/face/aa7b2390fd3a3e9ff74a810e0453ea6f29a126b3.webp",
+          "text": "回复 @bili_36319782382 :exe.未响应。\n是否等待应用响应\n重启该应用[doge]",
+          "likes": 9,
+          "date": "2024-10-21T07:06:20.000Z",
+          "emojis": [
+            {
+              "token": "[doge]",
+              "url": "https://i0.hdslb.com/bfs/emote/3087d273a78ccaff4bb1e9972e2ba2a7583c9f11.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "245142084928",
+          "author": "HoFireMan",
+          "avatar": "https://i2.hdslb.com/bfs/face/96d3b0263f69c73260fbe3e5e86168d5312c8439.jpg",
+          "text": "回復 @bili_36319782382 :因為我在後面[doge]",
+          "likes": 0,
+          "date": "2024-10-21T10:14:55.000Z",
+          "emojis": [
+            {
+              "token": "[doge]",
+              "url": "https://i0.hdslb.com/bfs/emote/3087d273a78ccaff4bb1e9972e2ba2a7583c9f11.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "245159393120",
+          "author": "advent-952",
+          "avatar": "https://i2.hdslb.com/bfs/face/b11910474d68fe36aad39aae3d26cc1fa2ef497b.jpg",
+          "text": "回复 @bili_36319782382 :卡死就白了[黑眼圈_金箍]",
+          "likes": 1,
+          "date": "2024-10-21T13:57:00.000Z",
+          "emojis": [
+            {
+              "token": "[黑眼圈_金箍]",
+              "url": "https://i0.hdslb.com/bfs/emote/3d8edacc6efa4bc397642ee2bdc688c2eb976b4f.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "245197921280",
+          "author": "呆小旺",
+          "avatar": "https://i0.hdslb.com/bfs/face/e9e7762d85777eee118fa2b6cba51c7f8eef24d3.jpg",
+          "text": "🇰🇷了",
+          "likes": 0,
+          "date": "2024-10-22T05:00:59.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "244969481713",
+          "author": "肯嫩草",
+          "avatar": "https://i1.hdslb.com/bfs/face/8b79b21089d9abc82d3e45000da3f38f5f3b33d2.jpg",
+          "text": "回复 @bili_36319782382 :@bili_36319782382 是我在后面[害羞]",
+          "likes": 1,
+          "date": "2024-10-22T06:18:17.000Z",
+          "emojis": [
+            {
+              "token": "[害羞]",
+              "url": "https://i0.hdslb.com/bfs/emote/9d2ec4e1fbd6cb1b4d12d2bbbdd124ccb83ddfda.png",
+              "animated": false
+            }
+          ],
           "images": []
         }
       ]
@@ -13966,7 +14340,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "248019177025",
       "author": "不一样的小猫",
-      "avatar": "https://i1.hdslb.com/bfs/face/507d3ad1d9786bc6ba0759730b0786447e927f27.jpg",
+      "avatar": "https://i1.hdslb.com/bfs/face/c00dd0ebc397ddde59552dcb5a0e4c97277473c4.jpg",
       "text": "我还以为是唱歌鼠鼠",
       "likes": 0,
       "replyCount": 0,
@@ -14442,7 +14816,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "247813587984",
       "author": "多玩MC盒子复仇",
-      "avatar": "https://i1.hdslb.com/bfs/face/fa7430e3edb8728d8f9fda98f8ea4f743566d984.jpg",
+      "avatar": "https://i1.hdslb.com/bfs/face/a39b53120d163c24ee7cfe4ef538ff250144841d.jpg",
       "text": "官方视频应该很少有第三方皮肤的玩家",
       "likes": 20,
       "replyCount": 2,
@@ -14469,7 +14843,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "248509419904",
           "author": "多玩MC盒子复仇",
-          "avatar": "https://i1.hdslb.com/bfs/face/fa7430e3edb8728d8f9fda98f8ea4f743566d984.jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/a39b53120d163c24ee7cfe4ef538ff250144841d.jpg",
           "text": "回复 @直视雪暴 :但是自家皮肤看起来像是新手玩家[滑稽]",
           "likes": 2,
           "date": "2024-11-30T23:04:17.000Z",
@@ -14505,7 +14879,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "248039804369",
       "author": "Sterze87",
-      "avatar": "https://i0.hdslb.com/bfs/face/605edd17e71a5788af688c539c0251ce97a5ab4a.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/7093bfb3387a883eda8664588b28736d005629d6.jpg",
       "text": "给村民圈养起来搞渔夫，造个刷线机从大鼻子那里捞一大堆绿宝石",
       "likes": 2,
       "replyCount": 0,
@@ -14582,7 +14956,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "247648064017",
           "author": "结霜寒螈Koolasuchus",
-          "avatar": "https://i0.hdslb.com/bfs/face/0b7b2eb8bd02674aa31df159b8ed2bcfe71a78c2.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/b1b14e258be53ef1aa4adebab3245bfee6921c87.jpg",
           "text": "极限模式的难度锁死在困难，是可以毒死的",
           "likes": 2,
           "date": "2024-11-24T23:20:24.000Z",
@@ -14637,6 +15011,62 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
           "likes": 0,
           "date": "2024-11-25T09:39:40.000Z",
           "emojis": [],
+          "images": []
+        },
+        {
+          "id": "247684493681",
+          "author": "pi-pe",
+          "avatar": "https://i0.hdslb.com/bfs/face/17993d7d8c92aaaebdf27e7a906c24cd29e5b5a2.jpg",
+          "text": "回复 @DX3096-e :绿色的是中毒",
+          "likes": 0,
+          "date": "2024-11-25T09:50:24.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "248042026960",
+          "author": "DX3096-e",
+          "avatar": "https://i1.hdslb.com/bfs/face/62a33962d6beb71c22e67d19df70fd33e685828e.jpg",
+          "text": "回复 @釰颸 :视频里这个是中毒，不会把人直接打死",
+          "likes": 0,
+          "date": "2024-11-25T09:57:21.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "247721641425",
+          "author": "亦余终弈此官",
+          "avatar": "https://i1.hdslb.com/bfs/face/c0f63debc4a3ed359f18e2cbbeea65296a7207f6.jpg",
+          "text": "对嘞，继续跑就完了，你说的没错。",
+          "likes": 0,
+          "date": "2024-11-25T18:57:24.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "248101663184",
+          "author": "奶面馒头",
+          "avatar": "https://i2.hdslb.com/bfs/face/3b85f1432feab6f0ca8a361e3ea4fe08477e728a.jpg",
+          "text": "谁说了能毒死了是吧",
+          "likes": 0,
+          "date": "2024-11-26T04:37:46.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "248166683440",
+          "author": "Gni_1",
+          "avatar": "https://i1.hdslb.com/bfs/face/347031846425b64c0d421e634e3e796c8ee5d440.jpg",
+          "text": "砸都砸死了[doge]",
+          "likes": 0,
+          "date": "2024-11-26T23:26:07.000Z",
+          "emojis": [
+            {
+              "token": "[doge]",
+              "url": "https://i0.hdslb.com/bfs/emote/3087d273a78ccaff4bb1e9972e2ba2a7583c9f11.png",
+              "animated": false
+            }
+          ],
           "images": []
         }
       ]
@@ -15011,6 +15441,106 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
           "date": "2024-11-11T16:59:32.000Z",
           "emojis": [],
           "images": []
+        },
+        {
+          "id": "246637108465",
+          "author": "玄风不是旋风",
+          "avatar": "https://i2.hdslb.com/bfs/face/87e32d91e5ff60dd29c4c7100dae18d5c77baf95.jpg",
+          "text": "回复 @王庆龙和王庆彤游号 :哥们自己说自己[笑哭]",
+          "likes": 0,
+          "date": "2024-11-12T13:32:26.000Z",
+          "emojis": [
+            {
+              "token": "[笑哭]",
+              "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "246637406033",
+          "author": "玄风不是旋风",
+          "avatar": "https://i2.hdslb.com/bfs/face/87e32d91e5ff60dd29c4c7100dae18d5c77baf95.jpg",
+          "text": "回复 @王庆龙和王庆彤游号 :我玩mc的时候你还没出生呢[笑哭]",
+          "likes": 0,
+          "date": "2024-11-12T13:34:43.000Z",
+          "emojis": [
+            {
+              "token": "[笑哭]",
+              "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "246638096689",
+          "author": "玄风不是旋风",
+          "avatar": "https://i2.hdslb.com/bfs/face/87e32d91e5ff60dd29c4c7100dae18d5c77baf95.jpg",
+          "text": "回复 @王庆龙和王庆彤游号 :你告诉我是什么？",
+          "likes": 0,
+          "date": "2024-11-12T13:43:01.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "246673203009",
+          "author": "面包677",
+          "avatar": "https://i0.hdslb.com/bfs/face/dd3da63eeba04e110daa0489d465febdd9685d29.jpg",
+          "text": "回复 @老鸡没吃饭 :玩家\n 猪\n矿车[吃瓜]",
+          "likes": 1,
+          "date": "2024-11-13T03:31:10.000Z",
+          "emojis": [
+            {
+              "token": "[吃瓜]",
+              "url": "https://i0.hdslb.com/bfs/emote/4191ce3c44c2b3df8fd97c33f85d3ab15f4f3c84.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "246676744625",
+          "author": "玄风不是旋风",
+          "avatar": "https://i2.hdslb.com/bfs/face/87e32d91e5ff60dd29c4c7100dae18d5c77baf95.jpg",
+          "text": "回复 @AUR不道啊 :是这样的[doge]",
+          "likes": 1,
+          "date": "2024-11-13T04:20:09.000Z",
+          "emojis": [
+            {
+              "token": "[doge]",
+              "url": "https://i0.hdslb.com/bfs/emote/3087d273a78ccaff4bb1e9972e2ba2a7583c9f11.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "246717259009",
+          "author": "CscK_",
+          "avatar": "https://i2.hdslb.com/bfs/face/a3abbae991bfab3894d80a28f92488021e750d7a.jpg",
+          "text": "回复 @王庆龙和王庆彤游号 :你是真云玩，小屁孩[笑哭]",
+          "likes": 3,
+          "date": "2024-11-13T13:44:37.000Z",
+          "emojis": [
+            {
+              "token": "[笑哭]",
+              "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "246958179697",
+          "author": "饭醉闲怡仁",
+          "avatar": "https://i0.hdslb.com/bfs/face/e49388a00687e96a42b2b22b3764533a4f6d26d4.jpg",
+          "text": "回复 @王庆龙和王庆彤游号 :细节句号",
+          "likes": 1,
+          "date": "2024-11-16T12:24:38.000Z",
+          "emojis": [],
+          "images": []
         }
       ]
     },
@@ -15373,7 +15903,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "246066799488",
           "author": "史上最压力者木头",
-          "avatar": "https://i0.hdslb.com/bfs/face/4fff94b2dcba669f51564caceaf1c0016b9394ec.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/edbc36147d31256388eac8c9d5394f4147f81c81.jpg",
           "text": "有可能是你靠近了他的幼崽[doge]",
           "likes": 4,
           "date": "2024-11-02T00:08:09.000Z",
@@ -15427,7 +15957,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "245751667089",
       "author": "Shadow_Herobrine",
-      "avatar": "https://i2.hdslb.com/bfs/face/dfd1058b83a50e3de53b9c4a9a022c642c49d6b5.jpg",
+      "avatar": "https://i2.hdslb.com/bfs/face/0b72cccb4bebe6d446f990776284362f1c10199e.jpg",
       "text": "猜到了",
       "likes": 3,
       "replyCount": 0,
@@ -15838,6 +16368,118 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
           "date": "2024-10-26T08:36:16.000Z",
           "emojis": [],
           "images": []
+        },
+        {
+          "id": "245518486416",
+          "author": "人不是人是人不是",
+          "avatar": "https://i2.hdslb.com/bfs/face/586f1b05d1d8b06d6555d6935c5814d70a613cc2.jpg",
+          "text": "回复 @Vermis_Lead :阳光传感器还能控制强度呢，这花有什么优势[doge]",
+          "likes": 0,
+          "date": "2024-10-26T08:46:58.000Z",
+          "emojis": [
+            {
+              "token": "[doge]",
+              "url": "https://i0.hdslb.com/bfs/emote/3087d273a78ccaff4bb1e9972e2ba2a7583c9f11.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "245518946544",
+          "author": "Pluvia_Haven",
+          "avatar": "https://i2.hdslb.com/bfs/face/1c7ce5d46b7387863941b5f2ef18f40b78c838f3.jpg",
+          "text": "回复 @人不是人是人不是 :等java版快照出后吧，下载不到预览版又不好测试",
+          "likes": 0,
+          "date": "2024-10-26T08:55:24.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "245528510608",
+          "author": "路人_正无穷-路酱",
+          "avatar": "https://i0.hdslb.com/bfs/face/a68c7403b266e500f4075efbb02ff633995cfc12.jpg",
+          "text": "回复 @人不是人是人不是 :地下可用[吃瓜]",
+          "likes": 0,
+          "date": "2024-10-26T10:53:45.000Z",
+          "emojis": [
+            {
+              "token": "[吃瓜]",
+              "url": "https://i0.hdslb.com/bfs/emote/4191ce3c44c2b3df8fd97c33f85d3ab15f4f3c84.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "245529295120",
+          "author": "人不是人是人不是",
+          "avatar": "https://i2.hdslb.com/bfs/face/586f1b05d1d8b06d6555d6935c5814d70a613cc2.jpg",
+          "text": "回复 @路人_正无穷 :不一定",
+          "likes": 0,
+          "date": "2024-10-26T11:02:44.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "245530211600",
+          "author": "路人_正无穷-路酱",
+          "avatar": "https://i0.hdslb.com/bfs/face/a68c7403b266e500f4075efbb02ff633995cfc12.jpg",
+          "text": "回复 @人不是人是人不是 :自己去试",
+          "likes": 0,
+          "date": "2024-10-26T11:13:28.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "245530134112",
+          "author": "路人_正无穷-路酱",
+          "avatar": "https://i0.hdslb.com/bfs/face/a68c7403b266e500f4075efbb02ff633995cfc12.jpg",
+          "text": "回复 @人不是人是人不是 :是就是不是就不是，还整这不一定",
+          "likes": 0,
+          "date": "2024-10-26T11:13:51.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "245531219152",
+          "author": "人不是人是人不是",
+          "avatar": "https://i2.hdslb.com/bfs/face/586f1b05d1d8b06d6555d6935c5814d70a613cc2.jpg",
+          "text": "回复 @路人_正无穷 :我怎么试",
+          "likes": 0,
+          "date": "2024-10-26T11:25:19.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "245531597536",
+          "author": "路人_正无穷-路酱",
+          "avatar": "https://i0.hdslb.com/bfs/face/a68c7403b266e500f4075efbb02ff633995cfc12.jpg",
+          "text": "回复 @人不是人是人不是 :下载最新版啊？不然怎么试",
+          "likes": 0,
+          "date": "2024-10-26T11:31:13.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "245531733360",
+          "author": "人不是人是人不是",
+          "avatar": "https://i2.hdslb.com/bfs/face/586f1b05d1d8b06d6555d6935c5814d70a613cc2.jpg",
+          "text": "回复 @路人_正无穷 :我没有最新版。这个更新暂时还只在基岩版",
+          "likes": 0,
+          "date": "2024-10-26T11:33:14.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "245532222384",
+          "author": "人不是人是人不是",
+          "avatar": "https://i2.hdslb.com/bfs/face/586f1b05d1d8b06d6555d6935c5814d70a613cc2.jpg",
+          "text": "回复 @路人_正无穷 :而且这个开花有传染机制，很可能是白天只有部分花才会开花，或者是只有在阳光正下方才会开花，需要传染才能在黑暗中开花。但是这机制并不确定，所以等正式上线才能测试",
+          "likes": 1,
+          "date": "2024-10-26T11:39:18.000Z",
+          "emojis": [],
+          "images": []
         }
       ]
     },
@@ -16220,8 +16862,8 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         },
         {
           "id": "245671638080",
-          "author": "喵娘Meal",
-          "avatar": "https://i0.hdslb.com/bfs/face/03fc112ba52cf58a10747f8300585fc97726767f.jpg",
+          "author": "亚罗波尔克",
+          "avatar": "https://i0.hdslb.com/bfs/face/85c70ae536a82fa3c5692faad929970f634a3341.jpg",
           "text": "确实是云玩，七年不玩也该成云玩了",
           "likes": 0,
           "date": "2024-10-28T04:52:59.000Z",
@@ -16408,7 +17050,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "244708464241",
           "author": "结霜寒螈Koolasuchus",
-          "avatar": "https://i0.hdslb.com/bfs/face/162819eb2d401efb4013d372a4b25960e1024a38.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/b1b14e258be53ef1aa4adebab3245bfee6921c87.jpg",
           "text": "回复 @Kai_BrickStudio :Java版要塞有铁门的",
           "likes": 1,
           "date": "2024-10-18T19:16:56.000Z",
@@ -16444,7 +17086,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "244956098848",
           "author": "世外贪刀",
-          "avatar": "https://i1.hdslb.com/bfs/face/6fdc263967cac6747fabcf4b7fc62726723dbd08.png",
+          "avatar": "https://i1.hdslb.com/bfs/face/de7c2e6d0451aaf32842687edc28bb507265c1ce.jpg",
           "text": "放末影之眼的方式有问题，都是从内往外放，从外往内放的，激活不了",
           "likes": 0,
           "date": "2024-10-19T05:31:11.000Z",
@@ -16495,6 +17137,119 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
               "animated": false
             }
           ],
+          "images": []
+        },
+        {
+          "id": "244796995313",
+          "author": "゙゙゙゚kat",
+          "avatar": "https://i0.hdslb.com/bfs/face/f3f8a41b55a35eb6c38ab8beb0a97f743f4485e4.jpg",
+          "text": "还有个饱食度是11格",
+          "likes": 0,
+          "date": "2024-10-19T23:41:18.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "245022121184",
+          "author": "Acc_Skoops",
+          "avatar": "https://i2.hdslb.com/bfs/face/b25b00bd4de0e7d0e6f67ffd0e7a204b9fad14bd.jpg",
+          "text": "回复 @让我贪亿刀 :你说的是放传送门框架吧",
+          "likes": 0,
+          "date": "2024-10-20T00:01:10.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "244800976273",
+          "author": "兰芳共和国",
+          "avatar": "https://i0.hdslb.com/bfs/face/6faa43934517d50557e750d6059d99c5f8fd8289.jpg",
+          "text": "以及末地传送去地狱",
+          "likes": 0,
+          "date": "2024-10-20T01:19:04.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "244801846689",
+          "author": "账号已注销",
+          "avatar": "https://i0.hdslb.com/bfs/face/member/noface.jpg",
+          "text": "下界传送门四个角没有黑曜石也可以打开[笑哭][笑哭][笑哭][doge][doge][doge]",
+          "likes": 0,
+          "date": "2024-10-20T01:35:37.000Z",
+          "emojis": [
+            {
+              "token": "[doge]",
+              "url": "https://i0.hdslb.com/bfs/emote/3087d273a78ccaff4bb1e9972e2ba2a7583c9f11.png",
+              "animated": false
+            },
+            {
+              "token": "[笑哭]",
+              "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "245054112848",
+          "author": "泥李花",
+          "avatar": "https://i2.hdslb.com/bfs/face/fd35c0dde94a7eedb78c9435079f7b148d10e5c3.jpg",
+          "text": "回复 @F4RGUM :自然生成的会有",
+          "likes": 0,
+          "date": "2024-10-20T07:48:22.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "244830142433",
+          "author": "账号已注销",
+          "avatar": "https://i0.hdslb.com/bfs/face/member/noface.jpg",
+          "text": "回复 @泥李花 :哦，我忘了[笑哭][笑哭][笑哭]",
+          "likes": 0,
+          "date": "2024-10-20T08:19:26.000Z",
+          "emojis": [
+            {
+              "token": "[笑哭]",
+              "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "245089995824",
+          "author": "罗索里阿",
+          "avatar": "https://i1.hdslb.com/bfs/face/73fa2de4e07d53feda7f3003a82f49232471fe9e.jpg",
+          "text": "回复 @爱吃巧克力的小熊鸭 :眼睛就是随便放啊，你开末地门还专门跑中间去吗",
+          "likes": 0,
+          "date": "2024-10-20T15:23:09.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "244875781297",
+          "author": "结霜寒螈Koolasuchus",
+          "avatar": "https://i0.hdslb.com/bfs/face/b1b14e258be53ef1aa4adebab3245bfee6921c87.jpg",
+          "text": "回复 @柠檬特调鸡尾酒 :那个木门有问题吗？[思考]Java版的要塞也会生成木门",
+          "likes": 0,
+          "date": "2024-10-20T22:36:39.000Z",
+          "emojis": [
+            {
+              "token": "[思考]",
+              "url": "https://i0.hdslb.com/bfs/emote/cfa9b7e89e4bfe04bbcd34ccb1b0df37f4fa905c.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "245920426321",
+          "author": "AcTILD",
+          "avatar": "https://i0.hdslb.com/bfs/face/f875066131b04052dee528ccd9cc19b6d9d572c1.jpg",
+          "text": "有点问题哦，正常刷的铁门旁边有按钮，这个没有所以是自己放的",
+          "likes": 0,
+          "date": "2024-11-03T10:04:48.000Z",
+          "emojis": [],
           "images": []
         }
       ]
@@ -16589,7 +17344,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "244841005713",
           "author": "一只牙牙_",
-          "avatar": "https://i1.hdslb.com/bfs/face/3fd5e889bb7b946174750d79551559d3a7703b5f.jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/08a9df8a0a37ad2df088bb1479e74d6f30847d9d.jpg",
           "text": "仔细看末影之眼，那个门的方向是都是面对的玩家，而不是从中间向外摆放的顺序",
           "likes": 1,
           "date": "2024-10-20T10:46:25.000Z",
@@ -16615,13 +17370,53 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
           "date": "2024-10-20T14:33:20.000Z",
           "emojis": [],
           "images": []
+        },
+        {
+          "id": "245086702704",
+          "author": "排阻",
+          "avatar": "https://i2.hdslb.com/bfs/face/edd09ffc393f0ab1cb9ae774cd15e8b2044e079f.jpg",
+          "text": "没有盔甲值",
+          "likes": 0,
+          "date": "2024-10-20T14:45:53.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "245086746656",
+          "author": "排阻",
+          "avatar": "https://i2.hdslb.com/bfs/face/edd09ffc393f0ab1cb9ae774cd15e8b2044e079f.jpg",
+          "text": "回复 @罐头1001 :原版的话没有。我不信这个，有人能看到",
+          "likes": 0,
+          "date": "2024-10-20T14:46:12.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "245155353936",
+          "author": "苦力_Creeper",
+          "avatar": "https://i0.hdslb.com/bfs/face/29b03516588974d5f689cda6044992df05c8afbd.jpg",
+          "text": "回复 @罐头1001 :他没穿啊",
+          "likes": 0,
+          "date": "2024-10-21T13:07:34.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "245544758432",
+          "author": "Xiaoyu2022s",
+          "avatar": "https://i2.hdslb.com/bfs/face/e36d1a5fcd357e3077fd624d6d0efa33e30a1700.jpg",
+          "text": "回复 @CoolJam79417700 :那就有11个错误了💀",
+          "likes": 0,
+          "date": "2024-10-26T14:10:03.000Z",
+          "emojis": [],
+          "images": []
         }
       ]
     },
     {
       "id": "244683485921",
       "author": "゚゚゚゚゚゚是路豆呀",
-      "avatar": "https://i1.hdslb.com/bfs/face/7a4fd81014e802f6f55a604149de2d925d52ffb1.jpg",
+      "avatar": "https://i1.hdslb.com/bfs/face/ae4ac669a923cf35bc6ded43738981951d68f427.jpg",
       "text": "《入口：意义不明的改造》\n《红石火把：传奇耐删王HIM乱入》\n《随手挂的画》\n《鸡刷怪笼》\n《小黑偷了别的地牢的传送框架给自己家门装修》\n《小黑为了给水晶设防把家门口的铁栏杆也搬了》\n《极小概率事件：缺2眼传送门》\n《成就：到底是深入了还是结束了》",
       "likes": 120,
       "replyCount": 5,
@@ -16685,7 +17480,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
   "200": [
     {
       "id": "244899880224",
-      "author": "探究者阿莫斯",
+      "author": "不跑路的莫斯",
       "avatar": "https://i0.hdslb.com/bfs/face/6496c0efd95f1298b947e4920e6ba12c292448ce.jpg",
       "text": "所以最难的，居然是最简单的[笑哭]",
       "likes": 36,
@@ -17190,7 +17985,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "243702300272",
           "author": "海绵宝宝梦梦儿",
-          "avatar": "https://i2.hdslb.com/bfs/face/ac65da5b2afeac15ffa7f8a9b9f7e75c6a8569d4.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/48402cc12ff6df4df2fd1d536052f5433ef06d0f.jpg",
           "text": "回复 @hx_hej :梯子",
           "likes": 1,
           "date": "2024-10-03T05:52:38.000Z",
@@ -17822,7 +18617,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "replies": [
         {
           "id": "243292674992",
-          "author": "探究者阿莫斯",
+          "author": "不跑路的莫斯",
           "avatar": "https://i0.hdslb.com/bfs/face/6496c0efd95f1298b947e4920e6ba12c292448ce.jpg",
           "text": "纯和平也没有那么空[笑哭]",
           "likes": 4,
@@ -17873,7 +18668,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "243319705409",
       "author": "゚゚゚゚゚゚是路豆呀",
-      "avatar": "https://i1.hdslb.com/bfs/face/7a4fd81014e802f6f55a604149de2d925d52ffb1.jpg",
+      "avatar": "https://i1.hdslb.com/bfs/face/ae4ac669a923cf35bc6ded43738981951d68f427.jpg",
       "text": "省流：Minecraft Live短视频宣传片",
       "likes": 22,
       "replyCount": 1,
@@ -17884,7 +18679,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "243478350688",
           "author": "Mopa莫帕-Official",
-          "avatar": "https://i2.hdslb.com/bfs/face/372730fd6e8ae36113e76fc731dda90999709237.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/5c78ff9cc36b8913c0525351dc9fa0f232c07836.jpg",
           "text": "你是？",
           "likes": 2,
           "date": "2024-09-30T09:17:44.000Z",

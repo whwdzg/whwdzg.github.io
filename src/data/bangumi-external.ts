@@ -14,7 +14,7 @@ export interface BangumiExternalSubject {
   category: 'bangumi' | 'drama';
 }
 
-export const BANGUMI_EXTERNAL_SYNCED_AT = "2026-12-24T16:12:38.721Z";
+export const BANGUMI_EXTERNAL_SYNCED_AT = "2026-12-24T16:25:54.637Z";
 
 export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
   {
@@ -459,7 +459,7 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "url": "https://bgm.tv/subject/622288",
     "score": 6.6,
     "rank": 5028,
-    "votes": 5336,
+    "votes": 5345,
     "type": "TV",
     "total": 12,
     "date": "2026-10-01",
@@ -627,7 +627,7 @@ export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
     "url": "https://bgm.tv/subject/21942",
     "score": 7.5,
     "rank": 884,
-    "votes": 2990,
+    "votes": 2991,
     "type": "OVA",
     "total": 1,
     "date": "2011-08-13",
