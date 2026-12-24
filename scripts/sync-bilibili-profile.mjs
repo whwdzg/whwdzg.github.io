@@ -562,14 +562,16 @@ function fromDesktopItem(item) {
   const basic = item.basic ?? {};
   const content = desktopContent(item);
   const dynamic = desktopModule(item, 'MODULE_TYPE_DYNAMIC').module_dynamic ?? {};
+  const archive = dynamic.dyn_archive ?? dynamic.major?.archive ?? {};
+  const archiveAid = String(archive.aid ?? archive.av_id ?? archive.avid ?? '');
   const forwardItem = dynamic.dyn_forward?.item;
   const forward = forwardItem ? desktopContent(forwardItem) : undefined;
   const like = Number(stat.like?.count ?? 0);
   return {
     id: String(item.id_str ?? ''),
     type: String(item.type ?? ''),
-    commentType: String(basic.comment_type ?? ''),
-    commentId: String(basic.comment_id_str ?? ''),
+    commentType: String(basic.comment_type ?? (archiveAid ? '1' : '')),
+    commentId: String(basic.comment_id_str ?? archiveAid),
     pinned: Boolean(author.is_top),
     url: content.url,
     title: content.title,
@@ -653,6 +655,14 @@ if (ALL_DYNAMIC_COMMENTS) {
       selectedDynamicIds.add(String(id));
     }
   }
+  // Feed says comments exist but the local snapshot is empty: these were marked
+  // covered by an earlier fallback and must be retried once routing is known.
+  for (const item of dynamics) {
+    if (selectedDynamicIds.size >= DYNAMIC_COMMENT_BATCH) break;
+    if (Number(item.stats?.comment ?? 0) > 0 && !(item.comments?.length ?? 0)) {
+      selectedDynamicIds.add(item.id);
+    }
+  }
   for (let step = 0; step < dynamics.length && selectedDynamicIds.size < DYNAMIC_COMMENT_BATCH; step += 1) {
     const item = dynamics[(dynamicCursor + step) % dynamics.length];
     if (!dynamicCovered.has(item.id)) selectedDynamicIds.add(item.id);
@@ -690,7 +700,8 @@ for (const dynamic of dynamics) {
       if (dynamic.type === 'DYNAMIC_TYPE_AV') {
         // 投稿视频动态没有 opus 详情；feed 已带最新播放 / 三连，
         // 评论区路由在 basic 中：comment_type=1，comment_id 为视频 AV 号。
-        if (Number(dynamic.stats.comment ?? 0) > 0 && dynamic.commentType && dynamic.commentId) {
+        if (Number(dynamic.stats.comment ?? 0) > 0) {
+          if (!dynamic.commentType || !dynamic.commentId) throw new Error('missing comment route');
           dynamic.comments = await fetchDynamicComments(dynamic.commentType, dynamic.commentId);
         }
         dynamicCovered.add(dynamic.id);
@@ -749,7 +760,18 @@ for (const dynamic of dynamics) {
         console.log('[bilibili-profile] dynamic ' + dynamic.id + ' · like ' + dynamic.stats.like + ' · comments ' + dynamic.comments.length + ' · updated');
       }
     } catch (error) {
-      console.warn('[bilibili-profile] dynamic ' + dynamic.id + ' update failed: ' + error.message);
+      try {
+        // 没有 opus 详情（或详情接口临时失败）时，feed 已有最新互动统计；
+        // 评论区仍可用 basic 路由抓取。评论数为 0 时直接视为已完成。
+        if (Number(dynamic.stats.comment ?? 0) > 0) {
+          if (!dynamic.commentType || !dynamic.commentId) throw new Error('missing comment route');
+          dynamic.comments = await fetchDynamicComments(dynamic.commentType, dynamic.commentId);
+        }
+        dynamicCovered.add(dynamic.id);
+        console.warn('[bilibili-profile] dynamic ' + dynamic.id + ' detail unavailable, feed fallback updated: ' + error.message);
+      } catch (fallbackError) {
+        console.warn('[bilibili-profile] dynamic ' + dynamic.id + ' update failed: ' + fallbackError.message);
+      }
     }
   } else {
     console.log('[bilibili-profile] dynamic ' + dynamic.id + ' · like ' + dynamic.stats.like + ' · feed cached');
