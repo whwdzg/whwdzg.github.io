@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.49.0",
-  "description": "沧海水鱼内容站点 3.49.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.50.0",
+  "description": "沧海水鱼内容站点 3.50.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "c867f0792a2e1506bf02db5c13fd773d8990d7e0",
-  "commitShort": "c867f07",
-  "commitTime": "2026-12-24T16:30:05Z",
-  "buildTime": "2026-12-24T16:36:56.078Z",
+  "commit": "2c3a49a4a52c1ae7849d2589d1f47a88efc12d1d",
+  "commitShort": "2c3a49a",
+  "commitTime": "2026-12-25T00:38:08+08:00",
+  "buildTime": "2026-12-24T16:57:22.470Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -71,6 +71,14 @@
     ]
   },
   "commits": [
+    {
+      "hash": "2c3a49a4a52c1ae7849d2589d1f47a88efc12d1d",
+      "short": "2c3a49a4",
+      "time": "2026-12-25T00:38:08+08:00",
+      "author": "Alex Yang",
+      "subject": "feat: add Bilibili history trends with range and change details",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/2c3a49a4a52c1ae7849d2589d1f47a88efc12d1d"
+    },
     {
       "hash": "c867f0792a2e1506bf02db5c13fd773d8990d7e0",
       "short": "c867f079",
@@ -302,14 +310,6 @@
       "author": "github-actions[bot]",
       "subject": "chore: sync external data snapshots",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/dcc26579511fbcd60e64b52a6c50d81d01c263c9"
-    },
-    {
-      "hash": "154095a387f313e9159405516fed02a2615595d7",
-      "short": "154095a3",
-      "time": "2026-12-17T01:08:09Z",
-      "author": "github-actions[bot]",
-      "subject": "chore: sync external data snapshots",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/154095a387f313e9159405516fed02a2615595d7"
     }
   ]
 }

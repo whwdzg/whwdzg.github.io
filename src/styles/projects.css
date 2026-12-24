@@ -2095,3 +2095,125 @@
   .github-datapack-grid, .github-repository-grid { grid-template-columns: minmax(0, 1fr); }
   .github-site-repo small { white-space: normal; }
 }
+
+/* Modrinth 全部版本 */
+.project-versions { padding: 18px; }
+.project-versions__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+.project-versions__head h2 { margin-top: 3px; }
+.project-versions__count {
+  display: grid;
+  justify-items: end;
+  flex: 0 0 auto;
+  color: var(--text-3);
+}
+.project-versions__count strong {
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 30px;
+  line-height: 1;
+}
+.project-versions__count span { margin-top: 3px; font-size: 9px; }
+.project-versions__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin: 10px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--stroke);
+  color: var(--text-3);
+  font-family: var(--font-mono);
+  font-size: 8px;
+}
+.project-versions__list {
+  display: grid;
+  gap: 6px;
+  margin-top: 11px;
+}
+.project-version {
+  overflow: hidden;
+  border: 1px solid var(--stroke);
+  border-radius: var(--r-md);
+  background: var(--surface);
+}
+.project-version.is-open { border-color: color-mix(in srgb, var(--accent) 36%, var(--stroke)); }
+.project-version__summary {
+  display: grid;
+  grid-template-columns: auto auto auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 7px;
+  width: 100%;
+  padding: 9px 10px;
+  border: 0;
+  background: transparent;
+  color: var(--text-2);
+  text-align: left;
+}
+.project-version__summary:hover { background: var(--accent-soft); }
+.project-version__number {
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+}
+.project-version__type { font-size: 7px; }
+.project-version__type--release { color: #2e9b65; }
+.project-version__type--beta { color: #b67820; }
+.project-version__type--alpha { color: #b95656; }
+.project-version__date { color: var(--text-3); font-family: var(--font-mono); font-size: 8px; white-space: nowrap; }
+.project-version__brief { display: grid; min-width: 0; gap: 1px; }
+.project-version__brief > span { overflow: hidden; color: var(--text-2); font-family: var(--font-mono); font-size: 8px; text-overflow: ellipsis; white-space: nowrap; }
+.project-version__brief small { overflow: hidden; color: var(--text-3); font-size: 8px; text-overflow: ellipsis; white-space: nowrap; }
+.project-version__chevron { width: 15px; height: 15px; color: var(--text-3); transition: transform var(--dur-fast) var(--ease); }
+.project-version.is-open .project-version__chevron { transform: rotate(180deg); }
+.project-version__body {
+  padding: 11px 12px 13px;
+  border-top: 1px solid var(--stroke);
+  background: var(--surface-2);
+}
+.project-version__facts {
+  display: grid;
+  grid-template-columns: 1.4fr 1.4fr 1fr 1fr;
+  gap: 9px;
+}
+.project-version__facts > div > span { color: var(--text-3); font-size: 8px; }
+.project-version__facts p { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin-top: 4px; color: var(--text-2); font-size: 9px; }
+.project-version__facts .badge { font-size: 7px; }
+.project-version__changelog { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--stroke); }
+.project-version__changelog .markdown-body { color: var(--text-2); font-size: 10px; line-height: 1.75; }
+.project-version__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 11px; margin-top: 11px; }
+.project-version__note { color: var(--text-3); font-family: var(--font-mono); font-size: 8px; }
+.project-version__note a { color: var(--accent); }
+
+/* MC百科正文 */
+.mcmod-content__body {
+  margin-top: 12px;
+  color: var(--text-2);
+  font-size: 11px;
+  line-height: 1.9;
+}
+.mcmod-content__body p { margin: 0 0 9px; }
+.mcmod-content__body .common-text-title {
+  display: inline-block;
+  margin: 6px 0 3px;
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 700;
+}
+.mcmod-content__body .figure { display: block; margin: 7px 0; }
+.mcmod-content__body img { max-width: 100%; height: auto; border: 1px solid var(--stroke); border-radius: var(--r-sm); }
+.mcmod-content__body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+.mcmod-content__body .uknowtoomuch { border-bottom: 1px dotted var(--text-3); cursor: help; }
+.mcmod-content__body table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 10px; }
+.mcmod-content__body td, .mcmod-content__body th { padding: 5px; border: 1px solid var(--stroke); }
+
+@media (max-width: 720px) {
+  .project-version__summary { grid-template-columns: auto auto auto minmax(0, 1fr) auto; }
+  .project-version__date { display: none; }
+  .project-version__facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .project-version__brief > span { font-size: 7px; }
+}

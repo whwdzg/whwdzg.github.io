@@ -19,6 +19,51 @@ const LOCAL = {
   magical_dye: { localSlug: 'magical-dye', path: '/projects/magical-dye/' },
 };
 
+function groupVersions(versions) {
+  const groups = new Map();
+  for (const entry of versions) {
+    const version = String(entry.version_number ?? '').replace(/\+mod$/, '');
+    if (!version) continue;
+    let group = groups.get(version);
+    if (!group) {
+      group = {
+        version,
+        name: String(entry.name ?? version),
+        datePublished: String(entry.date_published ?? ''),
+        versionType: String(entry.version_type ?? ''),
+        gameVersions: [],
+        loaders: [],
+        changelog: '',
+        downloads: 0,
+        files: [],
+      };
+      groups.set(version, group);
+    }
+    group.name = group.name || String(entry.name ?? version);
+    if (String(entry.date_published ?? '') > group.datePublished) group.datePublished = String(entry.date_published);
+    group.versionType = String(entry.version_type ?? group.versionType);
+    for (const gameVersion of entry.game_versions ?? []) {
+      if (!group.gameVersions.includes(gameVersion)) group.gameVersions.push(gameVersion);
+    }
+    for (const loader of entry.loaders ?? []) {
+      if (!group.loaders.includes(loader)) group.loaders.push(loader);
+    }
+    if (!group.changelog && entry.changelog?.trim()) group.changelog = String(entry.changelog).trim();
+    group.downloads += Number(entry.downloads ?? 0);
+    for (const file of entry.files ?? []) {
+      group.files.push({
+        filename: String(file.filename ?? ''),
+        url: String(file.url ?? ''),
+        size: Number(file.size ?? 0),
+        primary: Boolean(file.primary),
+        loaders: entry.loaders ?? [],
+        versionNumber: String(entry.version_number ?? ''),
+      });
+    }
+  }
+  return [...groups.values()].sort((a, b) => b.datePublished.localeCompare(a.datePublished));
+}
+
 const projects = [];
 for (const [slug, local] of Object.entries(LOCAL)) {
   const [projectResponse, versionsResponse] = await Promise.all([
@@ -66,6 +111,7 @@ for (const [slug, local] of Object.entries(LOCAL)) {
     supportedGameVersions,
     supportsAll,
     variants,
+    versions: groupVersions(versions),
     gameVersions: project.game_versions ?? [],
     loaders: project.loaders ?? [],
     categories: project.categories ?? [],
@@ -87,6 +133,27 @@ const totals = projects.reduce(
 );
 
 const content = `/* 由 scripts/sync-modrinth.mjs 生成，请勿手动编辑。 */
+export interface ModrinthVersionFile {
+  filename: string;
+  url: string;
+  size: number;
+  primary: boolean;
+  loaders: string[];
+  versionNumber: string;
+}
+
+export interface ModrinthVersionGroup {
+  version: string;
+  name: string;
+  datePublished: string;
+  versionType: string;
+  gameVersions: string[];
+  loaders: string[];
+  changelog: string;
+  downloads: number;
+  files: ModrinthVersionFile[];
+}
+
 export interface ModrinthProjectSnapshot {
   slug: string;
   localSlug: string;
@@ -104,6 +171,7 @@ export interface ModrinthProjectSnapshot {
   supportedGameVersions: string[];
   supportsAll: boolean;
   variants: Array<{ version: string; variant: string; gameVersions: string[]; date: string }>;
+  versions: ModrinthVersionGroup[];
   gameVersions: string[];
   loaders: string[];
   categories: string[];

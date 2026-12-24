@@ -78,6 +78,14 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.50.0',
+    date: '2026-12-25',
+    items: [
+      'MC 数据包项目页新增 Modrinth 全部版本：更新日志、支持版本、加载器与版本文件。',
+      '有 MC 百科收录的项目新增正文抓取与展示板块，下载入口跳转 MC 百科对应下载页。',
+    ],
+  },
+  {
     version: '3.49.0',
     date: '2026-12-25',
     items: [
