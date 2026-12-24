@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-23T23:55:10.618Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-24T15:36:03.603Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 90,
+  "covered": 140,
   "total": 395,
   "cycle": 3,
-  "updatedAt": "2026-12-23T23:55:10.618Z"
+  "updatedAt": "2026-12-24T15:36:03.553Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -21627,9 +21627,35 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
   "284": [],
   "285": [],
   "286": [],
-  "287": [],
+  "287": [
+    {
+      "id": "322863475633",
+      "author": "X雲端X",
+      "avatar": "https://i2.hdslb.com/bfs/face/396d4bdee7288f9c02d71f5e5f94edbac2e0c313.jpg",
+      "text": "兔子:你可以驯服我，但也不要这样玩我呀！",
+      "likes": 0,
+      "replyCount": 0,
+      "date": "2026-12-11T10:44:13.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    }
+  ],
   "288": [],
-  "289": [],
+  "289": [
+    {
+      "id": "322446585073",
+      "author": "12345开学了",
+      "avatar": "https://i0.hdslb.com/bfs/face/member/noface.jpg",
+      "text": "支持 早日火！！",
+      "likes": 0,
+      "replyCount": 0,
+      "date": "2026-12-07T02:05:24.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    }
+  ],
   "290": [],
   "291": [],
   "292": [],
@@ -21651,7 +21677,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "author": "马戈尔莎",
       "avatar": "https://i1.hdslb.com/bfs/face/9d55df41b6ca7d98a7a5dfbd76f6a06406a3de12.jpg",
       "text": "今夕是何月",
-      "likes": 1,
+      "likes": 2,
       "replyCount": 1,
       "date": "2026-12-01T15:35:11.000Z",
       "emojis": [],
