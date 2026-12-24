@@ -559,6 +559,7 @@ function desktopContent(item) {
 function fromDesktopItem(item) {
   const author = desktopModule(item, 'MODULE_TYPE_AUTHOR').module_author ?? {};
   const stat = desktopModule(item, 'MODULE_TYPE_STAT').module_stat ?? {};
+  const basic = item.basic ?? {};
   const content = desktopContent(item);
   const dynamic = desktopModule(item, 'MODULE_TYPE_DYNAMIC').module_dynamic ?? {};
   const forwardItem = dynamic.dyn_forward?.item;
@@ -567,6 +568,8 @@ function fromDesktopItem(item) {
   return {
     id: String(item.id_str ?? ''),
     type: String(item.type ?? ''),
+    commentType: String(basic.comment_type ?? ''),
+    commentId: String(basic.comment_id_str ?? ''),
     pinned: Boolean(author.is_top),
     url: content.url,
     title: content.title,
@@ -643,6 +646,13 @@ if (ALL_DYNAMIC_COMMENTS) {
   }
   if (!Number.isFinite(dynamicCursor) || dynamicCursor < 0) dynamicCursor = 0;
   selectedDynamicIds = new Set();
+  // 上一轮失败的动态优先重试，避免不支持的详情类型拖住后续轮换。
+  for (const id of oldDynamicState?.failed ?? []) {
+    if (selectedDynamicIds.size >= DYNAMIC_COMMENT_BATCH) break;
+    if (dynamics.some((item) => item.id === String(id)) && !dynamicCovered.has(String(id))) {
+      selectedDynamicIds.add(String(id));
+    }
+  }
   for (let step = 0; step < dynamics.length && selectedDynamicIds.size < DYNAMIC_COMMENT_BATCH; step += 1) {
     const item = dynamics[(dynamicCursor + step) % dynamics.length];
     if (!dynamicCovered.has(item.id)) selectedDynamicIds.add(item.id);
@@ -658,6 +668,8 @@ for (const dynamic of dynamics) {
     dynamic.pinned = Boolean(dynamic.pinned || previousDynamic.pinned);
     dynamic.cover = dynamic.cover || previousDynamic.cover;
     dynamic.date = dynamic.date || previousDynamic.date;
+    dynamic.commentType = dynamic.commentType || previousDynamic.commentType;
+    dynamic.commentId = dynamic.commentId || previousDynamic.commentId;
     if (!dynamic.stats?.like && previousDynamic.stats) dynamic.stats = previousDynamic.stats;
     if (!dynamic.emojis.length && previousDynamic.emojis?.length) dynamic.emojis = previousDynamic.emojis;
     if (!dynamic.images.length && previousDynamic.images?.length) dynamic.images = previousDynamic.images;
@@ -675,15 +687,24 @@ for (const dynamic of dynamics) {
   // already carries author, text, media, stats and forward originals.
   if (selectedDynamicIds.has(dynamic.id)) {
     try {
-      const detail = await fetchOpusDetail(dynamic.id);
-      if (detail.pubTs) dynamic.date = new Date(detail.pubTs * 1000).toISOString();
-      dynamic.stats = {
-        like: Number(detail.stat.like?.count ?? dynamic.stats.like),
-        coin: Number(detail.stat.coin?.count ?? 0),
-        favorite: Number(detail.stat.favorite?.count ?? 0),
-        share: Number(detail.stat.forward?.count ?? 0),
-        comment: Number(detail.stat.comment?.count ?? dynamic.stats.comment),
-      };
+      if (dynamic.type === 'DYNAMIC_TYPE_AV') {
+        // 投稿视频动态没有 opus 详情；feed 已带最新播放 / 三连，
+        // 评论区路由在 basic 中：comment_type=1，comment_id 为视频 AV 号。
+        if (Number(dynamic.stats.comment ?? 0) > 0 && dynamic.commentType && dynamic.commentId) {
+          dynamic.comments = await fetchDynamicComments(dynamic.commentType, dynamic.commentId);
+        }
+        dynamicCovered.add(dynamic.id);
+        console.log('[bilibili-profile] dynamic ' + dynamic.id + ' · like ' + dynamic.stats.like + ' · AV feed stats + comments ' + dynamic.comments.length + ' · updated');
+      } else {
+        const detail = await fetchOpusDetail(dynamic.id);
+        if (detail.pubTs) dynamic.date = new Date(detail.pubTs * 1000).toISOString();
+        dynamic.stats = {
+          like: Number(detail.stat.like?.count ?? dynamic.stats.like),
+          coin: Number(detail.stat.coin?.count ?? 0),
+          favorite: Number(detail.stat.favorite?.count ?? 0),
+          share: Number(detail.stat.forward?.count ?? 0),
+          comment: Number(detail.stat.comment?.count ?? dynamic.stats.comment),
+        };
       if (detail.content?.text) dynamic.text = detail.content.text;
       if (detail.content?.title) dynamic.title = detail.content.title;
       if (detail.content?.cover) dynamic.cover = detail.content.cover;
@@ -721,13 +742,14 @@ for (const dynamic of dynamics) {
         }
         dynamic.forward = cachedForward;
       }
-      if (Number(detail.stat.comment?.count ?? 0) > 0) {
-        dynamic.comments = await fetchDynamicComments(detail.basic.comment_type, detail.basic.comment_id_str);
+        if (Number(detail.stat.comment?.count ?? 0) > 0) {
+          dynamic.comments = await fetchDynamicComments(detail.basic.comment_type, detail.basic.comment_id_str);
+        }
+        dynamicCovered.add(dynamic.id);
+        console.log('[bilibili-profile] dynamic ' + dynamic.id + ' · like ' + dynamic.stats.like + ' · comments ' + dynamic.comments.length + ' · updated');
       }
-      dynamicCovered.add(dynamic.id);
-      console.log('[bilibili-profile] dynamic ' + dynamic.id + ' · like ' + dynamic.stats.like + ' · comments ' + dynamic.comments.length + ' · updated');
     } catch (error) {
-      console.warn('[bilibili-profile] dynamic ' + dynamic.id + ' detail failed: ' + error.message);
+      console.warn('[bilibili-profile] dynamic ' + dynamic.id + ' update failed: ' + error.message);
     }
   } else {
     console.log('[bilibili-profile] dynamic ' + dynamic.id + ' · like ' + dynamic.stats.like + ' · feed cached');
@@ -864,6 +886,8 @@ export interface BilibiliDynamic {
   text: string;
   title?: string;
   type?: string;
+  commentType?: string;
+  commentId?: string;
   pinned?: boolean;
   likes: number;
   cover: string;
