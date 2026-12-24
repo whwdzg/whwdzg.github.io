@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.50.0",
-  "description": "沧海水鱼内容站点 3.50.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.50.1",
+  "description": "沧海水鱼内容站点 3.50.1 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "2c3a49a4a52c1ae7849d2589d1f47a88efc12d1d",
-  "commitShort": "2c3a49a",
-  "commitTime": "2026-12-25T00:38:08+08:00",
-  "buildTime": "2026-12-24T16:57:22.470Z",
+  "commit": "d6b7394c3d70834592d76693daa9087accc3261c",
+  "commitShort": "d6b7394",
+  "commitTime": "2026-12-25T00:59:07+08:00",
+  "buildTime": "2026-12-24T17:15:13.075Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -71,6 +71,14 @@
     ]
   },
   "commits": [
+    {
+      "hash": "d6b7394c3d70834592d76693daa9087accc3261c",
+      "short": "d6b7394c",
+      "time": "2026-12-25T00:59:07+08:00",
+      "author": "Alex Yang",
+      "subject": "feat: add Modrinth version histories and MCMod wiki bodies",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/d6b7394c3d70834592d76693daa9087accc3261c"
+    },
     {
       "hash": "2c3a49a4a52c1ae7849d2589d1f47a88efc12d1d",
       "short": "2c3a49a4",
@@ -302,14 +310,6 @@
       "author": "github-actions[bot]",
       "subject": "chore: sync external data snapshots",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/dcd9d2c9c9ee77fef31f3881e5910d600a8dce85"
-    },
-    {
-      "hash": "dcc26579511fbcd60e64b52a6c50d81d01c263c9",
-      "short": "dcc26579",
-      "time": "2026-12-17T22:59:59Z",
-      "author": "github-actions[bot]",
-      "subject": "chore: sync external data snapshots",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/dcc26579511fbcd60e64b52a6c50d81d01c263c9"
     }
   ]
 }

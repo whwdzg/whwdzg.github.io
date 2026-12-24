@@ -21,17 +21,11 @@ const LOADER_LABELS: Record<string, string> = {
   quilt: 'Quilt',
 };
 
-function mcmodDownloadUrl(project: Project): string {
-  const id = project.mcmod?.match(/\/class\/(\d+)\.html/)?.[1];
-  return id ? `https://www.mcmod.cn/download/${id}.html` : '';
-}
-
 export function ProjectVersionsSection({ project }: { project: Project }) {
   const snapshot = modrinthProject(project.modrinthSlug);
   const versions = snapshot?.versions ?? [];
   const [openVersion, setOpenVersion] = useState(versions[0]?.version ?? '');
   const mcmod = mcmodProject(project.id);
-  const mcmodDownload = mcmod?.downloadUrl || mcmodDownloadUrl(project);
   const latestDate = versions[0]?.datePublished;
 
   if (!snapshot || !versions.length) return null;
@@ -43,7 +37,7 @@ export function ProjectVersionsSection({ project }: { project: Project }) {
           <p className="eyebrow">VERSIONS · MODRINTH</p>
           <h2 id="project-versions-title">所有版本</h2>
           <p className="project-section-lead">
-            版本、更新日志、支持版本与加载器均来自 Modrinth。下载按钮{mcmodDownload ? '跳转 MC 百科对应下载页' : '前往 Modrinth 文件地址'}。
+            版本、更新日志、支持版本与加载器均来自 Modrinth。下载按钮跳转 Modrinth 对应版本页面。
           </p>
         </div>
         <div className="project-versions__count">
@@ -60,8 +54,7 @@ export function ProjectVersionsSection({ project }: { project: Project }) {
       <div className="project-versions__list">
         {versions.map((version) => {
           const open = openVersion === version.version;
-          const primaryFile = version.files.find((file) => file.primary && file.url) ?? version.files.find((file) => file.url);
-          const downloadUrl = mcmodDownload || primaryFile?.url || snapshot.modrinthUrl;
+          const versionUrl = `${snapshot.modrinthUrl}/version/${encodeURIComponent(version.version)}`;
           return (
             <article className={`project-version${open ? ' is-open' : ''}`} key={version.version}>
               <button
@@ -105,8 +98,8 @@ export function ProjectVersionsSection({ project }: { project: Project }) {
                     <GitHubMarkdown text={version.changelog} emptyText="该版本没有更新日志。" />
                   </div>
                   <div className="project-version__actions">
-                    <a className="btn btn--primary btn--sm" href={downloadUrl} target="_blank" rel="noopener noreferrer">
-                      <ArrowDownloadRegular aria-hidden /> {mcmodDownload ? '前往 MC 百科下载' : '前往 Modrinth 下载'}
+                    <a className="btn btn--primary btn--sm" href={versionUrl} target="_blank" rel="noopener noreferrer">
+                      <ArrowDownloadRegular aria-hidden /> 前往 Modrinth 版本页
                     </a>
                     {mcmod && (
                       <a className="text-link" href={mcmod.url} target="_blank" rel="noopener noreferrer">

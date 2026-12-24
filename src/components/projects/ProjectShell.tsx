@@ -13,15 +13,9 @@ import { FluentIcon } from '../common/FluentIcon';
 import { ProjectVersionsSection } from './ProjectVersionsSection';
 import { McmodContentSection } from './McmodContentSection';
 
-function mcmodDownloadUrl(project: Project): string {
-  const id = project.mcmod?.match(/\/class\/(\d+)\.html/)?.[1];
-  return id ? `https://www.mcmod.cn/download/${id}.html` : '';
-}
-
 export function ProjectSummary({ project }: { project: Project }) {
   const snapshot = modrinthProject(project.modrinthSlug);
   const mcmod = mcmodProject(project.id);
-  const downloadUrl = mcmodDownloadUrl(project);
   const version = snapshot?.latestVersion ?? project.version;
   const support = project.gameVersions;
   return (
@@ -56,17 +50,12 @@ export function ProjectSummary({ project }: { project: Project }) {
         ))}
       </div>
       <div className="project-summary__links">
-        <a className="btn btn--primary btn--sm" href={downloadUrl || project.modrinth} target="_blank" rel="noopener noreferrer">
-          <ArrowDownloadRegular aria-hidden /> {downloadUrl ? 'MC 百科下载' : 'Modrinth'}
+        <a className="btn btn--primary btn--sm" href={project.modrinth} target="_blank" rel="noopener noreferrer">
+          <ArrowDownloadRegular aria-hidden /> Modrinth
         </a>
         {project.mcmod && (
           <a className="btn btn--ghost btn--sm" href={project.mcmod} target="_blank" rel="noopener noreferrer">
             <DocumentRegular aria-hidden /> MC百科
-          </a>
-        )}
-        {downloadUrl && (
-          <a className="btn btn--ghost btn--sm" href={project.modrinth} target="_blank" rel="noopener noreferrer">
-            <ArrowDownloadRegular aria-hidden /> Modrinth
           </a>
         )}
         <a className="btn btn--ghost btn--sm" href={project.github} target="_blank" rel="noopener noreferrer">
@@ -132,7 +121,6 @@ export function ProjectShell({ project, toc, children }: ProjectShellProps) {
   }, [toc, snapshot?.versions?.length, mcmod?.contentHtml]);
   const ids = useMemo(() => fullToc.map((item) => item.id), [fullToc]);
   const active = useActiveSection(ids);
-  const downloadUrl = mcmodDownloadUrl(project);
 
   return (
     <div className="page page--project">
@@ -148,8 +136,8 @@ export function ProjectShell({ project, toc, children }: ProjectShellProps) {
         ]}
         actions={
           <>
-            <a className="btn btn--primary btn--md" href={downloadUrl || project.modrinth} target="_blank" rel="noopener noreferrer">
-              <ArrowDownloadRegular aria-hidden /> {downloadUrl ? '在 MC 百科下载' : '在 Modrinth 下载'}
+            <a className="btn btn--primary btn--md" href={project.modrinth} target="_blank" rel="noopener noreferrer">
+              <ArrowDownloadRegular aria-hidden /> 在 Modrinth 下载
             </a>
             {project.mcmod && (
               <a className="btn btn--ghost btn--md" href={project.mcmod} target="_blank" rel="noopener noreferrer">
