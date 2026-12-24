@@ -14,7 +14,7 @@ export interface BangumiExternalSubject {
   category: 'bangumi' | 'drama';
 }
 
-export const BANGUMI_EXTERNAL_SYNCED_AT = "2026-12-24T15:48:48.804Z";
+export const BANGUMI_EXTERNAL_SYNCED_AT = "2026-12-24T16:00:19.838Z";
 
 export const BANGUMI_EXTERNAL: BangumiExternalSubject[] = [
   {

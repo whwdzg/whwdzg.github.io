@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-24T15:52:29.362Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-24T16:04:11.942Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 190,
+  "covered": 240,
   "total": 395,
   "cycle": 3,
-  "updatedAt": "2026-12-24T15:52:29.314Z"
+  "updatedAt": "2026-12-24T16:04:11.885Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -1756,7 +1756,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "287236167312",
       "author": "NikoRyo",
-      "avatar": "https://i1.hdslb.com/bfs/face/a735331a0e2c723577f9818f1d2ac78d88a54ddb.jpg",
+      "avatar": "https://i1.hdslb.com/bfs/face/2e8cb95c85a9e632fead05432390ac5aa1ee833a.jpg",
       "text": "骗你的，大部分人都被怎么联机给难住了[少女乐队的呐喊表情包_愣住]",
       "likes": 11,
       "replyCount": 3,
@@ -1783,7 +1783,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "287846860032",
           "author": "NikoRyo",
-          "avatar": "https://i1.hdslb.com/bfs/face/a735331a0e2c723577f9818f1d2ac78d88a54ddb.jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/2e8cb95c85a9e632fead05432390ac5aa1ee833a.jpg",
           "text": "回复 @XiLIovo :Java",
           "likes": 0,
           "date": "2026-01-07T23:57:50.000Z",
@@ -1990,7 +1990,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "286806267393",
           "author": "野生xy-t",
-          "avatar": "https://i0.hdslb.com/bfs/face/76148372019191d9fa85ed1a3d6583385eeb359c.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
           "text": "回复 @daewstw :萤火虫至少加进游戏了，什么方式你别管[笑哭]",
           "likes": 2,
           "date": "2026-01-18T09:33:57.000Z",
@@ -2018,7 +2018,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "replies": [
         {
           "id": "284908931841",
-          "author": "往日sir",
+          "author": "往日先生",
           "avatar": "https://i0.hdslb.com/bfs/face/08b9470feca805cfc702e1549c3889f2ed7e8fe3.jpg",
           "text": "高强度冲浪_(:з」∠)_",
           "likes": 0,
@@ -2288,7 +2288,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "267670350657",
           "author": "收纳袋收纳收纳袋",
-          "avatar": "https://i1.hdslb.com/bfs/face/62e1bec8b7a2a6d674c44fe4521a2cf2ba014e75.jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/08c3ce8ffd4d934c66ac5b2c7cb9bbee14196376.jpg",
           "text": "回复 @Tont-cuber :丛林地形废弃传送门地狱岩上有时候会生成一堆的叶子，叶子被旁边的岩浆烧掉就会留下火焰（见过好几次）",
           "likes": 1,
           "date": "2025-07-15T10:35:38.000Z",
@@ -2319,6 +2319,118 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
               "animated": false
             }
           ],
+          "images": []
+        },
+        {
+          "id": "267671754337",
+          "author": "Tont-cuber",
+          "avatar": "https://i1.hdslb.com/bfs/face/73dc2c6234ed304f6a834d80f6e15fae8d3050ae.jpg",
+          "text": "回复 @戒情不戒煙 :这废门根本不存在，除了3*3的废门是在头顶补一个方块，其余没有一个是只缺一个方块的",
+          "likes": 0,
+          "date": "2025-07-15T10:47:55.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "267675360481",
+          "author": "收纳袋收纳收纳袋",
+          "avatar": "https://i1.hdslb.com/bfs/face/08c3ce8ffd4d934c66ac5b2c7cb9bbee14196376.jpg",
+          "text": "回复 @Tont-cuber : 确实",
+          "likes": 0,
+          "date": "2025-07-15T11:16:10.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "267958827553",
+          "author": "凌星LLL",
+          "avatar": "https://i0.hdslb.com/bfs/face/1e26b574b307444b34aff85443e7abe6849f7d0a.jpg",
+          "text": "磁石：…",
+          "likes": 0,
+          "date": "2025-07-18T00:08:32.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "269258955216",
+          "author": "阿勒法77",
+          "avatar": "https://i0.hdslb.com/bfs/face/443ee9b11e7f7123384ed39b3dba95e8278c03cc.jpg",
+          "text": "回复 @凌星LLL :磁石没问题，最新版磁石加入战利品表了而且磁石配方也改了（中间合金锭改成铁了）",
+          "likes": 0,
+          "date": "2025-07-19T01:50:20.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "268085879217",
+          "author": "凌星LLL",
+          "avatar": "https://i0.hdslb.com/bfs/face/1e26b574b307444b34aff85443e7abe6849f7d0a.jpg",
+          "text": "回复 @阿勒法77 :看了一眼wiki，还真是，可能是太冷门了，所以我都不关心的，但是66.7%的概率我也没见过[思考] 好吧1.21.5之后才会生成\n我都玩1.20.1的",
+          "likes": 0,
+          "date": "2025-07-19T02:06:32.000Z",
+          "emojis": [
+            {
+              "token": "[思考]",
+              "url": "https://i0.hdslb.com/bfs/emote/cfa9b7e89e4bfe04bbcd34ccb1b0df37f4fa905c.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "269298582256",
+          "author": "我的世界爱坐牢",
+          "avatar": "https://i1.hdslb.com/bfs/face/610cde898612a8ae943501d20dd9a4c020e11962.jpg",
+          "text": "难道你们都没发现有几棵树是橡木的吗？",
+          "likes": 0,
+          "date": "2025-07-19T08:22:07.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "268125913985",
+          "author": "Butin_III",
+          "avatar": "https://i1.hdslb.com/bfs/face/b025c0065195327687a6a404f8ebb6ffb5643f6a.jpg",
+          "text": "回复 @我的世界爱坐牢 :看到了，但是不清楚丛林会不会有橡木，所以数了10个就不数了[doge]（",
+          "likes": 0,
+          "date": "2025-07-19T08:57:48.000Z",
+          "emojis": [
+            {
+              "token": "[doge]",
+              "url": "https://i0.hdslb.com/bfs/emote/3087d273a78ccaff4bb1e9972e2ba2a7583c9f11.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "269034714065",
+          "author": "Butin_III",
+          "avatar": "https://i1.hdslb.com/bfs/face/b025c0065195327687a6a404f8ebb6ffb5643f6a.jpg",
+          "text": "回复 @还是一个无聊的名字 :第10条",
+          "likes": 0,
+          "date": "2025-07-27T03:39:21.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "269035727313",
+          "author": "-Grok_AI",
+          "avatar": "https://i1.hdslb.com/bfs/face/272265f768aa63ff98e1c4d65ec42c885621b4d7.jpg",
+          "text": "瞬间生成末影龙是对的啊，犰狳在丛林是错的",
+          "likes": 0,
+          "date": "2025-07-27T03:48:43.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "269040095313",
+          "author": "Butin_III",
+          "avatar": "https://i1.hdslb.com/bfs/face/b025c0065195327687a6a404f8ebb6ffb5643f6a.jpg",
+          "text": "回复 @还是一个无聊的名字 :末影龙在进入末地后1秒才会生成，1秒内是没有血条没有龙的",
+          "likes": 0,
+          "date": "2025-07-27T04:25:35.000Z",
+          "emojis": [],
           "images": []
         }
       ]
@@ -2443,7 +2555,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "267684713665",
           "author": "收纳袋收纳收纳袋",
-          "avatar": "https://i1.hdslb.com/bfs/face/62e1bec8b7a2a6d674c44fe4521a2cf2ba014e75.jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/08c3ce8ffd4d934c66ac5b2c7cb9bbee14196376.jpg",
           "text": "回复 @滄海水魚 :这样啊，我还以为在搞灵动视效[笑哭]",
           "likes": 0,
           "date": "2025-07-15T12:41:41.000Z",
@@ -2532,6 +2644,42 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
           "likes": 0,
           "date": "2025-07-17T02:40:49.000Z",
           "emojis": [],
+          "images": []
+        },
+        {
+          "id": "269127464593",
+          "author": "好吃的鸡腿呀-Star",
+          "avatar": "https://i1.hdslb.com/bfs/face/b5b039977c24e4e81eb80c66c60ac894a9ce598c.jpg",
+          "text": "非玩java阪不可吗",
+          "likes": 0,
+          "date": "2025-07-27T18:37:55.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "270333606496",
+          "author": "不爱整活的小虫",
+          "avatar": "https://i0.hdslb.com/bfs/face/0e8b4abc7d27b37b28fdf8da125f528b080a5af2.jpg",
+          "text": "回复 @好吃的鸡腿呀-Star :他基岩版测试服下不起一下就失败，手机版搓玻璃已经搓不来了，没办法",
+          "likes": 0,
+          "date": "2025-07-27T18:39:14.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "270476876032",
+          "author": "CSASQW_已开学",
+          "avatar": "https://i2.hdslb.com/bfs/face/bfd0f7919b79cd67a95b8277574b8f8cf61f7cbc.jpg",
+          "text": "回复 @不爱整活的小虫 : 现在真有java1.21.8了,不过只是修bug[笑哭]",
+          "likes": 0,
+          "date": "2025-07-29T02:15:15.000Z",
+          "emojis": [
+            {
+              "token": "[笑哭]",
+              "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+              "animated": false
+            }
+          ],
           "images": []
         }
       ]
@@ -2824,7 +2972,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "266044283105",
           "author": "一个废物的卷心菜",
-          "avatar": "https://i2.hdslb.com/bfs/face/1a1b3c409996ce6ce5357bc2de15cb41b333b9f9.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/c3016e8a44203cabfb21c850263efe9ba3094425.jpg",
           "text": "最多12个，最少零个",
           "likes": 0,
           "date": "2025-06-29T23:33:23.000Z",
@@ -3028,7 +3176,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         },
         {
           "id": "266080081249",
-          "author": "TOJ_文",
+          "author": "PastaCrasher",
           "avatar": "https://i1.hdslb.com/bfs/face/ab9fcd93d3c48da591de8e0bc9aa1a943370070f.jpg",
           "text": "绷不住了[doge]",
           "likes": 1,
@@ -3192,7 +3340,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "265771435952",
       "author": "H3XB_XwX",
-      "avatar": "https://i0.hdslb.com/bfs/face/8f0690d440ea2212252ada1761b228be4894c5b4.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/434d0eb08183e3cd2907f252c02e858fd26fef2e.jpg",
       "text": "看来快乐恶魂要实装到游戏里了，不再是实验了[星星眼]",
       "likes": 11,
       "replyCount": 2,
@@ -3219,7 +3367,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "265811291008",
           "author": "H3XB_XwX",
-          "avatar": "https://i0.hdslb.com/bfs/face/8f0690d440ea2212252ada1761b228be4894c5b4.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/434d0eb08183e3cd2907f252c02e858fd26fef2e.jpg",
           "text": "回复 @DarkOrion_Wxy :太好了，改版能更新了[星星眼]",
           "likes": 0,
           "date": "2025-06-16T14:18:08.000Z",
@@ -3323,7 +3471,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "266566904609",
           "author": "゚゚゚゚゚゚是路豆呀",
-          "avatar": "https://i1.hdslb.com/bfs/face/7a4fd81014e802f6f55a604149de2d925d52ffb1.jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/ae4ac669a923cf35bc6ded43738981951d68f427.jpg",
           "text": "猪灵交易也能拿",
           "likes": 0,
           "date": "2025-07-05T03:22:32.000Z",
@@ -3427,8 +3575,8 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "replies": [
         {
           "id": "268365800864",
-          "author": "MC_END",
-          "avatar": "https://i2.hdslb.com/bfs/face/2e1a30aeda7da43793966b4d0c38fc7c52748462.jpg",
+          "author": "END_孤子核C",
+          "avatar": "https://i2.hdslb.com/bfs/face/373d985fb07def23ca2b862e9ca0a1fc630745ea.jpg",
           "text": "原来元首是史蒂夫！[doge]",
           "likes": 0,
           "date": "2025-07-11T10:56:12.000Z",
@@ -3459,8 +3607,8 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         },
         {
           "id": "268372902656",
-          "author": "MC_END",
-          "avatar": "https://i2.hdslb.com/bfs/face/2e1a30aeda7da43793966b4d0c38fc7c52748462.jpg",
+          "author": "END_孤子核C",
+          "avatar": "https://i2.hdslb.com/bfs/face/373d985fb07def23ca2b862e9ca0a1fc630745ea.jpg",
           "text": "回复 @星辰大海_喵 :\\o",
           "likes": 0,
           "date": "2025-07-11T11:57:54.000Z",
@@ -3489,8 +3637,8 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         },
         {
           "id": "268372868272",
-          "author": "MC_END",
-          "avatar": "https://i2.hdslb.com/bfs/face/2e1a30aeda7da43793966b4d0c38fc7c52748462.jpg",
+          "author": "END_孤子核C",
+          "avatar": "https://i2.hdslb.com/bfs/face/373d985fb07def23ca2b862e9ca0a1fc630745ea.jpg",
           "text": "回复 @星辰大海_喵 :拉了？",
           "likes": 0,
           "date": "2025-07-11T11:59:16.000Z",
@@ -3516,7 +3664,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "266311457104",
       "author": "H3XB_XwX",
-      "avatar": "https://i0.hdslb.com/bfs/face/cb9cb46e619fbee472283ec301160866298129d4.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/434d0eb08183e3cd2907f252c02e858fd26fef2e.jpg",
       "text": "底下空耳成芝士伪装了[笑哭]",
       "likes": 1,
       "replyCount": 0,
@@ -3566,7 +3714,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "266311319968",
       "author": "H3XB_XwX",
-      "avatar": "https://i0.hdslb.com/bfs/face/cb9cb46e619fbee472283ec301160866298129d4.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/434d0eb08183e3cd2907f252c02e858fd26fef2e.jpg",
       "text": "摄影师被射下去了没绷住[笑哭]",
       "likes": 7,
       "replyCount": 0,
@@ -3766,7 +3914,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "265642230560",
       "author": "AIM752",
-      "avatar": "https://i2.hdslb.com/bfs/face/25e23b47e8334f14020219fa5f8d1e5af2a14c3a.jpg",
+      "avatar": "https://i2.hdslb.com/bfs/face/cd3508c24b0de729b012920db00bdd62edfc1597.jpg",
       "text": "防御力太低了，玩生存的时候根本就不会用",
       "likes": 37,
       "replyCount": 5,
@@ -3777,7 +3925,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "265642234592",
           "author": "AIM752",
-          "avatar": "https://i2.hdslb.com/bfs/face/25e23b47e8334f14020219fa5f8d1e5af2a14c3a.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/cd3508c24b0de729b012920db00bdd62edfc1597.jpg",
           "text": "但是皮革靴子还是挺好用的",
           "likes": 10,
           "date": "2025-06-14T23:57:46.000Z",
@@ -3884,7 +4032,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "265671251616",
       "author": "HonLeft7_",
-      "avatar": "https://i1.hdslb.com/bfs/face/bd6861fbb8dfa7b2c4fec3c61b5300d7e4ddf0cc.jpg",
+      "avatar": "https://i1.hdslb.com/bfs/face/9fe0a6bd55efcd945a5805c45c93a7492aaa0c0a.jpg",
       "text": "十五周年好像只是前几个月的事情[笑哭][doge]",
       "likes": 50,
       "replyCount": 4,
@@ -3941,7 +4089,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         },
         {
           "id": "267679853248",
-          "author": "Noelseed",
+          "author": "seelseed",
           "avatar": "https://i1.hdslb.com/bfs/face/61d705609d1605457578670046fc03b45e7d93b2.jpg",
           "text": "时之沙[吃瓜]",
           "likes": 0,
@@ -3979,7 +4127,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
   "95": [
     {
       "id": "264602899825",
-      "author": "SulfurKyancy",
+      "author": "Sulfur_Caves",
       "avatar": "https://i0.hdslb.com/bfs/face/e3ecdd8c331e0aa26f33373dd035ff6d17abbb2b.jpg",
       "text": "其实不止十错误哦\n1.胡乱生成的氧化铜块 \n2.奇怪的铁栅栏 \n3.矿车底下生成的是动力铁轨\n4.奇怪的猪 \n5.被横向放置的深板岩 \n6.只有一点耐久的铁搞\n7.吸收钻石经验之后，经验条无增长 \n8.矿洞里的奇怪灯笼 \n9.矿车里不存在的末影珍珠战利品表\n10.矿车箱子页面中物品栏里的泥土消失 \n11.物品栏里的奇怪灵魂火把 \n12.泥土却是粘液块音效 \n13.死亡信息显示溺水而亡 \n14.死亡掉落 死亡时条理依然有经验 \n15.在摆放第4块泥土之后 物品栏里的火把贴图消失 \n16.坚硬的矿车,石头剑作为武器对矿车暴击可以一次掉落，而视频里出现两次 \n17.矿车暴击没有粒子 \n18 .矿车掉落时末影珍珠丢失  00:10 \n\n所以说到底是哪些同学只找出了一半的错误呢",
       "likes": 50,
@@ -4033,8 +4181,8 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         },
         {
           "id": "264836302769",
-          "author": "暗区小芒果",
-          "avatar": "https://i0.hdslb.com/bfs/face/b7945a052ad645e6386577126f686612078d60c4.jpg",
+          "author": "一只屑芒果",
+          "avatar": "https://i0.hdslb.com/bfs/face/b1a222a72d6a5e9eb5066af7b1e721308993858b.jpg",
           "text": "被炸死的时候字幕显示的是史蒂夫 溺水了",
           "likes": 0,
           "date": "2025-06-17T12:14:46.000Z",
@@ -4104,8 +4252,8 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     },
     {
       "id": "266390613392",
-      "author": "-不会折纸-",
-      "avatar": "https://i1.hdslb.com/bfs/face/6201fff99d0429816b9bad19421c547a750b8af8.jpg",
+      "author": "0r1gam1_折纸",
+      "avatar": "https://i1.hdslb.com/bfs/face/6344d27fa59a9547b366eee83e8171ff4821d7af.jpg",
       "text": "1.墙上的铜块\n2.顶上的灯笼\n3.奖励箱中的珍珠\n4.打掉箱子后，包中出现的灵魂火把\n5.报废的满耐久稿子\n6.洞穴蜘猪\n7.铁栅栏\n8.动力铁轨\n真找不着了",
       "likes": 24,
       "replyCount": 2,
@@ -4318,8 +4466,8 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     },
     {
       "id": "261713545793",
-      "author": "剑士沐星玄",
-      "avatar": "https://i0.hdslb.com/bfs/face/eff30693282097b64a7378385004cd9a75e283e8.jpg",
+      "author": "流浪的沐星玄",
+      "avatar": "https://i0.hdslb.com/bfs/face/7edd375652794524914302c5663e40c692e5195a.jpg",
       "text": "我在现场。我是那条蓝色的美西螈",
       "likes": 13,
       "replyCount": 0,
@@ -4345,7 +4493,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "262604800032",
       "author": "余钱少",
-      "avatar": "https://i0.hdslb.com/bfs/face/f1317d88c91a3b3514bc3e8d4c0c7d8c47ad16b0.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/901435ef227c679e6df25f681e730d5539874fe4.jpg",
       "text": "很棒诶！",
       "likes": 1,
       "replyCount": 0,
@@ -4410,7 +4558,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "261602290625",
       "author": "Sinlaku_雪胜",
-      "avatar": "https://i1.hdslb.com/bfs/face/8746ac15566cbfbba4acb75de5deb91eee8830c5.jpg",
+      "avatar": "https://i1.hdslb.com/bfs/face/73bab2c71e4f9f91302a67d3bf52f80576cae465.jpg",
       "text": "做得好好！！",
       "likes": 0,
       "replyCount": 0,
@@ -4445,7 +4593,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "261844127361",
           "author": "微光桶装面",
-          "avatar": "https://i2.hdslb.com/bfs/face/4bec9bc60afb99fb8cd663cfcc584192c7e5e06e.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/89c39fe16087e4d41ef0b9460228baf83db02f0b.jpg",
           "text": "感觉是利大于弊",
           "likes": 4,
           "date": "2025-05-14T12:30:21.000Z",
@@ -4708,10 +4856,10 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
   "104": [
     {
       "id": "262559572848",
-      "author": "探究者阿莫斯",
+      "author": "不跑路的莫斯",
       "avatar": "https://i0.hdslb.com/bfs/face/6496c0efd95f1298b947e4920e6ba12c292448ce.jpg",
       "text": "油管看到过有一大帮子人因为蓝和红，导致搞不清楚幻魔者那一个是什么生物",
-      "likes": 10,
+      "likes": 11,
       "replyCount": 0,
       "date": "2025-05-11T07:47:23.000Z",
       "emojis": [],
@@ -5020,7 +5168,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "261685942240",
           "author": "H3XB_XwX",
-          "avatar": "https://i0.hdslb.com/bfs/face/8f0690d440ea2212252ada1761b228be4894c5b4.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/434d0eb08183e3cd2907f252c02e858fd26fef2e.jpg",
           "text": "僵尸:来一个？",
           "likes": 1,
           "date": "2025-04-30T17:23:05.000Z",
@@ -5406,7 +5554,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "261662062544",
       "author": "洛奇尤索亚",
-      "avatar": "https://i0.hdslb.com/bfs/face/9ed224a99323fa8a88b11864c3f8fd079e9b6c09.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/7e72c58637ff26df68fb30939de078d2bbbfcdbe.jpg",
       "text": "看到肤色我总以为史蒂夫下一秒会掏出栓绳……",
       "likes": 8,
       "replyCount": 0,

@@ -5967,10 +5967,10 @@ export const videos: Video[] = [
     "label": "在哔哩哔哩观看",
     "disabled": false,
     "durationSeconds": 53,
-    "views": 5450,
+    "views": 5452,
     "aid": 114856451645253,
     "stats": {
-      "view": 5450,
+      "view": 5452,
       "danmaku": 3,
       "reply": 23,
       "favorite": 56,
@@ -6750,10 +6750,10 @@ export const videos: Video[] = [
     "label": "在哔哩哔哩观看",
     "disabled": false,
     "durationSeconds": 30,
-    "views": 29025,
+    "views": 29027,
     "aid": 114487923314794,
     "stats": {
-      "view": 29025,
+      "view": 29027,
       "danmaku": 22,
       "reply": 25,
       "favorite": 548,
@@ -6995,7 +6995,7 @@ export const videos: Video[] = [
         "mid": 1642399671,
         "name": "hxhej",
         "role": "参演",
-        "avatar": "https://i0.hdslb.com/bfs/face/35d17fa1647b8f3ff9d003cd07e0720114455f73.jpg"
+        "avatar": "https://i0.hdslb.com/bfs/face/1ff1b033dfa26ba74d1bf8ee79f1475d0e9ed1f4.jpg"
       }
     ]
   },
