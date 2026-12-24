@@ -49,10 +49,10 @@ export interface ModrinthProjectSnapshot {
   modrinthUrl: string;
 }
 
-export const MODRINTH_SYNCED_AT = "2026-12-24T16:53:54.194Z";
+export const MODRINTH_SYNCED_AT = "2026-12-24T17:04:51.737Z";
 
 export const MODRINTH_TOTALS = {
-  "downloads": 188441,
+  "downloads": 188444,
   "followers": 113
 } as const;
 
@@ -64,7 +64,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
     "icon": "/media/projects/better-crafting-recipes.webp",
     "title": "Better Crafting Recipes ( whwdzg's Recipe)",
     "description": "Formerly named whwdzg's Recipe\nAdd some recipes to Minecraft",
-    "downloads": 13257,
+    "downloads": 13260,
     "followers": 5,
     "latestVersion": "1.9.3.6",
     "latestVersionName": "1.9.3.6",
