@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-24T23:34:35.983Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-25T23:36:10.587Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 50,
-  "total": 395,
+  "covered": 100,
+  "total": 396,
   "cycle": 4,
-  "updatedAt": "2026-12-24T23:34:35.943Z"
+  "updatedAt": "2026-12-25T23:36:10.531Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -24396,7 +24396,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "322340692033",
           "author": "星羽st4rqu1ll",
-          "avatar": "https://i2.hdslb.com/bfs/face/af2091a6c1d06b0884bb3de8371feb8ae3bee0fa.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/3a5bd2ae7010d0846c77c0155fa7f4cc70a7ab6b.jpg",
           "text": "海像素的排名刚刚已确定。",
           "likes": 0,
           "date": "2026-12-06T02:05:34.000Z",

@@ -49,10 +49,10 @@ export interface ModrinthProjectSnapshot {
   modrinthUrl: string;
 }
 
-export const MODRINTH_SYNCED_AT = "2026-12-24T23:27:19.935Z";
+export const MODRINTH_SYNCED_AT = "2026-12-25T23:25:54.390Z";
 
 export const MODRINTH_TOTALS = {
-  "downloads": 188481,
+  "downloads": 188693,
   "followers": 113
 } as const;
 
@@ -64,7 +64,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
     "icon": "/media/projects/better-crafting-recipes.webp",
     "title": "Better Crafting Recipes ( whwdzg's Recipe)",
     "description": "Formerly named whwdzg's Recipe\nAdd some recipes to Minecraft",
-    "downloads": 13267,
+    "downloads": 13289,
     "followers": 5,
     "latestVersion": "1.9.3.6",
     "latestVersionName": "1.9.3.6",
@@ -240,7 +240,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 增加石质工具新增石矛合成\n- 增加各类铜块（铜块、切制铜块、錾制铜块）（4种氧化阶段）分解为铜锭\n- 鞍合成配方对齐原版\n- 适配 1.13 ~ 26.3",
-        "downloads": 226,
+        "downloads": 228,
         "files": [
           {
             "filename": "better-crafting-recipes-1.9.3.6.jar",
@@ -296,7 +296,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 增加石质工具新增石矛合成\n- 增加各类铜块（铜块、切制铜块、錾制铜块）（4种氧化阶段）分解为铜锭\n- 鞍合成配方对齐原版\n- 适配 1.13 ~ 26.3",
-        "downloads": 69,
+        "downloads": 70,
         "files": [
           {
             "filename": "better-crafting-recipes-1.9.3.5.jar",
@@ -852,7 +852,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**修复骷髅头颅可以烧制成骷髅头颅来刷经验的问题**",
-        "downloads": 1879,
+        "downloads": 1886,
         "files": [
           {
             "filename": "better-crafting-recipes-1.9.2.0.jar",
@@ -960,7 +960,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "1.21&1.21.1 support",
-        "downloads": 629,
+        "downloads": 631,
         "files": [
           {
             "filename": "better-crafting-recipes-1.9.1.3.jar",
@@ -1214,7 +1214,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "- **Rename pack from \"whwdzg's Recipe\" to \"Better Crafting Recipe\"**",
-        "downloads": 142,
+        "downloads": 143,
         "files": [
           {
             "filename": "better-crafting-recipes-1.9.0.2.jar",
@@ -1464,7 +1464,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "- **多语言支持（需安装附带资源包）：简体中文、English(United State)**\n- **Multiple language supported(required addtional resourse pack):简体中文、English(United State)**",
-        "downloads": 78,
+        "downloads": 80,
         "files": [
           {
             "filename": "whwdzg-s-recipe-1.8.9.1.jar",
@@ -1648,7 +1648,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**现在进度不会在聊天框中显示了，避免被刷屏**",
-        "downloads": 44,
+        "downloads": 45,
         "files": [
           {
             "filename": "whwdzg-s-recipe-1.8.8.1.jar",
@@ -1810,7 +1810,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "- **配方**\n1. 将鞍的配方与官方同步更改为3皮革和1铁锭",
-        "downloads": 65,
+        "downloads": 66,
         "files": [
           {
             "filename": "whwdzg-s-recipe-1.8.7.1.jar",
@@ -1972,7 +1972,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "- **配方**\n1. 新增：```冰```/```岩浆块```/```雪块```+```桶```=>```水桶```/```熔岩桶```/```细雪桶```\n- **进度**\n1. 新增：```块用桶装```，通过使用以上配方解锁",
-        "downloads": 75,
+        "downloads": 76,
         "files": [
           {
             "filename": "whwdzg-s-recipe-1.8.6.1.jar",
@@ -2089,7 +2089,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "- **进度修改**\n  1. 根进度现在不会出现在聊天框并弹出右上角提示了\n- **代码修改**\n  1. 适配1.21.5（1.21-1.21.4可能在未来停止维护）",
-        "downloads": 52,
+        "downloads": 53,
         "files": [
           {
             "filename": "whwdzg-s-recipe-1.8.5.2.jar",
@@ -2253,7 +2253,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "- **配方**\n1. 新增：切石机：1砂土 => 1泥土\n-  **进度**\n1. 新增：“搅拌均匀”通过使用切石机将砂土切为泥土获得。",
-        "downloads": 111,
+        "downloads": 112,
         "files": [
           {
             "filename": "whwdzg-s-recipe-1.8.4.1.jar",
@@ -4465,7 +4465,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "Including some receipes\n- 8Gold Bolcks+1apple=Enchanted Golden Apples(Craft Table)\n- Rotten Flesh=leather(furnature)\n- stone=gravel(stone cutting)\n- gravel=sand(stone cutting)\n- gravel=flint(stone cutting)",
-        "downloads": 61,
+        "downloads": 63,
         "files": [
           {
             "filename": "whdwzg'sRecipe.zip",
@@ -4565,7 +4565,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
     "icon": "/media/projects/better-enchantments.webp",
     "title": "Better Enchantments",
     "description": "pack provide better vanilla enchantment effects to minecraft",
-    "downloads": 2665,
+    "downloads": 2672,
     "followers": 3,
     "latestVersion": "1.0.1.3",
     "latestVersionName": "1.0.1.3",
@@ -4646,7 +4646,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 马铠、狼铠适用修改\n- 适配 1.21.5 ~ 26.3",
-        "downloads": 198,
+        "downloads": 201,
         "files": [
           {
             "filename": "better-enchantment-1.0.1.3.jar",
@@ -4757,7 +4757,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 马铠、狼铠适用修改\n- 适配 1.21.5 ~ 26.3",
-        "downloads": 55,
+        "downloads": 56,
         "files": [
           {
             "filename": "better-enchantment-1.0.1.1.jar",
@@ -4868,7 +4868,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "- 狼铠、马铠可以在铁砧中附魔盔甲相关附魔、耐久\n- 斧、三叉戟可以附魔锋利等附魔\n\n- wolf armor, horse armor can be enchanted the enchantments related to armor and unbreaking\n- axe, trident can be enchanted sharpness",
-        "downloads": 1854,
+        "downloads": 1857,
         "files": [
           {
             "filename": "better-enchantment-1.0.0.1.jar",
@@ -5000,7 +5000,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
     "icon": "/media/projects/better-mob-drop.webp",
     "title": "Better Mob Drop",
     "description": "A Minecraft mod/data pack which provide more reasonable mob drop",
-    "downloads": 95415,
+    "downloads": 95514,
     "followers": 31,
     "latestVersion": "1.2.6.4",
     "latestVersionName": "1.2.6.4",
@@ -5162,7 +5162,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 适配 1.13 ~ 26.3",
-        "downloads": 571,
+        "downloads": 578,
         "files": [
           {
             "filename": "better-mob-drop-1.2.6.4.jar",
@@ -5277,7 +5277,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 适配 1.13 ~ 26.3",
-        "downloads": 202,
+        "downloads": 206,
         "files": [
           {
             "filename": "better-mob-drop-1.2.6.2.jar",
@@ -5334,7 +5334,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 适配 1.13 ~ 26.3",
-        "downloads": 205,
+        "downloads": 206,
         "files": [
           {
             "filename": "better-mob-drop-1.2.6.1.jar",
@@ -5418,7 +5418,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 适配 1.13 ~ 26.3",
-        "downloads": 166,
+        "downloads": 168,
         "files": [
           {
             "filename": "better-mob-drop-1.2.6.0.jar",
@@ -5534,7 +5534,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**修复进度 Fix Advancements**",
-        "downloads": 68221,
+        "downloads": 68292,
         "files": [
           {
             "filename": "better-mob-drop-1.2.5.1.jar",
@@ -5618,7 +5618,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**修复进度 Fix Advancements**",
-        "downloads": 4863,
+        "downloads": 4877,
         "files": [
           {
             "filename": "better-mob-drop-1.2.5.0.jar",
@@ -6821,7 +6821,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
     "icon": "/media/projects/only-survival-mode.webp",
     "title": "Only Survival Mode",
     "description": "A very simple data pack that only allow survival mode",
-    "downloads": 1533,
+    "downloads": 1538,
     "followers": 3,
     "latestVersion": "1.1.0",
     "latestVersionName": "Only Survival Mode 1.1.0",
@@ -6907,7 +6907,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "- 更新：\n1. 新增至26.3适配\n2. 命名空间改为`only-survival-mode`",
-        "downloads": 105,
+        "downloads": 108,
         "files": [
           {
             "filename": "only-survival-mode-1.1.0.jar",
@@ -7077,7 +7077,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "NO other game mode except survival!",
-        "downloads": 645,
+        "downloads": 647,
         "files": [
           {
             "filename": "only-survival-mode-1.0.0.jar",
@@ -7181,7 +7181,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
     "icon": "/media/projects/glowing-players.webp",
     "title": "Glowing Players",
     "description": "A mod/data pack which will provide glowing effect to players.",
-    "downloads": 75410,
+    "downloads": 75489,
     "followers": 69,
     "latestVersion": "1.1.0",
     "latestVersionName": "Glowing Players 1.1.0",
@@ -7267,7 +7267,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "- 更新：\n1. 新增至26.3适配\n2. 命名空间改为`glowing-players`",
-        "downloads": 2937,
+        "downloads": 2999,
         "files": [
           {
             "filename": "glowing_players-1.1.0.jar",
@@ -7342,7 +7342,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "quilt"
         ],
         "changelog": "A Minecraft mod/data pack which will always give glowing effect to players.",
-        "downloads": 9110,
+        "downloads": 9122,
         "files": [
           {
             "filename": "glowing_players-1.0.0.jar",
@@ -7386,7 +7386,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**Update:**\n1. Update `glow.function` to remove the potion particle effects -- Thanks **@Giganticookie**",
-        "downloads": 58748,
+        "downloads": 58751,
         "files": [
           {
             "filename": "glowing_players-1.0.2.jar",
