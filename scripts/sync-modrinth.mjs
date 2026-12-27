@@ -52,10 +52,13 @@ function groupVersions(versions) {
     group.downloads += Number(entry.downloads ?? 0);
     for (const file of entry.files ?? []) {
       group.files.push({
+        versionId: String(entry.id ?? ''),
         filename: String(file.filename ?? ''),
         url: String(file.url ?? ''),
         size: Number(file.size ?? 0),
         primary: Boolean(file.primary),
+        sha1: String(file.hashes?.sha1 ?? ''),
+        sha512: String(file.hashes?.sha512 ?? ''),
         loaders: entry.loaders ?? [],
         versionNumber: String(entry.version_number ?? ''),
       });
@@ -134,10 +137,13 @@ const totals = projects.reduce(
 
 const content = `/* 由 scripts/sync-modrinth.mjs 生成，请勿手动编辑。 */
 export interface ModrinthVersionFile {
+  versionId: string;
   filename: string;
   url: string;
   size: number;
   primary: boolean;
+  sha1: string;
+  sha512: string;
   loaders: string[];
   versionNumber: string;
 }
@@ -195,5 +201,6 @@ export function modrinthProject(slug: string): ModrinthProjectSnapshot | undefin
 `;
 
 writeFileSync(path.join(SITE, 'src/data/projects/modrinth.ts'), content, 'utf8');
+execFileSync(process.execPath, ['--dns-result-order=ipv4first', path.join(SITE, 'scripts/sync-project-sources.mjs')], { cwd: SITE, stdio: 'inherit' });
 execFileSync(process.execPath, [path.join(SITE, 'scripts/build-modrinth-history.mjs')], { cwd: SITE, stdio: 'inherit' });
 console.log(`[modrinth] ${projects.length} projects, ${totals.downloads} downloads`);

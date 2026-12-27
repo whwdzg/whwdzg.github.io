@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.53.1",
-  "description": "沧海水鱼内容站点 3.53.1 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.54.0",
+  "description": "沧海水鱼内容站点 3.54.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "4474745d11b79b70b4b55c957359299b5ffd40f5",
-  "commitShort": "4474745",
-  "commitTime": "2026-12-27T21:50:48+08:00",
-  "buildTime": "2026-12-27T14:11:13.642Z",
+  "commit": "5b4d0f61c3dc70f39d146429170a613b75f0721a",
+  "commitShort": "5b4d0f6",
+  "commitTime": "2026-12-27T22:12:55+08:00",
+  "buildTime": "2026-12-27T14:44:15.026Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -71,6 +71,14 @@
     ]
   },
   "commits": [
+    {
+      "hash": "5b4d0f61c3dc70f39d146429170a613b75f0721a",
+      "short": "5b4d0f61",
+      "time": "2026-12-27T22:12:55+08:00",
+      "author": "Alex Yang",
+      "subject": "fix: fill private Bilibili video stats from Edge session",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/5b4d0f61c3dc70f39d146429170a613b75f0721a"
+    },
     {
       "hash": "4474745d11b79b70b4b55c957359299b5ffd40f5",
       "short": "4474745d",
@@ -302,14 +310,6 @@
       "author": "github-actions[bot]",
       "subject": "chore: sync external data snapshots",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/174d3020546a5e13789f02888b5afaa9c99d65a4"
-    },
-    {
-      "hash": "03724b7817f123407ff4aecc5ed61ea30461b1c0",
-      "short": "03724b78",
-      "time": "2026-12-21T10:39:01Z",
-      "author": "github-actions[bot]",
-      "subject": "chore: sync Bilibili collections",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/03724b7817f123407ff4aecc5ed61ea30461b1c0"
     }
   ]
 }

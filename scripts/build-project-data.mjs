@@ -1,14 +1,10 @@
 /**
- * 从本地数据包仓库 + Minecraft 26.3 资源生成项目页数据。
+ * 从项目解析源数据包 + Minecraft 26.3 资源生成项目页数据。
  *
- * 运行前需要本地存在：
- * - D:\Documents\assets                        （Minecraft 26.3 client assets）
- * - D:\Documents\GitHub\better-crafting-recipes
- * - D:\Documents\GitHub\better-enchantments
- * - D:\Documents\GitHub\better-mob-drop
- * - D:\Documents\GitHub\only-survival-mode
- * - D:\Documents\GitHub\glowing-players
- * - D:\Documents\GitHub\*-i18n
+ * scripts/project-sources 由 sync-project-sources.mjs 从 Modrinth 最新数据包
+ * 自动同步，CI 只依赖该目录。本地开发时若没有该目录，会回退到
+ * D:\Documents\GitHub 下的数据包仓库；没有 Minecraft 客户端资源时跳过贴图
+ * 复制并保留已提交的贴图。
  *
  * 生成内容全部提交到仓库，CI 不需要这些本地目录。
  * 运行：node scripts/build-project-data.mjs
@@ -19,17 +15,71 @@ import path from 'node:path';
 const SITE = path.resolve(import.meta.dirname, '..');
 const ASSETS = 'D:/Documents/assets/minecraft';
 const GH = 'D:/Documents/GitHub';
+const PROJECT_SOURCES = path.join(SITE, 'scripts', 'project-sources');
+const ASSETS_AVAILABLE = process.env.PROJECT_DATA_NO_ASSETS !== '1' && existsSync(path.join(ASSETS, 'lang', 'en_us.json'));
 const OUT_DATA = path.join(SITE, 'src', 'data', 'projects');
 const OUT_ITEMS = path.join(SITE, 'public', 'media', 'minecraft', 'items');
 const OUT_STATIONS = path.join(SITE, 'public', 'media', 'minecraft', 'stations');
 const ZH = readJson(path.join(SITE, 'scripts', 'minecraft-lang-zh_cn.json'));
-const EN = readJson(path.join(ASSETS, 'lang', 'en_us.json'));
+const EN = ASSETS_AVAILABLE ? readJson(path.join(ASSETS, 'lang', 'en_us.json')) : {};
 
 mkdirSync(OUT_DATA, { recursive: true });
-rmSync(OUT_ITEMS, { recursive: true, force: true });
-rmSync(OUT_STATIONS, { recursive: true, force: true });
+if (ASSETS_AVAILABLE) {
+  rmSync(OUT_ITEMS, { recursive: true, force: true });
+  rmSync(OUT_STATIONS, { recursive: true, force: true });
+}
 mkdirSync(OUT_ITEMS, { recursive: true });
 mkdirSync(OUT_STATIONS, { recursive: true });
+
+function sourceRoot(localSlug, legacyName) {
+  const bundled = path.join(PROJECT_SOURCES, localSlug);
+  return existsSync(bundled) ? bundled : path.join(GH, legacyName);
+}
+
+const craftingRoot = sourceRoot('better-crafting-recipes', 'better-crafting-recipes');
+const enchantRoot = sourceRoot('better-enchantments', 'better-enchantments');
+const mobRoot = sourceRoot('better-mob-drop', 'better-mob-drop');
+const magicalRoot = sourceRoot('magical-dye', 'Magical_Dye');
+const craftingDir = path.join(craftingRoot, 'data/better-crafting-recipes');
+const enchantDir = path.join(enchantRoot, 'data');
+const mobDir = path.join(mobRoot, 'data/better-mob-drop');
+const magicalDir = path.join(magicalRoot, 'data/magical_dye');
+
+function readModrinthVersions() {
+  try {
+    const text = readFileSync(path.join(SITE, 'src', 'data', 'projects', 'modrinth.ts'), 'utf8');
+    const match = text.match(/MODRINTH_PROJECTS: ModrinthProjectSnapshot\[\] = (\[[\s\S]*?\]);/);
+    return match ? JSON.parse(match[1]) : [];
+  } catch {
+    return [];
+  }
+}
+
+const modrinthVersions = readModrinthVersions();
+const packManifest = (() => {
+  try {
+    return JSON.parse(readFileSync(path.join(SITE, 'scripts', 'modrinth-pack-manifest.json'), 'utf8'));
+  } catch {
+    return { projects: {} };
+  }
+})();
+function projectVersion(localSlug, fallback) {
+  return packManifest.projects?.[localSlug]?.version
+    || modrinthVersions.find((project) => project.localSlug === localSlug)?.latestVersion
+    || fallback;
+}
+
+function readExistingItems() {
+  try {
+    const text = readFileSync(path.join(OUT_DATA, 'minecraft.ts'), 'utf8');
+    const match = text.match(/export const MINECRAFT_ITEMS: Record<string, MinecraftItem> = (\{[\s\S]*?\});/);
+    return match ? JSON.parse(match[1]) : {};
+  } catch {
+    return {};
+  }
+}
+
+const existingItems = readExistingItems();
 
 function readJson(file) {
   const raw = readFileSync(file, 'utf8').replace(/^\uFEFF/, '');
@@ -70,9 +120,10 @@ const NAME_OVERRIDES = {
 function itemNames(id) {
   const key = localPath(id);
   const names = NAME_OVERRIDES[id] ?? [];
+  const existing = existingItems[id];
   return {
-    zh: names[0] || ZH[`item.minecraft.${key}`] || ZH[`block.minecraft.${key}`] || EN[`item.minecraft.${key}`] || EN[`block.minecraft.${key}`] || prettify(id),
-    en: names[1] || EN[`item.minecraft.${key}`] || EN[`block.minecraft.${key}`] || prettify(id),
+    zh: names[0] || ZH[`item.minecraft.${key}`] || ZH[`block.minecraft.${key}`] || EN[`item.minecraft.${key}`] || EN[`block.minecraft.${key}`] || existing?.nameZh || prettify(id),
+    en: names[1] || EN[`item.minecraft.${key}`] || EN[`block.minecraft.${key}`] || existing?.nameEn || prettify(id),
   };
 }
 
@@ -95,10 +146,10 @@ function addTagSource(baseDir, namespace) {
   }
 }
 
-addTagSource(path.join(GH, 'better-crafting-recipes/data/better-crafting-recipes/tags/item'), 'better-crafting-recipes');
-addTagSource(path.join(GH, 'better-enchantments/data/better-enchantments/tags/item'), 'better-enchantments');
-addTagSource(path.join(GH, 'better-enchantments/data/minecraft/tags/item'), 'minecraft');
-addTagSource(path.join(SITE, 'scripts/magical-dye-source/data/magical_dye/tags/item'), 'magical_dye');
+addTagSource(path.join(craftingDir, 'tags/item'), 'better-crafting-recipes');
+addTagSource(path.join(enchantDir, 'better-enchantments/tags/item'), 'better-enchantments');
+addTagSource(path.join(enchantDir, 'minecraft/tags/item'), 'minecraft');
+addTagSource(path.join(magicalDir, 'tags/item'), 'magical_dye');
 
 const BASE_TAGS = {
   'minecraft:planks': [
@@ -317,7 +368,6 @@ function parseAdvancements(dir, namespace) {
 }
 
 // ---------------- Crafting ----------------
-const craftingDir = path.join(GH, 'better-crafting-recipes/data/better-crafting-recipes');
 const craftingRecipes = parseRecipes(path.join(craftingDir, 'recipe'), 'better-crafting-recipes');
 const craftingAdvancements = parseAdvancements(path.join(craftingDir, 'advancement'), 'better-crafting-recipes');
 const craftingStats = {
@@ -331,7 +381,6 @@ const craftingStats = {
 };
 
 // ---------------- Magical Dye ----------------
-const magicalDir = path.join(SITE, 'scripts/magical-dye-source/data/magical_dye');
 const magicalRecipes = parseRecipes(path.join(magicalDir, 'recipe'), 'magical_dye');
 const magicalAdvancements = parseAdvancements(path.join(magicalDir, 'advancement'), 'magical_dye');
 const magicalStats = {
@@ -345,7 +394,6 @@ const magicalStats = {
 };
 
 // ---------------- Enchantments ----------------
-const enchantDir = path.join(GH, 'better-enchantments/data');
 const enchantmentFiles = walk(path.join(enchantDir, 'minecraft/enchantment')).filter((entry) => entry.endsWith('.json'));
 const enchantments = enchantmentFiles.map((file) => {
   const json = readJson(file);
@@ -383,7 +431,6 @@ const enchantStats = {
 };
 
 // ---------------- Mob drops ----------------
-const mobDir = path.join(GH, 'better-mob-drop/data/better-mob-drop');
 const MOB_CATEGORY = {
   allay: 'friendly', axolotl: 'friendly', bat: 'friendly', bee: 'friendly', camel: 'friendly',
   chicken: 'friendly', fox: 'friendly', frog: 'friendly', turtle: 'friendly', villager: 'friendly',
@@ -499,44 +546,48 @@ function findItemTexture(name) {
   return '';
 }
 
-for (const item of itemIds) {
-  if (!item || item === 'minecraft:air') continue;
-  const namespace = item.split(':')[0];
-  if (namespace !== 'minecraft') continue;
-  const name = localPath(item);
-  const head = HEAD_TEXTURES[item];
-  const texture = head ? '' : findItemTexture(name);
-  const fallback = path.join(ASSETS, 'textures/item/barrier.png');
-  const target = path.join(OUT_ITEMS, `${name.replace(/\//g, '_')}.png`);
-  if (head) {
-    copyFileSync(path.join(SITE, 'scripts/minecraft-heads', head), target);
-  } else if (texture) {
-    copyFileSync(path.join(ASSETS, 'textures', `${texture}.png`), target);
-  } else {
-    copyFileSync(fallback, target);
-    warnings.push(`texture missing: ${item}`);
+if (ASSETS_AVAILABLE) {
+  for (const item of itemIds) {
+    if (!item || item === 'minecraft:air') continue;
+    const namespace = item.split(':')[0];
+    if (namespace !== 'minecraft') continue;
+    const name = localPath(item);
+    const head = HEAD_TEXTURES[item];
+    const texture = head ? '' : findItemTexture(name);
+    const fallback = path.join(ASSETS, 'textures/item/barrier.png');
+    const target = path.join(OUT_ITEMS, `${name.replace(/\//g, '_')}.png`);
+    if (head) {
+      copyFileSync(path.join(SITE, 'scripts/minecraft-heads', head), target);
+    } else if (texture) {
+      copyFileSync(path.join(ASSETS, 'textures', `${texture}.png`), target);
+    } else {
+      copyFileSync(fallback, target);
+      warnings.push(`texture missing: ${item}`);
+    }
   }
-}
 
-for (const [source, target] of [
-  ['textures/block/crafting_table_front.png', 'crafting_table.png'],
-  ['textures/block/stonecutter_top.png', 'stonecutter.png'],
-  ['textures/block/furnace_front.png', 'furnace.png'],
-]) {
-  const src = path.join(ASSETS, source);
-  if (existsSync(src)) copyFileSync(src, path.join(OUT_STATIONS, target));
-  else warnings.push(`station texture missing: ${source}`);
+  for (const [source, target] of [
+    ['textures/block/crafting_table_front.png', 'crafting_table.png'],
+    ['textures/block/stonecutter_top.png', 'stonecutter.png'],
+    ['textures/block/furnace_front.png', 'furnace.png'],
+  ]) {
+    const src = path.join(ASSETS, source);
+    if (existsSync(src)) copyFileSync(src, path.join(OUT_STATIONS, target));
+    else warnings.push(`station texture missing: ${source}`);
+  }
 }
 
 const items = [...itemIds]
   .filter((id) => id && id !== 'minecraft:air')
   .map((id) => {
     const names = itemNames(id);
+    const filename = `${localPath(id).replace(/\//g, '_')}.png`;
+    const textureExists = existsSync(path.join(OUT_ITEMS, filename));
     return {
       id,
       nameZh: names.zh,
       nameEn: names.en,
-      texture: `/media/minecraft/items/${localPath(id).replace(/\//g, '_')}.png`,
+      texture: textureExists ? `/media/minecraft/items/${filename}` : existingItems[id]?.texture ?? '/media/minecraft/items/barrier.png',
     };
   })
   .sort((a, b) => a.nameZh.localeCompare(b.nameZh, 'zh-CN'));
@@ -604,7 +655,7 @@ export const CRAFTING_PACK = {
   path: '/projects/better-crafting-recipes/',
   title: '更好的合成配方',
   subtitle: 'Better Crafting Recipes',
-  version: '1.9.3.6',
+  version: '${projectVersion('better-crafting-recipes', '1.9.3.6')}',
   gameVersions: '1.13 – 26.3',
   loader: '数据包 / Fabric / Forge / NeoForge / Quilt',
   language: ['zh_cn', 'en_us'],
@@ -624,7 +675,7 @@ export const MAGICAL_DYE_PACK = {
   path: '/projects/magical-dye/',
   title: '魔法染料',
   subtitle: 'Magical Dye',
-  version: '1.0.0',
+  version: '${projectVersion('magical-dye', '1.0.0')}',
   gameVersions: '1.21.2 – 1.21.4',
   loader: '数据包 / Fabric / Forge / NeoForge / Quilt',
   language: [],
@@ -661,7 +712,7 @@ export const ENCHANTMENT_PACK = {
   path: '/projects/better-enchantments/',
   title: '更好附魔',
   subtitle: 'Better Enchantments',
-  version: '1.0.1.3',
+  version: '${projectVersion('better-enchantments', '1.0.1.3')}',
   gameVersions: '1.21.5 – 26.3',
   loader: '数据包 / Fabric / Forge / NeoForge / Quilt',
   language: ['zh_cn', 'en_us'],
@@ -706,7 +757,7 @@ export const MOB_PACK = {
   path: '/projects/better-mob-drop/',
   title: '更好的生物掉落',
   subtitle: 'Better Mob Drop',
-  version: '1.2.6.4',
+  version: '${projectVersion('better-mob-drop', '1.2.6.4')}',
   gameVersions: '1.13 – 26.3',
   loader: '数据包 / Fabric / Forge / NeoForge / Quilt',
   language: ['zh_cn', 'en_us'],
@@ -718,4 +769,3 @@ if (warnings.length) {
   console.warn(`[projects] ${warnings.length} warnings`);
   for (const warning of warnings.slice(0, 30)) console.warn(' -', warning);
 }
-

@@ -1,4 +1,4 @@
-# 水鱼 Blog · 3.53.1
+# 水鱼 Blog · 3.54.0
 
 沧海水鱼（whwdzg）的个人网站，2026 年从零重写。
 
@@ -67,12 +67,13 @@ npm run fetch:covers
 
 ### 更新项目数据
 
-项目页数据由本地数据包仓库和 Minecraft 26.3 客户端资源生成，生成结果全部提交到仓库，CI 不需要这些本地目录：
+项目页数据优先读取仓库内的 `scripts/project-sources/` 数据包解析源；本地开发时也可以回退到同级仓库和 Minecraft 客户端资源。Modrinth 同步会对照 `scripts/modrinth-pack-manifest.json`，一旦最新数据包版本变化，就下载新版 zip，只提取 `data/` 与 `pack.mcmeta` 到 `scripts/project-sources/<localSlug>/`，重新生成配方、附魔、掉落物与进度数据：
 
 ```bash
 npm run data:projects   # 读取数据包仓库 + D:\Documents\assets，生成 src/data/projects/* 与物品贴图
 npm run data:sync       # 按顺序同步 Modrinth / MC百科 / GitHub / B站并写状态（含个人主页快照）
 npm run data:modrinth   # 同步 Modrinth 项目数字与最新版本快照
+npm run data:project-sources # 检查新版数据包并同步解析源（通常由 data:modrinth 自动调用）
 npm run data:mcmod      # 抓取 MC百科项目浏览 / 编辑 / 标签数据
 npm run data:mcmod-comments # 抓取 MC百科条目短评快照
 npm run data:bilibili   # 同步 B 站空间当前公开视频（仅追加新 BV）
@@ -83,7 +84,7 @@ npm run data:collections # 同步 B 站合集全部成员视频、封面与时�
 
 `.github/workflows/sync-data.yml` 每天运行 `scripts/sync-all.mjs`（失败时保留旧快照并标记过期），更新 `src/data/` 下的快照、B 站封面和 `sync-status.ts`，随后提交并触发 Pages 部署。About 页会显示每个来源最近一次成功获取的时间。
 
-`data:projects` 需要同级目录下存在 `better-crafting-recipes`、`better-enchantments`、`better-mob-drop`、`only-survival-mode`、`glowing-players`，以及 `D:\Documents\assets` 的 Minecraft 资源。脚本会保留所有配方 / 掉落 / 附魔 / 进度关系，并把用到的物品贴图复制到 `public/media/minecraft/items/`。
+`data:projects` 会保留所有配方 / 掉落 / 附魔 / 进度关系。完整重建物品贴图需要 `D:\Documents\assets` 的 Minecraft 资源；CI 没有资源时会保留已提交的贴图，并用已有物品名回退新物品。
 
 ### 目录结构
 
@@ -139,9 +140,11 @@ npm run data:collections # 同步 B 站合集全部成员视频、封面与时�
 │  ├─ fetch-covers.mjs
 │  ├─ build-project-data.mjs
 │  ├─ sync-modrinth.mjs
+│  ├─ sync-project-sources.mjs # 检测并同步 Modrinth 最新版解析源数据包
+│  ├─ modrinth-pack-manifest.json
+│  ├─ project-sources/         # 配方 / 附魔 / 掉落解析源（来自最新版数据包 zip）
 │  ├─ sync-mcmod.mjs
 │  ├─ sync-bilibili-space.mjs
-│  ├─ magical-dye-source/      # 愚人节数据包原始 JSON
 │  ├─ minecraft-lang-zh_cn.json
 │  ├─ minecraft-heads/         # 头颅裁切贴图
 │  ├─ bilibili-source.json

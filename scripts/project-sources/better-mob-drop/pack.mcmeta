@@ -1,0 +1,10 @@
+﻿{
+	"pack": {
+		"min_format": 121,
+		"max_format": [
+			121,
+			99
+		],
+		"description": "Better Mob Drop | 更好的生物掉落"
+	}
+}
