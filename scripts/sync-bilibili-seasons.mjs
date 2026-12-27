@@ -163,6 +163,47 @@ async function main() {
     console.log(`  + 直播回放补录 ${collection.title}: ${bvid} ${title}`);
   }
 
+  // 新的 Minecraft / Hypixel 官方短视频有时会先出现在空间投稿，但 B 站合集
+  // 还没更新。按标题补进对应官方合集，避免新视频在合集里缺失；等 B 站正式
+  // 收录后，上面的 collectionBvids 会自然去重。
+  for (const entry of sourceEntries) {
+    if (entry.badge === 'live' || entry.badge === 'collection') continue;
+    const bvid = String(entry.href ?? '').match(/\/video\/(BV[0-9A-Za-z]+)/)?.[1];
+    if (!bvid || collectionBvids.has(bvid)) continue;
+    const title = String(entry.title ?? '');
+    const targetId = /Minecraft\s*官方短视频/i.test(title) ? 1 : /Hypixel\s*官方短视频/i.test(title) ? 5 : null;
+    const collection = targetId ? collections.find((item) => item.id === targetId) : null;
+    if (!collection) continue;
+    const sectionTitle = '官方短视频补录';
+    let section = collection.sections.find((item) => item.title === sectionTitle);
+    if (!section) {
+      section = { title: sectionTitle, episodes: [] };
+      collection.sections.push(section);
+    }
+    const localCover = `/media/bilibili/v${String(entry.id).padStart(2, '0')}.webp`;
+    const sourceCover = path.join(ROOT, 'public', localCover.slice(1));
+    const collectionCover = `/media/bilibili/collections/${collection.seasonId}/${bvid}.webp`;
+    const collectionCoverPath = path.join(ROOT, 'public', collectionCover.slice(1));
+    if (existsSync(sourceCover) && !existsSync(collectionCoverPath)) {
+      mkdirSync(path.dirname(collectionCoverPath), { recursive: true });
+      copyFileSync(sourceCover, collectionCoverPath);
+    }
+    section.episodes.push({
+      bvid,
+      title,
+      cover: existsSync(collectionCoverPath) ? collectionCover : null,
+      coverAlt: title,
+      date: entry.date || null,
+      durationSeconds: Number(cache[bvid]?.duration ?? 0) || null,
+      views: Number(cache[bvid]?.view ?? 0) || null,
+      section: sectionTitle,
+      url: `https://www.bilibili.com/video/${bvid}/`,
+    });
+    collection.count += 1;
+    collectionBvids.add(bvid);
+    console.log(`  + 官方短视频补录 ${collection.title}: ${bvid} ${title}`);
+  }
+
   // 内容未变化时保留旧的 fetchedAt，避免定时任务每周产生无意义提交。
   if (existsSync(OUTPUT)) {
     try {

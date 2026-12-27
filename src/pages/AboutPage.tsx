@@ -78,6 +78,13 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.52.0',
+    date: '2026-12-27',
+    items: [
+      'B 站合集同步新增官方短视频补录：新的 Minecraft / Hypixel 官方短视频即使还没被 B 站合集收录，也会自动进入对应合集。',
+    ],
+  },
+  {
     version: '3.51.1',
     date: '2026-12-25',
     items: [
