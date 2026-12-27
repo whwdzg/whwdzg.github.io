@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.54.0",
-  "description": "沧海水鱼内容站点 3.54.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.54.1",
+  "description": "沧海水鱼内容站点 3.54.1 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "5b4d0f61c3dc70f39d146429170a613b75f0721a",
-  "commitShort": "5b4d0f6",
-  "commitTime": "2026-12-27T22:12:55+08:00",
-  "buildTime": "2026-12-27T14:44:15.026Z",
+  "commit": "b6dc552c6e76318a595ed6cd8a7a5b717bccb19b",
+  "commitShort": "b6dc552",
+  "commitTime": "2026-12-27T22:46:39+08:00",
+  "buildTime": "2026-12-27T15:12:11.981Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -71,6 +71,14 @@
     ]
   },
   "commits": [
+    {
+      "hash": "b6dc552c6e76318a595ed6cd8a7a5b717bccb19b",
+      "short": "b6dc552c",
+      "time": "2026-12-27T22:46:39+08:00",
+      "author": "Alex Yang",
+      "subject": "feat: sync parsed datapack sources with latest Modrinth versions",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/b6dc552c6e76318a595ed6cd8a7a5b717bccb19b"
+    },
     {
       "hash": "5b4d0f61c3dc70f39d146429170a613b75f0721a",
       "short": "5b4d0f61",
@@ -302,14 +310,6 @@
       "author": "Alex Yang",
       "subject": "Merge branch 'main' of https://github.com/whwdzg/whwdzg.github.io",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/c551250c492e02db6bd805913ac2a9033f253602"
-    },
-    {
-      "hash": "174d3020546a5e13789f02888b5afaa9c99d65a4",
-      "short": "174d3020",
-      "time": "2026-12-22T01:33:47Z",
-      "author": "github-actions[bot]",
-      "subject": "chore: sync external data snapshots",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/174d3020546a5e13789f02888b5afaa9c99d65a4"
     }
   ]
 }

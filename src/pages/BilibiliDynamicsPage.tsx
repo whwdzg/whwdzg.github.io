@@ -12,16 +12,18 @@ import { BilibiliDynamicText } from '../components/bilibili/BilibiliDynamicText'
 import { StaleBadge, isSyncSourceStale } from '../components/common/StaleBadge';
 import '../styles/bilibili-profile.css';
 
-type DynamicFilter = 'text' | 'forward' | 'video';
+type DynamicFilter = 'text' | 'forward' | 'article' | 'video';
 
 const DYNAMIC_FILTERS: Array<{ id: DynamicFilter; label: string }> = [
   { id: 'text', label: '图文' },
   { id: 'forward', label: '转发' },
+  { id: 'article', label: '文章' },
   { id: 'video', label: '视频' },
 ];
 
 function dynamicKind(dynamic: (typeof BILIBILI_DYNAMICS)[number]): DynamicFilter {
   if (dynamic.forward || dynamic.type === 'DYNAMIC_TYPE_FORWARD') return 'forward';
+  if (dynamic.type === 'DYNAMIC_TYPE_ARTICLE') return 'article';
   if (dynamic.type === 'DYNAMIC_TYPE_AV' || dynamic.type === 'DYNAMIC_TYPE_PGC' || dynamic.type === 'DYNAMIC_TYPE_LIVE_RCMD') return 'video';
   return 'text';
 }
@@ -66,7 +68,7 @@ export default function BilibiliDynamicsPage() {
   const [activeFilters, setActiveFilters] = useState<Set<DynamicFilter>>(() => new Set(['text', 'forward']));
   const [openComments, setOpenComments] = useState<Set<string>>(() => new Set());
   const filterCounts = useMemo(() => {
-    const counts: Record<DynamicFilter, number> = { text: 0, forward: 0, video: 0 };
+    const counts: Record<DynamicFilter, number> = { text: 0, forward: 0, article: 0, video: 0 };
     for (const dynamic of BILIBILI_DYNAMICS) counts[dynamicKind(dynamic)] += 1;
     return counts;
   }, []);

@@ -78,6 +78,13 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.54.1',
+    date: '2026-12-27',
+    items: [
+      'B 站动态新增「文章」筛选标签，并和「视频」标签一样默认不启用。',
+    ],
+  },
+  {
     version: '3.54.0',
     date: '2026-12-27',
     items: [
