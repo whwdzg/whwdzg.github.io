@@ -428,6 +428,17 @@ export const BILIBILI_HISTORY: BilibiliHistoryPoint[] = [
     "videos": 404,
     "articles": 1,
     "opus": 49,
-    "views": 2821279
+    "views": 2820906
+  },
+  {
+    "date": "2026-12-28",
+    "syncedAt": "2026-12-27T22:55:36.926Z",
+    "fans": 2173,
+    "following": 500,
+    "likes": 184303,
+    "videos": 404,
+    "articles": 3,
+    "opus": 51,
+    "views": 2820927
   }
 ];

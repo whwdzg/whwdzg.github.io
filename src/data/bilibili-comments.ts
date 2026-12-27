@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-27T14:02:25.568Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-27T22:58:47.600Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 200,
+  "covered": 250,
   "total": 402,
   "cycle": 4,
-  "updatedAt": "2026-12-27T14:02:25.519Z"
+  "updatedAt": "2026-12-27T22:58:47.559Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -2364,7 +2364,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "286806267393",
           "author": "野生xy-t",
-          "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/da565ecab75e9a88b7b3e094c00e95700e16053d.jpg",
           "text": "回复 @daewstw :萤火虫至少加进游戏了，什么方式你别管[笑哭]",
           "likes": 2,
           "date": "2026-01-18T09:33:57.000Z",
@@ -4812,7 +4812,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "262042732929",
       "author": "野生xy-t",
-      "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/da565ecab75e9a88b7b3e094c00e95700e16053d.jpg",
       "text": "以前把青色美西螈当蓝色还高兴好久",
       "likes": 36,
       "replyCount": 1,
@@ -5175,7 +5175,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "261773591217",
           "author": "野生xy-t",
-          "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/da565ecab75e9a88b7b3e094c00e95700e16053d.jpg",
           "text": "事实证明新玩家一直都是有的，个人感觉两年来网易转电脑的越来越多了只不过大部分是离线版就是了（我原价买的正版[doge]）",
           "likes": 1,
           "date": "2025-05-13T13:25:43.000Z",
@@ -24668,7 +24668,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "323243540416",
           "author": "泉此方爱学习",
-          "avatar": "https://i2.hdslb.com/bfs/face/b49cf5d25a083e37d6fa132e7798b3cacff4a53e.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/d6b71e25d9a348b0c304d0d9d7ce19284893f749.jpg",
           "text": "回复 @玄墨X_M : 确实",
           "likes": 1,
           "date": "2026-11-07T12:14:24.000Z",
