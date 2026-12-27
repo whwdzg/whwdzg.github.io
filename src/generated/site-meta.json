@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.53.0",
-  "description": "沧海水鱼内容站点 3.53.0 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.53.1",
+  "description": "沧海水鱼内容站点 3.53.1 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "85ff6d412d93789d9977e5e24c592bd1b9a6ab3c",
-  "commitShort": "85ff6d4",
-  "commitTime": "2026-12-27T21:39:33+08:00",
-  "buildTime": "2026-12-27T13:48:37.874Z",
+  "commit": "4474745d11b79b70b4b55c957359299b5ffd40f5",
+  "commitShort": "4474745",
+  "commitTime": "2026-12-27T21:50:48+08:00",
+  "buildTime": "2026-12-27T14:11:13.642Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -71,6 +71,14 @@
     ]
   },
   "commits": [
+    {
+      "hash": "4474745d11b79b70b4b55c957359299b5ffd40f5",
+      "short": "4474745d",
+      "time": "2026-12-27T21:50:48+08:00",
+      "author": "Alex Yang",
+      "subject": "feat: add official long video collections and prioritize new queue items",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/4474745d11b79b70b4b55c957359299b5ffd40f5"
+    },
     {
       "hash": "85ff6d412d93789d9977e5e24c592bd1b9a6ab3c",
       "short": "85ff6d41",
@@ -302,14 +310,6 @@
       "author": "github-actions[bot]",
       "subject": "chore: sync Bilibili collections",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/03724b7817f123407ff4aecc5ed61ea30461b1c0"
-    },
-    {
-      "hash": "ab13940998a3726ef5c68b3cf25c635856b4eb54",
-      "short": "ab139409",
-      "time": "2026-12-20T22:32:04Z",
-      "author": "github-actions[bot]",
-      "subject": "chore: sync external data snapshots",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/ab13940998a3726ef5c68b3cf25c635856b4eb54"
     }
   ]
 }

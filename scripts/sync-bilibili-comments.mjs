@@ -242,7 +242,7 @@ const text = readFileSync(VIDEO_DATA, 'utf8');
 const match = text.match(/videos: Video\[\] = (\[[\s\S]*?\]);/);
 if (!match) throw new Error('cannot read videos');
 const ordered = JSON.parse(match[1])
-  .filter((video) => video.aid && !video.disabled && video.status !== 'collection')
+  .filter((video) => video.aid && !video.disabled && video.status !== 'collection' && video.status !== 'private')
   .sort((a, b) => String(b.date ?? '').localeCompare(String(a.date ?? '')) || b.id - a.id);
 
 const previous = previousComments();

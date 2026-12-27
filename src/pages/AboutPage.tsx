@@ -78,6 +78,13 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.53.1',
+    date: '2026-12-27',
+    items: [
+      '通过 Edge 登录态补齐 10 条已私密视频的播放、互动、时长、标题与简介数据；仍保留已私密标记。',
+    ],
+  },
+  {
     version: '3.53.0',
     date: '2026-12-27',
     items: [
