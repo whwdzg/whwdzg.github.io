@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-26T22:53:03.761Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-27T14:02:25.568Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 150,
-  "total": 396,
+  "covered": 200,
+  "total": 402,
   "cycle": 4,
-  "updatedAt": "2026-12-26T22:53:03.718Z"
+  "updatedAt": "2026-12-27T14:02:25.519Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -23950,7 +23950,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
       "author": "Fuck_6767Aaldi",
       "avatar": "https://i0.hdslb.com/bfs/face/4fac047fa4431bc2f569d5adb6f1e1eb1d957156.jpg",
       "text": "这对于基岩版玩家的确是史诗级的时候因为基岩版终于不用副手指头拿那六种东西了什么都可以拿了，同时同步了JAVA版的那种副手工作，并且还有右肩举动，但那个不太好，但那个副手是真的强[笑哭]",
-      "likes": 2,
+      "likes": 4,
       "replyCount": 0,
       "date": "2026-12-17T12:00:08.000Z",
       "emojis": [
@@ -24999,5 +24999,171 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
   "428": [],
   "429": [],
   "430": [],
-  "431": []
+  "431": [],
+  "432": [
+    {
+      "id": "224070814144",
+      "author": "沧海水鱼",
+      "avatar": "/media/avatars/shuiyu.webp",
+      "text": "@旋转音律Rotaeno 修复一下bug吧[笑哭]",
+      "likes": 11,
+      "replyCount": 6,
+      "date": "2024-05-31T13:03:10.000Z",
+      "emojis": [
+        {
+          "token": "[笑哭]",
+          "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+          "animated": false
+        }
+      ],
+      "images": [],
+      "replies": [
+        {
+          "id": "224073669952",
+          "author": "hxhej",
+          "avatar": "/media/avatars/hxhej.webp",
+          "text": "玩什么游戏滚去学习byd还玩那",
+          "likes": 5,
+          "date": "2024-05-31T13:22:33.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "224084630912",
+          "author": "沧海水鱼",
+          "avatar": "/media/avatars/shuiyu.webp",
+          "text": "回复 @和谐-滑尔稽 :[doge]",
+          "likes": 1,
+          "date": "2024-05-31T14:32:41.000Z",
+          "emojis": [
+            {
+              "token": "[doge]",
+              "url": "https://i0.hdslb.com/bfs/emote/3087d273a78ccaff4bb1e9972e2ba2a7583c9f11.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "228402909360",
+          "author": "想要AAA草神",
+          "avatar": "https://i1.hdslb.com/bfs/face/5368e618d8cc793dccc15a2403c1bddf34bd7892.jpg",
+          "text": "我不想堆尸了，真的太痛苦了，上次堆尸还是在arc终战包几个byd11手上的[笑哭]，但是这堆尸还得要里程真受不了",
+          "likes": 0,
+          "date": "2024-06-27T06:09:20.000Z",
+          "emojis": [
+            {
+              "token": "[笑哭]",
+              "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "228607688128",
+          "author": "沧海水鱼",
+          "avatar": "/media/avatars/shuiyu.webp",
+          "text": "回复 @原初草神 :这样卡着练习也行",
+          "likes": 0,
+          "date": "2024-06-28T10:32:59.000Z",
+          "emojis": [],
+          "images": []
+        },
+        {
+          "id": "228659873200",
+          "author": "想要AAA草神",
+          "avatar": "https://i1.hdslb.com/bfs/face/5368e618d8cc793dccc15a2403c1bddf34bd7892.jpg",
+          "text": "回复 @滄海水魚 :刚入坑半个月，根本撑不到尾杀[笑哭]（音律值13.7，ap了几个比较水的12）",
+          "likes": 0,
+          "date": "2024-06-28T15:37:23.000Z",
+          "emojis": [
+            {
+              "token": "[笑哭]",
+              "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        },
+        {
+          "id": "228660116784",
+          "author": "沧海水鱼",
+          "avatar": "/media/avatars/shuiyu.webp",
+          "text": "回复 @原初草神 :我现在13.991，方向盘没怎么推ap[笑哭]",
+          "likes": 0,
+          "date": "2024-06-28T15:39:13.000Z",
+          "emojis": [
+            {
+              "token": "[笑哭]",
+              "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+              "animated": false
+            }
+          ],
+          "images": []
+        }
+      ]
+    },
+    {
+      "id": "224081722688",
+      "author": "缪人知新语",
+      "avatar": "https://i1.hdslb.com/bfs/face/acd00b2a9ee4b73b82025569ec894cf89d3789cb.jpg",
+      "text": "我c真的！",
+      "likes": 3,
+      "replyCount": 0,
+      "date": "2024-05-31T14:14:39.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    },
+    {
+      "id": "226006751760",
+      "author": "剑魔-萧尘",
+      "avatar": "https://i0.hdslb.com/bfs/face/723ee7bde8376ca22d27ccb85f8b0cdd486e9e64.jpg",
+      "text": "[笑哭]",
+      "likes": 1,
+      "replyCount": 0,
+      "date": "2024-06-12T14:13:41.000Z",
+      "emojis": [
+        {
+          "token": "[笑哭]",
+          "url": "https://i0.hdslb.com/bfs/emote/c3043ba94babf824dea03ce500d0e73763bf4f40.png",
+          "animated": false
+        }
+      ],
+      "images": [],
+      "replies": []
+    }
+  ],
+  "433": [],
+  "434": [
+    {
+      "id": "328266950480",
+      "author": "3aierze",
+      "avatar": "https://i0.hdslb.com/bfs/face/ce497d195afe17269d3b0270d718f4ab9a4f4274.webp",
+      "text": "有人一起玩吗",
+      "likes": 0,
+      "replyCount": 0,
+      "date": "2026-12-27T08:31:23.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    },
+    {
+      "id": "328266205952",
+      "author": "文武臣",
+      "avatar": "https://i1.hdslb.com/bfs/face/98eab97a7d3cbc1d67d715209b62a7cd5411e735.jpg",
+      "text": "爱看，UP加油！",
+      "likes": 0,
+      "replyCount": 0,
+      "date": "2026-12-27T08:22:53.000Z",
+      "emojis": [],
+      "images": [],
+      "replies": []
+    }
+  ],
+  "435": [],
+  "436": [],
+  "437": [],
+  "438": []
 };

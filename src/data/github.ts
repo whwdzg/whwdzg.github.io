@@ -47,7 +47,7 @@ export interface GithubProfileSnapshot {
   };
 }
 
-export const GITHUB_SYNCED_AT = "2026-12-26T22:47:19.191Z";
+export const GITHUB_SYNCED_AT = "2026-12-27T13:54:35.095Z";
 
 export const GITHUB_PROFILE: GithubProfileSnapshot = {
   "avatar": "https://avatars.githubusercontent.com/u/91038761?v=4",
@@ -62,47 +62,8 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
   "location": "Shanghai",
   "blog": "whwdzg.github.io",
   "contributions": {
-    "total": 453,
+    "total": 464,
     "weeks": [
-      {
-        "days": [
-          {
-            "date": "2025-12-21",
-            "count": 1,
-            "color": "#9be9a8"
-          },
-          {
-            "date": "2025-12-22",
-            "count": 5,
-            "color": "#9be9a8"
-          },
-          {
-            "date": "2025-12-23",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-24",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-25",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-26",
-            "count": 0,
-            "color": "#ebedf0"
-          },
-          {
-            "date": "2025-12-27",
-            "count": 0,
-            "color": "#ebedf0"
-          }
-        ]
-      },
       {
         "days": [
           {
@@ -2130,6 +2091,15 @@ export const GITHUB_PROFILE: GithubProfileSnapshot = {
             "color": "#ebedf0"
           }
         ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-12-27",
+            "count": 11,
+            "color": "#40c463"
+          }
+        ]
       }
     ]
   }
@@ -2161,7 +2131,7 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "openIssues": 1,
     "language": "TypeScript",
     "updatedAt": "2026-11-16T17:14:31Z",
-    "pushedAt": "2026-12-25T23:36:13Z",
+    "pushedAt": "2026-12-27T13:52:08Z",
     "archived": false
   },
   {
@@ -2175,7 +2145,7 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "openIssues": 2,
     "language": "mcfunction",
     "updatedAt": "2026-11-15T14:11:26Z",
-    "pushedAt": "2026-11-15T14:16:14Z",
+    "pushedAt": "2026-12-27T08:01:48Z",
     "archived": false
   },
   {
@@ -2189,7 +2159,7 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "openIssues": 0,
     "language": "mcfunction",
     "updatedAt": "2026-11-15T14:11:07Z",
-    "pushedAt": "2026-11-15T14:24:18Z",
+    "pushedAt": "2026-12-27T07:59:56Z",
     "archived": false
   },
   {
@@ -2203,7 +2173,7 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "openIssues": 1,
     "language": "mcfunction",
     "updatedAt": "2026-02-10T12:47:58Z",
-    "pushedAt": "2026-11-16T14:23:59Z",
+    "pushedAt": "2026-12-27T08:01:20Z",
     "archived": false
   },
   {
@@ -2217,7 +2187,7 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "openIssues": 0,
     "language": "mcfunction",
     "updatedAt": "2025-10-15T11:26:08Z",
-    "pushedAt": "2026-11-16T13:58:41Z",
+    "pushedAt": "2026-12-27T08:01:39Z",
     "archived": false
   },
   {
@@ -2231,7 +2201,7 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "openIssues": 0,
     "language": "",
     "updatedAt": "2025-10-12T12:00:20Z",
-    "pushedAt": "2026-11-16T14:00:31Z",
+    "pushedAt": "2026-12-27T08:00:06Z",
     "archived": false
   },
   {
@@ -2245,7 +2215,7 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "openIssues": 1,
     "language": "mcfunction",
     "updatedAt": "2025-10-06T12:10:08Z",
-    "pushedAt": "2026-11-16T14:47:13Z",
+    "pushedAt": "2026-12-27T08:01:43Z",
     "archived": false
   },
   {
@@ -2259,7 +2229,7 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "openIssues": 0,
     "language": "",
     "updatedAt": "2025-10-04T13:05:14Z",
-    "pushedAt": "2026-11-16T14:47:58Z",
+    "pushedAt": "2026-12-27T08:00:11Z",
     "archived": false
   },
   {
@@ -2273,7 +2243,7 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "openIssues": 0,
     "language": "",
     "updatedAt": "2025-10-04T11:56:00Z",
-    "pushedAt": "2026-11-16T14:25:28Z",
+    "pushedAt": "2026-12-27T08:00:01Z",
     "archived": false
   },
   {
@@ -2301,7 +2271,7 @@ export const GITHUB_REPOS: GithubRepoSnapshot[] = [
     "openIssues": 1,
     "language": "",
     "updatedAt": "2025-03-23T07:43:16Z",
-    "pushedAt": "2026-12-26T04:02:15Z",
+    "pushedAt": "2026-12-27T03:45:17Z",
     "archived": false
   },
   {
