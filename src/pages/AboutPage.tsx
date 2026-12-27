@@ -78,6 +78,14 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
+    version: '3.53.0',
+    date: '2026-12-27',
+    items: [
+      '新增「Minecraft 官方视频」「Hypixel 官方视频」两个合集，共收录 4 条官方长视频。',
+      '新投稿的视频与动态会优先进入下一次轮流更新队列，不再等待轮换游标绕回。',
+    ],
+  },
+  {
     version: '3.52.0',
     date: '2026-12-27',
     items: [

@@ -104,14 +104,17 @@ async function main() {
 
     const localCollectionCover = '/media/bilibili/v' + String(entry.id).padStart(2, '0') + '.webp';
     const cover = existsSync(path.join(ROOT, 'public', localCollectionCover.slice(1))) ? localCollectionCover : null;
+    const displayTitle = String(season.title || entry.title)
+      .replace(/^Minecraft官方/, 'Minecraft 官方')
+      .replace(/^Hypixel官方/, 'Hypixel 官方');
     collections.push({
       id: entry.id,
       seasonId: season.id,
       videoBvid,
-      title: season.title || entry.title,
+      title: displayTitle,
       description: entry.desc || '',
       cover,
-      coverAlt: season.title || entry.title,
+      coverAlt: displayTitle,
       count: total,
       fetchedAt: new Date().toISOString(),
       sections,

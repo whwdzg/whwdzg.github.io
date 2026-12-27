@@ -632,6 +632,10 @@ const dynamicCovered = new Set(Array.isArray(oldDynamicState?.covered) ? oldDyna
 let dynamicCursor = Number(oldDynamicState?.cursor ?? 0);
 let dynamicCycle = Number(oldDynamicState?.cycle ?? 1);
 let selectedDynamicIds;
+const dynamicPriority = new Set(Array.isArray(oldDynamicState?.priority) ? oldDynamicState.priority.map(String) : []);
+for (const item of dynamics) {
+  if (!previousDynamicById.has(String(item.id))) dynamicPriority.add(String(item.id));
+}
 
 if (ALL_DYNAMIC_COMMENTS) {
   dynamicCovered.clear();
@@ -651,6 +655,15 @@ if (ALL_DYNAMIC_COMMENTS) {
   }
   if (!Number.isFinite(dynamicCursor) || dynamicCursor < 0) dynamicCursor = 0;
   selectedDynamicIds = new Set();
+  for (const id of [...dynamicPriority]) {
+    if (dynamicCovered.has(id) || !dynamics.some((item) => String(item.id) === id)) dynamicPriority.delete(id);
+  }
+  // 新投稿 / 新动态必须进入下一轮，不等待轮换游标绕回列表开头。
+  for (const id of dynamicPriority) {
+    if (selectedDynamicIds.size >= DYNAMIC_COMMENT_BATCH) break;
+    if (!dynamicCovered.has(id)) selectedDynamicIds.add(id);
+  }
+  if (dynamicPriority.size) console.log('[bilibili-profile] prioritized ' + dynamicPriority.size + ' new/queued dynamics');
   // 上一轮失败的动态优先重试，避免不支持的详情类型拖住后续轮换。
   for (const id of oldDynamicState?.failed ?? []) {
     if (selectedDynamicIds.size >= DYNAMIC_COMMENT_BATCH) break;
@@ -798,7 +811,8 @@ const dynamicProgress = {
   updatedAt: new Date().toISOString(),
   failed: dynamics.filter((item) => selectedDynamicIds.has(item.id) && !dynamicCovered.has(item.id)).map((item) => item.id),
 };
-writeFileSync(DYNAMIC_STATE, JSON.stringify({ ...dynamicProgress, cursor: dynamicCursor, covered: [...dynamicCovered] }, null, 2) + '\n', 'utf8');
+const remainingDynamicPriority = [...dynamicPriority].filter((id) => !dynamicCovered.has(id) && dynamics.some((item) => String(item.id) === id));
+writeFileSync(DYNAMIC_STATE, JSON.stringify({ ...dynamicProgress, cursor: dynamicCursor, covered: [...dynamicCovered], priority: remainingDynamicPriority }, null, 2) + '\n', 'utf8');
 
 const articleList = (article.articles ?? []).map((item) => ({
   id: Number(item.id ?? 0),

@@ -275,10 +275,22 @@ if (RETRY_FAILED) {
 } else if (ALL) {
   ordered.forEach((video, index) => selected.push({ video, index }));
 } else {
+  const previousIds = new Set(Object.keys(previous));
+  const prioritizedIds = new Set();
+  // 新投稿还没有评论快照：即使轮换游标在较旧的位置，也优先在本次纳入队列。
+  for (const [index, video] of ordered.entries()) {
+    if (selected.length >= BATCH) break;
+    const id = String(video.id);
+    if (!covered.has(id) && !previousIds.has(id)) {
+      selected.push({ video, index });
+      prioritizedIds.add(id);
+    }
+  }
+  if (prioritizedIds.size) console.log('[bili-comments] prioritized ' + prioritizedIds.size + ' new videos');
   for (let step = 0; step < ordered.length && selected.length < BATCH; step += 1) {
     const index = (cursor + step) % ordered.length;
     const video = ordered[index];
-    if (!covered.has(String(video.id))) selected.push({ video, index });
+    if (!covered.has(String(video.id)) && !prioritizedIds.has(String(video.id))) selected.push({ video, index });
   }
 }
 
