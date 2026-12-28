@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.54.1",
-  "description": "沧海水鱼内容站点 3.54.1 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.0.54.1",
+  "description": "沧海水鱼内容站点 3.0.54.1 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "b6dc552c6e76318a595ed6cd8a7a5b717bccb19b",
-  "commitShort": "b6dc552",
-  "commitTime": "2026-12-27T22:46:39+08:00",
-  "buildTime": "2026-12-27T15:12:11.981Z",
+  "commit": "9d0e320de440f28ae24109a22aa715488f83a8d2",
+  "commitShort": "9d0e320",
+  "commitTime": "2026-12-27T23:15:14+08:00",
+  "buildTime": "2026-12-28T14:39:43.965Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -71,6 +71,14 @@
     ]
   },
   "commits": [
+    {
+      "hash": "9d0e320de440f28ae24109a22aa715488f83a8d2",
+      "short": "9d0e320d",
+      "time": "2026-12-27T23:15:14+08:00",
+      "author": "Alex Yang",
+      "subject": "feat: add default-off article filter to Bilibili dynamics",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/9d0e320de440f28ae24109a22aa715488f83a8d2"
+    },
     {
       "hash": "b6dc552c6e76318a595ed6cd8a7a5b717bccb19b",
       "short": "b6dc552c",
@@ -302,14 +310,6 @@
       "author": "Alex Yang",
       "subject": "Create BingSiteAuth.xml",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/7bfcc88d6660e8ecd9066403dd5ee71b8815c1e4"
-    },
-    {
-      "hash": "c551250c492e02db6bd805913ac2a9033f253602",
-      "short": "c551250c",
-      "time": "2026-12-22T22:35:53+08:00",
-      "author": "Alex Yang",
-      "subject": "Merge branch 'main' of https://github.com/whwdzg/whwdzg.github.io",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/c551250c492e02db6bd805913ac2a9033f253602"
     }
   ]
 }

@@ -78,14 +78,15 @@ const LOAD_STEPS = [
 
 const CHANGELOG = [
   {
-    version: '3.54.1',
+    version: '3.0.54.1',
     date: '2026-12-27',
     items: [
       'B 站动态新增「文章」筛选标签，并和「视频」标签一样默认不启用。',
+      '项目版本号统一为 3.0.xx.x 四段式：第二位用于大更新版本号，第三位为功能更新序号，最后一位为修复序号。',
     ],
   },
   {
-    version: '3.54.0',
+    version: '3.0.54.0',
     date: '2026-12-27',
     items: [
       'Modrinth 同步新增数据包解析源检查：最新版更新时自动下载对应数据包 zip，并同步配方、附魔、掉落物等源数据。',
@@ -93,14 +94,14 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.53.1',
+    version: '3.0.53.1',
     date: '2026-12-27',
     items: [
       '通过 Edge 登录态补齐 10 条已私密视频的播放、互动、时长、标题与简介数据；仍保留已私密标记。',
     ],
   },
   {
-    version: '3.53.0',
+    version: '3.0.53.0',
     date: '2026-12-27',
     items: [
       '新增「Minecraft 官方视频」「Hypixel 官方视频」两个合集，共收录 4 条官方长视频。',
@@ -108,21 +109,21 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.52.0',
+    version: '3.0.52.0',
     date: '2026-12-27',
     items: [
       'B 站合集同步新增官方短视频补录：新的 Minecraft / Hypixel 官方短视频即使还没被 B 站合集收录，也会自动进入对应合集。',
     ],
   },
   {
-    version: '3.51.1',
+    version: '3.0.51.1',
     date: '2026-12-25',
     items: [
       '修正《比起温水，我更喜欢…….》的 B 站链接为 BV1o6LRzBEWm，恢复公开状态并更新播放、点赞、投币、收藏数据。',
     ],
   },
   {
-    version: '3.51.0',
+    version: '3.0.51.0',
     date: '2026-12-25',
     items: [
       'Modrinth 项目页趋势支持 7 天 / 30 天 / 90 天 / 全部时间范围。',
@@ -130,14 +131,14 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.50.1',
+    version: '3.0.50.1',
     date: '2026-12-25',
     items: [
       '修正数据包版本下载入口：每个版本跳转对应的 Modrinth 版本页面。',
     ],
   },
   {
-    version: '3.50.0',
+    version: '3.0.50.0',
     date: '2026-12-25',
     items: [
       'MC 数据包项目页新增 Modrinth 全部版本：更新日志、支持版本、加载器与版本文件。',
@@ -145,7 +146,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.49.0',
+    version: '3.0.49.0',
     date: '2026-12-25',
     items: [
       '哔哩哔哩个人主页底部新增数据趋势：播放量、粉丝、获赞等 7 项指标的折线图。',
@@ -153,7 +154,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.48.0',
+    version: '3.0.48.0',
     date: '2026-12-24',
     items: [
       'B 站视频与动态改为每次同步轮换更新 50 条的内容数据；评论取消数量上限，视频评论与回复全部抓取。',
@@ -162,28 +163,28 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.47.3',
+    version: '3.0.47.3',
     date: '2026-12-21',
     items: [
       '修复 Windows PWA 标题栏几何偶尔返回 0 宽导致页眉内容消失的问题，保留固定让位兜底。',
     ],
   },
   {
-    version: '3.47.2',
+    version: '3.0.47.2',
     date: '2026-12-21',
     items: [
       'Windows PWA 恢复窗口控件叠加标题栏：按标题栏实际几何动态让位，并保留标题栏拖动。',
     ],
   },
   {
-    version: '3.47.1',
+    version: '3.0.47.1',
     date: '2026-12-21',
     items: [
       'Windows 安装版 PWA 标题栏兼容调整。',
     ],
   },
   {
-    version: '3.47.0',
+    version: '3.0.47.0',
     date: '2026-12-21',
     items: [
       '三个子站迁移至独立域名：asteria-player.github.io、paligraph-canvas.github.io、life-simulation-wiki.github.io。',
@@ -191,35 +192,35 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.46.0',
+    version: '3.0.46.0',
     date: '2026-12-13',
     items: [
       '站内搜索结果新增对应封面、图标或头像小图。',
     ],
   },
   {
-    version: '3.45.0',
+    version: '3.0.45.0',
     date: '2026-12-13',
     items: [
       '本站与两个子站上架 Microsoft Store，新增「获取 App」页面、首页入口、侧栏入口与子站安装按钮。',
     ],
   },
   {
-    version: '3.44.0',
+    version: '3.0.44.0',
     date: '2026-12-12',
     items: [
       '追番、追剧页面新增标题搜索框，样式与 B 站影像存档一致。',
     ],
   },
   {
-    version: '3.43.1',
+    version: '3.0.43.1',
     date: '2026-12-12',
     items: [
       '追番、追剧排序下拉框统一为站内 Select 样式。',
     ],
   },
   {
-    version: '3.43.0',
+    version: '3.0.43.0',
     date: '2026-12-12',
     items: [
       '追番新增《为美好的世界献上祝福！》《玛丽与魔女之花》《幽灵公主》《东方幻想万华镜》。',
@@ -227,7 +228,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.42.0',
+    version: '3.0.42.0',
     date: '2026-12-12',
     items: [
       '追番白名单仅保留日式 / 国产动画电影，西方动画留在追剧。',
@@ -236,49 +237,49 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.41.4',
+    version: '3.0.41.4',
     date: '2026-12-11',
     items: [
       '修复 B 站头像框被全局图片最大宽度压扁、与头像错位的问题。',
     ],
   },
   {
-    version: '3.41.3',
+    version: '3.0.41.3',
     date: '2026-12-11',
     items: [
       '修复 Windows 安装版 PWA 的页眉被原生标题栏按钮遮住的问题，右侧预留窗口控制按钮空间。',
     ],
   },
   {
-    version: '3.41.2',
+    version: '3.0.41.2',
     date: '2026-12-11',
     items: [
       'B 站视频详情的合作 / 搬运标签改为关闭按钮左侧排列，手机端也不再重叠。',
     ],
   },
   {
-    version: '3.41.1',
+    version: '3.0.41.1',
     date: '2026-12-11',
     items: [
       'B 站视频详情的合作与搬运标签移出关闭按钮区域。',
     ],
   },
   {
-    version: '3.41.0',
+    version: '3.0.41.0',
     date: '2026-12-11',
     items: [
       '追番与追剧默认按拼音排序，可选 B 站顺序、B 站评分、Bangumi 评分与正反序。',
     ],
   },
   {
-    version: '3.40.0',
+    version: '3.0.40.0',
     date: '2026-12-11',
     items: [
       '追剧新增动漫电影白名单，33 部动画电影移到追番并标记为「动漫电影」。',
     ],
   },
   {
-    version: '3.39.1',
+    version: '3.0.39.1',
     date: '2026-12-11',
     items: [
       '搜索索引补全 B 站专栏、追番、追剧、收藏夹与站外 Bangumi 条目。',
@@ -286,7 +287,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.39.0',
+    version: '3.0.39.0',
     date: '2026-12-11',
     items: [
       'B 站「订阅追番」改为「追番」，并新增「追剧」页面。',
@@ -294,7 +295,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.38.0',
+    version: '3.0.38.0',
     date: '2026-12-11',
     items: [
       'B 站个人主页支持头像框、小角标、年度大会员与认证标识。',
@@ -302,21 +303,21 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.37.2',
+    version: '3.0.37.2',
     date: '2026-12-11',
     items: [
       '清理各板块内重复、空泛的小字说明，保留数据来源与同步信息。',
     ],
   },
   {
-    version: '3.37.1',
+    version: '3.0.37.1',
     date: '2026-12-11',
     items: [
       '侧边栏工具分组新增「MC 工具」子分区，集中列出全部 Minecraft 工具。',
     ],
   },
   {
-    version: '3.37.0',
+    version: '3.0.37.0',
     date: '2026-12-11',
     items: [
       'GitHub 页面同步全部自有仓库，排除 fork，共 18 个。',
@@ -324,7 +325,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.36.1',
+    version: '3.0.36.1',
     date: '2026-12-09',
     items: [
       '修复 GitHub 项目页在手机等窄屏下被贡献图撑宽的问题。',
@@ -332,7 +333,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.36.0',
+    version: '3.0.36.0',
     date: '2026-12-09',
     items: [
       '新增 B 站直播页面：直播间状态、在线人数与直播回放归档。',
@@ -341,7 +342,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.35.1',
+    version: '3.0.35.1',
     date: '2026-12-09',
     items: [
       'B 站动态增加置顶标识。',
@@ -349,7 +350,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.35.0',
+    version: '3.0.35.0',
     date: '2026-12-09',
     items: [
       '首页统计、精选视频、动态数、子站 / 工具数与技术栈版本改为构建期从实际页面数据生成。',
@@ -358,7 +359,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.34.0',
+    version: '3.0.34.0',
     date: '2026-12-10',
     items: [
       'B 站动态改用完整动态 feed 分页同步，不再局限前 20 条，并支持转发动态。',
@@ -367,7 +368,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.33.3',
+    version: '3.0.33.3',
     date: '2026-12-10',
     items: [
       '补充三个 2023 年视频的发布日期，并将「比起温水，我更喜欢……」标记为合作视频。',
@@ -375,7 +376,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.33.2',
+    version: '3.0.33.2',
     date: '2026-12-10',
     items: [
       '首页主视觉、页面标题与来福 / 掩星大字增加行高，避免中文字形在多行或与上方标注靠近时被裁切、压叠。',
@@ -383,7 +384,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.33.1',
+    version: '3.0.33.1',
     date: '2026-12-10',
     items: [
       '合集内的已归档视频改为打开站内视频详情，未归档视频仍保留 B 站外链。',
@@ -391,7 +392,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.33.0',
+    version: '3.0.33.0',
     date: '2026-12-10',
     items: [
       '合作视频在卡片与详情封面显示「合作」标签。',
@@ -399,7 +400,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.32.1',
+    version: '3.0.32.1',
     date: '2026-12-10',
     items: [
       '修复 B 站视频页内容条未加载样式的问题，并收紧内容条与归档工具栏之间的大段空白。',
@@ -407,7 +408,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.32.0',
+    version: '3.0.32.0',
     date: '2026-12-10',
     items: [
       '重新设计正文内嵌音频 / 视频与 B 站视频组件：移除重复标签文字，收紧为文章内媒体卡片。',
@@ -416,7 +417,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.31.2',
+    version: '3.0.31.2',
     date: '2026-12-09',
     items: [
       '动态同步增加转发候选合并；动态详情使用 web-dynamic API 读取 orig，失败时回退 opus 页面。',
@@ -424,7 +425,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.31.1',
+    version: '3.0.31.1',
     date: '2026-12-09',
     items: [
       '转发原动态优先使用原作者 / 原视频 / 原文链接，避免视频转发跳回动态页。',
@@ -432,7 +433,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.31.0',
+    version: '3.0.31.0',
     date: '2026-12-09',
     items: [
       'B 站动态详情改用 web-dynamic API，支持识别转发动态并缓存原作者、正文、图片、表情、封面与日期。',
@@ -440,7 +441,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.30.2',
+    version: '3.0.30.2',
     date: '2026-12-07',
     items: [
       '空间同步增加 B 站「直播回放」系列作为独立发现来源；即使投稿明细接口被 412，也能自动抓取新直播。',
@@ -448,7 +449,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.30.1',
+    version: '3.0.30.1',
     date: '2026-12-07',
     items: [
       'B 站空间同步改用无需 WBI 的投稿明细接口，自动抓取所有新视频和直播回放，搜索接口仅作兜底。',
@@ -457,7 +458,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.30.0',
+    version: '3.0.30.0',
     date: '2026-12-07',
     items: [
       'B 站空间同步不再只取前 8 页，新增视频会进入归档；本次补入 12 月 6 日新视频。',
@@ -466,7 +467,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.29.2',
+    version: '3.0.29.2',
     date: '2026-12-05',
     items: [
       '升级 GitHub Actions：checkout v7、setup-node v7、configure-pages v6、upload-pages-artifact v5、deploy-pages v5。',
@@ -474,7 +475,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.29.1',
+    version: '3.0.29.1',
     date: '2026-12-05',
     items: [
       '修复每日数据同步后未重新部署的问题：Deploy workflow 现在监听数据同步工作流完成事件。',
@@ -482,7 +483,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.29.0',
+    version: '3.0.29.0',
     date: '2026-11-30',
     items: [
       'B 站视频卡片与详情右上角新增「搬运」胶囊标签，基于简介中的转载 / YouTube / 原作者线索自动识别。',
@@ -491,7 +492,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.28.2',
+    version: '3.0.28.2',
     date: '2026-11-30',
     items: [
       'B 站视频 / 动态顶级评论改为最多加载并保存 500 条，界面先显示 100 条，继续按钮每次再显示 100 条。',
@@ -500,14 +501,14 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.28.1',
+    version: '3.0.28.1',
     date: '2026-11-30',
     items: [
       'B 站视频与动态评论改为和 MC百科短评、留言板一致的卡片布局：头像、作者、来源标签、正文、赞与回复信息、楼中楼折叠。',
     ],
   },
   {
-    version: '3.28.0',
+    version: '3.0.28.0',
     date: '2026-11-29',
     items: [
       '主站与 Asteria Player、Paligraph Canvas、来福 Simulation Wiki 使用各自独立的 PWA id / scope / start_url；主站 Service Worker 不再接管三个子站路径。',
@@ -516,14 +517,14 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.27.0',
+    version: '3.0.27.0',
     date: '2026-11-24',
     items: [
       '按 PWABuilder / 应用商店要求补全 manifest：96 / 256 / 384 图标、宽屏与窄屏截图、related_applications 与快捷方式图标。',
     ],
   },
   {
-    version: '3.26.0',
+    version: '3.0.26.0',
     date: '2026-11-24',
     items: [
       '新增隐私政策页，覆盖主站与 Asteria Player、Paligraph Canvas、来福 Simulation Wiki 三个子站。',
@@ -531,21 +532,21 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.25.2',
+    version: '3.0.25.2',
     date: '2026-11-24',
     items: [
       'PWA manifest 图标改为纯 PNG；SVG 继续作为浏览器 favicon，但不参与应用商店图标声明。',
     ],
   },
   {
-    version: '3.25.1',
+    version: '3.0.25.1',
     date: '2026-11-24',
     items: [
       '从 PWA manifest 的 icons 中移除 favicon.ico，避免应用商店将 .ico 视为不支持的图标类型。',
     ],
   },
   {
-    version: '3.25.0',
+    version: '3.0.25.0',
     date: '2026-11-21',
     items: [
       '新增类似 Obsidian 的本地 Markdown 编辑器：笔记列表、搜索、自动保存、导入导出。',
@@ -553,7 +554,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.24.0',
+    version: '3.0.24.0',
     date: '2026-11-21',
     items: [
       '新增 AI 内容痕迹检查工具：分析图片元数据、生成参数、C2PA / 隐形水印、文字水印与写作惯用词。',
@@ -561,7 +562,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.23.0',
+    version: '3.0.23.0',
     date: '2026-11-21',
     items: [
       '安装版 PWA 启用 Window Controls Overlay 沉浸标题栏，页眉与系统窗口控制区合并。',
@@ -569,7 +570,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.22.0',
+    version: '3.0.22.0',
     date: '2026-11-21',
     items: [
       '新增 Markdown 思维导图工具：Markdown ↔ 节点双向实时同步。',
@@ -578,21 +579,21 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.21.2',
+    version: '3.0.21.2',
     date: '2026-11-20',
     items: [
       '图片查看器改为挂载到 body，确保从 B 站视频详情弹窗打开评论图时始终显示在弹窗上方。',
     ],
   },
   {
-    version: '3.21.1',
+    version: '3.0.21.1',
     date: '2026-11-20',
     items: [
       '图标改为更克制的金属像素水鱼：去掉卡通眼睛与圆润造型，使用尖锐轮廓、暗色金属渐变、电路刻线与边缘高光。',
     ],
   },
   {
-    version: '3.21.0',
+    version: '3.0.21.0',
     date: '2026-11-20',
     items: [
       'B 站评论改为每页 10 条一级评论、每条楼中楼最多 10 条。',
@@ -601,21 +602,21 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.20.2',
+    version: '3.0.20.2',
     date: '2026-11-20',
     items: [
       '修正「折叠合集」语义：折叠时隐藏合集内所有成员视频，只保留合集入口和非合集视频。',
     ],
   },
   {
-    version: '3.20.1',
+    version: '3.0.20.1',
     date: '2026-11-20',
     items: [
       'B 站视频页新增「折叠合集」选项，可隐藏合集条目并保留合集筛选；偏好保存在本地。',
     ],
   },
   {
-    version: '3.20.0',
+    version: '3.0.20.0',
     date: '2026-11-20',
     items: [
       '站点图标改为像素水鱼与科技界面融合：像素块主体、3D 光泽、高光与阴影、电路角标。',
@@ -623,7 +624,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.19.0',
+    version: '3.0.19.0',
     date: '2026-11-20',
     items: [
       'B 站视频与动态评论支持表情和楼中楼；评论快照包含一级评论、表情与接口返回的回复预览。',
@@ -632,7 +633,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.18.0',
+    version: '3.0.18.0',
     date: '2026-11-20',
     items: [
       '重新设计站点图标：深蓝渐变圆角方块、水鱼与波纹，作为新的品牌标识。',
@@ -640,14 +641,14 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.17.1',
+    version: '3.0.17.1',
     date: '2026-11-20',
     items: [
       '首页按当前内容更新：B 站个人主页 / 视频 / 动态 / 专栏、Paligraph Canvas、三个子站、34 个路由与评论轮换。',
     ],
   },
   {
-    version: '3.17.0',
+    version: '3.0.17.0',
     date: '2026-11-20',
     items: [
       'B 站视频评论改为轮换抓取：每次同步最多 12 条视频，全部覆盖后从最新视频重新开始。',
@@ -656,7 +657,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.16.0',
+    version: '3.0.16.0',
     date: '2026-11-20',
     items: [
       '新增 Paligraph Canvas 子站页面：无限画布、压感笔迹、Markdown / Obsidian 导入与本地存储介绍。',
@@ -664,7 +665,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.15.0',
+    version: '3.0.15.0',
     date: '2026-11-20',
     items: [
       'B 站动态支持表情图片、动态配图与评论区展开，显示发布日期和评论条数。',
@@ -672,7 +673,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.14.1',
+    version: '3.0.14.1',
     date: '2026-11-20',
     items: [
       '正文轻量播放器的进度、音量与亮度滑块改为 Asteria Player 风格：细轨道、白色圆形滑块与强调色填充。',
@@ -680,7 +681,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.14.0',
+    version: '3.0.14.0',
     date: '2026-11-20',
     items: [
       '掩星页改为档案式主界面：轨道/掩星视觉、右侧档案读数面板与主标题并列。',
@@ -688,7 +689,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.13.0',
+    version: '3.0.13.0',
     date: '2026-11-20',
     items: [
       '在线数据同步失败时保留上一次可用快照，并在相关页面以黄色「数据已过期」标记。',
@@ -697,7 +698,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.12.1',
+    version: '3.0.12.1',
     date: '2026-11-20',
     items: [
       '全站 hxhej 与沧海水鱼头像更新为各自 B 站空间头像。',
@@ -705,7 +706,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.12.0',
+    version: '3.0.12.0',
     date: '2026-11-20',
     items: [
       'B 站视频详情新增点赞 / 投币 / 收藏 / 分享 / 评论数据与评论快照；最近 24 条有评论的视频可站内查看。',
@@ -714,7 +715,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.11.0',
+    version: '3.0.11.0',
     date: '2026-11-20',
     items: [
       'Modrinth 项目页新增每个数据包的下载量 / 关注量折线图；趋势来自仓库历史快照，随每日同步增长。',
@@ -723,7 +724,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.10.1',
+    version: '3.0.10.1',
     date: '2026-11-20',
     items: [
       '外部数据同步从每小时改为每天一次：北京时间 03:17 运行，降低 B 站 / MC百科 / GitHub 请求与自动提交频率。',
@@ -731,7 +732,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.10.0',
+    version: '3.0.10.0',
     date: '2026-11-20',
     items: [
       '哔哩哔哩拆分为个人主页、视频、动态、专栏四个页面；个人主页展示粉丝、关注、获赞、视频 / 动态 / 专栏、归档播放与直播状态，数据由每天 B 站快照更新。',
@@ -740,7 +741,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.9.7',
+    version: '3.0.9.7',
     date: '2026-11-20',
     items: [
       '第一篇专栏替换为沧海水鱼 2026-11-08 的 B 站动态原文「关于更新&直播（26/11/8 更新版）」。',
@@ -748,7 +749,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.9.6',
+    version: '3.0.9.6',
     date: '2026-11-19',
     items: [
       '移除关于页、首页和侧栏中没有数据依据的“在线”状态与绿色在线点。',
@@ -756,7 +757,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.9.5',
+    version: '3.0.9.5',
     date: '2026-11-19',
     items: [
       '科学计算器移除所有 CASIO 品牌、型号与系列名称，改为本站自己的科学计算器界面。',
@@ -765,7 +766,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.9.4',
+    version: '3.0.9.4',
     date: '2026-11-19',
     items: [
       '掩星档案终端去掉 Windows 标题栏、路径与窗口按钮，改成站内设计的圆角终端面板。',
@@ -773,7 +774,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.9.3',
+    version: '3.0.9.3',
     date: '2026-11-19',
     items: [
       '查看大图改为 2.0 风格布局：顶部悬浮标题、右侧竖排工具、窄高翻页按钮、底部胶片条。',
@@ -781,14 +782,14 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.9.2',
+    version: '3.0.9.2',
     date: '2026-11-19',
     items: [
       '重做影像归档的年份 / 排序下拉菜单：站内 Fluent 面板、选中态、计数、键盘导航与点击外部关闭。',
     ],
   },
   {
-    version: '3.9.1',
+    version: '3.0.9.1',
     date: '2026-11-19',
     items: [
       '哔哩哔哩影像页支持滚动自动加载：加载更多按钮出现后继续下滑，自动载入下一批 12 条。',
@@ -796,7 +797,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.9.0',
+    version: '3.0.9.0',
     date: '2026-11-19',
     items: [
       '更好的合成配方、更好附魔、更好的生物掉落页面底部展示 MC百科条目短评。',
@@ -805,7 +806,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.8.0',
+    version: '3.0.8.0',
     date: '2026-11-19',
     items: [
       '留言板改为静态摘录 + GitHub「留言板」Issue 双驱动，实时显示 Issue 评论。',
@@ -813,7 +814,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.7.0',
+    version: '3.0.7.0',
     date: '2026-11-19',
     items: [
       '新增侧边栏「专栏」板块、专栏索引与文章详情页。',
@@ -822,7 +823,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.6.0',
+    version: '3.0.6.0',
     date: '2026-11-19',
     items: [
       '新增 /user/hxhej/ 与 /user/canghaishuiyu/ 用户页，兼容 2.0 的 /user/滄海水魚/ 地址。',
@@ -831,7 +832,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.5.1',
+    version: '3.0.5.1',
     date: '2026-11-18',
     items: [
       '更好的合成配方 / 魔法染料项目页新增 B 站视频，正文内即可播放。',
@@ -839,7 +840,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.5.0',
+    version: '3.0.5.0',
     date: '2026-11-18',
     items: [
       '新增正文内嵌音乐 / 视频播放器：音乐支持封面、单行滚动歌词、进度、音量；视频支持全屏、字幕、音量、亮度。',
@@ -849,7 +850,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.4.1',
+    version: '3.0.4.1',
     date: '2026-11-18',
     items: [
       '正文图片查看器新增定位原文、下载当前图片、桌面缩放按钮与百分比输入、移动端双指缩放。',
@@ -857,7 +858,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.4.0',
+    version: '3.0.4.0',
     date: '2026-11-18',
     items: [
       '外部数据改为每天 GitHub Actions 同步，仓库内保存 Modrinth / MC百科 / B站 / GitHub 快照，关于页显示最近获取时间。',
@@ -869,7 +870,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.3.0',
+    version: '3.0.3.0',
     date: '2026-11-17',
     items: [
       '新增 Asteria Player / 来福 Simulation Wiki 子站、GitHub 项目页与「掩星」世界观页。',
@@ -884,7 +885,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.2.0',
+    version: '3.0.2.0',
     date: '2026-11-17',
     items: [
       '新增 6 个数据包详情页与 Modrinth 项目索引。',
@@ -894,7 +895,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.1.0',
+    version: '3.0.1.0',
     date: '2026-11-17',
     items: [
       '新增 GitHub 评论区：用公开 Issue 展示头像、正文、标签、reactions 与回复。',
@@ -904,7 +905,7 @@ const CHANGELOG = [
     ],
   },
   {
-    version: '3.0.0',
+    version: '3.0.0.0',
     date: '2026-11-17',
     items: [
       '从 0 重写为 React + Vite + TypeScript 多入口站点。',
@@ -1071,7 +1072,7 @@ export default function AboutPage() {
               </div>
             </dl>
             <p className="settings-hint">
-              版本号遵循语义化版本：3.0.0 表示一次完整重写；后续修补递增 patch，功能新增递增 minor。
+              版本号采用 3.0.xx.x 四段式：第二位用于大更新版本号，第三位为功能更新序号，最后一位为修复序号。
               每次构建都会把版本、提交与构建时间注入页面。
             </p>
           </Reveal>
