@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-27T22:58:47.600Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-29T02:30:44.295Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 250,
+  "covered": 300,
   "total": 402,
   "cycle": 4,
-  "updatedAt": "2026-12-27T22:58:47.559Z"
+  "updatedAt": "2026-12-29T02:30:44.250Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -5942,7 +5942,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "260769332528",
       "author": "奇异搞笑裂口尸",
-      "avatar": "https://i1.hdslb.com/bfs/face/9d13b8f142328d12416a7facd7cd85751e4add4e.jpg",
+      "avatar": "https://i1.hdslb.com/bfs/face/be49c601adcd03622e48395c576865d48eddefb4.jpg",
       "text": "九号是真命大，没被嘎吱怪敲死💀（不愧是大结局摔不死的男人）",
       "likes": 51,
       "replyCount": 0,
@@ -7246,7 +7246,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "257070293297",
       "author": "我是芒果0v0",
-      "avatar": "https://i0.hdslb.com/bfs/face/3e4f6242bb3fe63821adacdbf50b2c41a45e5cb6.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/32e9b4773db5152f720da73e5a9374c1e9aa4163.jpg",
       "text": "1树上有发光浆果\n2吃牛排不加饱食度\n3绿色青蛙 不同群系青蛙颜色不一样\n4女巫不打人\n5木船名字樱花船\n6白天睡觉\n7沼泽为什么有美西园？\n8猫皮肤错误\n9女巫掠夺者声音@\n10女巫小屋有楼梯[doge]",
       "likes": 8,
       "replyCount": 0,
@@ -7322,7 +7322,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "256593679553",
       "author": "野生xy-t",
-      "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/da565ecab75e9a88b7b3e094c00e95700e16053d.jpg",
       "text": "6分[笑哭]海豚那个真不是给人看的",
       "likes": 11,
       "replyCount": 4,
@@ -7349,7 +7349,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "256667478833",
           "author": "野生xy-t",
-          "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/da565ecab75e9a88b7b3e094c00e95700e16053d.jpg",
           "text": "回复 @日月星辰WXY :一开始还以为那是蓝天[笑哭]",
           "likes": 1,
           "date": "2025-03-10T11:51:30.000Z",
@@ -7381,7 +7381,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "257021194321",
           "author": "野生xy-t",
-          "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/da565ecab75e9a88b7b3e094c00e95700e16053d.jpg",
           "text": "回复 @mc_石英 :mc里直立的黄色生物只有烈焰人好像",
           "likes": 0,
           "date": "2025-03-15T03:03:27.000Z",
@@ -8090,7 +8090,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "256028563969",
           "author": "红豆今天吃鸭梨",
-          "avatar": "https://i1.hdslb.com/bfs/face/6f2eedb8199728bae4919126466a1e0b13359579.jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/5c9291d943eb0a0db38228906f697aa443900f10.jpg",
           "text": "文艺复兴",
           "likes": 1,
           "date": "2025-03-02T10:00:08.000Z",
@@ -8620,7 +8620,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     },
     {
       "id": "256776228512",
-      "author": "抛尸与终局之人",
+      "author": "抛尸教教主",
       "avatar": "https://i1.hdslb.com/bfs/face/982ec59945fbb5dcef6e8a9d13a4a519bd61bc07.jpg",
       "text": "猪灵真的勇，凋灵都敢打（然后被两喷秒了[蔚蓝档案表情包_做错了]）",
       "likes": 38,
@@ -8780,7 +8780,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     },
     {
       "id": "256729480128",
-      "author": "抛尸与终局之人",
+      "author": "抛尸教教主",
       "avatar": "https://i1.hdslb.com/bfs/face/982ec59945fbb5dcef6e8a9d13a4a519bd61bc07.jpg",
       "text": "[蔚蓝档案表情包_做错了]",
       "likes": 1,
@@ -8954,7 +8954,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "255407009088",
           "author": "野生xy-t",
-          "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/da565ecab75e9a88b7b3e094c00e95700e16053d.jpg",
           "text": "回复 @mc_石英 :这不对的基本都是云了",
           "likes": 1,
           "date": "2025-02-14T16:54:02.000Z",
@@ -9032,7 +9032,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "254751281153",
           "author": "野生xy-t",
-          "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/da565ecab75e9a88b7b3e094c00e95700e16053d.jpg",
           "text": "回复 @mc_石英 :都玩电脑了还不开声音[笑哭]",
           "likes": 0,
           "date": "2025-02-15T05:57:15.000Z",
@@ -9048,7 +9048,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "254751305745",
           "author": "野生xy-t",
-          "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/da565ecab75e9a88b7b3e094c00e95700e16053d.jpg",
           "text": "回复 @粽子game :所以我加了个基本[吃瓜]",
           "likes": 0,
           "date": "2025-02-15T05:58:10.000Z",
@@ -9112,7 +9112,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "254771790225",
           "author": "野生xy-t",
-          "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/da565ecab75e9a88b7b3e094c00e95700e16053d.jpg",
           "text": "回复 @粽子game :所以官方给这个音效排在困难[doge]不过养老型玩家这些还是都知道的",
           "likes": 1,
           "date": "2025-02-15T10:18:24.000Z",
@@ -9174,7 +9174,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "254796453361",
           "author": "野生xy-t",
-          "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/da565ecab75e9a88b7b3e094c00e95700e16053d.jpg",
           "text": "回复 @白明Yourself :到时候给你个三连[doge]",
           "likes": 1,
           "date": "2025-02-15T14:42:42.000Z",
@@ -9206,7 +9206,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "255342430769",
           "author": "野生xy-t",
-          "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/da565ecab75e9a88b7b3e094c00e95700e16053d.jpg",
           "text": "回复 @白明Yourself :刚刚去试了一下，确实是只能解中毒[笑哭]我的错",
           "likes": 1,
           "date": "2025-02-22T04:38:34.000Z",
@@ -10763,7 +10763,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         },
         {
           "id": "253376796449",
-          "author": "Chandler_Duwa",
+          "author": "Chandler_Duval",
           "avatar": "https://i1.hdslb.com/bfs/face/2d9e6a87bac25dad137ffb615326faf092fbb2e6.jpg",
           "text": "哪里冷门",
           "likes": 1,
@@ -10773,7 +10773,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         },
         {
           "id": "253376965281",
-          "author": "Chandler_Duwa",
+          "author": "Chandler_Duval",
           "avatar": "https://i1.hdslb.com/bfs/face/2d9e6a87bac25dad137ffb615326faf092fbb2e6.jpg",
           "text": "还有这是彩蛋[星星眼]不是特性",
           "likes": 10,
@@ -11031,7 +11031,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "253236568337",
           "author": "谢景行A001",
-          "avatar": "https://i0.hdslb.com/bfs/face/79bf498223554282d5b4f0f1571e3a5b37127df8.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/dcda5e187d55312ef079e62b81b2b26b37d0214b.jpg",
           "text": "搭配老版本材质包更好😋😋\n想你了，当时材质粗糙牢床😭😭😭",
           "likes": 1,
           "date": "2025-01-30T01:53:20.000Z",
@@ -11307,7 +11307,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "253228550737",
           "author": "结霜寒螈Koolasuchus",
-          "avatar": "https://i0.hdslb.com/bfs/face/b1b14e258be53ef1aa4adebab3245bfee6921c87.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/55dbe69e47dab82195e00cc23e2e199900de3bcd.jpg",
           "text": "陶罐，花岗岩，侦测器，强化玻璃",
           "likes": 7,
           "date": "2025-01-29T21:24:03.000Z",
@@ -11359,7 +11359,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "254074971201",
           "author": "结霜寒螈Koolasuchus",
-          "avatar": "https://i0.hdslb.com/bfs/face/b1b14e258be53ef1aa4adebab3245bfee6921c87.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/55dbe69e47dab82195e00cc23e2e199900de3bcd.jpg",
           "text": "回复 @舞_天蝎 :强化玻璃，基岩版和教育版的玩意",
           "likes": 1,
           "date": "2025-02-08T04:18:21.000Z",
@@ -11514,7 +11514,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "254810414465",
           "author": "野生xy-t",
-          "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/da565ecab75e9a88b7b3e094c00e95700e16053d.jpg",
           "text": "所以那个望远镜和弩怎么整[笑哭]",
           "likes": 0,
           "date": "2025-02-15T17:32:14.000Z",
@@ -12045,7 +12045,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "252047905777",
           "author": "野生xy-t",
-          "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/da565ecab75e9a88b7b3e094c00e95700e16053d.jpg",
           "text": "典中典懒狗微软[吃瓜]",
           "likes": 3,
           "date": "2025-01-17T08:32:30.000Z",
@@ -12619,7 +12619,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "251557839137",
           "author": "黑白无常生的黑白球",
-          "avatar": "https://i2.hdslb.com/bfs/face/1abf4150e7d0601d0b255750e983efe2d0e00ebd.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/491e5320ea70f45d57e0ad11ea2d5560a6a2852a.jpg",
           "text": "12.沙漠神殿门口的门",
           "likes": 1,
           "date": "2025-01-11T12:52:49.000Z",
