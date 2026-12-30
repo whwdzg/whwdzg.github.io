@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-29T02:30:44.295Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-30T00:42:58.577Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 300,
+  "covered": 350,
   "total": 402,
   "cycle": 4,
-  "updatedAt": "2026-12-29T02:30:44.250Z"
+  "updatedAt": "2026-12-30T00:42:58.520Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -848,7 +848,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "244877461969",
           "author": "黑康Hk",
-          "avatar": "https://i1.hdslb.com/bfs/face/eb1d71a0ab27994b9724c0abf19e4dc98b136038.jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/c0234d7435cb70c49c0d68ef27d09376e3f13003.jpg",
           "text": "好图[doge]拿了",
           "likes": 7,
           "date": "2024-10-20T23:58:18.000Z",
@@ -948,7 +948,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "244885183505",
           "author": "黑康Hk",
-          "avatar": "https://i1.hdslb.com/bfs/face/eb1d71a0ab27994b9724c0abf19e4dc98b136038.jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/c0234d7435cb70c49c0d68ef27d09376e3f13003.jpg",
           "text": "回复 @天枝叶 :长按后就有保存图片的按钮",
           "likes": 0,
           "date": "2024-10-21T02:56:36.000Z",
@@ -13750,7 +13750,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "250941752848",
           "author": "野生xy-t",
-          "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/da565ecab75e9a88b7b3e094c00e95700e16053d.jpg",
           "text": "回复 @爬行者末影 :我c你多打的那个捺我看成头发了",
           "likes": 4,
           "date": "2024-12-29T04:33:44.000Z",
@@ -13805,7 +13805,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "250941880144",
           "author": "野生xy-t",
-          "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/da565ecab75e9a88b7b3e094c00e95700e16053d.jpg",
           "text": "宣传组≠制作组[doge]",
           "likes": 37,
           "date": "2024-12-29T04:34:23.000Z",
@@ -13991,7 +13991,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "251417892017",
           "author": "-已知路人甲-",
-          "avatar": "https://i0.hdslb.com/bfs/face/bf26870088e679c5e02e6776cbd192e68e22010f.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/ea59da45a3ffb665e59ae8e809114c20a8e01d15.jpg",
           "text": "我也没有",
           "likes": 1,
           "date": "2025-01-09T23:40:39.000Z",
@@ -14102,7 +14102,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "248614243600",
       "author": "谁知道呢-owo",
-      "avatar": "https://i0.hdslb.com/bfs/face/b0407ab27adc302779f37766a4b84bdd06392428.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/ee0c8b2db0ed2d7c01155c67fb8bbb534f9170ec.webp",
       "text": "都是重力方块，刷沙机能不能刷龙蛋呢[吃瓜]",
       "likes": 7,
       "replyCount": 4,
@@ -14956,7 +14956,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "247648064017",
           "author": "结霜寒螈Koolasuchus",
-          "avatar": "https://i0.hdslb.com/bfs/face/b1b14e258be53ef1aa4adebab3245bfee6921c87.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/55dbe69e47dab82195e00cc23e2e199900de3bcd.jpg",
           "text": "极限模式的难度锁死在困难，是可以毒死的",
           "likes": 2,
           "date": "2024-11-24T23:20:24.000Z",
@@ -16272,7 +16272,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "245241476209",
           "author": "野生xy-t",
-          "avatar": "https://i0.hdslb.com/bfs/face/071ea41e450ca4dd062fb67eaee099029c6ee27b.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/da565ecab75e9a88b7b3e094c00e95700e16053d.jpg",
           "text": "回复 @哦_又活了一天 :迷之炖菜确实挺迷的[笑哭]",
           "likes": 3,
           "date": "2024-10-26T01:48:15.000Z",
@@ -17050,7 +17050,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "244708464241",
           "author": "结霜寒螈Koolasuchus",
-          "avatar": "https://i0.hdslb.com/bfs/face/b1b14e258be53ef1aa4adebab3245bfee6921c87.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/55dbe69e47dab82195e00cc23e2e199900de3bcd.jpg",
           "text": "回复 @Kai_BrickStudio :Java版要塞有铁门的",
           "likes": 1,
           "date": "2024-10-18T19:16:56.000Z",
@@ -17086,7 +17086,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "244956098848",
           "author": "世外贪刀",
-          "avatar": "https://i1.hdslb.com/bfs/face/de7c2e6d0451aaf32842687edc28bb507265c1ce.jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/347031846425b64c0d421e634e3e796c8ee5d440.jpg",
           "text": "放末影之眼的方式有问题，都是从内往外放，从外往内放的，激活不了",
           "likes": 0,
           "date": "2024-10-19T05:31:11.000Z",
@@ -17229,7 +17229,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "244875781297",
           "author": "结霜寒螈Koolasuchus",
-          "avatar": "https://i0.hdslb.com/bfs/face/b1b14e258be53ef1aa4adebab3245bfee6921c87.jpg",
+          "avatar": "https://i0.hdslb.com/bfs/face/55dbe69e47dab82195e00cc23e2e199900de3bcd.jpg",
           "text": "回复 @柠檬特调鸡尾酒 :那个木门有问题吗？[思考]Java版的要塞也会生成木门",
           "likes": 0,
           "date": "2024-10-20T22:36:39.000Z",

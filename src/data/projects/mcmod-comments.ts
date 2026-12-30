@@ -26,7 +26,7 @@ export interface McmodComment {
 
 export type McmodComments = Record<string, McmodComment[]>;
 
-export const MCMOD_COMMENTS_SYNCED_AT = "2026-12-29T02:23:54.579Z";
+export const MCMOD_COMMENTS_SYNCED_AT = "2026-12-30T00:36:51.252Z";
 
 export const MCMOD_COMMENTS: McmodComments = {
   "better-crafting-recipes": [
