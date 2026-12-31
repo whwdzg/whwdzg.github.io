@@ -26,7 +26,7 @@ export interface McmodComment {
 
 export type McmodComments = Record<string, McmodComment[]>;
 
-export const MCMOD_COMMENTS_SYNCED_AT = "2026-12-30T00:36:51.252Z";
+export const MCMOD_COMMENTS_SYNCED_AT = "2026-12-31T00:28:02.690Z";
 
 export const MCMOD_COMMENTS: McmodComments = {
   "better-crafting-recipes": [
@@ -192,7 +192,7 @@ export const MCMOD_COMMENTS: McmodComments = {
           "avatar": "https://www.mcmod.cn/static/public/images/identicons/68.jpg",
           "replyTo": "whwdzg",
           "date": "2026-01-04 18:47:09",
-          "relative": "11月前",
+          "relative": "12月前",
           "likes": 0,
           "text": "模组作者，你还记得这个bug吗"
         },
@@ -415,7 +415,7 @@ export const MCMOD_COMMENTS: McmodComments = {
       "avatar": "https://i.mcmod.cn/user/avatar/27/276896/276896_1674991907_dGkj.png@60x60.jpg",
       "floor": "1楼",
       "date": "2024-12-30 00:25:31",
-      "relative": "1年前",
+      "relative": "2年前",
       "channel": 2,
       "replyCount": 0,
       "likes": 0,
@@ -430,7 +430,7 @@ export const MCMOD_COMMENTS: McmodComments = {
       "avatar": "https://i.mcmod.cn/user/avatar/21/216083/216083_1735461919_nOaW.png@60x60.jpg",
       "floor": "1楼",
       "date": "2026-12-06 14:32:12",
-      "relative": "22天前",
+      "relative": "24天前",
       "channel": 1,
       "replyCount": 0,
       "likes": 0,
@@ -520,7 +520,7 @@ export const MCMOD_COMMENTS: McmodComments = {
       "channel": 1,
       "replyCount": 1,
       "likes": 1,
-      "text": "纠错纠错\n“最新版本的Minecraft中，Mojang为了所谓保护生物，很多生物都没有对应的凋落物，而这个数据包/模组就是为了解决这个问题的！”https://modrinth.com/datapack/better-mob-drop\n“掉落物”写成了“调落物”\n$(\"#link_iDVjRXLTkvmXguvZ\").webuiPopover({title:\"这是一个站外链接\",content:\"此链接会跳转到:\nhttps://modrinth.com/datapack/better-mob-drop\n\n前往链接不要再提示我\n\",trigger:\"click\",closeable:true,delay:0});",
+      "text": "纠错纠错\n“最新版本的Minecraft中，Mojang为了所谓保护生物，很多生物都没有对应的凋落物，而这个数据包/模组就是为了解决这个问题的！”https://modrinth.com/datapack/better-mob-drop\n“掉落物”写成了“调落物”\n$(\"#link_DUCSORuUFUpbjTpx\").webuiPopover({title:\"这是一个站外链接\",content:\"此链接会跳转到:\nhttps://modrinth.com/datapack/better-mob-drop\n\n前往链接不要再提示我\n\",trigger:\"click\",closeable:true,delay:0});",
       "replies": [
         {
           "id": "1901857",
@@ -639,7 +639,7 @@ export const MCMOD_COMMENTS: McmodComments = {
           "avatar": "https://www.mcmod.cn/static/public/images/identicons/48.jpg",
           "replyTo": "",
           "date": "2026-04-03 11:39:59",
-          "relative": "8月前",
+          "relative": "9月前",
           "likes": 0,
           "text": "但是猪灵蛮兵是有限的，除非加mod让它可以原地刷新"
         }

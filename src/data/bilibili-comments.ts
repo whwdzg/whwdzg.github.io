@@ -43,13 +43,13 @@ export interface BilibiliCommentProgress {
   updatedAt: string;
 }
 
-export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-30T00:42:58.577Z";
+export const BILIBILI_COMMENTS_SYNCED_AT = "2026-12-31T00:33:36.447Z";
 
 export const BILIBILI_COMMENT_PROGRESS: BilibiliCommentProgress = {
-  "covered": 350,
+  "covered": 400,
   "total": 402,
   "cycle": 4,
-  "updatedAt": "2026-12-30T00:42:58.520Z"
+  "updatedAt": "2026-12-31T00:33:36.408Z"
 };
 
 export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
@@ -18300,7 +18300,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         },
         {
           "id": "245410180000",
-          "author": "魅惑古乐_1322",
+          "author": "魅惑古乐",
           "avatar": "https://i1.hdslb.com/bfs/face/a6df609c1a1b25a22b8b53c6215ecf70eb35dd4a.jpg",
           "text": "( °︗。)",
           "likes": 0,
@@ -18888,7 +18888,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "242373436257",
       "author": "茉莉事车迷",
-      "avatar": "https://i2.hdslb.com/bfs/face/e654e26e3f6def084fdf52779bfe37856710573b.jpg",
+      "avatar": "https://i2.hdslb.com/bfs/face/ea5d0264d69e1acc6ff81daf26c26db61ba72478.jpg",
       "text": "1，牛是羊叫\n2，铁匠铺有切石机\n3，铁匠铺箱子\n4，村民叫\n5，房子地毯\n6，这个房子结构不会生成工作台\n7，船的合成配方\n8，船的声音\n9，铁匠铺的水\n10，进去的房子的对面的房子门旁边的火把摆放的位置不对[呲牙]",
       "likes": 226,
       "replyCount": 9,
@@ -18951,7 +18951,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "242460051905",
           "author": "茉莉事车迷",
-          "avatar": "https://i2.hdslb.com/bfs/face/e654e26e3f6def084fdf52779bfe37856710573b.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/ea5d0264d69e1acc6ff81daf26c26db61ba72478.jpg",
           "text": "回复 @zomber01 :变成苔藓了",
           "likes": 0,
           "date": "2024-09-18T12:36:06.000Z",
@@ -19192,7 +19192,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "242482217569",
       "author": "结霜寒螈Koolasuchus",
-      "avatar": "https://i0.hdslb.com/bfs/face/b1b14e258be53ef1aa4adebab3245bfee6921c87.jpg",
+      "avatar": "https://i0.hdslb.com/bfs/face/55dbe69e47dab82195e00cc23e2e199900de3bcd.jpg",
       "text": "1牛是羊叫\n2牲畜圈没有栅栏门\n3铁匠铺的岩浆没了，取而代之的是水\n4砂轮被切石机替换\n5铁匠铺的箱子物品错误\n6绿色地毯被苔藓替换\n7农民职业的村民不工作\n8村民发出了卫道士的声音\n9该房屋出现了本来不会出现的工作台\n10用铁，按照矿车的配方做出了船\n11船的声音错误",
       "likes": 101,
       "replyCount": 3,
@@ -21580,8 +21580,8 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     },
     {
       "id": "237902786656",
-      "author": "prayingMUSE",
-      "avatar": "https://i0.hdslb.com/bfs/face/f46b7fa7780635ee4803c8836889887aa24e84b5.jpg",
+      "author": "NYA-v-MUSE",
+      "avatar": "https://i0.hdslb.com/bfs/face/fd7dc683d2e907ed260f9ebeba09161cbcc7d469.jpg",
       "text": "当菜的发慌的你国际基岩版试图完成锤子的某个成就时[笑哭]",
       "likes": 29,
       "replyCount": 1,
@@ -22233,7 +22233,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "238271761952",
           "author": "chocolatoR",
-          "avatar": "https://i2.hdslb.com/bfs/face/ad4af7115019b5c1b1a388194f2a334c38ed7eba.jpg",
+          "avatar": "https://i2.hdslb.com/bfs/face/e11c9d45403174325d7917f9d9b8a119dedf1349.jpg",
           "text": "回复 @折纸飞机设计局 :凋灵玫瑰是凋零炸死其他生物时获得",
           "likes": 1,
           "date": "2024-08-17T01:34:52.000Z",
@@ -22803,7 +22803,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
     {
       "id": "236518949632",
       "author": "我是MEYKO-RBG",
-      "avatar": "https://i1.hdslb.com/bfs/face/c8432764d7ab77364ff0ed75a7977d4ca753615b.jpg",
+      "avatar": "https://i1.hdslb.com/bfs/face/4c999bfd155520ec3e62b9f1769fefac0fa3f0eb.jpg",
       "text": "太真实了，试炼之地的怪物简直就是成堆的",
       "likes": 16,
       "replyCount": 1,
@@ -23357,7 +23357,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "236032948736",
           "author": "世界Sekai_",
-          "avatar": "https://i1.hdslb.com/bfs/face/f2f4b7811e510b8a6eafb5ff4fd223bae0e4be9b.jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/b507065d63c270439e530ead007c0e8644db7cb3.jpg",
           "text": "虽然我也比较喜欢整理和规整，但是流浪栓绳是必杀的",
           "likes": 16,
           "date": "2024-08-06T06:15:44.000Z",
@@ -23638,7 +23638,7 @@ export const BILIBILI_VIDEO_COMMENTS: Record<string, BilibiliComment[]> = {
         {
           "id": "238280150352",
           "author": "赤诚Cnj",
-          "avatar": "https://i1.hdslb.com/bfs/face/1efab754309ff341ce9de68c0813f64802268024.jpg",
+          "avatar": "https://i1.hdslb.com/bfs/face/055d709bc5ebee27d2e651c005e114a4da3f31ea.jpg",
           "text": "回复 @天堂の勇士Offical :无所谓,AMS carpet自会解决[doge]",
           "likes": 1,
           "date": "2024-08-17T02:27:28.000Z",
