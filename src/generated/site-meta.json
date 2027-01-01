@@ -1,14 +1,14 @@
 {
   "name": "whwdzg-site",
-  "version": "3.0.54.1",
-  "description": "沧海水鱼内容站点 3.0.54.1 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
+  "version": "3.0.54.2",
+  "description": "沧海水鱼内容站点 3.0.54.2 —— 数据包、影像归档、GitHub 评论区、子站与站内工具",
   "license": "GPL-3.0-or-later",
   "repoUrl": "https://github.com/whwdzg/whwdzg.github.io",
   "branch": "main",
-  "commit": "9d0e320de440f28ae24109a22aa715488f83a8d2",
-  "commitShort": "9d0e320",
-  "commitTime": "2026-12-27T23:15:14+08:00",
-  "buildTime": "2026-12-28T14:39:43.965Z",
+  "commit": "f334d87f9ec10c5b8440787fc78ea1650d3fe33d",
+  "commitShort": "f334d87",
+  "commitTime": "2027-01-01T00:38:40Z",
+  "buildTime": "2027-01-01T15:46:20.918Z",
   "versionSource": "package.json",
   "dependencies": {
     "react": "19.1.1",
@@ -22,7 +22,7 @@
     "playable": 419,
     "live": 10,
     "collections": 6,
-    "dynamics": 228,
+    "dynamics": 238,
     "yearStart": "2021",
     "yearEnd": "2026",
     "latestVideos": [
@@ -72,44 +72,116 @@
   },
   "commits": [
     {
-      "hash": "9d0e320de440f28ae24109a22aa715488f83a8d2",
-      "short": "9d0e320d",
+      "hash": "f334d87f9ec10c5b8440787fc78ea1650d3fe33d",
+      "short": "f334d87f",
+      "time": "2027-01-01T00:38:40Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/f334d87f9ec10c5b8440787fc78ea1650d3fe33d"
+    },
+    {
+      "hash": "0eda80958fd4fcd736d01f01c1d101df3da7a82d",
+      "short": "0eda8095",
+      "time": "2026-12-31T00:33:37Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/0eda80958fd4fcd736d01f01c1d101df3da7a82d"
+    },
+    {
+      "hash": "97a04b773f926a9223c520086342865dc6a83414",
+      "short": "97a04b77",
+      "time": "2026-12-30T00:42:59Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/97a04b773f926a9223c520086342865dc6a83414"
+    },
+    {
+      "hash": "230fa2797fb8ba2e5c47818ff089bc639863c45d",
+      "short": "230fa279",
+      "time": "2026-12-29T02:30:45Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/230fa2797fb8ba2e5c47818ff089bc639863c45d"
+    },
+    {
+      "hash": "7ad161d8a0c1533642c1bc1fc26f50a7fc1abffe",
+      "short": "7ad161d8",
+      "time": "2026-12-28T22:41:36+08:00",
+      "author": "Alex Yang",
+      "subject": "chore: adopt 3.0.xx.x version number scheme",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/7ad161d8a0c1533642c1bc1fc26f50a7fc1abffe"
+    },
+    {
+      "hash": "c6603b35ee3eed82bc613c8cc02ad5077ff1bbf1",
+      "short": "c6603b35",
+      "time": "2026-12-28T11:34:20Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync Bilibili collections",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/c6603b35ee3eed82bc613c8cc02ad5077ff1bbf1"
+    },
+    {
+      "hash": "9b5ed88d65ee68429ccd03c7a83da770c20f41e8",
+      "short": "9b5ed88d",
+      "time": "2026-12-27T22:58:48Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/9b5ed88d65ee68429ccd03c7a83da770c20f41e8"
+    },
+    {
+      "hash": "55a303dba50c862805e9131b327672ea3262a850",
+      "short": "55a303db",
       "time": "2026-12-27T23:15:14+08:00",
       "author": "Alex Yang",
       "subject": "feat: add default-off article filter to Bilibili dynamics",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/9d0e320de440f28ae24109a22aa715488f83a8d2"
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/55a303dba50c862805e9131b327672ea3262a850"
     },
     {
-      "hash": "b6dc552c6e76318a595ed6cd8a7a5b717bccb19b",
-      "short": "b6dc552c",
+      "hash": "9b8fd266f7787f8b5e7506e1e46b1cd9530b237c",
+      "short": "9b8fd266",
       "time": "2026-12-27T22:46:39+08:00",
       "author": "Alex Yang",
       "subject": "feat: sync parsed datapack sources with latest Modrinth versions",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/b6dc552c6e76318a595ed6cd8a7a5b717bccb19b"
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/9b8fd266f7787f8b5e7506e1e46b1cd9530b237c"
     },
     {
-      "hash": "5b4d0f61c3dc70f39d146429170a613b75f0721a",
-      "short": "5b4d0f61",
+      "hash": "a3fbc581643409a11c7ee98b77a74737afb41e6e",
+      "short": "a3fbc581",
       "time": "2026-12-27T22:12:55+08:00",
       "author": "Alex Yang",
       "subject": "fix: fill private Bilibili video stats from Edge session",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/5b4d0f61c3dc70f39d146429170a613b75f0721a"
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/a3fbc581643409a11c7ee98b77a74737afb41e6e"
     },
     {
-      "hash": "4474745d11b79b70b4b55c957359299b5ffd40f5",
-      "short": "4474745d",
+      "hash": "13b73104824ee017870a6e21ab1abd23c30a147c",
+      "short": "13b73104",
+      "time": "2026-12-27T14:02:26Z",
+      "author": "github-actions[bot]",
+      "subject": "chore: sync external data snapshots",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/13b73104824ee017870a6e21ab1abd23c30a147c"
+    },
+    {
+      "hash": "cf9a07b44c84d0fc3fd974640d640dbc9ab6b13e",
+      "short": "cf9a07b4",
       "time": "2026-12-27T21:50:48+08:00",
       "author": "Alex Yang",
       "subject": "feat: add official long video collections and prioritize new queue items",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/4474745d11b79b70b4b55c957359299b5ffd40f5"
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/cf9a07b44c84d0fc3fd974640d640dbc9ab6b13e"
     },
     {
-      "hash": "85ff6d412d93789d9977e5e24c592bd1b9a6ab3c",
-      "short": "85ff6d41",
+      "hash": "8aa7749ae77d810914e5baef0ff68816ad5e90c3",
+      "short": "8aa7749a",
+      "time": "2026-12-27T21:50:48+08:00",
+      "author": "Alex Yang",
+      "subject": "feat: add official long video collections and prioritize new queue items",
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/8aa7749ae77d810914e5baef0ff68816ad5e90c3"
+    },
+    {
+      "hash": "e3574fbd19ee6be437bf9f953e8aaabbba30e5a4",
+      "short": "e3574fbd",
       "time": "2026-12-27T21:39:33+08:00",
       "author": "Alex Yang",
       "subject": "feat: append new official videos to Bilibili collections",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/85ff6d412d93789d9977e5e24c592bd1b9a6ab3c"
+      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/e3574fbd19ee6be437bf9f953e8aaabbba30e5a4"
     },
     {
       "hash": "1fb22bf7c2c8b2db16c1b9d909a26d6e940bffb6",
@@ -238,78 +310,6 @@
       "author": "github-actions[bot]",
       "subject": "chore: sync external data snapshots",
       "url": "https://github.com/whwdzg/whwdzg.github.io/commit/110dadec28d7ee4c559e80a68dee328efd4fb9e9"
-    },
-    {
-      "hash": "145267b06025b247e806c353f6b647ed985619a4",
-      "short": "145267b0",
-      "time": "2026-12-24T23:55:56+08:00",
-      "author": "Alex Yang",
-      "subject": "fix: derive AV dynamic comment route from archive id",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/145267b06025b247e806c353f6b647ed985619a4"
-    },
-    {
-      "hash": "eef790fe8965093520bc91e9c0f42f210b7f7424",
-      "short": "eef790fe",
-      "time": "2026-12-24T15:52:29Z",
-      "author": "github-actions[bot]",
-      "subject": "chore: sync external data snapshots",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/eef790fe8965093520bc91e9c0f42f210b7f7424"
-    },
-    {
-      "hash": "0408fed1dc155a7752d3174a84d2605a405311e1",
-      "short": "0408fed1",
-      "time": "2026-12-24T23:44:37+08:00",
-      "author": "Alex Yang",
-      "subject": "fix: fall back to feed stats and basic comment route for AV dynamics",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/0408fed1dc155a7752d3174a84d2605a405311e1"
-    },
-    {
-      "hash": "b48fc8042828357036fd5e637200e4881c9dbc4c",
-      "short": "b48fc804",
-      "time": "2026-12-24T15:36:04Z",
-      "author": "github-actions[bot]",
-      "subject": "chore: sync external data snapshots",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/b48fc8042828357036fd5e637200e4881c9dbc4c"
-    },
-    {
-      "hash": "ccf5ce0bf9fca314f17708457db085722df8a3bd",
-      "short": "ccf5ce0b",
-      "time": "2026-12-24T23:18:22+08:00",
-      "author": "Alex Yang",
-      "subject": "feat: batch refresh 50 Bilibili videos and dynamics",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/ccf5ce0bf9fca314f17708457db085722df8a3bd"
-    },
-    {
-      "hash": "ca89cf4aa47a1102eea427fc2925acc148ad8fe6",
-      "short": "ca89cf4a",
-      "time": "2026-12-23T23:55:11Z",
-      "author": "github-actions[bot]",
-      "subject": "chore: sync external data snapshots",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/ca89cf4aa47a1102eea427fc2925acc148ad8fe6"
-    },
-    {
-      "hash": "e7de43cd70376268f7a9ee5397885252cbb59c9b",
-      "short": "e7de43cd",
-      "time": "2026-12-23T00:00:59Z",
-      "author": "github-actions[bot]",
-      "subject": "chore: sync external data snapshots",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/e7de43cd70376268f7a9ee5397885252cbb59c9b"
-    },
-    {
-      "hash": "f5af08f6ea2451ed9c3ba85ee7fd22085682a6b7",
-      "short": "f5af08f6",
-      "time": "2026-12-22T23:17:06+08:00",
-      "author": "Alex Yang",
-      "subject": "Revert \"Create BingSiteAuth.xml\"",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/f5af08f6ea2451ed9c3ba85ee7fd22085682a6b7"
-    },
-    {
-      "hash": "7bfcc88d6660e8ecd9066403dd5ee71b8815c1e4",
-      "short": "7bfcc88d",
-      "time": "2026-12-22T23:12:06+08:00",
-      "author": "Alex Yang",
-      "subject": "Create BingSiteAuth.xml",
-      "url": "https://github.com/whwdzg/whwdzg.github.io/commit/7bfcc88d6660e8ecd9066403dd5ee71b8815c1e4"
     }
   ]
 }

@@ -362,27 +362,76 @@ async function fetchDynamicComments(commentType, commentOid) {
   return list;
 }
 
-async function fetchFavorites() {
+function favoriteMedia(media, folderId) {
+  const attr = Number(media.attr ?? 0);
+  const title = String(media.title ?? '').trim();
+  const invalid = attr === 1 || attr === 9 || !media.bvid || /^已失效视频$/.test(title);
+  return {
+    id: String(media.id ?? media.bvid ?? ''),
+    title: title || (invalid ? '已失效视频' : ''),
+    cover: String(media.cover ?? '').replace(/^http:/, 'https:'),
+    url: media.bvid ? 'https://www.bilibili.com/video/' + media.bvid : 'https://www.bilibili.com/medialist/detail/ml' + folderId,
+    bvid: String(media.bvid ?? ''),
+    duration: Number(media.duration ?? 0) || null,
+    author: String(media.upper?.name ?? ''),
+    invalid,
+  };
+}
+
+async function fetchFavorites(previousFolders = []) {
   const data = await json('https://api.bilibili.com/x/v3/fav/folder/created/list-all?up_mid=' + MID);
-  const folders = Array.isArray(data?.list) ? data.list : [];
+  if (!Array.isArray(data?.list)) throw new Error('favorite folder list missing');
+  const folders = data.list;
+  const previousById = new Map(previousFolders.map((folder) => [String(folder.id), folder]));
   const result = [];
   for (const folder of folders) {
     let info = null;
     let medias = [];
+    let failed = false;
     try {
-      const mediaData = await json('https://api.bilibili.com/x/v3/fav/resource/list?media_id=' + folder.id + '&pn=1&ps=20&platform=web');
-      info = mediaData?.info ?? null;
-      medias = (mediaData?.medias ?? []).map((media) => ({
-        id: String(media.id ?? ''),
-        title: String(media.title ?? ''),
-        cover: String(media.cover ?? '').replace(/^http:/, 'https:'),
-        url: media.bvid ? 'https://www.bilibili.com/video/' + media.bvid : 'https://www.bilibili.com/medialist/detail/ml' + folder.id,
-        bvid: String(media.bvid ?? ''),
-        duration: Number(media.duration ?? 0) || null,
-        author: String(media.upper?.name ?? ''),
-      })).filter((media) => media.title);
+      const seen = new Set();
+      for (let pn = 1; pn <= 200; pn += 1) {
+        const mediaData = await json('https://api.bilibili.com/x/v3/fav/resource/list?media_id=' + folder.id + '&pn=' + pn + '&ps=20&platform=web');
+        if (pn === 1) info = mediaData?.info ?? null;
+        const page = Array.isArray(mediaData?.medias) ? mediaData.medias : [];
+        for (const raw of page) {
+          const media = favoriteMedia(raw, folder.id);
+          if (!media.id || !media.title) continue;
+          if (seen.has(media.id)) continue;
+          seen.add(media.id);
+          medias.push(media);
+        }
+        if (!page.length || !mediaData?.has_more) break;
+        await sleep(160);
+      }
     } catch (error) {
+      failed = true;
       console.warn('[bilibili-profile] favorite folder ' + folder.id + ' failed: ' + error.message);
+    }
+    const previous = previousById.get(String(folder.id));
+    if (failed && previous) {
+      result.push(previous);
+      continue;
+    }
+    if (failed) {
+      result.push({
+        id: String(folder.id),
+        fid: String(folder.fid ?? ''),
+        title: String(folder.title ?? ''),
+        intro: String(folder.intro ?? ''),
+        count: Number(folder.media_count ?? 0),
+        cover: '',
+        url: 'https://www.bilibili.com/medialist/detail/ml' + folder.id,
+        medias: [],
+      });
+      continue;
+    }
+    // 已失效条目（attr 1/9）继续保留；如果 B 站以后不再返回它们，
+    // 也不能因为一次成功同步就把旧快照里的失效记录删掉。
+    const seenIds = new Set(medias.map((media) => media.id));
+    for (const old of previous?.medias ?? []) {
+      if (!old.id || seenIds.has(old.id)) continue;
+      if (old.invalid || /^已失效视频$/.test(old.title ?? '')) medias.push({ ...old, invalid: true });
     }
     result.push({
       id: String(folder.id),
@@ -390,7 +439,7 @@ async function fetchFavorites() {
       title: String(folder.title ?? ''),
       intro: String(folder.intro ?? ''),
       count: Number(folder.media_count ?? 0),
-      cover: String(info?.cover ?? medias[0]?.cover ?? '').replace(/^http:/, 'https:'),
+      cover: String(info?.cover ?? medias[0]?.cover ?? previous?.cover ?? '').replace(/^http:/, 'https:'),
       url: 'https://www.bilibili.com/medialist/detail/ml' + folder.id,
       medias,
     });
@@ -404,6 +453,7 @@ async function fetchBangumi(type = 1) {
   let total = 0;
   for (let pn = 1; pn <= 10; pn += 1) {
     const data = await json('https://api.bilibili.com/x/space/bangumi/follow/list?type=' + type + '&follow_status=0&pn=' + pn + '&ps=30&vmid=' + MID);
+    if (!Array.isArray(data?.list)) throw new Error('bangumi list missing');
     const list = Array.isArray(data?.list) ? data.list : [];
     total = Number(data?.total ?? total);
     for (const item of list) {
@@ -425,6 +475,7 @@ async function fetchBangumi(type = 1) {
     if (!list.length || all.length >= total) break;
     await sleep(120);
   }
+  if (total > 0 && all.length < total) throw new Error('bangumi list incomplete: ' + all.length + '/' + total);
   return all;
 }
 
@@ -460,7 +511,7 @@ const article = await json('https://api.bilibili.com/x/space/article?mid=' + MID
 let favorites = [];
 let bangumi = [];
 let drama = [];
-try { favorites = await fetchFavorites(); } catch (error) { console.warn('[bilibili-profile] favorites failed: ' + error.message); favorites = previousArray('BILIBILI_FAVORITES'); }
+try { favorites = await fetchFavorites(previousArray('BILIBILI_FAVORITES')); } catch (error) { console.warn('[bilibili-profile] favorites failed: ' + error.message); favorites = previousArray('BILIBILI_FAVORITES'); }
 try { bangumi = await fetchBangumi(1); } catch (error) { console.warn('[bilibili-profile] bangumi failed: ' + error.message); bangumi = previousArray('BILIBILI_BANGUMI'); }
 try { drama = await fetchBangumi(2); } catch (error) { console.warn('[bilibili-profile] drama failed: ' + error.message); drama = previousArray('BILIBILI_DRAMA'); }
 const animeMovies = drama.filter((item) => ANIME_MOVIE_WHITELIST.has(Number(item.seasonId))).map((item) => ({ ...item, type: '动漫电影' }));
@@ -964,6 +1015,7 @@ export interface BilibiliFavoriteMedia {
   bvid: string;
   duration: number | null;
   author: string;
+  invalid: boolean;
 }
 
 export interface BilibiliFavoriteFolder {
