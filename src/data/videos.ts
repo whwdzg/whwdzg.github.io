@@ -11405,10 +11405,10 @@ export const videos: Video[] = [
     "label": "在哔哩哔哩观看",
     "disabled": false,
     "durationSeconds": 673,
-    "views": 1081,
+    "views": 1082,
     "aid": 407172183,
     "stats": {
-      "view": 1081,
+      "view": 1082,
       "danmaku": 0,
       "reply": 1,
       "favorite": 1,

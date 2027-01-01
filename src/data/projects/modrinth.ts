@@ -52,10 +52,10 @@ export interface ModrinthProjectSnapshot {
   modrinthUrl: string;
 }
 
-export const MODRINTH_SYNCED_AT = "2026-12-31T00:27:46.509Z";
+export const MODRINTH_SYNCED_AT = "2027-01-01T00:31:27.802Z";
 
 export const MODRINTH_TOTALS = {
-  "downloads": 190073,
+  "downloads": 190354,
   "followers": 113
 } as const;
 
@@ -67,7 +67,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
     "icon": "/media/projects/better-crafting-recipes.webp",
     "title": "Better Crafting Recipes ( whwdzg's Recipe)",
     "description": "Formerly named whwdzg's Recipe\nAdd some recipes to Minecraft",
-    "downloads": 13401,
+    "downloads": 13415,
     "followers": 5,
     "latestVersion": "1.9.3.6",
     "latestVersionName": "1.9.3.6",
@@ -243,7 +243,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 增加石质工具新增石矛合成\n- 增加各类铜块（铜块、切制铜块、錾制铜块）（4种氧化阶段）分解为铜锭\n- 鞍合成配方对齐原版\n- 适配 1.13 ~ 26.3",
-        "downloads": 251,
+        "downloads": 255,
         "files": [
           {
             "versionId": "RY3UZWH3",
@@ -308,7 +308,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 增加石质工具新增石矛合成\n- 增加各类铜块（铜块、切制铜块、錾制铜块）（4种氧化阶段）分解为铜锭\n- 鞍合成配方对齐原版\n- 适配 1.13 ~ 26.3",
-        "downloads": 77,
+        "downloads": 79,
         "files": [
           {
             "versionId": "NWDynINy",
@@ -501,7 +501,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 增加石质工具新增石矛合成\n- 增加各类铜块（铜块、切制铜块、錾制铜块）（4种氧化阶段）分解为铜锭\n- 鞍合成配方对齐原版\n- 适配 1.13 ~ 26.3",
-        "downloads": 48,
+        "downloads": 49,
         "files": [
           {
             "versionId": "N01anhnr",
@@ -564,7 +564,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 增加石质工具新增石矛合成\n- 增加各类铜块（铜块、切制铜块、錾制铜块）（4种氧化阶段）分解为铜锭\n- 鞍合成配方对齐原版\n- 适配 1.13 ~ 26.3",
-        "downloads": 103,
+        "downloads": 105,
         "files": [
           {
             "versionId": "7GzCdaql",
@@ -657,7 +657,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 增加石质工具新增石矛合成\n- 增加各类铜块（铜块、切制铜块、錾制铜块）（4种氧化阶段）分解为铜锭\n- 鞍合成配方对齐原版\n- 适配 1.13 ~ 26.3",
-        "downloads": 140,
+        "downloads": 141,
         "files": [
           {
             "versionId": "K2XriPU1",
@@ -725,7 +725,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**修复骷髅头颅可以烧制成骷髅头颅来刷经验的问题**",
-        "downloads": 1970,
+        "downloads": 1971,
         "files": [
           {
             "versionId": "OakS83gK",
@@ -789,7 +789,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**修复骷髅头颅可以烧制成骷髅头颅来刷经验的问题**",
-        "downloads": 158,
+        "downloads": 159,
         "files": [
           {
             "versionId": "G2pzMQ7O",
@@ -945,7 +945,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**修复骷髅头颅可以烧制成骷髅头颅来刷经验的问题**",
-        "downloads": 1897,
+        "downloads": 1900,
         "files": [
           {
             "versionId": "xoiG4Lje",
@@ -5060,7 +5060,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
     "icon": "/media/projects/better-enchantments.webp",
     "title": "Better Enchantments",
     "description": "pack provide better vanilla enchantment effects to minecraft",
-    "downloads": 2727,
+    "downloads": 2730,
     "followers": 3,
     "latestVersion": "1.0.1.3",
     "latestVersionName": "1.0.1.3",
@@ -5141,7 +5141,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 马铠、狼铠适用修改\n- 适配 1.21.5 ~ 26.3",
-        "downloads": 214,
+        "downloads": 216,
         "files": [
           {
             "versionId": "cgy2cP1k",
@@ -5207,7 +5207,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 马铠、狼铠适用修改\n- 适配 1.21.5 ~ 26.3",
-        "downloads": 102,
+        "downloads": 103,
         "files": [
           {
             "versionId": "pdD1x6Vf",
@@ -5549,7 +5549,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
     "icon": "/media/projects/better-mob-drop.webp",
     "title": "Better Mob Drop",
     "description": "A Minecraft mod/data pack which provide more reasonable mob drop",
-    "downloads": 96199,
+    "downloads": 96389,
     "followers": 31,
     "latestVersion": "1.2.6.4",
     "latestVersionName": "1.2.6.4",
@@ -5711,7 +5711,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 适配 1.13 ~ 26.3",
-        "downloads": 647,
+        "downloads": 657,
         "files": [
           {
             "versionId": "30e6BmNG",
@@ -5773,7 +5773,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 适配 1.13 ~ 26.3",
-        "downloads": 153,
+        "downloads": 156,
         "files": [
           {
             "versionId": "kxHj7l84",
@@ -5844,7 +5844,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 适配 1.13 ~ 26.3",
-        "downloads": 238,
+        "downloads": 240,
         "files": [
           {
             "versionId": "9SFEDnGd",
@@ -5910,7 +5910,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 适配 1.13 ~ 26.3",
-        "downloads": 223,
+        "downloads": 230,
         "files": [
           {
             "versionId": "UDts1oNh",
@@ -6003,7 +6003,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**更新：**\n- 适配 1.13 ~ 26.3",
-        "downloads": 196,
+        "downloads": 199,
         "files": [
           {
             "versionId": "qBbOtdvH",
@@ -6071,7 +6071,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**修复进度 Fix Advancements**",
-        "downloads": 6412,
+        "downloads": 6420,
         "files": [
           {
             "versionId": "zD3Nvwcl",
@@ -6137,7 +6137,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**修复进度 Fix Advancements**",
-        "downloads": 68699,
+        "downloads": 68853,
         "files": [
           {
             "versionId": "zsoE28TF",
@@ -6230,7 +6230,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**修复进度 Fix Advancements**",
-        "downloads": 4920,
+        "downloads": 4922,
         "files": [
           {
             "versionId": "xlxDktT9",
@@ -7272,7 +7272,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**Now compatable with 1.13-1.21.4!**\n- Add each advancements to mobs",
-        "downloads": 1161,
+        "downloads": 1162,
         "files": [
           {
             "versionId": "ies6p700",
@@ -7955,7 +7955,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
     "icon": "/media/projects/glowing-players.webp",
     "title": "Glowing Players",
     "description": "A mod/data pack which will provide glowing effect to players.",
-    "downloads": 75997,
+    "downloads": 76071,
     "followers": 69,
     "latestVersion": "1.1.0",
     "latestVersionName": "Glowing Players 1.1.0",
@@ -8041,7 +8041,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "- 更新：\n1. 新增至26.3适配\n2. 命名空间改为`glowing-players`",
-        "downloads": 3428,
+        "downloads": 3491,
         "files": [
           {
             "versionId": "cT9kTX8G",
@@ -8122,7 +8122,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "quilt"
         ],
         "changelog": "A Minecraft mod/data pack which will always give glowing effect to players.",
-        "downloads": 9162,
+        "downloads": 9166,
         "files": [
           {
             "versionId": "PveLA17s",
@@ -8169,7 +8169,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**Update:**\n1. Update `glow.function` to remove the potion particle effects -- Thanks **@Giganticookie**",
-        "downloads": 58775,
+        "downloads": 58779,
         "files": [
           {
             "versionId": "YLlF0TGr",
@@ -8218,7 +8218,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "**Since this version, Glowing Players will not support the Minecraft version below 1.21**\n\n- **Changes**\n1. Add support to Minecraft 1.21\n2. Change the icon of the pack",
-        "downloads": 1060,
+        "downloads": 1061,
         "files": [
           {
             "versionId": "F9YdGTJG",
@@ -8298,7 +8298,7 @@ export const MODRINTH_PROJECTS: ModrinthProjectSnapshot[] = [
           "datapack"
         ],
         "changelog": "A Minecraft mod/data pack which will always give glowing effect to players.",
-        "downloads": 3572,
+        "downloads": 3574,
         "files": [
           {
             "versionId": "H9Q3QjFj",
