@@ -476,13 +476,24 @@ export const BILIBILI_HISTORY: BilibiliHistoryPoint[] = [
   },
   {
     "date": "2027-01-01",
-    "syncedAt": "2027-01-01T00:34:58.282Z",
-    "fans": 2172,
+    "syncedAt": "2027-01-01T15:46:02.344Z",
+    "fans": 2171,
     "following": 500,
-    "likes": 184387,
+    "likes": 184400,
     "videos": 404,
     "articles": 3,
     "opus": 52,
     "views": 2821097
+  },
+  {
+    "date": "2027-01-02",
+    "syncedAt": "2027-01-02T00:44:35.490Z",
+    "fans": 2171,
+    "following": 500,
+    "likes": 184405,
+    "videos": 407,
+    "articles": 3,
+    "opus": 52,
+    "views": 2821222
   }
 ];

@@ -26,7 +26,7 @@ export interface McmodComment {
 
 export type McmodComments = Record<string, McmodComment[]>;
 
-export const MCMOD_COMMENTS_SYNCED_AT = "2027-01-01T00:31:46.450Z";
+export const MCMOD_COMMENTS_SYNCED_AT = "2027-01-02T00:42:15.583Z";
 
 export const MCMOD_COMMENTS: McmodComments = {
   "better-crafting-recipes": [
@@ -258,7 +258,7 @@ export const MCMOD_COMMENTS: McmodComments = {
       "avatar": "https://i.mcmod.cn/user/avatar/63/633045/633045_1684741245_akvW.png@60x60.jpg",
       "floor": "2楼",
       "date": "2025-01-02 07:21:07",
-      "relative": "1年前",
+      "relative": "2年前",
       "channel": 1,
       "replyCount": 13,
       "likes": 0,
@@ -402,7 +402,7 @@ export const MCMOD_COMMENTS: McmodComments = {
       "avatar": "/media/avatars/hxhej.webp",
       "floor": "1楼",
       "date": "2025-01-01 14:37:59",
-      "relative": "1年前",
+      "relative": "2年前",
       "channel": 1,
       "replyCount": 0,
       "likes": 0,
@@ -430,7 +430,7 @@ export const MCMOD_COMMENTS: McmodComments = {
       "avatar": "https://i.mcmod.cn/user/avatar/21/216083/216083_1735461919_nOaW.png@60x60.jpg",
       "floor": "1楼",
       "date": "2026-12-06 14:32:12",
-      "relative": "25天前",
+      "relative": "26天前",
       "channel": 1,
       "replyCount": 0,
       "likes": 0,
@@ -520,7 +520,7 @@ export const MCMOD_COMMENTS: McmodComments = {
       "channel": 1,
       "replyCount": 1,
       "likes": 1,
-      "text": "纠错纠错\n“最新版本的Minecraft中，Mojang为了所谓保护生物，很多生物都没有对应的凋落物，而这个数据包/模组就是为了解决这个问题的！”https://modrinth.com/datapack/better-mob-drop\n“掉落物”写成了“调落物”\n$(\"#link_huHGGFdfFoMAdDzq\").webuiPopover({title:\"这是一个站外链接\",content:\"此链接会跳转到:\nhttps://modrinth.com/datapack/better-mob-drop\n\n前往链接不要再提示我\n\",trigger:\"click\",closeable:true,delay:0});",
+      "text": "纠错纠错\n“最新版本的Minecraft中，Mojang为了所谓保护生物，很多生物都没有对应的凋落物，而这个数据包/模组就是为了解决这个问题的！”https://modrinth.com/datapack/better-mob-drop\n“掉落物”写成了“调落物”\n$(\"#link_jSJCppikKCSJwhvV\").webuiPopover({title:\"这是一个站外链接\",content:\"此链接会跳转到:\nhttps://modrinth.com/datapack/better-mob-drop\n\n前往链接不要再提示我\n\",trigger:\"click\",closeable:true,delay:0});",
       "replies": [
         {
           "id": "1901857",
